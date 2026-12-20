@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel de Resultados — Mavi</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <style>
+    :root { --teal:#20ae84; --ink:#1f2933; --muted:#64717c; --line:#e7eceb; --bg:#f5f8f7; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
+    .top { background: #101418; color: #fff; padding: 20px 24px; }
+    .top h1 { font-size: 20px; }
+    .top p { color: #9fb0bb; font-size: 13px; margin-top: 4px; }
+    .wrap { max-width: 1100px; margin: 24px auto; padding: 0 20px; }
+    .note { background: #fff7e0; border: 1px solid #f0d98c; color: #6b5a10; border-radius: 10px; padding: 14px 16px; font-size: 14px; margin-bottom: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .kpi { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+    .kpi b { font-size: 26px; display: block; }
+    .kpi small { color: var(--muted); }
+    .kpi--accent b { color: var(--teal); }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 18px; margin-top: 18px; }
+    .card h2 { font-size: 15px; margin-bottom: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+    tr:last-child td { border-bottom: none; }
+    .bar { height: 8px; background: #e7eceb; border-radius: 6px; overflow: hidden; }
+    .bar span { display: block; height: 100%; background: var(--teal); }
+    @media (max-width: 800px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <h1>📊 Painel de Resultados — Mavi</h1>
+    <p id="periodo">Carregando…</p>
+  </div>
+
+  <div class="wrap">
+    <div class="note">
+      ⚠️ Este painel é um modelo estático. Os números abaixo são <b>dados de exemplo</b> lidos de
+      <code>data/analytics.json</code>. Para dados reais e automáticos, conecte o
+      <b>Google Analytics 4</b> e o <b>Google Search Console</b> via API (isso exige um backend/servidor,
+      pois as credenciais não podem ficar expostas no navegador). Em produção, proteja esta página com login.
+    </div>
+
+    <div class="grid">
+      <div class="kpi kpi--accent"><b id="kpi-acessos">–</b><small>Total de acessos</small></div>
+      <div class="kpi"><b id="kpi-unicos">–</b><small>Visitantes únicos</small></div>
+      <div class="kpi"><b id="kpi-leads">–</b><small>Leads</small></div>
+      <div class="kpi"><b id="kpi-conversoes">–</b><small>Conversões</small></div>
+      <div class="kpi"><b id="kpi-whats">–</b><small>Cliques no WhatsApp</small></div>
+      <div class="kpi"><b id="kpi-tel">–</b><small>Cliques no telefone</small></div>
+      <div class="kpi"><b id="kpi-form">–</b><small>Formulários enviados</small></div>
+    </div>
+
+    <div class="card">
+      <h2>Páginas mais acessadas</h2>
+      <table><thead><tr><th>Página</th><th>Acessos</th></tr></thead><tbody id="t-paginas"></tbody></table>
+    </div>
+
+    <div class="card">
+      <h2>Origem dos visitantes</h2>
+      <table><thead><tr><th>Fonte</th><th>Sessões</th></tr></thead><tbody id="t-origem"></tbody></table>
+    </div>
+
+    <div class="card">
+      <h2>Cidades</h2>
+      <table><thead><tr><th>Cidade</th><th>Sessões</th></tr></thead><tbody id="t-cidades"></tbody></table>
+    </div>
+
+    <div class="card">
+      <h2>Dispositivos</h2>
+      <table><thead><tr><th>Dispositivo</th><th>Percentual</th></tr></thead><tbody id="t-dispositivos"></tbody></table>
+    </div>
+
+    <div class="card">
+      <h2>Termos pesquisados no Google</h2>
+      <table><thead><tr><th>Termo</th><th>Cliques</th><th>Impressões</th><th>CTR</th><th>Posição média</th></tr></thead><tbody id="t-termos"></tbody></table>
+    </div>
+  </div>
+
+  <script>
+    var FALLBACK = null;
+    fetch('data/analytics.json')
+      .then(function (r) { return r.json(); })
+      .catch(function () { return null; })
+      .then(function (d) { render(d || FALLBACK); });
+
+    function render(d) {
+      if (!d) return;
+      document.getElementById('periodo').textContent = (d.periodo || '') + ' · dados de exemplo';
+      set('kpi-acessos', fmt(d.totalAcessos));
+      set('kpi-unicos', fmt(d.visitantesUnicos));
+      set('kpi-leads', fmt(d.leads));
+      set('kpi-conversoes', fmt(d.conversoes));
+      set('kpi-whats', fmt(d.cliquesWhatsApp));
+      set('kpi-tel', fmt(d.cliquesTelefone));
+      set('kpi-form', fmt(d.formulariosEnviados));
+
+      rows('t-paginas', d.paginasMaisAcessadas, [['pagina'], ['acessos']]);
+      rows('t-origem', d.origem, [['fonte'], ['sessoes']]);
+      rows('t-cidades', d.cidades, [['cidade'], ['sessoes']]);
+      rowsDispositivos(d.dispositivos);
+      rowsTermos(d.termosPesquisados);
+    }
+    function set(id, v) { document.getElementById(id).textContent = v; }
+    function fmt(n) { return (n || 0).toLocaleString('pt-BR'); }
+    function rows(tid, arr, cols) {
+      var tb = document.getElementById(tid);
+      tb.innerHTML = arr.map(function (it) {
+        return '<tr><td>' + it[cols[0][0]] + '</td><td>' + fmt(it[cols[1][0]]) + '</td></tr>';
+      }).join('');
+    }
+    function rowsDispositivos(arr) {
+      var tb = document.getElementById('t-dispositivos');
+      tb.innerHTML = arr.map(function (it) {
+        return '<tr><td>' + it.tipo + '</td><td><div class="bar"><span style="width:' + it.percentual + '%"></span></div> ' + it.percentual + '%</td></tr>';
+      }).join('');
+    }
+    function rowsTermos(arr) {
+      var tb = document.getElementById('t-termos');
+      tb.innerHTML = arr.map(function (it) {
+        return '<tr><td>' + it.termo + '</td><td>' + fmt(it.cliques) + '</td><td>' + fmt(it.impressoes) + '</td><td>' + it.ctr + '%</td><td>' + it.posicao + '</td></tr>';
+      }).join('');
+    }
+  </script>
+</body>
+</html>

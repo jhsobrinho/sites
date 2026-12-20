@@ -1,0 +1,100 @@
+{
+  "name": "Uptime — monitora sites",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "minutes", "minutesInterval": 5 }] }
+      },
+      "id": "b1b2c3d4-0001-4000-8000-000000000001",
+      "name": "A cada 5 min",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [-500, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://algoritmovivo.com.br/",
+        "options": { "timeout": 15000, "response": { "response": { "responseFormat": "text", "fullResponse": true } } }
+      },
+      "id": "b1b2c3d4-0002-4000-8000-000000000002",
+      "name": "GET algoritmovivo",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [-280, 180],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "https://mavix-ai.com.br/",
+        "options": { "timeout": 15000, "response": { "response": { "responseFormat": "text", "fullResponse": true } } }
+      },
+      "id": "b1b2c3d4-0003-4000-8000-000000000003",
+      "name": "GET mavix",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [-280, 300],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "https://mavi-ai.com.br/",
+        "options": { "timeout": 15000, "response": { "response": { "responseFormat": "text", "fullResponse": true } } }
+      },
+      "id": "b1b2c3d4-0004-4000-8000-000000000004",
+      "name": "GET mavi",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [-280, 420],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "loose" },
+          "conditions": [
+            {
+              "id": "cond-down",
+              "leftValue": "={{ $json.statusCode || 0 }}",
+              "rightValue": 200,
+              "operator": { "type": "number", "operation": "notEquals" }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "b1b2c3d4-0005-4000-8000-000000000005",
+      "name": "Caiu?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [-40, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=https://api.callmebot.com/whatsapp.php?phone=%2B5598996157203&apikey=SUA_APIKEY&text=" + encodeURIComponent("🚨 SITE FORA DO AR — " + ($json.url || 'site') + " respondeu " + ($json.statusCode || 'erro/timeout') + " às " + new Date().toLocaleString('pt-BR')),
+        "options": {}
+      },
+      "id": "b1b2c3d4-0006-4000-8000-000000000006",
+      "name": "Alerta WhatsApp",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [200, 300]
+    }
+  ],
+  "connections": {
+    "A cada 5 min": {
+      "main": [[
+        { "node": "GET algoritmovivo", "type": "main", "index": 0 },
+        { "node": "GET mavix", "type": "main", "index": 0 },
+        { "node": "GET mavi", "type": "main", "index": 0 }
+      ]]
+    },
+    "GET algoritmovivo": { "main": [[{ "node": "Caiu?", "type": "main", "index": 0 }]] },
+    "GET mavix": { "main": [[{ "node": "Caiu?", "type": "main", "index": 0 }]] },
+    "GET mavi": { "main": [[{ "node": "Caiu?", "type": "main", "index": 0 }]] },
+    "Caiu?": { "main": [[{ "node": "Alerta WhatsApp", "type": "main", "index": 0 }], []] }
+  },
+  "settings": {},
+  "active": false
+}

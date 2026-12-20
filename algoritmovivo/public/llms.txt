@@ -1,0 +1,53 @@
+﻿# Algoritmo Vivo
+
+> Empresa brasileira de automação com IA e atendimento omnichannel, sediada em São Luís - MA. Criadora da plataforma Mavix. Desenvolve chatbots para WhatsApp na API oficial, agentes de IA, voicebot, telefonia VoIP, integração com ERPs e sistemas para clínicas.
+
+## Contato
+
+- E-mail: contato@algoritmovivo.com.br
+- WhatsApp: +55 98 99615-7203
+- Endereço: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421
+
+## Serviços
+
+- [Chatbot para WhatsApp](https://algoritmovivo.com.br/solucoes/whatsapp-chatbot.html): atendimento automatizado na API oficial do WhatsApp (Meta)
+- [Agentes de IA](https://algoritmovivo.com.br/solucoes/agentes-de-ia.html): IA que qualifica leads, responde clientes e executa tarefas repetitivas
+- [Voicebot](https://algoritmovivo.com.br/solucoes/voicebot.html): atendimento por voz com IA, substituindo URA tradicional
+- [Telefonia VoIP](https://algoritmovivo.com.br/solucoes/telefonia-voip.html): PABX IP integrado à plataforma de atendimento
+- [Integração com ERP](https://algoritmovivo.com.br/solucoes/integracao-erp.html): automação conectando WhatsApp e atendimento ao ERP já em uso, sem trocar de sistema
+- [Sistemas para Clínicas](https://algoritmovivo.com.br/solucoes/sistemas-clinicas.html): agenda, confirmação automática e redução de faltas
+
+## Blog
+
+- [Como escolher chatbot para WhatsApp](https://algoritmovivo.com.br/blog/como-escolher-chatbot-whatsapp.html)
+- [Chatbot WhatsApp: por que a API oficial importa](https://algoritmovivo.com.br/blog/chatbot-whatsapp-api-oficial.html)
+- [Agente de IA no atendimento](https://algoritmovivo.com.br/blog/agente-de-ia-atendimento.html)
+- [Leads da OLX: responder antes do concorrente](https://algoritmovivo.com.br/blog/atender-leads-olx-revendas.html)
+- [Omnichannel na prática: todos os canais numa caixa](https://algoritmovivo.com.br/blog/omnichannel-na-pratica.html)
+- [O que é omnichannel](https://algoritmovivo.com.br/blog/o-que-e-omnichannel.html)
+- [CRM embarcado: funil dentro do atendimento](https://algoritmovivo.com.br/blog/crm-embarcado-funil-vendas.html)
+- [Integração com ERP sem trocar de sistema](https://algoritmovivo.com.br/blog/integracao-erp-sem-trocar-sistema.html)
+- [Voicebot vs. URA tradicional](https://algoritmovivo.com.br/blog/voicebot-vs-ura.html)
+- [Como clínicas reduzem faltas](https://algoritmovivo.com.br/blog/reduzir-faltas-clinicas.html)
+- [PDV e cardápio digital](https://algoritmovivo.com.br/blog/pdv-cardapio-digital.html)
+- [Catálogo digital para lojas de veículos](https://algoritmovivo.com.br/blog/cardapio-digital-lojas-veiculos.html)
+- [Automação para imobiliárias](https://algoritmovivo.com.br/blog/automacao-para-imobiliarias.html)
+- [Automação para advocacia](https://algoritmovivo.com.br/blog/automacao-para-advocacia.html)
+- [Automação para escolas](https://algoritmovivo.com.br/blog/automacao-para-escolas.html)
+- [Automação para contabilidades](https://algoritmovivo.com.br/blog/automacao-para-contabilidade.html)
+- [Como contratar automação sem cair em furada](https://algoritmovivo.com.br/blog/contratar-automacao-sem-cair-em-furada.html)
+- [Quanto custa automatizar o WhatsApp](https://algoritmovivo.com.br/blog/quanto-custa-automatizar-whatsapp.html)
+- [Mavix: como funciona](https://algoritmovivo.com.br/blog/mavix-como-funciona.html)
+- [IA para clínicas: performance de atendimento](https://algoritmovivo.com.br/blog/ia-para-clinicas.html)
+- [IA na contabilidade](https://algoritmovivo.com.br/blog/ia-na-contabilidade.html)
+- [IA para revendas de veículos](https://algoritmovivo.com.br/blog/ia-para-revendas-de-veiculos.html)
+- [IA para lanchonetes e pizzarias](https://algoritmovivo.com.br/blog/ia-para-lanchonetes-pizzarias.html)
+- [IA para reduzir custos com funcionários](https://algoritmovivo.com.br/blog/ia-reducao-custos-funcionarios.html)
+- [Fim da escala 6x1 e custos com pessoal](https://algoritmovivo.com.br/blog/escala-6x1-custos-pessoal.html)
+- [IA para estética e salões](https://algoritmovivo.com.br/blog/ia-para-estetica-e-saloes.html)
+- [IA para petshops](https://algoritmovivo.com.br/blog/ia-para-petshops.html)
+- [IA para dentistas](https://algoritmovivo.com.br/blog/ia-para-dentistas.html)
+- [IA para academias](https://algoritmovivo.com.br/blog/ia-para-academias.html)
+- [IA para autopeças](https://algoritmovivo.com.br/blog/ia-para-autopecas.html)
+- [Mavix Live — inteligência de dados para TikTok LIVE](https://algoritmovivo.com.br/live/): rankings, doadores, vendas ao vivo e eventos em tempo real
+- [Calculadora de custos](https://algoritmovivo.com.br/calculadora.html): simule quanto a IA economiza por mês na sua operação

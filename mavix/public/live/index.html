@@ -1,0 +1,375 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mavix Live — Inteligência de dados para TikTok LIVE | Agências e lojas</title>
+  <meta name="description" content="Rankings de criadores, doadores e vendas ao vivo, alertas quando o talento entra ao vivo e API de eventos em tempo real. A plataforma de dados para agências e lojas que faturam no TikTok LIVE." />
+  <link rel="canonical" href="https://mavix-ai.com.br/live/" />
+  <meta name="robots" content="index, follow" />`n  <meta name="google-site-verification" content="google3a3bd6ad4b521e66" />
+  <meta name="theme-color" content="#0ea9de" />
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png" /><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mavi" />
+  <meta property="og:title" content="Mavix Live — Inteligência de dados para TikTok LIVE" />
+  <meta property="og:description" content="Rankings, doadores, vendas ao vivo e eventos em tempo real. Para agências e lojas que faturam no TikTok LIVE." />
+  <meta property="og:url" content="https://mavix-ai.com.br/live/" />
+  <meta property="og:image" content="https://mavix-ai.com.br/assets/img/og/live.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href="../assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="../assets/css/fonts.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.min.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Mavix Live",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "description": "Plataforma de inteligência de dados para TikTok LIVE: rankings de criadores, doadores e vendas ao vivo, eventos em tempo real, alertas e API para agências e lojas.",
+        "offers": { "@type": "Offer", "availability": "https://schema.org/PreOrder" },
+        "brand": { "@id": "https://mavix-ai.com.br/#organization" },
+        "provider": { "@id": "https://mavix-ai.com.br/#organization" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://mavix-ai.com.br/" },
+          { "@type": "ListItem", "position": 2, "name": "Mavix Live", "item": "https://mavix-ai.com.br/live/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    .live-hero .hero__title span { color: var(--teal-bright); }
+    .live-card { width: 360px; background: #10151c; border: 1px solid rgba(255,255,255,.1); border-radius: 22px; padding: 20px; box-shadow: 0 40px 90px -30px rgba(0,0,0,.7); }
+    .live-card__head { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; font-family:var(--font-head); font-size:13px; color:var(--muted-dark); }
+    .live-dot { display:inline-flex; align-items:center; gap:7px; color:#ff5f6d; font-weight:700; }
+    .live-dot i { width:9px; height:9px; border-radius:50%; background:#ff5f6d; animation:pulse 1.4s infinite; }
+    .live-viewers { font-variant-numeric: tabular-nums; }
+    .live-events { display:flex; flex-direction:column; gap:9px; min-height:252px; }
+    .live-evt { display:flex; gap:10px; align-items:flex-start; background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.07); border-radius:12px; padding:9px 12px; font-size:13px; animation:evtIn .45s ease both; }
+    .live-evt b { color:#fff; font-weight:600; }
+    .live-evt .eicon { flex:0 0 auto; width:26px; height:26px; border-radius:8px; display:grid; place-items:center; font-size:14px; }
+    .live-evt small { display:block; color:var(--muted-dark); margin-top:1px; }
+    @keyframes evtIn { from { opacity:0; transform:translateY(10px) scale(.97);} to { opacity:1; transform:none;} }
+    .live-stats { display:flex; gap:14px; margin-top:14px; }
+    .live-stat { flex:1; background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.07); border-radius:12px; padding:10px 12px; }
+    .live-stat b { display:block; font-family:var(--font-head); font-size:19px; color:var(--teal-bright); font-variant-numeric:tabular-nums; }
+    .live-stat span { font-size:11.5px; color:var(--muted-dark); }
+    .persona { border-top:4px solid var(--teal); }
+    .persona .tag { font-family:var(--font-head); font-size:12px; font-weight:700; color:var(--teal-dark); background:var(--teal-soft); padding:5px 12px; border-radius:999px; }
+    .wl { background: var(--dark); color:#fff; }
+    .wl .section__title, .wl h2 { color:#fff; }
+    .wl .section__sub { color:var(--muted-dark); }
+    .wl-form { display:grid; grid-template-columns:1fr 1fr; gap:14px; max-width:720px; }
+    .wl-form input, .wl-form select { font:inherit; padding:14px 16px; border-radius:12px; border:1px solid rgba(255,255,255,.16); background:rgba(255,255,255,.06); color:#fff; }
+    .wl-form input::placeholder { color:var(--muted-dark); }
+    .wl-form input:focus, .wl-form select:focus { outline:2px solid var(--teal); outline-offset:-1px; }
+    .wl-form select option { color:#101418; }
+    .wl-form .full { grid-column:1/-1; }
+    .wl-note { grid-column:1/-1; color:var(--teal-bright); font-weight:600; min-height:22px; }
+    @media (max-width:760px){ .wl-form { grid-template-columns:1fr; } .live-card{width:100%} }
+  </style>
+   <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"4EchFnQuSPkStQP58Qtx2H",debug:true});</script>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__social">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+        <a href="https://www.instagram.com/mavixtecnologia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4 1.3-.1 1.7-.1 4.9-.1zm0 2c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.4a6.4 6.4 0 1 1 0 12.8 6.4 6.4 0 0 1 0-12.8zm0 2.2a4.2 4.2 0 1 0 0 8.4 4.2 4.2 0 0 0 0-8.4zm6.7-3a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.1 2.4 4.1 5.4v6.2zM5.3 7.4a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm1.8 13H3.6V9h3.5v11.4z"/></svg></a>
+      </div>
+      <div class="topbar__links">
+        <a href="../index.html#contato">Acesso gestor</a>
+        <a href="../index.html#contato">Acesso agente</a>
+        <a href="../index.html#contato">Fatura</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="../index.html" class="brand" aria-label="Mavi — início">
+        <img src="../assets/img/logo.png" alt="Logo da Mavi" class="brand__logo" width="44" height="44" />
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="../index.html#solucoes" class="nav__link">Soluções</a></li>
+          <li><a href="../index.html#crm" class="nav__link">CRM</a></li>
+          <li><a href="../blog/" class="nav__link">Blog</a></li>
+          <li><a href="../index.html#contato" class="nav__link">Contato</a></li>
+        </ul>
+        <a href="#waitlist" class="btn btn--primary nav__cta">Lista de espera</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero live-hero">
+      <div class="hero__bg"><div class="grid-overlay"></div></div>
+      <div class="container hero__inner">
+        <div>
+          <span class="badge"><span class="badge__dot"></span>Novo produto · Mavix Live</span>
+          <h1 class="hero__title">Domine o TikTok LIVE.<br><span>Com dados, não achismo.</span></h1>
+          <p class="hero__sub">Rankings de criadores e doadores, vendas ao vivo, alertas no segundo em que o talento entra em live e eventos em tempo real via API. A plataforma de inteligência para <b style="color:#fff">agências e lojas</b> que faturam no TikTok LIVE.</p>
+          <div class="hero__actions">
+            <a href="#waitlist" class="btn btn--primary btn--lg">Entrar na lista de espera</a>
+            <a href="#recursos" class="btn btn--ghost btn--lg">Ver o que entrega</a>
+          </div>
+          <div class="hero__proof">
+            <span>⚡ Eventos em tempo real</span>
+            <span>🏆 Rankings regionais</span>
+            <span>💎 Inteligência de doadores</span>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="live-card" id="liveCard">
+            <div class="live-card__head">
+              <span class="live-dot"><i></i>AO VIVO</span>
+              <span class="live-viewers" id="lvViewers">12.847 espectadores</span>
+            </div>
+            <div class="live-events" id="lvEvents"></div>
+            <div class="live-stats">
+              <div class="live-stat"><b id="lvDiamonds">48.2K</b><span>diamantes/h</span></div>
+              <div class="live-stat"><b id="lvRank">#3</b><span>ranking BR</span></div>
+              <div class="live-stat"><b id="lvGifts">1.294</b><span>presentes</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Para quem é</span>
+          <h2 class="section__title">Feito para quem vive de live</h2>
+          <p class="section__sub">Três operações, uma mesma plataforma de inteligência.</p>
+        </div>
+        <div class="cards">
+          <div class="card persona">
+            <span class="tag">Agências</span>
+            <div class="card__icon">🏢</div>
+            <h3>Gerencie elenco e recrute talento</h3>
+            <p>Pipeline de recrutamento, elenco com status e notas, descoberta de criadores por ranking e região, e alerta quando um talento entra ao vivo. Sua agência inteira operando num painel só.</p>
+          </div>
+          <div class="card persona">
+            <span class="tag">Lojas · TikTok Shop</span>
+            <div class="card__icon">🛍️</div>
+            <h3>Venda mais em live commerce</h3>
+            <p>Ranking de vendas ao vivo por região, produtos mais vendidos nas transmissões, criadores que convertem na sua categoria — pra escolher os parceiros certos com dados, não no feeling.</p>
+          </div>
+          <div class="card persona">
+            <span class="tag">Criadores</span>
+            <div class="card__icon">🎥</div>
+            <h3>Conheça seus números de verdade</h3>
+            <p>Sua posição nos rankings, seus maiores doadores, picos de audiência e histórico de lives — a prova de valor que você apresenta pra marcas e agências.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="recursos">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">O que entrega</span>
+          <h2 class="section__title">Tudo que acontece na live, vira inteligência</h2>
+        </div>
+        <div class="cards">
+          <div class="card">
+            <div class="card__icon">⚡</div>
+            <h3>Eventos em tempo real</h3>
+            <p>Chat, presentes, curtidas, novos seguidores e espectadores — transmitidos por WebSocket e API REST pra você plugar em qualquer sistema.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">🏆</div>
+            <h3>Rankings completos</h3>
+            <p>Criadores por região e período, ligas A1–D5, Popular LIVE, games e vendas ao vivo — com histórico de posições e perfil de cada criador.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">💎</div>
+            <h3>Inteligência de doadores</h3>
+            <p>Quem são os maiores apoiadores de cada criador, em quais lives doam e quanto circulam — com grafo de relações entre doadores e criadores.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">🔔</div>
+            <h3>Alertas de live</h3>
+            <p>Saiba no segundo em que um criador acompanhado entra ao vivo — por Discord, Telegram, e-mail ou webhook no seu sistema.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">📋</div>
+            <h3>Painel de agência</h3>
+            <p>Elenco, pipeline de recrutamento, checagens de elegibilidade, permissões por equipe e relatórios de saúde do elenco.</p>
+          </div>
+          <div class="card">
+            <div class="card__icon">🎬</div>
+            <h3>Vídeos com IA para lives</h3>
+            <p>Biblioteca de vídeos gerados por IA, reprodução como câmera virtual no OBS e acionamento automático por presentes e eventos de batalha.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wl" id="waitlist">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow" style="color:var(--teal-bright)">Lançamento</span>
+          <h2 class="section__title">Entre na lista de espera do Mavix Live</h2>
+          <p class="section__sub">Estamos abrindo acesso em fases — primeiro para agências e lojas que já operam no TikTok LIVE. Deixe seus dados e garanta prioridade.</p>
+        </div>
+        <form class="wl-form" id="waitlist-form">
+          <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true" />
+          <input id="wl-nome" name="nome" type="text" placeholder="Seu nome" required />
+          <input id="wl-email" name="email" type="email" placeholder="voce@empresa.com" required />
+          <input id="wl-empresa" name="empresa" type="text" placeholder="Empresa / agência" />
+          <select id="wl-perfil" name="segmento" required>
+            <option value="" selected disabled>Você é…</option>
+            <option value="agencia">Agência de criadores</option>
+            <option value="loja">Loja / vendo em live</option>
+            <option value="criador">Criador / influencer</option>
+            <option value="outro">Outro</option>
+          </select>
+          <div class="wl-note full" id="wl-note"></div>
+          <button type="submit" class="btn btn--primary btn--lg full">Garantir meu lugar na lista 🚀</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="../assets/img/logo.png" alt="Logo da Mavi" class="footer__logo" width="44" height="44" loading="lazy" decoding="async" />
+        <p>Plataforma de atendimento com IA e omnichannel para empresas que querem vender mais e atender melhor.</p>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Soluções</strong>
+        <a href="../solucoes/agente-de-ia.html">Agente de IA</a>
+        <a href="../solucoes/whatsapp-chatbot.html">WhatsApp + ChatBot</a>
+        <a href="../solucoes/crm-embarcado.html">CRM embarcado</a>
+        <a href="../solucoes/plataforma-omnichannel.html">Omnichannel</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Institucional</strong>
+        <a href="../index.html#quem-somos">Quem somos</a>
+        <a href="../blog/">Blog</a>
+        <a href="../privacidade.html">Privacidade</a>
+        <a href="../calculadora.html">Calculadora</a>
+        <a href="../termos-uso.html">Termos de uso</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Contato</strong>
+        <a href="mailto:contato@algoritmovivo.com.br">contato@algoritmovivo.com.br</a>
+        <a href="https://wa.me/5598996157203" target="_blank" rel="noopener">(98) 99615-7203</a>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <div class="container footer__bar-inner">
+        <span>© 2026 Mavi · CNPJ 58.647.562/0001-01 · Todos os direitos reservados.</span>
+        <span>Feito com 💚 por <a href="https://mavix-ai.com.br" target="_blank" rel="noopener">Algoritmo Vivo</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5598996157203" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.1.2-.1.3-.3.5-.2.2-.4.4-.5.5-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.2.5.3.6.4.1.2.1.8-.1 1.4z"/></svg>
+  </a>
+
+  <div class="cookie-banner" id="cookie-banner" hidden>
+    <div class="cookie-banner__inner">
+      <p>🍪 Usamos cookies para medir acessos e melhorar o site, em conformidade com a LGPD. Veja nossa <a href="../privacidade.html">Política de Privacidade</a>.</p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--ghost" id="cookie-reject">Recusar</button>
+        <button class="btn btn--primary" id="cookie-accept">Aceitar</button>
+      </div>
+    </div>
+  </div>
+
+  
+  <script>
+    window.MAVI_TRACKING = { gtmId: '', ga4Id: 'G-BTSP20087X' };
+  </script>
+  <script src="../assets/js/tracking.min.js" defer></script>
+  <script src="../assets/js/cookies.min.js" defer></script>
+  <script src="../assets/js/main.min.js?v=20261220b" defer></script>
+  <script>
+  (function () {
+    // Feed simulado de eventos da live (demo visual)
+    var feed = [
+      { i: '🎁', bg: '#3b2f0b', h: '<b>@maria_silva</b> enviou <b>Leão</b> ×1', s: '29.999 moedas' },
+      { i: '💬', bg: '#0c4a5e', h: '<b>@joao_live</b>: quanto tá o frete?', s: 'chat' },
+      { i: '❤️', bg: '#4a0e2e', h: '<b>+2.341 curtidas</b> no último minuto', s: 'likes' },
+      { i: '🎁', bg: '#3b2f0b', h: '<b>@topdoador</b> enviou <b>Universo</b>', s: '44.999 moedas · top doador' },
+      { i: '👤', bg: '#14532d', h: '<b>@nova_fa</b> começou a seguir', s: 'novo seguidor' },
+      { i: '⚔️', bg: '#1e2a4a', h: 'Batalha iniciada com <b>@rival_live</b>', s: 'LinkMic · 5 min' },
+      { i: '💬', bg: '#0c4a5e', h: '<b>@comprador99</b>: já comprei 2x!', s: 'chat' },
+      { i: '📈', bg: '#0e3a45', h: 'Pico de audiência: <b>13.2K</b>', s: 'novo recorde da live' }
+    ];
+    var box = document.getElementById('lvEvents');
+    var idx = 0;
+    function tick() {
+      var e = feed[idx % feed.length]; idx++;
+      var d = document.createElement('div');
+      d.className = 'live-evt';
+      d.innerHTML = '<span class="eicon" style="background:' + e.bg + '">' + e.i + '</span><span>' + e.h + '<small>' + e.s + '</small></span>';
+      box.appendChild(d);
+      while (box.children.length > 6) box.removeChild(box.firstChild);
+      setTimeout(tick, 1400 + Math.random() * 1400);
+    }
+    tick();
+    // contador fake de espectadores oscilando
+    var v = 12847;
+    setInterval(function () {
+      v += Math.floor(Math.random() * 90) - 30;
+      document.getElementById('lvViewers').textContent = v.toLocaleString('pt-BR') + ' espectadores';
+    }, 2500);
+
+    // Waitlist → API de leads
+    var form = document.getElementById('waitlist-form');
+    var note = document.getElementById('wl-note');
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      if (form.website.value.trim() !== '') return;
+      var btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true; btn.textContent = 'Enviando…';
+      try {
+        var evt = 'lead_' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+        var res = await fetch('/api/leads', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            site: 'mavix', origem: 'waitlist-live', page: location.pathname, lang: 'pt',
+            nome: form.nome.value, email: form.email.value, empresa: form.empresa.value,
+            segmento: form.segmento.value,
+            mensagem: 'Waitlist Mavix Live — perfil: ' + form.segmento.value,
+            event_id: evt
+          })
+        });
+        if (res.ok) {
+          note.textContent = '✅ Você está na lista! Avisamos quando abrir o acesso.';
+          form.reset();
+          if (typeof window.oaiq === 'function') window.oaiq('measure', 'lead_created', { type: 'customer_action' }, { event_id: evt });
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({ event: 'lead_capturado', categoria: 'conversao', origem: 'waitlist-live' });
+        } else {
+          note.textContent = 'Não foi possível enviar. Tente de novo ou chame no WhatsApp.';
+        }
+      } catch (err) {
+        note.textContent = 'Erro de conexão. Tente de novo ou chame no WhatsApp.';
+      } finally {
+        btn.disabled = false; btn.textContent = 'Garantir meu lugar na lista 🚀';
+      }
+    });
+  })();
+  </script>
+</body>
+</html>

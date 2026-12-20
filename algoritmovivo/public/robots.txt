@@ -1,0 +1,37 @@
+# Algoritmo Vivo — robots.txt
+
+# Buscadores tradicionais
+User-agent: *
+Disallow: /admin.html
+Disallow: /api/
+Allow: /
+
+# Crawlers de IA — bem-vindos (citações e respostas)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://algoritmovivo.com.br/sitemap.xml

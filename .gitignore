@@ -1,0 +1,31 @@
+# Segredos — NUNCA commitar
+.env
+.env.*
+*.pem
+*.key
+
+# Artefatos de deploy / backups
+*.tgz
+*.tar
+*.b64
+*.zip
+
+# Dumps e checks temporários
+lh-*.json
+og-check*.png
+home-check.html
+oggen*.b64
+0
+
+# Runtime / dependências
+node_modules/
+data/
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+
+# SO
+.DS_Store
+Thumbs.db
+desktop.ini

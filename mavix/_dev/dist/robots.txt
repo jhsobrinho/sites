@@ -1,0 +1,12 @@
+# Mavi — robots.txt
+# Domínio: https://mavix-ai.com.br
+
+User-agent: *
+Allow: /
+
+# Bloqueia páginas administrativas/duplicadas de indexação
+Disallow: /admin.html
+Disallow: /assets/
+
+# Sitemap
+Sitemap: https://mavix-ai.com.br/sitemap.xml

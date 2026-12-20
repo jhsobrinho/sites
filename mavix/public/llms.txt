@@ -1,0 +1,40 @@
+﻿# Mavi — Plataforma de Atendimento com IA
+
+> Plataforma brasileira de atendimento com inteligência artificial e omnichannel, criada pela Algoritmo Vivo. Une WhatsApp na API oficial, agente de IA, CRM embarcado, voicebot e follow-up automático para empresas que querem vender mais e atender melhor.
+
+## Contato
+
+- E-mail: contato@algoritmovivo.com.br
+- WhatsApp: +55 98 99615-7203
+- Empresa: Algoritmo Vivo Ltda — CNPJ 58.647.562/0001-01 — São Luís - MA
+
+## Soluções
+
+- [WhatsApp + ChatBot](https://mavix-ai.com.br/solucoes/whatsapp-chatbot.html): atendimento 24/7 na API oficial do WhatsApp (Meta)
+- [Agente de IA](https://mavix-ai.com.br/solucoes/agente-de-ia.html): IA que qualifica, responde e executa tarefas no atendimento
+- [CRM embarcado](https://mavix-ai.com.br/solucoes/crm-embarcado.html): funil kanban dentro do atendimento — cada conversa vira um card, follow-up automático
+- [Omnichannel](https://mavix-ai.com.br/solucoes/plataforma-omnichannel.html): WhatsApp, telefonia, SMS e redes sociais em um só lugar
+
+## Blog
+
+- [IA para clínicas: atendimento em segundos](https://mavix-ai.com.br/blog/ia-para-clinicas.html)
+- [IA na contabilidade](https://mavix-ai.com.br/blog/ia-na-contabilidade.html)
+- [IA para revendas de veículos](https://mavix-ai.com.br/blog/ia-para-revendas-de-veiculos.html)
+- [IA para lanchonetes e pizzarias](https://mavix-ai.com.br/blog/ia-para-lanchonetes-pizzarias.html)
+- [Redução de custos com atendimento](https://mavix-ai.com.br/blog/ia-reducao-custos-funcionarios.html)
+- [Escala 6x1 e custo com pessoal](https://mavix-ai.com.br/blog/escala-6x1-custos-pessoal.html)
+- [IA para estética e salões](https://mavix-ai.com.br/blog/ia-para-estetica-e-saloes.html)
+- [IA para petshops](https://mavix-ai.com.br/blog/ia-para-petshops.html)
+- [IA para dentistas](https://mavix-ai.com.br/blog/ia-para-dentistas.html)
+- [IA para academias](https://mavix-ai.com.br/blog/ia-para-academias.html)
+- [IA para autopeças](https://mavix-ai.com.br/blog/ia-para-autopecas.html)
+
+## Institucional
+
+- [Quem somos](https://mavix-ai.com.br/#quem-somos)
+- [Privacidade](https://mavix-ai.com.br/privacidade.html)
+- [Termos de uso](https://mavix-ai.com.br/termos-uso.html)
+- [Mavix Live — inteligência de dados para TikTok LIVE](https://mavix-ai.com.br/live/): rankings, doadores, vendas ao vivo e eventos em tempo real
+- [Calculadora de economia](https://mavix-ai.com.br/calculadora.html): simule quanto a Mavi economiza por mês
+- [Leads da OLX: a Mavi responde em segundos](https://mavix-ai.com.br/blog/atender-leads-olx-revendas.html)
+- [Omnichannel na prática: todos os canais numa caixa](https://mavix-ai.com.br/blog/omnichannel-na-pratica.html)

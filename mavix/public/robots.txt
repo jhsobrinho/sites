@@ -1,0 +1,45 @@
+# Mavi — robots.txt
+# Domínio: https://mavix-ai.com.br
+
+User-agent: *
+Allow: /
+
+# Bloqueia páginas administrativas/duplicadas de indexação
+Disallow: /admin.html
+Disallow: /api/
+Disallow: /dist/
+Disallow: /build/
+Disallow: /_dev/
+
+# Crawlers de IA — bem-vindos (citações e respostas)
+User-agent: GPTBot
+Disallow: /admin.html
+Disallow: /dist/
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Sitemap
+Sitemap: https://mavix-ai.com.br/sitemap.xml

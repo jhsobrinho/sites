@@ -1,0 +1,87 @@
+{
+  "name": "Site — Formulário de contato",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "contato-site",
+        "httpMethod": "POST",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "a1b2c3d4-0001-4000-8000-000000000001",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [-400, 300],
+      "webhookId": "contato-site-algo"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "loose" },
+          "conditions": [
+            {
+              "id": "cond-honeypot",
+              "leftValue": "={{ $json.body.website }}",
+              "rightValue": "",
+              "operator": { "type": "string", "operation": "empty" }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "a1b2c3d4-0002-4000-8000-000000000002",
+      "name": "Não é spam?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [-180, 300]
+    },
+    {
+      "parameters": {
+        "fromEmail": "contato@algoritmovivo.com.br",
+        "toEmail": "contato@algoritmovivo.com.br",
+        "subject": "=Novo lead do site — {{ $json.body.empresa || $json.body.nome }}",
+        "emailFormat": "text",
+        "text": "=Nome: {{ $json.body.nome }}\nE-mail: {{ $json.body.email }}\nEmpresa: {{ $json.body.empresa }}\n\nMensagem:\n{{ $json.body.mensagem }}",
+        "options": {}
+      },
+      "credentials": {
+        "smtp": { "id": "", "name": "Mailcow contato@" }
+      },
+      "id": "a1b2c3d4-0003-4000-8000-000000000003",
+      "name": "Enviar e-mail",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [60, 200]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={ \"ok\": true }",
+        "options": {}
+      },
+      "id": "a1b2c3d4-0004-4000-8000-000000000004",
+      "name": "Responder",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [300, 300]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [[{ "node": "Não é spam?", "type": "main", "index": 0 }]]
+    },
+    "Não é spam?": {
+      "main": [
+        [{ "node": "Enviar e-mail", "type": "main", "index": 0 }],
+        [{ "node": "Responder", "type": "main", "index": 0 }]
+      ]
+    },
+    "Enviar e-mail": {
+      "main": [[{ "node": "Responder", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {},
+  "active": false
+}

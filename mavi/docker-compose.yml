@@ -1,0 +1,20 @@
+services:
+  app:
+    image: nginx:1.27-alpine
+    container_name: mavi
+    restart: always
+    volumes:
+      - ./public:/usr/share/nginx/html:ro
+    networks: [proxy, internal]
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=proxy"
+      - "traefik.http.routers.mavi.rule=Host(`mavi-ai.com.br`) || Host(`www.mavi-ai.com.br`)"
+      - "traefik.http.routers.mavi.entrypoints=websecure"
+      - "traefik.http.routers.mavi.tls.certresolver=le"
+      - "traefik.http.routers.mavi.middlewares=redirect-www@file"
+      - "traefik.http.services.mavi.loadbalancer.server.port=80"
+
+networks:
+  proxy:    { external: true }
+  internal: { external: true }

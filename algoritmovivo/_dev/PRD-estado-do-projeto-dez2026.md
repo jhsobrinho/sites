@@ -1,0 +1,208 @@
+# PRD — Estado do Projeto: Algoritmo Vivo Ads + Funil de Conversão
+
+**Data:** 20/dez/2026 · **Autor:** Devin (sessões em Windsurf) · **Status:** Live, primeira campanha de conversões rodando
+
+Documento de handoff completo. Cobre tudo o que foi construído até aqui: sites, anúncios no OpenAI Ads Manager, landing page de conversão, stack de medição (pixel + CAPI server-side), analytics próprio e próximos passos.
+
+---
+
+## 1. Contexto do negócio
+
+**Algoritmo Vivo** (`algoritmovivo.com.br`) — empresa de automação de atendimento com IA:
+- Chatbot WhatsApp na **API oficial da Meta** (sem risco de banimento)
+- Agentes de IA, voicebot, telefonia VoIP
+- CRM embarcado + integração com ERPs e sistemas de clínicas
+- Produto próprio: **Mavix** (`mavix-ai.com.br`) — plataforma omnichannel com IA 24/7
+- WhatsApp comercial: **(98) 99615-7203** → link `wa.me/5598996157203`
+
+**Objetivo da campanha:** gerar leads qualificados (dono de pequena empresa com dor de atendimento no WhatsApp) via anúncios no ChatGPT (`ads.openai.com`).
+
+---
+
+## 2. Infraestrutura
+
+### VPS (Contabo)
+- **Host:** `root@94.72.125.233` — auth por chave SSH `C:\Users\monit\.ssh\devin_server` (sem senha)
+- **Comando:** `ssh -i ~/.ssh/devin_server root@94.72.125.233`
+- Stacks em `/opt/stacks/` (docker-compose cada): `algoritmovivo`, `mavix`, `leads`, `mavi`, `n8n`, `pgadmin`, `portainer` + mailcow + traefik
+
+### Código local
+| Projeto | Path | Deploy em |
+|---|---|---|
+| Site Algoritmo Vivo | `F:\projetos_novos\sites\algoritmovivo\` | `/opt/stacks/algoritmovivo/` |
+| Site Mavix | `F:\projetos_novos\sites\mavix\` | `/opt/stacks/mavix/` |
+| API de leads | `F:\projetos_novos\sites\leads\` | `/opt/stacks/leads/` |
+
+### Deploy (padrão usado)
+```powershell
+# site inteiro
+cd F:\projetos_novos\sites\algoritmovivo\public
+tar -cf ..\algo.tar .
+scp -i ~/.ssh/devin_server ..\algo.tar root@94.72.125.233:/tmp/
+ssh -i ~/.ssh/devin_server root@94.72.125.233 'cd /opt/stacks/algoritmovivo/public && tar -xf /tmp/algo.tar'
+
+# leads-api
+scp -i ~/.ssh/devin_server F:\projetos_novos\sites\leads\app.py F:\projetos_novos\sites\leads\.env root@94.72.125.233:/opt/stacks/leads/
+ssh -i ~/.ssh/devin_server root@94.72.125.233 'cd /opt/stacks/leads && docker restart leads-api'
+```
+
+### Minificação
+`_dev\build\minify.cjs` em cada site: `node minify.cjs` gera `style.min.css`, `main.min.js`, `tracking.min.js`, `cookies.min.js`. **Sempre rodar após editar CSS/JS.** HTMLs referenciam com `?v=<data>` pra furar cache de 30 dias do nginx.
+
+---
+
+## 3. Landing page de conversão — `/lp/whatsapp/` ✅
+
+**Arquivo:** `public\lp\whatsapp\index.html` · **Live:** https://algoritmovivo.com.br/lp/whatsapp/
+
+Criada especificamente pra tráfego frio vindo dos anúncios (a home era genérica demais). Estrutura:
+
+1. **Hero** — H1: *"Quantos clientes você perdeu hoje?"* + demo animada de WhatsApp renderizando na cara (reuso do CSS `wademo` ~linha 328 do style.css)
+2. **Custo invisível** — 3 cards de dor (resposta lenta, fora do expediente, equipe não escala)
+3. **Como funciona** — 3 passos: conecta número → IA aprende → atende/transfere
+4. **Programa piloto** — oferta de lançamento (`.lp-offer`), implantação guiada, sem fidelidade
+5. **FAQ de objeções** — bot errando, trocar número, prazo, preço, segurança/API oficial
+6. **CTA final** — WhatsApp direto com texto pré-preenchido
+
+Detalhes: header minimalista (só logo + CTA), sem nav pra não vazar o visitante. Pixel oaiq + GA4 + beacons de tracking. Todo clique em `wa.me` dispara `lead_created` no pixel + POST `/api/leads` com `event_id` compartilhado.
+
+## 4. Home turbinada ✅
+
+`public\index.html`:
+- **Demo animada** subiu pra seção própria logo abaixo do hero (antes estava enterrada em `/solucoes/`)
+- **Bloco `.lp-offer`** (programa piloto) inserido antes do FAQ
+- **Hero CTAs novos:** "Quero ver funcionando →" (wa.me) + "Diagnóstico gratuito" (form) — substituíram "Solicitar proposta"/"Conhecer Mavix"
+- Script inline da animação da demo no fim do body (~linha 495)
+- CSS do `.lp-offer` no `style.css` (rebuildado)
+
+## 5. Anúncios — OpenAI Ads Manager ✅
+
+Conta em `ads.openai.com`. **2 campanhas:**
+
+### 🟢 Algoritmo Vivo — Conversões (ativa, otimiza pra `lead_created`)
+- Budget: **R$25/dia** · Geografia: **Brasil** · Cobrança: CPM
+- **8 ad groups** — 1 genérico + 7 por nicho, cada um com context hints específicos e anúncio com copy dedicada:
+
+| Ad group | Copy (título/descrição) |
+|---|---|
+| Brasil — Atendimento com IA (genérico) | 4 anúncios: institucional + 3 ângulos A/B (dor/resultado/custo) |
+| Clínicas e Hospitais | "Agenda cheia, recepção livre" / "IA confirma e remarca consultas. 24h." |
+| Escritórios de Advocacia | "Cliente novo fora do horário?" / "IA faz triagem e agenda consulta. 24h." |
+| Contabilidade | "Cliente cobrando retorno?" / "IA responde e organiza pedidos. 24h." |
+| Empresas de Táxi | "Corrida pedida no WhatsApp" / "IA agenda e despacha corridas. 24h." |
+| Lojas de Vestuário | "Cliente perguntando preço?" / "IA responde na hora e reserva a peça." |
+| Material de Construção | "Orçamento de obra no automático" / "IA cota e agenda entrega no WhatsApp." |
+| Farmácias | "Tem o remédio? IA responde" / "Disponibilidade e delivery no WhatsApp." |
+
+- **Todos os 12 anúncios apontam pra `/lp/whatsapp/`** com `utm_source=chatgpt_ads&utm_medium=ads&utm_campaign=conversoes`
+- Context hints em 3 camadas: quem (segmento), dor, produto — **não são regras exatas**, guiam o matching por conversa no ChatGPT (plataforma não tem segmentação demográfica)
+
+### 🔴 Campanha Algoritmo Vivo (antiga, objetivo Clicks) — pausada
+- Rodou R$51,78 (2.902 impressões, 15 cliques, CTR 0,52%) antes da troca de objetivo
+- Anúncio "Mavix IA 24/7" **arquivado** (era origem do warning de medição)
+- **Lição:** objetivo da campanha é imutável — criar com o objetivo certo desde o início
+
+### Métricas até 20/dez
+| | Impressões | Cliques | CTR | Gasto | CPC | CPM |
+|---|---|---|---|---|---|---|
+| Conversões | 1.320 | 8 | 0,61% | R$35,33 | R$4,42 | R$26,77 |
+
+- 8 eventos de conversão em "Event quality pending" (inclui testes do pixel)
+- **0 leads reais até agora** — esperado com 8 visitas (conversão típica 2–5%)
+- Incidente resolvido: cobrança internacional bloqueada pelo banco → "payment failed" pausou tudo → usuário liberou no app do cartão → voltou a veicular
+
+---
+
+## 6. Stack de medição — pixel + CAPI ✅
+
+### Pixel (browser) — oaiq
+```html
+<script>!function(w,d,s,u){...}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");
+oaiq("init",{pixelId:"4EchFnQuSPkStQP58Qtx2H",debug:false});</script>
+```
+- Em todas as 45 páginas HTML do algo + mavix
+- Conversão: `oaiq('measure','lead_created',{event_id: <id>})` disparada em cliques `wa.me` e submits de form
+- Cookie `__obref` (browser ref) capturado e repassado ao backend
+
+### CAPI (servidor) — implementada 20/dez
+`leads/app.py` → `send_capi_lead()` em thread a cada POST `/api/leads`:
+- **Endpoint:** `POST https://bzr.openai.com/v1/events?pid=4EchFnQuSPkStQP58Qtx2H`
+- **Auth:** `Bearer sk-svcacct-...` (Conversion API key, em `leads\.env` como `OAI_CAPI_KEY`)
+- **Payload:** `id` (mesmo `event_id` do pixel → **deduplicação**), `type: lead_created`, `timestamp_ms`, `action_source: web`, `source_url`, `oppref` (click ID da URL), `user: {emails_sha256, phone_numbers_sha256, obref, ip_address, user_agent, countries:[BR]}`, `data: {type: customer_action}`, `integration_source: algoritmovivo_site`
+- Telefone normalizado: só dígitos, sem zeros à esquerda, prefixa `55` se ≤11 dígitos
+- `validate_only: true` testado — `{"accepted_events":1}` ✅
+- Doc: https://developers.openai.com/ads/conversions-api
+
+### Dedup browser↔server
+`main.js` (ambos os sites) gera `event_id` único por lead → vai no `measure` do pixel **e** no body do `/api/leads`. Mesmo `id` + mesmo `pid` = OpenAI conta 1 conversão só.
+
+### Analytics próprio (leads-api)
+- `POST /api/pv` — beacon anônimo de pageview (IP hasheado, filtra bots)
+- `POST /api/leads` — salva lead com atribuição completa: utm_*, referrer, landing, `fonte` derivada (ChatGPT/Google/Instagram/...), `event_id`, `oppref`, `obref`
+- `GET /api/stats` — dashboard agregado
+- **Painel:** `https://algoritmovivo.com.br/admin.html` (admin / ver `.env` `ADMIN_PASS`)
+- **Notificação:** todo lead dispara WhatsApp pro gestor via TeleBrand (`NOTIFY_NUMBER`)
+- DB: SQLite em `/opt/stacks/leads/data/leads.db` (volume `data/`), migração de colunas automática no boot
+
+### Consentimento LGPD
+`cookies.js` + `tracking.js` — banner de consent; GA4/pixels só carregam após aceite (`__loadAnalytics`). **Novos pixels (Meta/LinkedIn) devem plugar nesse mesmo gate** — ver `PRD-integracao-pixels-meta-linkedin.md`.
+
+---
+
+## 7. Arquivos alterados nesta fase
+
+| Arquivo | Mudança |
+|---|---|
+| `public\lp\whatsapp\index.html` | **novo** — LP de conversão completa |
+| `public\index.html` | demo subiu, `.lp-offer`, CTAs novos, script inline da demo |
+| `public\assets\css\style.css` | estilos `.lp-offer` (rebuildado → `style.min.css`) |
+| `public\assets\js\main.js` | captura `oppref`/`__obref`, `event_id` compartilhado, repasse ao `/api/leads` |
+| `public\live\index.html` | form inline com `event_id`/`oppref`/`obref` |
+| `public\sitemap.xml` | LP adicionada |
+| `mavix\public\assets\js\main.js` + `live\index.html` | mesmas edições de tracking |
+| `leads\app.py` | `send_capi_lead()`, colunas `event_id`/`oppref`/`obref`, CAPI no `_post_lead` |
+| `leads\.env` | `OAI_PIXEL_ID` + `OAI_CAPI_KEY` |
+| 45 HTMLs algo + 23 mavix | `?v=20261220`/`?v=20261220b` nos assets (cache-bust), `debug:false` no oaiq |
+
+**IndexNow:** `_dev\build\indexnow-submit.ps1` — `-Site algo -Urls @("https://algoritmovivo.com.br/","https://algoritmovivo.com.br/lp/whatsapp/")`
+
+---
+
+## 8. Credenciais & IDs
+
+| O quê | Onde |
+|---|---|
+| OpenAI Pixel ID `4EchFnQuSPkStQP58Qtx2H` | hardcoded nos snippets oaiq |
+| CAPI key `sk-svcacct-...` | `leads\.env` → `OAI_CAPI_KEY` (não commitar) |
+| Admin do painel | `leads\.env` → `ADMIN_USER`/`ADMIN_PASS` |
+| SSH VPS | `C:\Users\monit\.ssh\devin_server` |
+| TeleBrand (WhatsApp notify) | `leads\.env` → `TELEBRAND_URL`/`TELEBRAND_TOKEN`/`NOTIFY_NUMBER` |
+
+---
+
+## 9. Prompt do agente Mavix (recomendado, pendente de ativação)
+
+Entregue ao usuário: prompt de sistema pro Mavix atender o (98) 99615-7203 — persona consultiva que qualifica lead, demonstra o produto ao vivo ("você está falando com a IA agora") e empurra pro diagnóstico. **Ativar isso transforma o CTA da LP na própria demo** — maior alavanca de conversão disponível. Com travas anti-alucinação de preço e handoff pro humano.
+
+---
+
+## 10. Próximos passos (por prioridade)
+
+1. **Esperar dados** (~3–5 dias): veredito sobre a LP precisa de 30–50 visitas pagas — CTR por copy, conversão por nicho, custo por lead
+2. **Ativar Mavix no número da LP** — o CTA "Quero ver funcionando" vira demonstração real do produto
+3. **Meta Pixel + LinkedIn Insight Tag** — PRD pronto em `PRD-integracao-pixels-meta-linkedin.md`; precisa do Pixel ID da Meta, verificação de domínio e Partner ID do LinkedIn (pré-reqs de conta, seção 2 do doc)
+4. **CAPI pra Meta** quando o pixel dela existir — mesmo padrão já implementado pro OpenAI
+5. **Custom Audiences no OpenAI Ads** — existe no Advanced mas bloqueado ("campaign locations could not be verified") — revisitar
+6. Se ~50 cliques pagos sem lead → revisar LP/promessa; se algum nicho sobressair → dobrar budget nele
+7. **Teste de carga leve** no leads-api antes de escalar budget (stdlib ThreadingHTTPServer — OK pra dezenas de leads/dia)
+
+---
+
+## 11. Armadilhas conhecidas
+
+- **Cobrança internacional:** banco BR pode bloquear cobrança do OpenAI → ads pausam. Liberar merchant no app do cartão
+- **Cache 30 dias:** assets estáticos têm `Cache-Control` longo — sempre bump `?v=` ao deployar CSS/JS
+- **Objetivo de campanha é imutável** — criar certo desde o início
+- **UTF-8:** PowerShell + heredoc podem corromper acentos — editar arquivos com ferramenta de edição, não `echo`
+- **UI do Ads Manager instável pra automação:** menus de ação precisam de 2–4 cliques; "Updated ad" toast confirma save
+- **PowerShell:** `curl` é alias de Invoke-WebRequest → usar `curl.exe`; `rg` não instalado → `findstr`
