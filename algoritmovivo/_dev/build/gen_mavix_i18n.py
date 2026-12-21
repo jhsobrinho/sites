@@ -78,7 +78,7 @@ def _links_home(h):
 
 def _switch(h, loc, prefix_depth):
     nav, foot = lang_switcher(loc)
-    h = re.sub(r'(<a href="#contato" class="btn btn--primary nav__cta">[^<]*</a>)',
+    h = re.sub(r'(<a [^>]*nav__cta[^>]*>[^<]*</a>)',
                r'\1 ' + nav, h, count=1)
     h = h.replace('<span>Feito com 💚 por', foot + '\n          <span>Feito com 💚 por')
     return h
@@ -86,6 +86,8 @@ def _switch(h, loc, prefix_depth):
 def _head_home(h, loc, L):
     h = h.replace('<html lang="pt-BR"', '<html lang="' + L["lang"] + '"')
     h = re.sub(r'\s*<link rel="alternate" hreflang="[^"]+" href="[^"]*" />', '', h)
+    h = re.sub(r'\s*<span class="nav__lang">.*?</span>', '', h)
+    h = re.sub(r'\s*<span class="footer__lang">.*?</span>', '', h)
     h = re.sub(r'name="description" content="[^"]*"',
                'name="description" content="' + META_T["home"]["desc"][loc] + '"', h, count=1)
     h = h.replace('<link rel="canonical" href="%s/" />' % SITE,
@@ -105,6 +107,7 @@ def build_home(loc):
     h = _links_home(h)
     h = _switch(h, loc, 1)
     h = _t(h, [HOME_T], loc)
+    h = re.sub(r'(assets/(?:css|js)/[a-z.-]+\.(?:min\.)?(?:css|js))(?!\?v=)', r'\1?v=20261222', h)
     d = os.path.join(MV, loc)
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(h)
@@ -207,6 +210,9 @@ def build_es_lp():
     h = re.sub(r'og:title" content="[^"]*"', 'og:title" content="' + LP_T["Quantos clientes você perdeu hoje?"]["es"] + '"', h, count=1)
     h = re.sub(r'og:description" content="[^"]*"', 'og:description" content="' + META_T["es-lp"]["desc"]["es"] + '"', h, count=1)
     # links: solucoes/blog/ferramentas ficam em PT (prefixo ../../../ ja correto p/ /es/lp/whatsapp/)
+    nav, foot = lang_switcher("es")
+    h = h.replace('</header>', nav + '\n</header>', 1)
+    h = h.replace('<span>Feito com 💚 por', foot + '\n          <span>Feito com 💚 por', 1)
     h = _t(h, [HOME_T, LP_T], "es")
     d = os.path.join(MV, "es", "lp", "whatsapp")
     os.makedirs(d, exist_ok=True)
@@ -224,7 +230,6 @@ def patch_br_home():
 
 NEW_URLS = []
 if __name__ == "__main__":
-    patch_br_home()
     for loc in LOCALES:
         build_home(loc)
         NEW_URLS.append("/%s/" % loc)
@@ -235,4 +240,5 @@ if __name__ == "__main__":
             NEW_URLS.append("/%s/blog/%s.html" % (loc, POST_T[slug]["slug"][loc]))
     build_es_lp()
     NEW_URLS.append("/es/lp/whatsapp/")
+    patch_br_home()
     print("geradas:", len(NEW_URLS) + 1, "(+home BR patcheada)")

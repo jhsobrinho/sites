@@ -694,3 +694,13 @@ button { font-family: inherit; cursor: pointer; }
 .nav__link--live { color: var(--teal); font-weight: 700; }
 .nav__link--live:hover { color: var(--teal-bright); }
 .nav__new { display: inline-block; margin-left: 6px; padding: 2px 7px; border-radius: 999px; background: var(--teal); color: #fff; font-size: 10px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; line-height: 1.4; }
+
+.nav__lang{display:flex;align-items:center;gap:.6rem;margin-left:.75rem;font-size:1.05rem;line-height:1}
+.nav__lang b{font-weight:400;border-bottom:2px solid var(--teal);padding-bottom:2px}
+.nav__lang a{text-decoration:none;opacity:.65;transition:opacity .2s,transform .2s}
+.nav__lang a:hover{opacity:1;transform:translateY(-1px)}
+.footer__lang{color:inherit}
+.footer__lang a{color:inherit;text-decoration:none;opacity:.85;transition:opacity .2s}
+.footer__lang a:hover{opacity:1;text-decoration:underline}
+.footer__lang b{font-weight:600}
+@media(max-width:960px){.nav__lang{margin:.5rem 0 0}}
