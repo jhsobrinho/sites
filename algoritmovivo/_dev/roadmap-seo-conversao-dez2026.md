@@ -34,6 +34,9 @@ CAPI+pixel com dedup, leads-api separando por `site`/`fonte`/`page`.
       (voicebot, telefonia-voip, integracao-erp, sistemas-clinicas) —
       blog index, feed.xml e sitemap do mavix atualizados
 - [x] IndexNow mavix: sitemap completo (67 URLs) — HTTP 200
+- [x] Decisão: i18n (/en/ /es/ /it/ /pt/) fica EXCLUSIVO do algoritmovivo.com.br —
+      mavix-ai.com.br foca no Brasil (.com.br). Duplicar os 20 paths traduzidos
+      canibalizaria as versões do algo na mesma busca internacional.
 
 ## Em execução
 
