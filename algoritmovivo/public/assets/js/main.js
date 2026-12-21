@@ -26,7 +26,7 @@
     });
   }
 
-  nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+  if (nav) nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
 
   // Reveal on scroll
   const revealEls = document.querySelectorAll('.reveal');

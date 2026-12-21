@@ -1,4 +1,4 @@
-/* Mavi — interações do site */
+﻿/* Mavi — interações do site */
 
 (function () {
   'use strict';
@@ -30,7 +30,7 @@
   });
 
   // Fecha o menu ao clicar em um link
-  nav.querySelectorAll('a').forEach((link) => {
+  if (nav) nav.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', closeMenu);
   });
 
