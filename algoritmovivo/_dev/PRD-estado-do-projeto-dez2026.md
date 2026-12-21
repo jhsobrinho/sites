@@ -234,19 +234,21 @@ Entregue ao usuário: prompt de sistema pro Mavix atender o (98) 99615-7203 — 
 - **Fotos (21/dez):** logo 720x720 aplicado como logotipo; capa 1024x576 (logo em fundo preto + glow azul) enviada - status PENDENTE; geradas em _dev/gbp/ (logo-original.png + logo-mavix.png como fontes; padrao: posts de produto = imagem Mavix, perfil/capa = Algoritmo Vivo)
 - **Pendente:** posts recorrentes linkando blog/mavix-ai.com.br (cadencia ~2 semanas, alternar logo Algo/Mavix); avaliacoes = 0 - link de review fica em Ver seu perfil > Solicitar avaliacoes
 
-### Fila de posts GBP — 1 por keyword de concorrente (redigidos 21/dez)
+### Fila de posts GBP — 1 por keyword de concorrente (redigidos + publicados 21/dez)
 
-Formato fixo: texto ~280-350 chars com keyword no inicio + imagem (produto=Mavix, institucional=Algo) + botao Saiba mais. Publicar 1 a cada ~2 semanas.
+Formato fixo: texto ~280-350 chars com keyword no inicio + imagem (produto=Mavix, institucional=Algo) + botao Saiba mais. **Todos os 11 publicados em lote 21/dez (13 posts no total no painel, zero duplicados).** Proxima leva: reciclar posts novos do blog a cada ~2 semanas.
 
-1. **Régua de cobrança** — "Sistema de cobrança automatizada e régua de cobrança no WhatsApp: lembretes, régua de negociação e segunda via sem intervenção humana. Reduza a inadimplência com cobrança inteligente via API oficial." → CTA: /lp/whatsapp/ — img Mavix
-2. **Avisos de vencimento** — "Avisos de vencimento e lembretes de pagamento por WhatsApp, automáticos e personalizados. Seu cliente recebe o lembrete certo, na hora certa — sem sua equipe perder tempo." → CTA: /lp/whatsapp/ — img Mavix
-3. **CRM WhatsApp** — "CRM WhatsApp e funil de vendas integrados: todos os atendentes no mesmo número, histórico completo e pipeline visual. Pare de perder negócio por falta de organização." → CTA: /blog/agente-de-ia-atendimento.html — img Mavix
-4. **Omnichannel** — "Central de atendimento omnichannel (SAC digital): WhatsApp, Instagram, site e telefone numa única tela. Um cliente, uma conversa, qualquer canal." → CTA: /blog/chatbot-whatsapp-api-oficial.html — img Algo
-5. **Disparo de campanhas** — "Campanhas e disparo de mensagens no WhatsApp pela API oficial da Meta — sem risco de banimento. Alcance sua base inteira com segmentação e métricas reais." → CTA: /blog/chatbot-whatsapp-api-oficial.html — img Mavix
-6. **Central WhatsApp** — "Central de atendimento WhatsApp para sua equipe inteira: fila inteligente, transferência entre atendentes e resposta automática fora do horário." → CTA: /lp/whatsapp/ — img Algo
-7. **Central Instagram** — "Central de atendimento Instagram: responda directs, comentários e menções no mesmo painel do WhatsApp. Atendimento unificado com IA." → CTA: /blog/ — img Mavix
-8. **Central de cobrança** — "Central de cobrança completa: régua automática, negociação assistida por IA e segunda via instantânea no WhatsApp. Cobre mais, cobre melhor." → CTA: /lp/whatsapp/ — img Algo
-9. **Agendamento clínicas** — "Central de agendamento para clínicas: marcação, confirmação e lembretes automáticos no WhatsApp. Reduza faltas e otimize sua agenda." → CTA: /blog/automacao-para-clinicas.html — img Mavix
-10. **Call center** — "Sistemas de call center modernos: voicebot com IA, PABX virtual e distribuição inteligente de chamadas. Atendimento telefônico sem estrutura pesada." → CTA: /blog/ — img Algo
-11. **Voicebot** (já cadastrado como serviço) — "Voicebot: atendimento por voz com inteligência artificial que entende, responde e resolve. Telefone atendido 24h sem fila de espera." → CTA: /blog/agente-de-ia-atendimento.html — img Mavix
+1. **Régua de cobrança** ✅ — "Sistema de cobrança automatizada e régua de cobrança no WhatsApp: lembretes, régua de negociação e segunda via sem intervenção humana. Reduza a inadimplência com cobrança inteligente via API oficial." → CTA: /lp/whatsapp/ — img Mavix
+2. **Avisos de vencimento** ✅ — "Avisos de vencimento e lembretes de pagamento por WhatsApp, automáticos e personalizados. Seu cliente recebe o lembrete certo, na hora certa — sem sua equipe perder tempo." → CTA: /lp/whatsapp/ — img Mavix
+3. **CRM WhatsApp** ✅ — "CRM WhatsApp e funil de vendas integrados: todos os atendentes no mesmo número, histórico completo e pipeline visual. Pare de perder negócio por falta de organização." → CTA: /blog/agente-de-ia-atendimento.html — img Mavix
+4. **Omnichannel** ✅ — "Central de atendimento omnichannel (SAC digital): WhatsApp, Instagram, site e telefone numa única tela. Um cliente, uma conversa, qualquer canal." → CTA: /blog/chatbot-whatsapp-api-oficial.html — img Algo
+5. **Disparo de campanhas** ✅ — "Campanhas e disparo de mensagens no WhatsApp pela API oficial da Meta — sem risco de banimento. Alcance sua base inteira com segmentação e métricas reais." → CTA: /blog/chatbot-whatsapp-api-oficial.html — img Mavix
+6. **Central WhatsApp** ✅ — "Central de atendimento WhatsApp para sua equipe inteira: fila inteligente, transferência entre atendentes e resposta automática fora do horário." → CTA: /lp/whatsapp/ — img Algo
+7. **Central Instagram** ✅ — "Central de atendimento Instagram: responda directs, comentários e menções no mesmo painel do WhatsApp. Atendimento unificado com IA." → CTA: /blog/ — img Mavix
+8. **Central de cobrança** ✅ — "Central de cobrança completa: régua automática, negociação assistida por IA e segunda via instantânea no WhatsApp. Cobre mais, cobre melhor." → CTA: /lp/whatsapp/ — img Algo
+9. **Agendamento clínicas** ✅ — "Central de agendamento para clínicas: marcação, confirmação e lembretes automáticos no WhatsApp. Reduza faltas e otimize sua agenda." → CTA: /blog/automacao-para-clinicas.html — img Mavix
+10. **Call center** ✅ — "Sistemas de call center modernos: voicebot com IA, PABX virtual e distribuição inteligente de chamadas. Atendimento telefônico sem estrutura pesada." → CTA: /blog/ — img Algo
+11. **Voicebot** ✅ — "Voicebot: atendimento por voz com inteligência artificial que entende, responde e resolve. Telefone atendido 24h sem fila de espera." → CTA: /blog/agente-de-ia-atendimento.html — img Mavix
+
+- **Nota automacao composer:** setar value via JS NAO funciona (framework le vazio) — clicar o campo e usar type real; botoes do composer precisam sequencia pointerdown/up/click sintetica quando clique simples falha; upload de imagem via `<script src>` injetado apontando p/ server local (inj-post-*.js em _dev/gbp/) que cria File/DataTransfer no realm do iframe e reporta via document.title="INJ:n"; publicar com 1 clique so (duplo cria duplicata - deletar via menu ⋮ do card)
 - **Regra:** nunca criar 2o perfil pro Mavix enquanto for produto da Algoritmo Vivo (mesmo CNPJ) - duplicata derruba os dois
