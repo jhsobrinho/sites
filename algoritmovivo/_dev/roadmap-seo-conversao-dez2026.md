@@ -29,6 +29,11 @@ CAPI+pixel com dedup, leads-api separando por `site`/`fonte`/`page`.
 - [x] llms.txt nos 2 sites + schema Organization com sameAs/parentOrganization/brand
 - [x] IndexNow: 16 URLs novas (4 iscas + 4 LPs de nicho, ×2 sites) — HTTP 200
 - [x] Doc `cadastro-diretorios-ia.md` — textos prontos pra Capterra/G2/GetApp (visibilidade em chat de IA)
+- [x] Footer "Ferramentas" em 134 páginas (2 sites) + coluna Soluções mavix atualizada
+- [x] Port completo algo→mavix com copy reescrita: 17 posts + 4 soluções
+      (voicebot, telefonia-voip, integracao-erp, sistemas-clinicas) —
+      blog index, feed.xml e sitemap do mavix atualizados
+- [x] IndexNow mavix: sitemap completo (67 URLs) — HTTP 200
 
 ## Em execução
 
