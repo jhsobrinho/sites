@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de inadimplência grátis — quanto o atraso custa por ano | Mavi</title>
+  <meta name="description" content="Calcule grátis quanto a inadimplência custa pro seu negócio: valor em atraso por mês e por ano, custo da cobrança manual e o que a régua automática recupera." />
+  <link rel="canonical" href="https://mavix-ai.com.br/ferramentas/calculadora-de-inadimplencia/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0ea9de" />
+  <link rel="icon" type="image/png" sizes="48x48" href="../../../assets/img/favicon-48.png" /><link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mavi" />
+  <meta property="og:title" content="Calculadora de inadimplência — quanto o atraso custa por ano" />
+  <meta property="og:description" content="Ticket, carteira e % de atraso → perda mensal e anual. Grátis, sem cadastro." />
+  <meta property="og:url" content="https://mavix-ai.com.br/ferramentas/calculadora-de-inadimplencia/" />
+  <meta property="og:image" content="https://mavix-ai.com.br/assets/img/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href="../../../assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="../../../assets/css/fonts.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../../../assets/css/style.min.css?v=20261220" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Calculadora de inadimplência",
+    "url": "https://mavix-ai.com.br/ferramentas/calculadora-de-inadimplencia/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+    "provider": { "@type": "Organization", "name": "Mavi", "url": "https://mavix-ai.com.br/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Como calcular a taxa de inadimplência?", "acceptedAnswer": { "@type": "Answer", "text": "Inadimplência (%) = (valor em atraso ÷ valor total a receber no período) × 100. Em negócios recorrentes, o indicador mais útil é por carteira: quantas cobranças do mês ficaram sem pagamento após o prazo." } },
+      { "@type": "Question", "name": "Qual a taxa de inadimplência normal no Brasil?", "acceptedAnswer": { "@type": "Answer", "text": "Varia muito por setor: serviços recorrentes costumam rodar entre 5% e 15%; educação e academias podem passar de 20% em meses ruins. O que importa é a tendência da SUA carteira — e quanto dela é recuperável com cobrança ativa." } },
+      { "@type": "Question", "name": "Régua de cobrança recupera quanto?", "acceptedAnswer": { "@type": "Answer", "text": "A maior parte do atraso não é má-fé: é esquecimento. Lembrete antes do vencimento + cobrança no dia + segundas vias automáticas recuperam tipicamente 30-50% dos atrasos simples, sem custo de equipe." } },
+      { "@type": "Question", "name": "Como automatizar a cobrança?", "acceptedAnswer": { "@type": "Answer", "text": "A Mavi roda a régua completa no WhatsApp oficial: lembra antes, cobra no vencimento, negocia o atraso e manda segunda via — tudo registrado, sem depender de funcionário." } }
+    ]
+  }
+  </script>
+  <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"4EchFnQuSPkStQP58Qtx2H",debug:false});</script>
+  <style>
+    .watool{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+    @media(max-width:860px){.watool{grid-template-columns:1fr}}
+    .watool__card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 8px 30px rgba(10,20,40,.06)}
+    .watool label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;color:var(--ink)}
+    .watool input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:15px;background:#fff;color:var(--ink)}
+    .watool input:focus{outline:2px solid var(--teal);border-color:var(--teal)}
+    .watool__hint{font-size:12.5px;color:var(--muted);margin-top:6px}
+    .wcalc__out{display:none;margin-top:22px;border-top:1px dashed var(--line);padding-top:20px}
+    .wcalc__out.on{display:block}
+    .wcalc__big{font-size:34px;font-weight:800;color:#c0392b;line-height:1.1}
+    .wcalc__row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+    @media(max-width:560px){.wcalc__row{grid-template-columns:1fr}}
+    .wcalc__stat{background:var(--paper-soft);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+    .wcalc__stat b{display:block;font-size:20px;color:var(--ink)}
+    .wcalc__stat span{font-size:12.5px;color:var(--muted)}
+    .wcalc__good{background:#e8f7ef;border-color:#b7e3c8}
+    .wcalc__good b{color:#1a7f47}
+  </style>
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="../../../index.html" class="brand" aria-label="Mavi — início">
+        <img src="../../../assets/img/logo.png" alt="Logo da Mavi" class="brand__logo" width="44" height="44" />
+      </a>
+      <a href="https://wa.me/5598996157203?text=Quero%20ver%20a%20automa%C3%A7%C3%A3o%20de%20WhatsApp%20funcionando%20na%20minha%20empresa" target="_blank" rel="noopener" class="btn btn--primary header__cta">Ver demonstração</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="grid-overlay"></span>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge"><span class="badge__dot"></span> Ferramenta grátis · sem cadastro</span>
+          <h1 class="hero__title"><span class="grad">Calculadora</span> de inadimplência</h1>
+          <p class="hero__sub">Quanto a sua empresa perde por mês — e por ano — com pagamento em atraso? <strong>E quanto disso é recuperável com cobrança automática.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="watool">
+          <div class="watool__card">
+            <label for="wi-qtd">Cobranças por mês (carteira ativa)</label>
+            <input id="wi-qtd" inputmode="numeric" placeholder="Ex.: 200" />
+            <span class="watool__hint">Quantos clientes/boletos você cobra todo mês.</span>
+
+            <label for="wi-ticket">Ticket médio (R$)</label>
+            <input id="wi-ticket" inputmode="decimal" placeholder="Ex.: 149,90" />
+
+            <label for="wi-taxa">% que atrasa todo mês</label>
+            <input id="wi-taxa" inputmode="decimal" placeholder="Ex.: 12" />
+            <span class="watool__hint">Serviços recorrentes no Brasil: geralmente entre 5% e 20%.</span>
+
+            <label for="wi-horas">Horas/semana que a equipe gasta cobrando (opcional)</label>
+            <input id="wi-horas" inputmode="decimal" placeholder="Ex.: 10" />
+
+            <div style="margin-top:18px;">
+              <button id="wi-gen" class="btn btn--primary btn--lg" type="button">Calcular prejuízo →</button>
+            </div>
+            <p class="watool__hint" id="wi-err" style="display:none;color:#c0392b;">Preencha cobranças, ticket e % de atraso.</p>
+
+            <div class="wcalc__out" id="wi-out">
+              <span class="watool__hint">Em atraso todo mês:</span>
+              <div class="wcalc__big" id="wi-mes">R$ 0</div>
+              <div class="wcalc__row">
+                <div class="wcalc__stat"><b id="wi-ano">R$ 0</b><span>perdidos em 12 meses se nada mudar</span></div>
+                <div class="wcalc__stat"><b id="wi-n">0</b><span>cobranças em atraso todo mês</span></div>
+                <div class="wcalc__stat"><b id="wi-tempo">0h</b><span>de equipe gastas cobrando por mês</span></div>
+                <div class="wcalc__stat wcalc__good"><b id="wi-rec">R$ 0</b><span>recuperáveis/ano com régua automática (~40%)</span></div>
+              </div>
+              <p class="watool__hint" style="margin-top:14px;">Estimativa conservadora: régua automática por WhatsApp recupera tipicamente 30-50% dos atrasos por esquecimento — a maioria dos atrasados não é caloteiro, só esqueceu.</p>
+            </div>
+          </div>
+
+          <aside>
+            <div class="watool__card" style="background:var(--paper-soft);">
+              <b>Por que o atraso é mais caro do que parece</b>
+              <ul style="margin:12px 0 0;padding-left:18px;font-size:14.5px;line-height:1.9;color:var(--ink);">
+                <li><b>Fluxo de caixa</b> — você já entregou o serviço, o dinheiro não veio</li>
+                <li><b>Custo de equipe</b> — alguém para de trabalhar pra cobrar</li>
+                <li><b>Desgaste</b> — cobrança manual atrasa e vira constrangimento</li>
+                <li><b>Efeito bola de neve</b> — quem atrasa 2 meses raramente volta sozinho</li>
+              </ul>
+            </div>
+            <div class="watool__card" style="margin-top:16px;border-color:var(--teal);">
+              <b>A Mavi cobra por você</b>
+              <p style="font-size:14px;color:var(--muted);margin:10px 0 16px;">Régua automática no WhatsApp: lembrete antes, cobrança no dia, negociação e segunda via — com tudo registrado. Cobrança que não depende de ninguém.</p>
+              <a href="../../lp/whatsapp/" class="btn btn--primary">Ver a central de cobrança →</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Perguntas frequentes</span>
+          <h2 class="section__title">Sobre inadimplência</h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary>Como calcular a taxa de inadimplência?</summary>
+            <p>Inadimplência (%) = (valor em atraso ÷ valor total a receber no período) × 100. Em negócios recorrentes, o indicador mais útil é por carteira: quantas cobranças do mês ficaram sem pagamento após o prazo.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Qual a taxa de inadimplência normal no Brasil?</summary>
+            <p>Varia muito por setor: serviços recorrentes costumam rodar entre 5% e 15%; educação e academias podem passar de 20% em meses ruins. O que importa é a tendência da SUA carteira — e quanto dela é recuperável com cobrança ativa.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Régua de cobrança recupera quanto?</summary>
+            <p>A maior parte do atraso não é má-fé: é esquecimento. Lembrete antes do vencimento + cobrança no dia + segundas vias automáticas recuperam tipicamente 30-50% dos atrasos simples, sem custo de equipe.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Como automatizar a cobrança?</summary>
+            <p>A Mavi roda a régua completa no WhatsApp oficial: lembra antes, cobra no vencimento, negocia o atraso e manda segunda via — tudo registrado, sem depender de funcionário. <a href="../../lp/whatsapp/">Veja a demonstração</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="../../../assets/img/logo.png" alt="Logo da Mavi" class="footer__logo" width="44" height="44" loading="lazy" decoding="async" />
+        <p>Plataforma de atendimento com IA e omnichannel para empresas que querem vender mais e atender melhor.</p>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Soluções</strong>
+        <a href="../../../solucoes/whatsapp-chatbot.html">Chatbot WhatsApp</a>
+        <a href="../../../solucoes/agentes-de-ia.html">Agentes de IA</a>
+        <a href="../../../solucoes/voicebot.html">Voicebot</a>
+        <a href="../../../solucoes/integracao-erp.html">Integração ERP</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Empresa</strong>
+        <a href="../../../blog/">Blog</a>
+        <a href="../../../index.html#o-que-fazemos">O que fazemos</a>
+        <a href="../../../index.html#contato">Contato</a>
+        <a href="../../../live/">Mavix Live</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Contato</strong>
+        <a href="mailto:contato@mavix-ai.com.br">contato@mavix-ai.com.br</a>
+        <a href="https://wa.me/5598996157203" target="_blank" rel="noopener">(98) 99615-7203</a>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <div class="container footer__bar-inner">
+        <span>© 2026 Mavi · CNPJ 58.647.562/0001-01 · Todos os direitos reservados.</span>
+        <span>Feito com 💚 por <a href="https://algoritmovivo.com.br" target="_blank" rel="noopener">Algoritmo Vivo</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5598996157203?text=Quero%20ver%20a%20automa%C3%A7%C3%A3o%20funcionando" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.1.2-.1.3-.3.5-.2.2-.4.4-.5.5-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.2.5.3.6.4.1.2.1.8-.1 1.4z"/></svg>
+  </a>
+
+  <div class="cookie-banner" id="cookie-banner" hidden>
+    <div class="cookie-banner__inner">
+      <p>🍪 Usamos cookies para medir acessos e melhorar o site, em conformidade com a LGPD. Veja nossa <a href="../../../privacidade.html">Política de Privacidade</a>.</p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--ghost" id="cookie-reject">Recusar</button>
+        <button class="btn btn--primary" id="cookie-accept">Aceitar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.MAVI_TRACKING = { gtmId: '', ga4Id: 'G-R67S4S8V2M' };
+  </script>
+  <script src="../../../assets/js/tracking.min.js?v=20261220" defer></script>
+  <script src="../../../assets/js/cookies.min.js?v=20261220" defer></script>
+  <script src="../../../assets/js/main.min.js?v=20261221" defer></script>
+  <script>
+    (function () {
+      function num(id) { return parseFloat(document.getElementById(id).value.replace(/\./g, '').replace(',', '.')) || 0; }
+      function brl(x) { return 'R$ ' + x.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+      document.getElementById('wi-gen').addEventListener('click', function () {
+        var qtd = num('wi-qtd'), ticket = num('wi-ticket'), taxa = num('wi-taxa'), horas = num('wi-horas');
+        if (!qtd || !ticket || !taxa) { document.getElementById('wi-err').style.display = 'block'; return; }
+        document.getElementById('wi-err').style.display = 'none';
+        var n = qtd * taxa / 100, mes = n * ticket, ano = mes * 12, tempo = horas * 4.33;
+        document.getElementById('wi-mes').textContent = brl(mes);
+        document.getElementById('wi-ano').textContent = brl(ano);
+        document.getElementById('wi-n').textContent = Math.round(n);
+        document.getElementById('wi-tempo').textContent = tempo ? Math.round(tempo) + 'h' : '—';
+        document.getElementById('wi-rec').textContent = brl(ano * 0.4);
+        document.getElementById('wi-out').classList.add('on');
+      });
+    })();
+  </script>
+</body>
+</html>

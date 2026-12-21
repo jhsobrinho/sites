@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerador de mensagem de confirmação de consulta grátis — modelos WhatsApp | Algoritmo Vivo</title>
+  <meta name="description" content="Gere grátis mensagens de confirmação de consulta, lembrete, remarcação e retorno pra WhatsApp. Modelos prontos pra clínicas e consultórios — copie e envie." />
+  <link rel="canonical" href="https://algoritmovivo.com.br/ferramentas/gerador-de-mensagem-de-confirmacao/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0ea9de" />
+  <link rel="icon" type="image/png" sizes="48x48" href="../../../assets/img/favicon-48.png" /><link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Algoritmo Vivo" />
+  <meta property="og:title" content="Gerador de mensagem de confirmação de consulta — WhatsApp" />
+  <meta property="og:description" content="Confirmação, lembrete, remarcação e retorno: modelos prontos pra clínicas. Grátis, sem cadastro." />
+  <meta property="og:url" content="https://algoritmovivo.com.br/ferramentas/gerador-de-mensagem-de-confirmacao/" />
+  <meta property="og:image" content="https://algoritmovivo.com.br/assets/img/og/home.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href="../../../assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="../../../assets/css/fonts.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../../../assets/css/style.min.css?v=20261220" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Gerador de mensagem de confirmação de consulta",
+    "url": "https://algoritmovivo.com.br/ferramentas/gerador-de-mensagem-de-confirmacao/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+    "provider": { "@type": "Organization", "name": "Algoritmo Vivo", "url": "https://algoritmovivo.com.br/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Qual a melhor forma de confirmar consulta pelo WhatsApp?", "acceptedAnswer": { "@type": "Answer", "text": "Envie 24-48h antes com pergunta direta: 'responda 1 pra confirmar ou 2 pra remarcar'. Mensagem com ação clara tem taxa de resposta muito maior que aviso passivo — e a resposta já alimenta a remarcação." } },
+      { "@type": "Question", "name": "Como reduzir faltas (no-show) em clínica?", "acceptedAnswer": { "@type": "Answer", "text": "Três alavancas: confirmação ativa D-1 (paciente responde), lista de espera pra repreencher vagas e lembrete com endereço/estacionamento na véspera. Clínicas que confirmam ativamente cortam o no-show pela metade." } },
+      { "@type": "Question", "name": "Posso enviar confirmação automática?", "acceptedAnswer": { "@type": "Answer", "text": "Sim — pela API oficial do WhatsApp. A Mavix confirma D-2 e D-1, remarca quem pede, puxa da lista de espera e avisa a recepção — sem ninguém ligar pra ninguém." } },
+      { "@type": "Question", "name": "Confirmação por WhatsApp vale como prova?", "acceptedAnswer": { "@type": "Answer", "text": "O registro da conversa documenta o aviso — útil em cobrança de falta (quando prevista em contrato) e em auditoria de atendimento." } }
+    ]
+  }
+  </script>
+  <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"4EchFnQuSPkStQP58Qtx2H",debug:false});</script>
+  <style>
+    .watool{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+    @media(max-width:860px){.watool{grid-template-columns:1fr}}
+    .watool__card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 8px 30px rgba(10,20,40,.06)}
+    .watool label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;color:var(--ink)}
+    .watool input,.watool textarea,.watool select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:15px;background:#fff;color:var(--ink)}
+    .watool input:focus,.watool textarea:focus,.watool select:focus{outline:2px solid var(--teal);border-color:var(--teal)}
+    .watool__out{display:none;margin-top:20px;border-top:1px dashed var(--line);padding-top:20px}
+    .watool__out.on{display:block}
+    .watool__msg{background:var(--paper-soft);border:1px solid var(--line);border-radius:12px;padding:14px 16px;position:relative}
+    .watool__msg p{margin:0;font-size:14.5px;line-height:1.65;white-space:pre-line}
+    .watool__msg .copy{position:absolute;top:10px;right:10px;font-size:12px;padding:6px 10px}
+    .watool__hint{font-size:12.5px;color:var(--muted);margin-top:6px}
+    .watool__row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media(max-width:560px){.watool__row2{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="../../../index.html" class="brand" aria-label="Algoritmo Vivo — início">
+        <img src="../../../assets/img/logo.png" alt="Logo da Algoritmo Vivo" class="brand__logo" width="44" height="44" />
+      </a>
+      <a href="https://wa.me/5598996157203?text=Quero%20ver%20a%20automa%C3%A7%C3%A3o%20de%20WhatsApp%20funcionando%20na%20minha%20empresa" target="_blank" rel="noopener" class="btn btn--primary header__cta">Ver demonstração</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="grid-overlay"></span>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge"><span class="badge__dot"></span> Ferramenta grátis · sem cadastro</span>
+          <h1 class="hero__title"><span class="grad">Mensagem de confirmação</span> de consulta</h1>
+          <p class="hero__sub">Confirmação, lembrete, remarcação e retorno prontos pra copiar — <strong>o jeito mais barato de cortar o no-show da clínica</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="watool">
+          <div class="watool__card">
+            <label for="wa-tipo">Tipo de mensagem</label>
+            <select id="wa-tipo">
+              <option value="confirma">Confirmação (responde 1 ou 2)</option>
+              <option value="lembrete">Lembrete de véspera</option>
+              <option value="remarca">Remarcação confirmada</option>
+              <option value="retorno">Lembrete de retorno</option>
+              <option value="pre">Instruções pré-consulta/exame</option>
+              <option value="noshow">Paciente faltou (recuperar)</option>
+            </select>
+            <div class="watool__row2">
+              <div>
+                <label for="wa-nome">Nome do paciente</label>
+                <input id="wa-nome" placeholder="Ex.: Maria" />
+              </div>
+              <div>
+                <label for="wa-prof">Profissional / especialidade</label>
+                <input id="wa-prof" placeholder="Ex.: Dra. Paula · Cardiologia" />
+              </div>
+            </div>
+            <div class="watool__row2">
+              <div>
+                <label for="wa-data">Data</label>
+                <input id="wa-data" placeholder="Ex.: quinta, 15/01" />
+              </div>
+              <div>
+                <label for="wa-hora">Horário</label>
+                <input id="wa-hora" placeholder="Ex.: 14h30" />
+              </div>
+            </div>
+            <div class="watool__row2">
+              <div>
+                <label for="wa-clin">Clínica</label>
+                <input id="wa-clin" placeholder="Ex.: Clínica Saúde+" />
+              </div>
+              <div>
+                <label for="wa-end">Endereço</label>
+                <input id="wa-end" placeholder="Ex.: Rua X, 123 — Centro" />
+              </div>
+            </div>
+            <label for="wa-extra">Instruções extras (opcional)</label>
+            <input id="wa-extra" placeholder="Ex.: chegar 15min antes · trazer documento e convênio" />
+            <span class="watool__hint">Campos vazios viram placeholders [entre colchetes] — revise antes de enviar.</span>
+
+            <div style="margin-top:18px;">
+              <button id="wa-gen" class="btn btn--primary btn--lg" type="button">Gerar mensagem →</button>
+            </div>
+
+            <div class="watool__out" id="wa-out">
+              <div class="watool__msg">
+                <button class="btn btn--ghost copy" id="wa-copy" type="button">Copiar</button>
+                <p id="wa-msg"></p>
+              </div>
+            </div>
+          </div>
+
+          <aside>
+            <div class="watool__card" style="background:var(--paper-soft);">
+              <b>Cadência que reduz no-show</b>
+              <ul style="margin:12px 0 0;padding-left:18px;font-size:14.5px;line-height:1.9;color:var(--ink);">
+                <li><b>D-2</b> — confirmação ativa (1 confirma / 2 remarca)</li>
+                <li><b>D-1</b> — lembrete com endereço + preparo</li>
+                <li><b>No-show</b> — mensagem de recuperação no mesmo dia</li>
+                <li><b>Retorno</b> — lembrete na janela certa</li>
+              </ul>
+            </div>
+            <div class="watool__card" style="margin-top:16px;border-color:var(--teal);">
+              <b>A IA faz isso sozinha, todo dia</b>
+              <p style="font-size:14px;color:var(--muted);margin:10px 0 16px;">A Mavix confirma, remarca e repreenche a agenda pela lista de espera — a recepção só olha a agenda pronta.</p>
+              <a href="../../lp/whatsapp/clinicas/" class="btn btn--primary">Ver pra clínicas →</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Perguntas frequentes</span>
+          <h2 class="section__title">Sobre confirmação de consulta</h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary>Qual a melhor forma de confirmar consulta pelo WhatsApp?</summary>
+            <p>Envie 24-48h antes com pergunta direta: "responda 1 pra confirmar ou 2 pra remarcar". Mensagem com ação clara tem taxa de resposta muito maior que aviso passivo — e a resposta já alimenta a remarcação.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Como reduzir faltas (no-show) em clínica?</summary>
+            <p>Três alavancas: confirmação ativa D-1 (paciente responde), lista de espera pra repreencher vagas e lembrete com endereço/estacionamento na véspera. Clínicas que confirmam ativamente cortam o no-show pela metade.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Posso enviar confirmação automática?</summary>
+            <p>Sim — pela API oficial do WhatsApp. A Mavix confirma D-2 e D-1, remarca quem pede, puxa da lista de espera e avisa a recepção — sem ninguém ligar pra ninguém.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Confirmação por WhatsApp vale como prova?</summary>
+            <p>O registro da conversa documenta o aviso — útil em cobrança de falta (quando prevista em contrato) e em auditoria de atendimento.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="../../../assets/img/logo.png" alt="Logo da Algoritmo Vivo" class="footer__logo" width="44" height="44" loading="lazy" decoding="async" />
+        <p>Empresa especializada em automações com IA e sistemas omnichannel. Criadora do sistema Mavix.</p>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Soluções</strong>
+        <a href="../../../solucoes/whatsapp-chatbot.html">Chatbot WhatsApp</a>
+        <a href="../../../solucoes/agentes-de-ia.html">Agentes de IA</a>
+        <a href="../../../solucoes/voicebot.html">Voicebot</a>
+        <a href="../../../solucoes/integracao-erp.html">Integração ERP</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Empresa</strong>
+        <a href="../../../blog/">Blog</a>
+        <a href="../../../index.html#o-que-fazemos">O que fazemos</a>
+        <a href="../../../index.html#contato">Contato</a>
+        <a href="../../../live/">Mavix Live</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Contato</strong>
+        <a href="mailto:contato@algoritmovivo.com.br">contato@algoritmovivo.com.br</a>
+        <a href="https://wa.me/5598996157203" target="_blank" rel="noopener">(98) 99615-7203</a>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <div class="container footer__bar-inner">
+        <span>© 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01</span>
+        <span>Feito com 💚 em São Luís - MA</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5598996157203?text=Quero%20ver%20a%20automa%C3%A7%C3%A3o%20funcionando" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.1.2-.1.3-.3.5-.2.2-.4.4-.5.5-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.2.5.3.6.4.1.2.1.8-.1 1.4z"/></svg>
+  </a>
+
+  <div class="cookie-banner" id="cookie-banner" hidden>
+    <div class="cookie-banner__inner">
+      <p>🍪 Usamos cookies para medir acessos e melhorar o site, em conformidade com a LGPD. Veja nossa <a href="../../../privacidade.html">Política de Privacidade</a>.</p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--ghost" id="cookie-reject">Recusar</button>
+        <button class="btn btn--primary" id="cookie-accept">Aceitar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.MAVI_TRACKING = { gtmId: '', ga4Id: 'G-3VN01CWXJ0' };
+  </script>
+  <script src="../../../assets/js/tracking.min.js?v=20261220" defer></script>
+  <script src="../../../assets/js/cookies.min.js?v=20261220" defer></script>
+  <script src="../../../assets/js/main.min.js?v=20261221" defer></script>
+  <script>
+    (function () {
+      var out = document.getElementById('wa-out'), msgEl = document.getElementById('wa-msg');
+      function v(id, fb) { var x = document.getElementById(id).value.trim(); return x || fb; }
+      function build() {
+        var t = document.getElementById('wa-tipo').value,
+            nome = v('wa-nome', '[Nome]'), prof = v('wa-prof', '[Profissional]'),
+            data = v('wa-data', '[data]'), hora = v('wa-hora', '[horário]'),
+            clin = v('wa-clin', '[Clínica]'), end = v('wa-end', '[endereço]'),
+            extra = document.getElementById('wa-extra').value.trim();
+        var ex = extra ? '\n\n📋 ' + extra : '';
+        switch (t) {
+          case 'confirma': return 'Olá, ' + nome + '! 😊 Passando pra confirmar sua consulta na ' + clin + ':\n\n📅 ' + data + ' às ' + hora + '\n👩‍⚕️ ' + prof + '\n📍 ' + end + ex + '\n\nResponda 1 pra CONFIRMAR ou 2 pra REMARCAR.';
+          case 'lembrete': return 'Oi, ' + nome + '! Lembrete: amanhã você tem consulta às ' + hora + ' com ' + prof + '.\n\n📍 ' + end + ex + '\n\nAté lá! — ' + clin;
+          case 'remarca': return 'Pronto, ' + nome + '! ✅ Sua consulta foi remarcada para ' + data + ' às ' + hora + ' com ' + prof + '.\n\nPrecisando ajustar de novo, é só chamar. — ' + clin;
+          case 'retorno': return 'Oi, ' + nome + '! Já é hora do seu retorno com ' + prof + '. Posso agendar pra ' + data + ' às ' + hora + '? Se preferir outro dia, me fala. — ' + clin;
+          case 'pre': return 'Olá, ' + nome + '! Preparando sua consulta/exame de ' + data + ' às ' + hora + ' na ' + clin + ':' + (ex || '\n\n📋 [instruções de preparo]') + '\n\n📍 ' + end + '\n\nDúvidas? Responde aqui. 😊';
+          case 'noshow': return 'Oi, ' + nome + '! Sentimos sua falta na consulta de hoje com ' + prof + '. 😊\n\nQuer reagendar? Tenho horários em ' + data + ' — me fala o melhor pra você. — ' + clin;
+        }
+      }
+      document.getElementById('wa-gen').addEventListener('click', function () {
+        msgEl.textContent = build();
+        out.classList.add('on');
+      });
+      document.getElementById('wa-copy').addEventListener('click', function () {
+        var b = this, done = function () { b.textContent = 'Copiado!'; setTimeout(function () { b.textContent = 'Copiar'; }, 1500); };
+        if (navigator.clipboard) navigator.clipboard.writeText(msgEl.textContent).then(done);
+        else { var ta = document.createElement('textarea'); ta.value = msgEl.textContent; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); done(); }
+      });
+    })();
+  </script>
+</body>
+</html>
