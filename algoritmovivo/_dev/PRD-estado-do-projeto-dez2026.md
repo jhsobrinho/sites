@@ -146,6 +146,20 @@ oaiq("init",{pixelId:"4EchFnQuSPkStQP58Qtx2H",debug:false});</script>
 
 ### Consentimento LGPD
 `cookies.js` + `tracking.js` — banner de consent; GA4/pixels só carregam após aceite (`__loadAnalytics`). **Novos pixels (Meta/LinkedIn) devem plugar nesse mesmo gate** — ver `PRD-integracao-pixels-meta-linkedin.md`.
+**ATENÇÃO — chaves diferentes por site:** algo usa `localStorage.av_consent` + `window.__loadAnalytics`; mavix usa `localStorage.mavi_consent` + `window.__maviLoadAnalytics`.
+
+### GA4 (21/dez/2026)
+Conta "Default Account for Firebase" (208760631). IDs em `window.MAVI_TRACKING.ga4Id` por página:
+
+| Site | Propriedade GA4 | Measurement ID | Stream |
+|---|---|---|---|
+| algoritmovivo.com.br | `www.algoritmovivo.com.br` (558247122) | `G-3VN01CWXJ0` | 16082871230 |
+| mavix-ai.com.br | `mavix-ai.com.br` (571281285) | `G-R67S4S8V2M` | 16599990404 |
+
+- **IDs antigos órfãos** (propriedades fora desta conta, sem acesso): algo `G-P1NFM3PBS8`, mavix `G-BTSP20087X` — substituídos em 21/dez (commit `72c4b99`). A tag do site mavix era `GT-K4ZWJLLL` (destino: propriedade "mavix" inacessível).
+- Eventos custom disparados: `whatsapp_click` (todo clique wa.me), `telefone_click`, `formulario_enviado` — verificados em Tempo Real em ambas as propriedades.
+- **Pendente:** marcar `whatsapp_click` + `formulario_enviado` como eventos principais (Admin → Eventos → estrela) — a lista só popula ~24h após os primeiros hits.
+- Ads OpenAI: tracking params `utm_source=chatgpt_ads&utm_medium=ads&utm_campaign=conversoes` (ad Revendas também ganhou `utm_content=revendas`).
 
 ---
 
