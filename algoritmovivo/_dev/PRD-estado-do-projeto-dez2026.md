@@ -220,3 +220,14 @@ Entregue ao usuário: prompt de sistema pro Mavix atender o (98) 99615-7203 — 
 - **UTF-8:** PowerShell + heredoc podem corromper acentos — editar arquivos com ferramenta de edição, não `echo`
 - **UI do Ads Manager instável pra automação:** menus de ação precisam de 2–4 cliques; "Updated ad" toast confirma save
 - **PowerShell:** `curl` é alias de Invoke-WebRequest → usar `curl.exe`; `rg` não instalado → `findstr`
+
+---
+
+## 12. Google Business Profile (dez/2026)
+
+- **Conta:** monitor.call@gmail.com - Gerenciador em business.google.com/locations
+- **Canonico (manter):** Algoritmo Vivo - store code `12594780069539240873`, endereco `av 01 qda 29 casa 21` - status Confirmado
+- **Duplicatas eliminadas (21/dez):** `14746621020121977103` (Algoritmo vivo) e `18239523074378427525` (Algoritmovivo Ltda / Varejo Digital Ltda) - marcadas como permanentemente fechadas e removidas da conta (3 perfis verificados no mesmo CNPJ/endereco = risco de suspensao)
+- **Campos do perfil:** categoria Empresa de Software; descricao com Mavix; telefone (98) 99615-7203; chat wa.me/5598996157203; site algoritmovivo.com.br; **24h todos os dias** (Domingo estava Fechado - corrigido); Instagram @mavixtecnologia adicionado (pendente de revisao)
+- **Pendente:** fotos (logo 720x720 + capa 1024x576); servicos cadastrados; posts recorrentes linkando mavix-ai.com.br (backlink pro dominio novo); avaliacoes = 0 - link de review fica em Ver seu perfil > Solicitar avaliacoes
+- **Regra:** nunca criar 2o perfil pro Mavix enquanto for produto da Algoritmo Vivo (mesmo CNPJ) - duplicata derruba os dois
