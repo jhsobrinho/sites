@@ -140,6 +140,15 @@ ES_HEAD = """<!DOCTYPE html>
         <a href="../index.html#solucoes">Integración ERP</a>
       </div>
       <div class="footer__col">
+        <strong class="footer__col-title">Herramientas</strong>
+        <a href="../../ferramentas/gerador-de-link-whatsapp/">Gerador de link WhatsApp</a>
+        <a href="../../ferramentas/gerador-de-qr-code-whatsapp/">Gerador de QR code</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-cobranca/">Mensagem de cobrança</a>
+        <a href="../../ferramentas/mensagens-prontas-whatsapp/">Mensagens prontas</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-confirmacao/">Confirmação de consulta</a>
+        <a href="../../ferramentas/calculadora-de-inadimplencia/">Calculadora de inadimplência</a>
+      </div>
+      <div class="footer__col">
         <strong class="footer__col-title">Contacto</strong>
         <a href="mailto:contato@algoritmovivo.com.br">contato@algoritmovivo.com.br</a>
         <a href="https://wa.me/5598996157203" target="_blank" rel="noopener">+55 (98) 99615-7203</a>
@@ -265,6 +274,15 @@ INDEX = """<!DOCTYPE html>
         <a href="../index.html#solucoes">Agentes de IA</a>
         <a href="../index.html#solucoes">Voicebot</a>
         <a href="../index.html#solucoes">Integración ERP</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Herramientas</strong>
+        <a href="../../ferramentas/gerador-de-link-whatsapp/">Gerador de link WhatsApp</a>
+        <a href="../../ferramentas/gerador-de-qr-code-whatsapp/">Gerador de QR code</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-cobranca/">Mensagem de cobrança</a>
+        <a href="../../ferramentas/mensagens-prontas-whatsapp/">Mensagens prontas</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-confirmacao/">Confirmação de consulta</a>
+        <a href="../../ferramentas/calculadora-de-inadimplencia/">Calculadora de inadimplência</a>
       </div>
       <div class="footer__col">
         <strong class="footer__col-title">Contacto</strong>

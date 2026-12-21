@@ -132,6 +132,15 @@ SHELL = """<!DOCTYPE html>
         <a href="{contact_href}">{t_contact}</a>
       </div>
       <div class="footer__col">
+        <strong class="footer__col-title">{t_tools}</strong>
+        <a href="../../ferramentas/gerador-de-link-whatsapp/">Gerador de link WhatsApp</a>
+        <a href="../../ferramentas/gerador-de-qr-code-whatsapp/">Gerador de QR code</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-cobranca/">Mensagem de cobrança</a>
+        <a href="../../ferramentas/mensagens-prontas-whatsapp/">Mensagens prontas</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-confirmacao/">Confirmação de consulta</a>
+        <a href="../../ferramentas/calculadora-de-inadimplencia/">Calculadora de inadimplência</a>
+      </div>
+      <div class="footer__col">
         <strong class="footer__col-title">{t_contact}</strong>
         <a href="mailto:contato@algoritmovivo.com.br">contato@algoritmovivo.com.br</a>
         <a href="https://wa.me/5598996157203" target="_blank" rel="noopener">+55 (98) 99615-7203</a>
@@ -248,6 +257,15 @@ INDEX = """<!DOCTYPE html>
         <a href="{solutions_href}">{t_solutions}</a>
         <a href="./">Blog</a>
         <a href="{contact_href}">{t_contact}</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">{t_tools}</strong>
+        <a href="../../ferramentas/gerador-de-link-whatsapp/">Gerador de link WhatsApp</a>
+        <a href="../../ferramentas/gerador-de-qr-code-whatsapp/">Gerador de QR code</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-cobranca/">Mensagem de cobrança</a>
+        <a href="../../ferramentas/mensagens-prontas-whatsapp/">Mensagens prontas</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-confirmacao/">Confirmação de consulta</a>
+        <a href="../../ferramentas/calculadora-de-inadimplencia/">Calculadora de inadimplência</a>
       </div>
       <div class="footer__col">
         <strong class="footer__col-title">{t_contact}</strong>
@@ -510,7 +528,7 @@ LOCALES = {
     "t_home": "Home", "t_blog_title": "Blog Algoritmo Vivo",
     "t_brand_aria": "Algoritmo Vivo — home", "t_logo_alt": "Logo Algoritmo Vivo",
     "solutions_href": "../index.html#solucoes", "t_solutions": "Soluzioni",
-    "contact_href": "../index.html#contato", "t_contact": "Contatti",
+    "contact_href": "../index.html#contato", "t_contact": "Contatti", "t_tools": "Strumenti",
     "cta_nav_href": "https://wa.me/5598996157203?text=Vorrei%20vedere%20l%27automazione%20di%20WhatsApp%20funzionare%20nella%20mia%20azienda",
     "t_nav_cta": "Parli con noi", "t_menu": "Apri il menu",
     "t_read": "min di lettura",
@@ -537,7 +555,7 @@ LOCALES = {
     "t_home": "Início", "t_blog_title": "Blog Algoritmo Vivo",
     "t_brand_aria": "Algoritmo Vivo — início", "t_logo_alt": "Logótipo da Algoritmo Vivo",
     "solutions_href": "../index.html#solucoes", "t_solutions": "Soluções",
-    "contact_href": "../index.html#contato", "t_contact": "Contacto",
+    "contact_href": "../index.html#contato", "t_contact": "Contacto", "t_tools": "Ferramentas",
     "cta_nav_href": "https://wa.me/5598996157203?text=Quero%20ver%20a%20automa%C3%A7%C3%A3o%20de%20WhatsApp%20a%20funcionar%20na%20minha%20empresa",
     "t_nav_cta": "Fale connosco", "t_menu": "Abrir menu",
     "t_read": "min de leitura",
