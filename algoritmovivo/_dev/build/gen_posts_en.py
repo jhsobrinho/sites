@@ -169,7 +169,7 @@ EN_HEAD = """<!DOCTYPE html>
   </div>
 
   <script>
-    window.MAVI_TRACKING = {{ gtmId: '', ga4Id: 'G-P1NFM3PBS8' }};
+    window.MAVI_TRACKING = {{ gtmId: '', ga4Id: 'G-3VN01CWXJ0' }};
   </script>
   <script src="../../assets/js/tracking.min.js?v=20261220" defer></script>
   <script src="../../assets/js/cookies.min.js?v=20261220" defer></script>
@@ -296,7 +296,7 @@ INDEX = """<!DOCTYPE html>
   </div>
 
   <script>
-    window.MAVI_TRACKING = { gtmId: '', ga4Id: 'G-P1NFM3PBS8' };
+    window.MAVI_TRACKING = { gtmId: '', ga4Id: 'G-3VN01CWXJ0' };
   </script>
   <script src="../../assets/js/tracking.min.js?v=20261220" defer></script>
   <script src="../../assets/js/cookies.min.js?v=20261220" defer></script>
