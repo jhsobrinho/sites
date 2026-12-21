@@ -385,33 +385,42 @@ POSTS = [
             <a class="related__link" href="chatbot-whatsapp-api-oficial.html"><b>Por que API oficial</b><small>O risco das soluções piratas</small></a>
             <a class="related__link" href="../solucoes/agente-de-ia.html"><b>Agente de IA</b><small>IA que atende junto com a equipe</small></a>""",
     "body": """      <p>Cenário comum: o WhatsApp da empresa está num celular na mesa da recepção. Quando dois clientes chegam juntos, um espera. Quando o dono do celular sai pra almoçar, ninguém atende. E quando um vendedor usa o próprio número, a conversa — e o cliente — vão embora com ele.</p>
-      <p>A busca por "<strong>vários atendentes no mesmo WhatsApp</strong>" é uma das mais comuns de quem quer profissionalizar o atendimento. Existem três caminhos — e só um deles resolve de verdade.</p>
+      <p>A {P} resolve exatamente isso: <strong>um número só, a equipe inteira atendendo, nenhum cliente repetindo história.</strong></p>
 
-      <h2>O que o WhatsApp permite nativamente</h2>
-      <p>O aplicativo <strong>WhatsApp Business</strong> permite conectar o mesmo número em até 4 dispositivos (celulares ou WhatsApp Web). Pra uma equipe pequena, quebra o galho — mas com limites claros:</p>
+      <h2>O que a {P} faz com o seu número</h2>
+      <p>Conectamos seu WhatsApp à <strong>API oficial da Meta</strong> — o número deixa de ser um aplicativo num celular e vira um canal da empresa. A partir daí:</p>
       <ul>
-        <li><b>Sem fila:</b> toda mensagem aparece pra todo mundo. Ninguém sabe quem pegou o quê.</li>
-        <li><b>Sem transferência:</b> não dá pra passar uma conversa de um atendente pra outro.</li>
-        <li><b>Sem supervisão:</b> o gestor não vê quem atendeu bem ou mal.</li>
-        <li><b>Limite de dispositivos:</b> acima de 4 pessoas, não funciona.</li>
+        <li><b>Toda mensagem cai numa fila única:</b> a {P} distribui pro atendente livre, sem "o WhatsApp tá com fulano".</li>
+        <li><b>Transferência com contexto:</b> um atendente passa a conversa pro outro com histórico completo — o cliente nunca repete o pedido.</li>
+        <li><b>O gestor enxerga tudo:</b> quem respondeu, em quanto tempo, quantas conversas ficaram pra trás.</li>
+        <li><b>A conversa é da empresa:</b> vendedor saiu? O histórico e os clientes ficam na plataforma.</li>
       </ul>
 
-      <h2>O caminho perigoso: plataformas via QR code</h2>
-      <p>Muitas ferramentas prometem "multi-atendente" conectando via QR code no WhatsApp Web. Funciona — até a Meta derrubar. Essas soluções violam os termos de uso e expõem seu número a <b>banimento</b>. Número banido = canal de vendas apagado da noite pro dia. Já explicamos o risco em detalhe <a href="chatbot-whatsapp-api-oficial.html">neste post sobre a API oficial</a>.</p>
+      <h2>E antes da fila, a IA já resolveu metade</h2>
+      <p>O diferencial da {P}: antes da mensagem chegar num atendente, a IA responde em segundos — horário, preço, disponibilidade, agendamento. Só passa pro humano o que precisa de gente de verdade: negociação, caso complexo, cliente pedindo pessoa.</p>
+      <p>Na prática, uma equipe de 2 atende como uma de 6 — inclusive domingo à noite.</p>
 
-      <h2>O jeito certo: API oficial + plataforma de atendimento</h2>
-      <p>Na <strong>WhatsApp Business Platform</strong> (API oficial da Meta), o número vira um canal da empresa — não um app num celular. Com uma plataforma conectada a ela, você tem:</p>
-      <ul>
-        <li><b>Fila única:</b> toda mensagem cai numa caixa central e é distribuída pro atendente livre.</li>
-        <li><b>Transferência com contexto:</b> um atendente passa a conversa pra outro com todo o histórico — o cliente não repete nada.</li>
-        <li><b>Visão de gestor:</b> tempo de resposta, conversas por atendente, satisfação.</li>
-        <li><b>Histórico centralizado:</b> a conversa é da empresa. Vendedor saiu? O cliente fica.</li>
-        <li><b>IA como primeira linha:</b> um <a href="{SOL_AGENTE}">agente de IA</a> responde na hora, tira dúvidas e qualifica — e transfere pro humano só quando precisa.</li>
-      </ul>
+      <h2>Por que não o app com vários dispositivos</h2>
+      <p>O WhatsApp Business permite até 4 dispositivos no mesmo número — quebra o galho, mas sem fila, sem transferência e sem supervisão: toda mensagem aparece pra todo mundo e ninguém sabe quem pegou o quê. E ferramentas que conectam via QR code expõem seu número a banimento — explicamos o risco <a href="chatbot-whatsapp-api-oficial.html">neste post sobre a API oficial</a>.</p>
+      <p>Seu número atual vira esse canal em dias, com implantação feita junto com você.</p>""",
+    "body_mavix": """          <p>O cliente ligou de manhã, falou com um vendedor, pediu orçamento. À tarde mandou WhatsApp — e teve que explicar tudo de novo porque quem pegou o celular foi outra pessoa. Na terceira vez que isso acontece, ele para de mandar mensagem.</p>
+          <p>Ter <strong>vários atendentes no mesmo número</strong> não é luxo de empresa grande — é o que separa atendimento profissional de celular na mão de cada um.</p>
 
-      <h2>Como funciona na prática com a {P}</h2>
-      <p>A {P} conecta seu número à API oficial e transforma o atendimento: a IA segura a primeira resposta em segundos, qualifica o cliente e entrega pro atendente certo já com contexto. Se ninguém puder atender, ela segue a conversa. Resultado: <b>um número só, equipe inteira, nenhum cliente no vácuo.</b></p>
-      <p>E tudo isso sem trocar seu número atual — a migração pra API oficial é feita junto com você, em dias.</p>""",
+          <h2>Uma caixa de entrada, a equipe inteira</h2>
+          <p>Com a {P}, o número da empresa deixa de ser um aparelho e vira um canal: toda mensagem cai numa <b>fila única</b> — WhatsApp, Instagram e os outros canais juntos — e é distribuída pra quem está livre. Não existe mais "o WhatsApp tá com fulano".</p>
+          <ul>
+            <li><b>Ninguém atende duas vezes:</b> a conversa tem dono, e o dono vê o histórico completo.</li>
+            <li><b>Transferência sem fazer o cliente repetir:</b> um clique passa a conversa com todo o contexto pro atendente certo.</li>
+            <li><b>O gestor enxerga tudo:</b> quem respondeu, em quanto tempo, quantas ficaram sem resposta.</li>
+          </ul>
+
+          <h2>A IA segura a fila antes do humano</h2>
+          <p>O detalhe que muda o jogo: antes de cair na fila dos atendentes, a mensagem passa pela <a href="{SOL_AGENTE}">IA da {P}</a>. Ela responde em segundos — horário, preço, disponibilidade, agendamento — e só passa pro humano o que realmente precisa de gente: negociação, caso complexo, cliente pedindo pessoa.</p>
+          <p>Na prática, sua equipe de 2 atende como equipe de 6. E o cliente que chega às 23h de domingo recebe resposta na hora, não um "bom dia" na segunda.</p>
+
+          <h2>E se o vendedor sair da empresa?</h2>
+          <p>A conversa é da empresa, não do celular dele. Histórico, clientes e negociações ficam na plataforma — quando alguém sai, o próximo atendente continua de onde parou.</p>
+          <p>Seu número atual vira esse canal em dias, na API oficial da Meta — sem risco de bloqueio e sem o cliente perceber mudança nenhuma.</p>""",
   },
   {
     "slug": "disparo-em-massa-whatsapp",
@@ -429,36 +438,45 @@ POSTS = [
     "related_mavix": """            <a class="related__link" href="chatbot-whatsapp-api-oficial.html"><b>API oficial do WhatsApp</b><small>Por que ela faz diferença</small></a>
             <a class="related__link" href="../solucoes/whatsapp-chatbot.html"><b>WhatsApp + ChatBot</b><small>Resposta automática pra quem engajar</small></a>
             <a class="related__link" href="../solucoes/crm-embarcado.html"><b>CRM embarcado</b><small>Cada resposta vira lead no funil</small></a>""",
-    "body": """      <p>Você tem 2.000 contatos que já compraram e quer avisar de uma promoção. A tentação: criar uma lista de transmissão ou contratar uma "ferramenta de disparo" barata. O resultado mais comum: <strong>número banido</strong> — e sua base de clientes inalcançável.</p>
-      <p>Disparo em massa no WhatsApp existe, funciona e é permitido — mas só por um caminho.</p>
+    "body": """      <p>Você tem 2.000 contatos que já compraram e quer avisar de uma promoção. Pelo aplicativo ou por ferramenta pirata, o resultado mais comum é <strong>número banido</strong> — e a base inteira inalcançável.</p>
+      <p>A {P} faz disparo em massa do jeito permitido — e resolve a parte que ninguém conta.</p>
 
-      <h2>O que dá banimento</h2>
+      <h2>Como a {P} dispara sem risco</h2>
+      <p>Toda campanha sai pela <strong>API oficial da Meta</strong>, com duas travas embutidas:</p>
       <ul>
-        <li><b>Listas de transmissão gigantes:</b> o app limita a 256 contatos e só entrega pra quem tem seu número salvo.</li>
-        <li><b>Ferramentas via QR code:</b> emulam o WhatsApp Web pra mandar mensagem em loop. A Meta detecta o padrão em dias.</li>
-        <li><b>Mensagem pra quem nunca falou com você:</b> denúncia de spam derruba a qualidade do número até o bloqueio.</li>
+        <li><b>Templates pré-aprovados:</b> a mensagem passa pela Meta antes de ir pra base — se aprovou, não tem risco de banimento.</li>
+        <li><b>Só pra quem te conhece:</b> envio pra contatos que já falaram com você ou aceitaram receber — nada de lista fria que derruba a reputação do número.</li>
       </ul>
+      <p>Você escolhe o segmento — quem comprou remédio controlado, quem fez orçamento e sumiu, quem agendou e não voltou — e a {P} dispara.</p>
 
-      <h2>O caminho oficial: templates na API da Meta</h2>
-      <p>Na <strong>WhatsApp Business Platform</strong> (API oficial), o envio em massa é um recurso legítimo:</p>
+      <h2>A parte que a {P} resolve e mais ninguém fala</h2>
+      <p>Disparar é o fácil. O problema real vem depois: manda pra 2.000, recebe 300 respostas na mesma hora — e sua equipe tem 2 atendentes. A campanha vira 300 clientes no vácuo.</p>
+      <p>Na {P}, <b>quem responde à campanha é atendido pela IA em segundos</b>: tira a dúvida, confirma o interesse e entrega pro vendedor só quem está pronto pra comprar. A campanha em massa finalmente converte em massa também.</p>
+
+      <h2>Campanha boa vs. spam</h2>
       <ul>
-        <li><b>Templates aprovados:</b> você escreve a mensagem, a Meta aprova, e ela pode ser enviada pra milhares de contatos.</li>
-        <li><b>Opt-in:</b> o destinatário precisa ter aceitado receber mensagens suas — quem compra, se cadastra ou fala com você primeiro já conta.</li>
-        <li><b>Qualidade monitorada:</b> a Meta pontua seu número. Campanhas relevantes mantêm a nota alta e o alcance garantido.</li>
-        <li><b>Categoria certa:</b> aviso de pedido e lembrete são "utility" (mais baratas); promoção é "marketing". Cada uma tem custo por conversa — geralmente centavos.</li>
+        <li><b>Segmentada:</b> promoção de farmácia pra quem comprou remédio, não pra base inteira.</li>
+        <li><b>Útil:</b> "seu exame ficou pronto" converte; "PROMOÇÃO IMPERDÍVEL" gera bloqueio.</li>
+        <li><b>Com saída fácil:</b> "responda SAIR pra parar" protege sua reputação junto à Meta.</li>
       </ul>
+      <p>Listas de transmissão gigantes e ferramentas via QR code continuam sendo o caminho do banimento — a {P} não usa nenhum dos dois.</p>""",
+    "body_mavix": """          <p>A ideia é irresistível: escrever uma mensagem e mandar pra base inteira de clientes de uma vez. O problema é que quem faz isso pelo aplicativo ou por ferramenta pirata descobre rápido que o WhatsApp pune — e o número da empresa, que é o canal de vendas inteiro, some.</p>
+          <p>Dá pra fazer <strong>disparo em massa do jeito permitido</strong> — e é assim que a {P} trabalha.</p>
 
-      <h2>Boas práticas que separam campanha de spam</h2>
-      <ul>
-        <li><b>Segmente:</b> promoção de farmácia pra quem comprou remédio controlado, não pra base inteira.</li>
-        <li><b>Seja útil:</b> "seu exame ficou pronto" converte mais que "promoção imperdível".</li>
-        <li><b>Horário e frequência:</b> uma campanha boa por semana rende mais que três genéricas.</li>
-        <li><b>Facilite o opt-out:</b> "responda SAIR pra parar" protege sua reputação.</li>
-      </ul>
+          <h2>Como a {P} dispara sem arriscar seu número</h2>
+          <p>Toda campanha sai pela <b>API oficial da Meta</b>, com duas travas de segurança embutidas:</p>
+          <ul>
+            <li><b>Templates pré-aprovados:</b> a mensagem passa pela Meta antes de ir pra base — se aprovou, não tem risco de banimento.</li>
+            <li><b>Só pra quem te conhece:</b> o envio vai pra contatos que já falaram com você ou aceitaram receber — nada de lista comprada que derruba sua reputação.</li>
+          </ul>
+          <p>Você define o segmento — quem comprou remédio controlado, quem fez orçamento e sumiu, quem agendou e não voltou — e a campanha sai.</p>
 
-      <h2>O ponto que ninguém conta: e quando respondem?</h2>
-      <p>Aqui mora o problema real. Você dispara pra 2.000 pessoas, 300 respondem na mesma hora — e sua equipe tem 2 atendentes. <b>A campanha vira 300 clientes no vácuo.</b></p>
-      <p>É exatamente pra isso que a {P} existe: o disparo sai em massa, e <b>quem responde é atendido pela IA em segundos</b> — tira dúvida, qualifica e passa pro humano só quem está pronto pra comprar. A campanha em massa finalmente converte em massa também.</p>""",
+          <h2>O segredo não é disparar. É responder</h2>
+          <p>Aqui está o que separa uma campanha de um fiasco: manda pra 2.000, recebe 300 respostas na mesma hora. Se a resposta demora, a campanha queimou a base à toa.</p>
+          <p>Na {P}, <b>quem responde à campanha cai direto na IA</b>: tira a dúvida do produto, confirma o interesse e agenda ou passa pro vendedor já qualificado. A campanha de milhares de envios vira dezenas de oportunidades reais — não dezenas de clientes ignorados.</p>
+
+          <h2>O que uma boa campanha parece</h2>
+          <p>"Seu exame ficou pronto, quer agendar o retorno?" converte. "PROMOÇÃO IMPERDÍVEL SÓ HOJE!!!" gera bloqueio e denúncia. A diferença entre aviso útil e spam é a diferença entre cliente engajado e número banido — a {P} ajuda a montar a mensagem do jeito certo.</p>""",
   },
   {
     "slug": "chatbot-whatsapp-sem-codigo",
@@ -476,33 +494,48 @@ POSTS = [
     "related_mavix": """            <a class="related__link" href="../solucoes/whatsapp-chatbot.html"><b>WhatsApp + ChatBot</b><small>Implantado sem código pra você</small></a>
             <a class="related__link" href="../solucoes/agente-de-ia.html"><b>Agente de IA</b><small>Além do botão: IA que conversa</small></a>
             <a class="related__link" href="varios-atendentes-whatsapp.html"><b>Vários atendentes</b><small>Um número só pra equipe inteira</small></a>""",
-    "body": """      <p>"Quero um chatbot no WhatsApp, mas não sei programar." Se essa frase te trouxe aqui, boa notícia: em 2026 ninguém mais precisa de código pra ter um robô atendendo. Má notícia: as opções no-code variam muito — e a maioria para exatamente onde começa o que importa.</p>
+    "body": """      <p>"Quero um chatbot no WhatsApp, mas não sei programar." A {P} resolve isso sem você tocar em código — e sem você desenhar fluxo também.</p>
 
-      <h2>Os três níveis de "chatbot sem código"</h2>
+      <h2>O que "sem código" costuma significar</h2>
+      <p>Construtores no-code deixam você montar o bot em blocos: cliente aperta 1 → vê cardápio, aperta 2 → fala com atendente. Pra perguntas previsíveis funciona. Os limites aparecem rápido:</p>
       <ul>
-        <li><b>Respostas automáticas do app:</b> o WhatsApp Business gratuito já faz saudação e mensagem de ausência. Grátis, mas limitado a isso.</li>
-        <li><b>Construtores de fluxo (arrasta e solta):</b> ferramentas onde você monta o bot desenhando caixinhas — "se o cliente digitar 1, mostre o cardápio". Não exigem código, mas exigem dias do seu tempo pra desenhar, testar e manter cada caminho.</li>
-        <li><b>Agente de IA treinado:</b> em vez de desenhar fluxos, você descreve o negócio — serviços, preços, agenda, tom de voz — e a IA conversa livremente. O cliente nem percebe que não é pessoa.</li>
+        <li><b>Cliente não segue roteiro:</b> escreve errado, mistura assuntos — e o bot trava no "digite 1 ou 2".</li>
+        <li><b>Você vira o programador:</b> cada preço novo, cada promoção é um bloco pra editar. Pra sempre.</li>
+        <li><b>Cara de robô:</b> cliente percebe em duas mensagens e muitos desistem.</li>
       </ul>
 
-      <h2>Onde os construtores de fluxo param</h2>
-      <p>Bot de botão funciona pra respostas óbvias. Mas cliente de verdade escreve errado, mistura assuntos, pergunta fora do roteiro: <i>"oi tem aquele remédio que começa com dez?"</i>. O fluxo travado responde "não entendi, digite 1 ou 2" — e o cliente vai pro concorrente.</p>
-      <p>Fluxos também envelhecem: cada preço novo, cada serviço novo é uma caixinha pra editar. Na prática, o "sem código" vira "manutenção eterna".</p>
+      <h2>Como a {P} faz diferente</h2>
+      <p>Não existe fluxo desenhado: a <a href="{SOL_AGENTE}">IA é treinada com o seu negócio</a> — serviços, preços, agenda, tom de voz. O cliente escreve do jeito que quiser (<i>"tem aquele remédio que começa com dez?"</i>), ela entende, consulta e responde como uma atendente boa faria.</p>
+      <p>E quando o assunto sai do escopo, ela transfere pro humano com o resumo da conversa — sem o cliente repetir nada.</p>
 
-      <h2>O salto: IA que entende, não só segue roteiro</h2>
-      <p>Um <a href="{SOL_AGENTE}">agente de IA</a> treinado com o contexto do seu negócio lida com o inesperado: entende "remédio que começa com dez", consulta o catálogo, pergunta a quantidade e já passa o preço. E quando o assunto foge do escopo, transfere pro humano com o resumo da conversa.</p>
-      <p>A diferença prática: <b>o fluxo responde o que você previu; a IA responde o que o cliente perguntou.</b></p>
+      <h2>Sem código e sem trabalho braçal</h2>
+      <p>O "sem programar" da {P} vai além: você também não configura. A implantação é feita junto com você — API oficial da Meta, treinamento da IA com seus serviços e preços, testes — e em dias o robô está atendendo. Sua parte é só explicar como sua empresa funciona.</p>
 
-      <h2>O que exigir de qualquer solução</h2>
+      <h2>O que a {P} garante na entrega</h2>
       <ul>
-        <li><b>API oficial da Meta</b> — qualquer coisa via QR code coloca seu número em risco.</li>
-        <li><b>Multi-atendente</b> — o bot e a equipe precisam dividir a mesma fila.</li>
+        <li><b>API oficial da Meta</b> — número protegido por contrato, zero risco de banimento.</li>
+        <li><b>Bot + equipe na mesma fila</b> — a IA e seus atendentes dividem a mesma caixa.</li>
         <li><b>Handoff com contexto</b> — quando passa pro humano, a conversa vai junto.</li>
-        <li><b>Integração real</b> — consultar agenda, ERP ou catálogo, não só responder FAQ.</li>
+        <li><b>Integração de verdade</b> — consulta agenda, catálogo e ERP, não só FAQ.</li>
       </ul>
+      <p>É o que entregamos no <a href="../solucoes/whatsapp-chatbot.html">chatbot para WhatsApp</a> — a demonstração no link mostra exatamente o que o cliente vê.</p>""",
+    "body_mavix": """          <p>Pesquisar "como criar chatbot pra WhatsApp sem programar" devolve uma enxurrada de tutoriais: ferramenta de fluxo, plugin de WordPress, robô de botões. Você pode montar um sozinho num fim de semana — a pergunta honesta é se vale o tempo.</p>
 
-      <h2>O caminho mais curto</h2>
-      <p>Sem código não precisa significar "sozinho". A {P} é implantada junto com você: nós configuramos a API oficial, treinamos a IA com os seus serviços e preços, e em dias o robô está atendendo — <b>sem você escrever uma linha de código ou desenhar um fluxo</b>. É o que entregamos com o <a href="../solucoes/whatsapp-chatbot.html">chatbot para WhatsApp</a>.</p>""",
+          <h2>O que você consegue montar sozinho</h2>
+          <p>Construtores no-code deixam você desenhar o bot em blocos: cliente aperta 1 → vê cardápio, aperta 2 → fala com atendente. Pra perguntas previsíveis funciona. Os limites aparecem rápido:</p>
+          <ul>
+            <li><b>Cliente não segue roteiro:</b> escreve errado, mistura assuntos, pergunta o que você não previu — e o bot trava no "digite 1 ou 2".</li>
+            <li><b>Você vira o programador:</b> cada preço novo, cada serviço, cada promoção é um bloco pra editar. Pra sempre.</li>
+            <li><b>Robô de botão tem cara de robô:</b> cliente percebe em duas mensagens e muitos desistem na hora.</li>
+          </ul>
+
+          <h2>A diferença quando é IA de verdade</h2>
+          <p>Na {P} não existe fluxo desenhado: a <a href="{SOL_AGENTE}">IA é treinada com o seu negócio</a> — serviços, preços, agenda, o jeito que sua empresa fala. O cliente escreve do jeito que quiser; ela entende, responde e age: agenda, confirma, qualifica. Quando o assunto sai do escopo, ela passa pro humano com o resumo pronto.</p>
+          <p>E a manutenção some da sua mão: mudou o preço, a gente atualiza o treinamento — não um labirinto de blocos.</p>
+
+          <h2>Sem código e sem trabalho braçal</h2>
+          <p>O "sem programar" da {P} vai um passo além: você também não configura. A implantação é feita junto com você — API oficial da Meta, treinamento da IA, testes — e em dias o robô está atendendo. Sua parte é só contar como sua empresa trabalha.</p>
+          <p>Pra quem quer testar antes: a conversa de demonstração no <a href="../solucoes/whatsapp-chatbot.html">WhatsApp + ChatBot</a> mostra exatamente o que o cliente vê.</p>""",
   },
 ]
 
@@ -526,7 +559,8 @@ for p in POSTS:
     # ---- mavix
     ctx = dict(ctx)
     ctx["related"] = p["related_mavix"]
-    ctx["body"] = p["body"].replace("{P}", "Mavi").replace("{SOL_AGENTE}", "../solucoes/agente-de-ia.html")
+    body_mv = p.get("body_mavix") or p["body"]
+    ctx["body"] = body_mv.replace("{P}", "Mavi").replace("{SOL_AGENTE}", "../solucoes/agente-de-ia.html")
     html = MAVIX_HEAD.format(**ctx)
     write(os.path.join(ROOT, "mavix", "public", "blog", p["slug"] + ".html"), html)
 
