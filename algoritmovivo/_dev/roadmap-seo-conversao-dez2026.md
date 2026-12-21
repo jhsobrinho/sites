@@ -12,18 +12,29 @@ CAPI+pixel com dedup, leads-api separando por `site`/`fonte`/`page`.
 - [x] Bing WMT: sitemaps ressubmetidos; IndexNow nas 18 URLs novas
 - [x] GSC: 8 URLs na fila prioritária (cota diária esgotada)
 
+## Executado (22/dez)
+
+- [x] Novos segmentos de LP: academias, imobiliarias, educacao, provedores
+      — já estavam geradas; faltavam no sitemap → adicionadas, deployadas e IndexNow
+- [x] CTAs dos blogs → LP do segmento — auditoria: posts de nicho já apontavam pra LP correta
+- [x] Posts de gap de keyword — já existiam nos 2 blogs + sitemap + feed:
+      `varios-atendentes-whatsapp`, `disparo-em-massa-whatsapp`, `chatbot-whatsapp-sem-codigo` (+i18n)
+- [x] Ferramentas grátis (isca SEO — playbook Huggy/Wati): 6 por site no ar
+      `gerador-de-link-whatsapp`, `gerador-de-qr-code-whatsapp`,
+      `gerador-de-mensagem-de-cobranca` (régua D-3/D0/D+3/D+7),
+      `mensagens-prontas-whatsapp` (70 templates, 7 categorias),
+      `gerador-de-mensagem-de-confirmacao` (6 tipos, clínicas),
+      `calculadora-de-inadimplencia` (perda/ano + recuperação ~40%)
+- [x] GBP: 18 serviços c/ keywords de concorrente + 13 posts publicados (1 por keyword) + logo/capa
+- [x] llms.txt nos 2 sites + schema Organization com sameAs/parentOrganization/brand
+- [x] IndexNow: 16 URLs novas (4 iscas + 4 LPs de nicho, ×2 sites) — HTTP 200
+- [x] Doc `cadastro-diretorios-ia.md` — textos prontos pra Capterra/G2/GetApp (visibilidade em chat de IA)
+
 ## Em execução
 
-- [ ] Novos segmentos de LP: academias, imobiliarias, educacao, provedores
-      (lacuna vs. Digisac, que cobre 14 segmentos)
-- [ ] CTAs dos blogs → LP do segmento (posts hoje apontam pra `#contato`)
-- [ ] Ferramentas grátis (isca SEO — playbook Huggy/Wati):
-      `/ferramentas/gerador-de-link-whatsapp/` (link + QR code)
-- [ ] Posts de gap de keyword:
-      "vários atendentes no mesmo WhatsApp", "disparo em massa WhatsApp",
-      "chatbot WhatsApp sem código"
 - [ ] Página comparativa (alternativa às plataformas tradicionais)
 - [ ] Ad group + anúncio Revendas → `/lp/whatsapp/revendas/`
+- [ ] Cadastrar Mavi nos diretórios (G2, Capterra, GetApp) — textos prontos no doc acima
 
 ## Travado / backlog
 
