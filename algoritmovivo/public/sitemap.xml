@@ -419,4 +419,64 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://algoritmovivo.com.br/it/blog/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://algoritmovivo.com.br/it/blog/piu-operatori-whatsapp.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://algoritmovivo.com.br/it/blog/piu-operatori-whatsapp.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://algoritmovivo.com.br/it/blog/invii-di-massa-whatsapp.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/disparo-em-massa-whatsapp.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://algoritmovivo.com.br/it/blog/invii-di-massa-whatsapp.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://algoritmovivo.com.br/it/blog/chatbot-whatsapp-senza-codice.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/chatbot-whatsapp-sem-codigo.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://algoritmovivo.com.br/it/blog/chatbot-whatsapp-senza-codice.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://algoritmovivo.com.br/pt/blog/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://algoritmovivo.com.br/pt/blog/varios-agentes-whatsapp.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://algoritmovivo.com.br/pt/blog/varios-agentes-whatsapp.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://algoritmovivo.com.br/pt/blog/envios-em-massa-whatsapp.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/disparo-em-massa-whatsapp.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://algoritmovivo.com.br/pt/blog/envios-em-massa-whatsapp.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://algoritmovivo.com.br/pt/blog/chatbot-whatsapp-sem-codigo.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/chatbot-whatsapp-sem-codigo.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://algoritmovivo.com.br/pt/blog/chatbot-whatsapp-sem-codigo.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

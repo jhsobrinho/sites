@@ -160,7 +160,7 @@ EN_HEAD = """<!DOCTYPE html>
 
   <div class="cookie-banner" id="cookie-banner" hidden>
     <div class="cookie-banner__inner">
-      <p>🍪 We use cookies to measure traffic and improve the site. See our <a href="../privacidade.html">Privacy Policy</a>.</p>
+      <p>🍪 We use cookies to measure traffic and improve the site. See our <a href="../../privacidade.html">Privacy Policy</a>.</p>
       <div class="cookie-banner__actions">
         <button class="btn btn--ghost" id="cookie-reject">Decline</button>
         <button class="btn btn--primary" id="cookie-accept">Accept</button>
@@ -287,7 +287,7 @@ INDEX = """<!DOCTYPE html>
 
   <div class="cookie-banner" id="cookie-banner" hidden>
     <div class="cookie-banner__inner">
-      <p>🍪 We use cookies to measure traffic and improve the site. See our <a href="../privacidade.html">Privacy Policy</a>.</p>
+      <p>🍪 We use cookies to measure traffic and improve the site. See our <a href="../../privacidade.html">Privacy Policy</a>.</p>
       <div class="cookie-banner__actions">
         <button class="btn btn--ghost" id="cookie-reject">Decline</button>
         <button class="btn btn--primary" id="cookie-accept">Accept</button>
