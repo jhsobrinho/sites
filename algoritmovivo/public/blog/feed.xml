@@ -1,12 +1,34 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Blog Algoritmo Vivo — Automação, IA e Atendimento</title>
     <link>https://algoritmovivo.com.br/blog/</link>
     <description>Artigos sobre automação com IA, WhatsApp na API oficial, omnichannel e integração de sistemas.</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 20 Dec 2026 14:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Sun, 21 Dec 2026 10:00:00 -0300</lastBuildDate>
     <atom:link href="https://algoritmovivo.com.br/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Vários atendentes no mesmo WhatsApp: como ter um número só</title>
+      <link>https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html</link>
+      <guid>https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html</guid>
+      <pubDate>Sun, 21 Dec 2026 10:00:00 -0300</pubDate>
+      <description>Um número só atendido por toda a equipe — fila, histórico e supervisão de verdade na API oficial.</description>
+    </item>
+    <item>
+      <title>Disparo em massa no WhatsApp sem risco de banimento</title>
+      <link>https://algoritmovivo.com.br/blog/disparo-em-massa-whatsapp.html</link>
+      <guid>https://algoritmovivo.com.br/blog/disparo-em-massa-whatsapp.html</guid>
+      <pubDate>Sun, 21 Dec 2026 10:00:00 -0300</pubDate>
+      <description>Templates aprovados, opt-in e API oficial — e o que fazer quando a base responder de uma vez.</description>
+    </item>
+    <item>
+      <title>Chatbot para WhatsApp sem programar: o que dá pra fazer hoje</title>
+      <link>https://algoritmovivo.com.br/blog/chatbot-whatsapp-sem-codigo.html</link>
+      <guid>https://algoritmovivo.com.br/blog/chatbot-whatsapp-sem-codigo.html</guid>
+      <pubDate>Sun, 21 Dec 2026 10:00:00 -0300</pubDate>
+      <description>Construtores no-code, onde eles param e o salto da IA que conversa de verdade.</description>
+    </item>
+
     <item>
 <title>Lead da OLX morre em 5 minutos: como sua revenda responde primeiro</title>
 <link>https://algoritmovivo.com.br/blog/atender-leads-olx-revendas.html</link>

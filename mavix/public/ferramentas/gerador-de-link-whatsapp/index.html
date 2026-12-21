@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerador de link para WhatsApp grátis — crie seu wa.me + QR code | Mavi</title>
+  <meta name="description" content="Crie grátis o link direto do seu WhatsApp (wa.me) com mensagem pronta + QR code para imprimir. Funciona na bio do Instagram, Google, anúncios e cartões." />
+  <link rel="canonical" href="https://mavix-ai.com.br/ferramentas/gerador-de-link-whatsapp/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0ea9de" />
+  <link rel="icon" type="image/png" sizes="48x48" href="../../../assets/img/favicon-48.png" /><link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mavi" />
+  <meta property="og:title" content="Gerador de link para WhatsApp grátis — wa.me + QR code" />
+  <meta property="og:description" content="Crie o link direto do seu WhatsApp com mensagem pronta + QR code em segundos. Grátis, sem cadastro." />
+  <meta property="og:url" content="https://mavix-ai.com.br/ferramentas/gerador-de-link-whatsapp/" />
+  <meta property="og:image" content="https://mavix-ai.com.br/assets/img/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href="../../../assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="../../../assets/css/fonts.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../../../assets/css/style.min.css?v=20261220" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Gerador de link para WhatsApp — wa.me + QR code",
+    "url": "https://mavix-ai.com.br/ferramentas/gerador-de-link-whatsapp/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+    "provider": { "@type": "Organization", "name": "Mavi", "url": "https://mavix-ai.com.br/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "O que é um link wa.me?", "acceptedAnswer": { "@type": "Answer", "text": "É o formato oficial de link direto do WhatsApp. Quem clica abre uma conversa com o seu número — e se você incluir uma mensagem pronta, ela já aparece digitada pra pessoa só enviar." } },
+      { "@type": "Question", "name": "O link funciona na bio do Instagram?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. É o uso mais comum: cole o link na bio, em posts, stories e em qualquer lugar que aceite URL — Google Meu Negócio, cartão de visita, anúncios." } },
+      { "@type": "Question", "name": "Posso usar em anúncios do Google e Meta?", "acceptedAnswer": { "@type": "Answer", "text": "Sim — tanto como destino do anúncio quanto como extensão. Anúncios 'clique para WhatsApp' convertem muito bem porque o cliente já chega conversando." } },
+      { "@type": "Question", "name": "O QR code expira?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O QR code aponta pro link wa.me — enquanto o número for seu, ele funciona. Pode imprimir em cartão, vitrine e embalagem." } },
+      { "@type": "Question", "name": "E quem clicar — como responder rápido?", "acceptedAnswer": { "@type": "Answer", "text": "Link atrai a mensagem, mas a resposta é que vende. A Mavi (nossa IA) atende, qualifica e agenda no seu WhatsApp em segundos, 24h por dia." } }
+    ]
+  }
+  </script>
+  <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"4EchFnQuSPkStQP58Qtx2H",debug:false});</script>
+  <style>
+    .watool{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+    @media(max-width:860px){.watool{grid-template-columns:1fr}}
+    .watool__card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 8px 30px rgba(10,20,40,.06)}
+    .watool label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;color:var(--ink)}
+    .watool input,.watool textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:15px;background:#fff;color:var(--ink)}
+    .watool input:focus,.watool textarea:focus{outline:2px solid var(--teal);border-color:var(--teal)}
+    .watool__out{display:none;margin-top:20px;border-top:1px dashed var(--line);padding-top:20px}
+    .watool__out.on{display:block}
+    .watool__linkrow{display:flex;gap:8px}
+    .watool__linkrow input{flex:1;background:var(--paper-soft)}
+    .watool__qr{text-align:center;margin-top:16px}
+    .watool__qr img{width:200px;height:200px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px}
+    .watool__hint{font-size:12.5px;color:var(--muted);margin-top:6px}
+    .watool__err{color:#c0392b;font-size:13px;margin-top:8px;display:none}
+  </style>
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="../../../index.html" class="brand" aria-label="Mavi — início">
+        <img src="../../../assets/img/logo.png" alt="Logo da Mavi" class="brand__logo" width="44" height="44" />
+      </a>
+      <a href="https://wa.me/5598996157203?text=Quero%20ver%20a%20automa%C3%A7%C3%A3o%20de%20WhatsApp%20funcionando%20na%20minha%20empresa" target="_blank" rel="noopener" class="btn btn--primary header__cta">Ver demonstração</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="grid-overlay"></span>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge"><span class="badge__dot"></span> Ferramenta grátis · sem cadastro</span>
+          <h1 class="hero__title"><span class="grad">Gerador de link</span> para WhatsApp + QR code</h1>
+          <p class="hero__sub">Crie em segundos o link direto do seu WhatsApp (<strong>wa.me</strong>) já com mensagem pronta — e o QR code pra imprimir. Grátis, sem cadastro, sem limite.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="watool">
+          <div class="watool__card">
+            <label for="wt-num">Número do WhatsApp (DDD + número)</label>
+            <input id="wt-num" inputmode="tel" placeholder="Ex.: 98 99615-7203" autocomplete="tel" />
+            <span class="watool__hint">Brasil: só DDD + número. Exterior: inclua o código do país (ex.: 55 98...).</span>
+
+            <label for="wt-msg">Mensagem pronta (opcional)</label>
+            <textarea id="wt-msg" rows="3" placeholder="Ex.: Quero um orçamento para minha empresa"></textarea>
+            <span class="watool__hint">Aparece digitada pra pessoa só apertar enviar — quanto mais direta, mais converte.</span>
+
+            <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;">
+              <button id="wt-gen" class="btn btn--primary btn--lg" type="button">Gerar meu link →</button>
+            </div>
+            <p class="watool__err" id="wt-err">Digite um número válido com DDD (10 a 13 dígitos).</p>
+
+            <div class="watool__out" id="wt-out">
+              <label>Seu link wa.me</label>
+              <div class="watool__linkrow">
+                <input id="wt-link" readonly />
+                <button id="wt-copy" class="btn btn--primary" type="button">Copiar</button>
+              </div>
+              <div class="watool__qr">
+                <img id="wt-qr" alt="QR code do seu link do WhatsApp" width="200" height="200" />
+                <p class="watool__hint">Aponte a câmera do celular — abre a conversa direto.</p>
+                <a id="wt-open" class="btn btn--ghost" href="#" target="_blank" rel="noopener">Abrir conversa de teste</a>
+              </div>
+            </div>
+          </div>
+
+          <aside>
+            <div class="watool__card" style="background:var(--paper-soft);">
+              <b>Onde usar esse link</b>
+              <ul style="margin:12px 0 0;padding-left:18px;font-size:14.5px;line-height:1.9;color:var(--ink);">
+                <li><b>Bio do Instagram e TikTok</b> — o "link na bio" que mais converte</li>
+                <li><b>Google Meu Negócio</b> — cliente acha e chama na hora</li>
+                <li><b>Anúncios</b> — destino direto pra conversa</li>
+                <li><b>QR no balcão, cardápio, vitrine, embalagem</b></li>
+                <li><b>Assinatura de e-mail e PDFs</b></li>
+              </ul>
+            </div>
+            <div class="watool__card" style="margin-top:16px;border-color:var(--teal);">
+              <b>Gerou o link. E quem clicar?</b>
+              <p style="font-size:14px;color:var(--muted);margin:10px 0 16px;">O link traz a mensagem — a resposta rápida é que fecha a venda. Nossa IA atende em segundos, qualifica e agenda, 24h por dia.</p>
+              <a href="../../lp/whatsapp/" class="btn btn--primary">Ver a IA respondendo →</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Perguntas frequentes</span>
+          <h2 class="section__title">Sobre links de WhatsApp</h2>
+        </div>
+        <div class="faq">
+          <details class="faq__item">
+            <summary>O que é um link wa.me?</summary>
+            <p>É o formato oficial de link direto do WhatsApp. Quem clica abre uma conversa com o seu número — e se você incluir uma mensagem pronta, ela já aparece digitada pra pessoa só enviar.</p>
+          </details>
+          <details class="faq__item">
+            <summary>O link funciona na bio do Instagram?</summary>
+            <p>Sim. É o uso mais comum: cole o link na bio, em posts, stories e em qualquer lugar que aceite URL — Google Meu Negócio, cartão de visita, anúncios.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Posso usar em anúncios do Google e Meta?</summary>
+            <p>Sim — tanto como destino do anúncio quanto como extensão. Anúncios "clique para WhatsApp" convertem muito bem porque o cliente já chega conversando.</p>
+          </details>
+          <details class="faq__item">
+            <summary>O QR code expira?</summary>
+            <p>Não. O QR code aponta pro link wa.me — enquanto o número for seu, ele funciona. Pode imprimir em cartão, vitrine e embalagem.</p>
+          </details>
+          <details class="faq__item">
+            <summary>E quem clicar — como responder rápido?</summary>
+            <p>Link atrai a mensagem, mas a resposta é que vende. A Mavi (nossa IA) atende, qualifica e agenda no seu WhatsApp em segundos, 24h por dia — <a href="../../lp/whatsapp/">veja a demonstração</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="../../../assets/img/logo.png" alt="Logo da Mavi" class="footer__logo" width="44" height="44" loading="lazy" decoding="async" />
+        <p>Plataforma de atendimento com IA e omnichannel para empresas que querem vender mais e atender melhor.</p>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Soluções</strong>
+        <a href="../../../solucoes/whatsapp-chatbot.html">Chatbot WhatsApp</a>
+        <a href="../../../solucoes/agentes-de-ia.html">Agentes de IA</a>
+        <a href="../../../solucoes/voicebot.html">Voicebot</a>
+        <a href="../../../solucoes/integracao-erp.html">Integração ERP</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Empresa</strong>
+        <a href="../../../blog/">Blog</a>
+        <a href="../../../index.html#o-que-fazemos">O que fazemos</a>
+        <a href="../../../index.html#contato">Contato</a>
+        <a href="../../../live/">Mavix Live</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Contato</strong>
+        <a href="mailto:contato@mavix-ai.com.br">contato@mavix-ai.com.br</a>
+        <a href="https://wa.me/5598996157203" target="_blank" rel="noopener">(98) 99615-7203</a>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <div class="container footer__bar-inner">
+        <span>© 2026 Mavi · CNPJ 58.647.562/0001-01 · Todos os direitos reservados.</span>
+        <span>Feito com 💚 por <a href="https://algoritmovivo.com.br" target="_blank" rel="noopener">Algoritmo Vivo</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5598996157203?text=Quero%20ver%20a%20automa%C3%A7%C3%A3o%20funcionando" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.1.2-.1.3-.3.5-.2.2-.4.4-.5.5-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.2.5.3.6.4.1.2.1.8-.1 1.4z"/></svg>
+  </a>
+
+  <div class="cookie-banner" id="cookie-banner" hidden>
+    <div class="cookie-banner__inner">
+      <p>🍪 Usamos cookies para medir acessos e melhorar o site, em conformidade com a LGPD. Veja nossa <a href="../../../privacidade.html">Política de Privacidade</a>.</p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--ghost" id="cookie-reject">Recusar</button>
+        <button class="btn btn--primary" id="cookie-accept">Aceitar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.MAVI_TRACKING = { gtmId: '', ga4Id: 'G-BTSP20087X' };
+  </script>
+  <script src="../../../assets/js/tracking.min.js?v=20261220" defer></script>
+  <script src="../../../assets/js/cookies.min.js?v=20261220" defer></script>
+  <script src="../../../assets/js/main.min.js?v=20261221" defer></script>
+  <script>
+    (function () {
+      var num = document.getElementById('wt-num'),
+          msg = document.getElementById('wt-msg'),
+          out = document.getElementById('wt-out'),
+          err = document.getElementById('wt-err'),
+          link = document.getElementById('wt-link'),
+          qr = document.getElementById('wt-qr'),
+          open = document.getElementById('wt-open');
+      document.getElementById('wt-gen').addEventListener('click', function () {
+        var d = num.value.replace(/\D/g, '');
+        if (d.length >= 10 && d.length <= 11) d = '55' + d;
+        if (d.length < 12 || d.length > 13) { err.style.display = 'block'; return; }
+        err.style.display = 'none';
+        var url = 'https://wa.me/' + d;
+        var m = msg.value.trim();
+        if (m) url += '?text=' + encodeURIComponent(m);
+        link.value = url;
+        open.href = url;
+        qr.src = 'https://api.qrserver.com/v1/create-qr-code/?size=400x400&margin=8&data=' + encodeURIComponent(url);
+        out.classList.add('on');
+      });
+      document.getElementById('wt-copy').addEventListener('click', function () {
+        var done = function(){ this.textContent = 'Copiado!'; var b=this; setTimeout(function(){ b.textContent='Copiar'; },1600); }.bind(this);
+        if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(link.value).then(done); }
+        else { link.select(); document.execCommand('copy'); done(); }
+      });
+    })();
+  </script>
+</body>
+</html>

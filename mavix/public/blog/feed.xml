@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Blog Mavi</title>
@@ -6,6 +6,28 @@
     <description>Guias práticos sobre IA no atendimento e automação para empresas.</description>
     <language>pt-BR</language>
     <atom:link href="https://mavix-ai.com.br/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Vários atendentes no mesmo WhatsApp: como ter um número só</title>
+      <link>https://mavix-ai.com.br/blog/varios-atendentes-whatsapp.html</link>
+      <guid>https://mavix-ai.com.br/blog/varios-atendentes-whatsapp.html</guid>
+      <pubDate>Sun, 21 Dec 2026 10:00:00 -0300</pubDate>
+      <description>Um número só atendido por toda a equipe — fila, histórico e supervisão de verdade na API oficial.</description>
+    </item>
+    <item>
+      <title>Disparo em massa no WhatsApp sem risco de banimento</title>
+      <link>https://mavix-ai.com.br/blog/disparo-em-massa-whatsapp.html</link>
+      <guid>https://mavix-ai.com.br/blog/disparo-em-massa-whatsapp.html</guid>
+      <pubDate>Sun, 21 Dec 2026 10:00:00 -0300</pubDate>
+      <description>Templates aprovados, opt-in e API oficial — e o que fazer quando a base responder de uma vez.</description>
+    </item>
+    <item>
+      <title>Chatbot para WhatsApp sem programar: o que dá pra fazer hoje</title>
+      <link>https://mavix-ai.com.br/blog/chatbot-whatsapp-sem-codigo.html</link>
+      <guid>https://mavix-ai.com.br/blog/chatbot-whatsapp-sem-codigo.html</guid>
+      <pubDate>Sun, 21 Dec 2026 10:00:00 -0300</pubDate>
+      <description>Construtores no-code, onde eles param e o salto da IA que conversa de verdade.</description>
+    </item>
+
     <item>
 <title>Lead da OLX morre em 5 minutos: a Mavi responde em segundos</title>
 <link>https://mavix-ai.com.br/blog/atender-leads-olx-revendas.html</link>
