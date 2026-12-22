@@ -64,3 +64,8 @@ Gaps com página dedicada necessária:
 - "chatbot whatsapp sem código" → post
 - "alternativa a {digisac,octadesk,huggy}" → página comparativa
 - nichos novos: academia, imobiliária, educação, provedores de internet
+
+## Executado 22/dez (final)
+- **GA4 <-> GSC vinculado nos 2** — mavix: p571281285 <-> https://mavix-ai.com.br/ ; algo: p558247122 <-> https://algoritmovivo.com.br/ (relatorios de query organicas no GA4)
+- **Mapa GBP (CID 241503756108641541)**: iframe lazy na home + nas 28 LPs com legenda servico+geo
+- **NAP canonico** (endereco+tel do GBP) no footer-bar das 172 paginas
