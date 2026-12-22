@@ -71,3 +71,6 @@ Gaps com página dedicada necessária:
 - **NAP canonico** (endereco+tel do GBP) no footer-bar das 172 paginas
 
 - **Pagina comparativa no ar (mavix)** — /blog/mavix-vs-megazap-digisac-octadesk-huggy.html (tabela 4 concorrentes + veredito) e /blog/alternativa-ao-megazap.html. Angulo: mesma API oficial Meta, diferenca e a IA. Bonus da auditoria: Megazap NAO tem sitemap e usa title/meta identicos em todas as paginas - SEO deles e quase zero.
+
+- **GSC Request Indexing (15 URLs)** — mavix: 2 comparativas + 4 iscas + 4 solucoes; algo: 4 iscas. Todas entraram na fila prioritaria de crawl.
+- **GA4 eventos** — whatsapp_click/formulario_enviado/lead_capturado disparados e confirmados no Realtime nos 2 sites; marcar como key events quando a lista 'Eventos recentes' atualizar (demora ate ~24h pra aparecer no admin).
