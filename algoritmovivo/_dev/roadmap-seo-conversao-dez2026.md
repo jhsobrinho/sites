@@ -69,3 +69,5 @@ Gaps com página dedicada necessária:
 - **GA4 <-> GSC vinculado nos 2** — mavix: p571281285 <-> https://mavix-ai.com.br/ ; algo: p558247122 <-> https://algoritmovivo.com.br/ (relatorios de query organicas no GA4)
 - **Mapa GBP (CID 241503756108641541)**: iframe lazy na home + nas 28 LPs com legenda servico+geo
 - **NAP canonico** (endereco+tel do GBP) no footer-bar das 172 paginas
+
+- **Pagina comparativa no ar (mavix)** — /blog/mavix-vs-megazap-digisac-octadesk-huggy.html (tabela 4 concorrentes + veredito) e /blog/alternativa-ao-megazap.html. Angulo: mesma API oficial Meta, diferenca e a IA. Bonus da auditoria: Megazap NAO tem sitemap e usa title/meta identicos em todas as paginas - SEO deles e quase zero.
