@@ -146,6 +146,25 @@
       <div style="margin-top:36px; padding:18px 20px; border-left:3px solid var(--teal); background:var(--paper-soft); border-radius:12px;">
         <p style="margin:0; font-size:14px; color:var(--muted);"><b style="color:var(--ink)">Sobre a Algoritmo Vivo</b> — empresa especializada em automações com IA e sistemas omnichannel, criadora do sistema Mavix. De São Luís - MA, do Brasil para o mundo. Pare de perder clientes.</p>
       </div>
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">
+      <details class="faq__item">
+        <summary>A IA consegue identificar a peça só pela foto?</summary>
+        <p>Na maioria dos casos, sim. A foto é cruzada com o seu catálogo (código, fabricante, aplicação) e a IA confirma marca, modelo, ano e motor com o cliente antes de fechar. Quando a imagem não bate com nenhum item, o atendimento passa para um humano com tudo já organizado.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Funciona para autopeças pequena, sem sistema caro?</summary>
+        <p>Sim. O atendimento roda na API oficial do WhatsApp — sem app próprio, sem site novo. O que muda é que quem responde é a IA, que só escala para o vendedor quando precisa.</p>
+      </details>
+      <details class="faq__item">
+        <summary>O cliente precisa instalar algum aplicativo?</summary>
+        <p>Não. Ele conversa no WhatsApp que já usa, manda a foto da peça e recebe preço, disponibilidade e opções de entrega na mesma conversa.</p>
+      </details>
+      <details class="faq__item">
+        <summary>E se a IA não reconhecer a peça?</summary>
+        <p>O sistema pede outra foto (outro ângulo, etiqueta ou código gravado na peça) e, se ainda assim não identificar, transfere para o atendente humano com o histórico completo — sem o cliente repetir nada.</p>
+      </details>
+      </div>
     </article>
 
     <section class="section" style="padding-top:0;">
@@ -232,5 +251,46 @@
   <script src="../assets/js/tracking.min.js?v=20261220" defer></script>
   <script src="../assets/js/cookies.min.js?v=20261220" defer></script>
   <script src="../assets/js/main.min.js?v=20261221" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "A IA consegue identificar a peça só pela foto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na maioria dos casos, sim. A foto é cruzada com o seu catálogo (código, fabricante, aplicação) e a IA confirma marca, modelo, ano e motor com o cliente antes de fechar. Quando a imagem não bate com nenhum item, o atendimento passa para um humano com tudo já organizado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Funciona para autopeças pequena, sem sistema caro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O atendimento roda na API oficial do WhatsApp — sem app próprio, sem site novo. O que muda é que quem responde é a IA, que só escala para o vendedor quando precisa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O cliente precisa instalar algum aplicativo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Ele conversa no WhatsApp que já usa, manda a foto da peça e recebe preço, disponibilidade e opções de entrega na mesma conversa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "E se a IA não reconhecer a peça?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O sistema pede outra foto (outro ângulo, etiqueta ou código gravado na peça) e, se ainda assim não identificar, transfere para o atendente humano com o histórico completo — sem o cliente repetir nada."
+      }
+    }
+  ]
+}
+</script>
 </body>
 </html>
