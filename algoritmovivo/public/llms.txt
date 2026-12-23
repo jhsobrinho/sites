@@ -26,8 +26,40 @@
 
 ## Conteúdo
 
-- [Blog](https://algoritmovivo.com.br/blog/) — automação de WhatsApp, chatbot, omnichannel, cobrança, agendamento
+- [Blog](https://algoritmovivo.com.br/blog/) — guias com FAQs por tema: automação de WhatsApp, chatbot, omnichannel, cobrança, agendamento
 - Versões em inglês (/en/), espanhol (/es/), italiano (/it/) e português de Portugal (/pt/)
+
+### Guias e fundamentos
+
+- [O que é um agente de IA no atendimento](https://algoritmovivo.com.br/blog/agente-de-ia-atendimento.html)
+- [Chatbot no WhatsApp: por que a API oficial faz diferença](https://algoritmovivo.com.br/blog/chatbot-whatsapp-api-oficial.html)
+- [Chatbot para WhatsApp sem programar](https://algoritmovivo.com.br/blog/chatbot-whatsapp-sem-codigo.html)
+- [Como escolher chatbot para WhatsApp sem cair em cilada](https://algoritmovivo.com.br/blog/como-escolher-chatbot-whatsapp.html)
+- [Como contratar automação sem cair em furada](https://algoritmovivo.com.br/blog/contratar-automacao-sem-cair-em-furada.html)
+- [Quanto custa automatizar o WhatsApp](https://algoritmovivo.com.br/blog/quanto-custa-automatizar-whatsapp.html)
+- [Vários atendentes no mesmo WhatsApp](https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html)
+- [Disparo em massa sem risco de banimento](https://algoritmovivo.com.br/blog/disparo-em-massa-whatsapp.html)
+- [O que é omnichannel](https://algoritmovivo.com.br/blog/o-que-e-omnichannel.html) e [na prática](https://algoritmovivo.com.br/blog/omnichannel-na-pratica.html)
+- [Voicebot vs. URA tradicional](https://algoritmovivo.com.br/blog/voicebot-vs-ura.html)
+- [Integração com ERP sem trocar de sistema](https://algoritmovivo.com.br/blog/integracao-erp-sem-trocar-sistema.html)
+- [CRM embarcado: funil dentro do atendimento](https://algoritmovivo.com.br/blog/crm-embarcado-funil-vendas.html)
+- [Como funciona a plataforma Mavi](https://algoritmovivo.com.br/blog/mavix-como-funciona.html)
+- [Golpe da falsa atualização de WhatsApp — como identificar e se proteger](https://algoritmovivo.com.br/blog/golpe-atualizacao-falsa-whatsapp.html)
+
+### IA por segmento
+
+- [Clínicas](https://algoritmovivo.com.br/blog/ia-para-clinicas.html) · [Dentistas](https://algoritmovivo.com.br/blog/ia-para-dentistas.html) · [Reduzir faltas em consulta](https://algoritmovivo.com.br/blog/reduzir-faltas-clinicas.html)
+- [Revendas de veículos](https://algoritmovivo.com.br/blog/ia-para-revendas-de-veiculos.html) · [Leads da OLX](https://algoritmovivo.com.br/blog/atender-leads-olx-revendas.html) · [Catálogo digital para lojas de veículos](https://algoritmovivo.com.br/blog/cardapio-digital-lojas-veiculos.html)
+- [Autopeças](https://algoritmovivo.com.br/blog/ia-para-autopecas.html) · [Vender peças no WhatsApp com IA (foto→peça→venda)](https://algoritmovivo.com.br/blog/vender-pecas-no-whatsapp-com-ia.html)
+- [Imobiliárias](https://algoritmovivo.com.br/blog/automacao-para-imobiliarias.html) · [Automação de marketing imobiliário](https://algoritmovivo.com.br/blog/automacao-de-marketing-imobiliario.html)
+- [Contabilidade](https://algoritmovivo.com.br/blog/ia-na-contabilidade.html) · [Cobrança automática para contadores](https://algoritmovivo.com.br/blog/cobranca-automatica-para-contadores.html) · [Automação para contabilidades](https://algoritmovivo.com.br/blog/automacao-para-contabilidade.html)
+- [Escolas](https://algoritmovivo.com.br/blog/automacao-para-escolas.html) · [Academias](https://algoritmovivo.com.br/blog/ia-para-academias.html) · [Petshops](https://algoritmovivo.com.br/blog/ia-para-petshops.html) · [Estética e salões](https://algoritmovivo.com.br/blog/ia-para-estetica-e-saloes.html) · [Lanchonetes e pizzarias](https://algoritmovivo.com.br/blog/ia-para-lanchonetes-pizzarias.html) · [Advocacia](https://algoritmovivo.com.br/blog/automacao-para-advocacia.html)
+
+### Operação e custos
+
+- [Fim da escala 6x1: como se preparar](https://algoritmovivo.com.br/blog/escala-6x1-custos-pessoal.html)
+- [Como a IA reduz custo de atendimento sem demitir](https://algoritmovivo.com.br/blog/ia-reducao-custos-funcionarios.html)
+- [PDV e cardápio digital no WhatsApp](https://algoritmovivo.com.br/blog/pdv-cardapio-digital.html)
 
 ## Contato
 
