@@ -5,8 +5,29 @@
     <link>https://algoritmovivo.com.br/blog/</link>
     <description>Artigos sobre automação com IA, WhatsApp na API oficial, omnichannel e integração de sistemas.</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 21 Dec 2026 10:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 23 Dec 2026 10:00:00 -0300</lastBuildDate>
     <atom:link href="https://algoritmovivo.com.br/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Vender peças no WhatsApp: da foto da peça à entrega</title>
+      <link>https://algoritmovivo.com.br/blog/vender-pecas-no-whatsapp-com-ia.html</link>
+      <guid>https://algoritmovivo.com.br/blog/vender-pecas-no-whatsapp-com-ia.html</guid>
+      <pubDate>Tue, 23 Dec 2026 10:00:00 -0300</pubDate>
+      <description>Cliente manda foto da peça e a IA identifica no catálogo, confirma o veículo certo e resolve a entrega.</description>
+    </item>
+    <item>
+      <title>Cobrança automática para contadores: honorários em dia, sem desgaste</title>
+      <link>https://algoritmovivo.com.br/blog/cobranca-automatica-para-contadores.html</link>
+      <guid>https://algoritmovivo.com.br/blog/cobranca-automatica-para-contadores.html</guid>
+      <pubDate>Tue, 23 Dec 2026 10:00:00 -0300</pubDate>
+      <description>A IA avisa o vencimento, envia o boleto no WhatsApp e cobra no tom certo — e a régua ainda vira serviço pros seus clientes.</description>
+    </item>
+    <item>
+      <title>Automação de marketing imobiliário: do anúncio à visita</title>
+      <link>https://algoritmovivo.com.br/blog/automacao-de-marketing-imobiliario.html</link>
+      <guid>https://algoritmovivo.com.br/blog/automacao-de-marketing-imobiliario.html</guid>
+      <pubDate>Tue, 23 Dec 2026 10:00:00 -0300</pubDate>
+      <description>Resposta imediata ao lead do portal, nutrição por perfil de busca, reativação da base fria e visita agendada sozinha.</description>
+    </item>
     <item>
       <title>Vários atendentes no mesmo WhatsApp: como ter um número só</title>
       <link>https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html</link>

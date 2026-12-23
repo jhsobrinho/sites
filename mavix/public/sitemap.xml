@@ -524,4 +524,22 @@
   </url>
   <url><loc>https://mavix-ai.com.br/blog/mavix-vs-megazap-digisac-octadesk-huggy.html</loc><priority>0.8</priority></url>
   <url><loc>https://mavix-ai.com.br/blog/alternativa-ao-megazap.html</loc><priority>0.8</priority></url>
+  <url>
+    <loc>https://mavix-ai.com.br/blog/vender-pecas-no-whatsapp-com-ia.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mavix-ai.com.br/blog/cobranca-automatica-para-contadores.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mavix-ai.com.br/blog/automacao-de-marketing-imobiliario.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
