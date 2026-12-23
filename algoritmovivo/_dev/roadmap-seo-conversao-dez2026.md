@@ -76,3 +76,5 @@ Gaps com página dedicada necessária:
 - **GA4 eventos** — whatsapp_click/formulario_enviado/lead_capturado disparados e confirmados no Realtime nos 2 sites; marcar como key events quando a lista 'Eventos recentes' atualizar (demora ate ~24h pra aparecer no admin).
 
 - [23/dez] Posts novos nos 2 blogs: vender-pecas-no-whatsapp-com-ia, cobranca-automatica-para-contadores, automacao-de-marketing-imobiliario (copy diferente por site). IndexNow OK. GSC request indexing PENDENTE — cota diaria esgotada, retentar 24/dez.
+
+- [23/dez] Post golpe-atualizacao-falsa-whatsapp nos 2 blogs (alerta seguranca). IndexNow OK. GSC retry amanha (cota).
