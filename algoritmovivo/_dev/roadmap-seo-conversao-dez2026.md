@@ -78,3 +78,5 @@ Gaps com página dedicada necessária:
 - [23/dez] Posts novos nos 2 blogs: vender-pecas-no-whatsapp-com-ia, cobranca-automatica-para-contadores, automacao-de-marketing-imobiliario (copy diferente por site). IndexNow OK. GSC request indexing PENDENTE — cota diaria esgotada, retentar 24/dez.
 
 - [23/dez] Post golpe-atualizacao-falsa-whatsapp nos 2 blogs (alerta seguranca). IndexNow OK. GSC retry amanha (cota).
+
+- [23/dez] Auditoria seo-suite (crawl+site_audit+sitemap nos 2 sites): score 100/100 ambos. Corrigidos: 30 links 404 i18n mavix, es-LP mavix com assets quebrados (../../ -> ../../../), metas com aspas nao escapadas no post golpe, 5+6 LPs orfas (strip segmentos), H1 duplicado i18n, JSON-LD faltando nos blog indexes i18n, 2 links 404 post imobiliario algo. Pendente (WARN, nao-urgente): 79 titles >60c, 21 descs >155c, twitter cards, H1 duplicado nas LPs de nicho.
