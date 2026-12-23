@@ -90,3 +90,14 @@ Gaps com página dedicada necessária:
 
 - [x] Bing WMT URL Submission API (SubmitUrlbatch): API key em `.secrets/bwt-apikey.txt`; 94 URLs mavix + 88 URLs algo submetidas (quota diaria 99->5 e 100->12). Bing so tinha 1 pagina/site indexado; IndexNow: 578 URLs recebidas nas 16h. URL Inspection no post do golpe mostrava "Discovered but not crawled" -> Request Indexing clicado. AI Performance (BETA): 0 citacoes — painel de analytics de citacao em Copilot/parceiros, revisitar depois da indexacao.
 - [ ] Bing: acompanhar cobertura (`site:` / BWT URL Inspection) nos proximos dias; algo esta cadastrado como `www.` (canonical e apex) — considerar adicionar propriedade apex se cobertura ficar estranha
+
+
+- [23/dez] **Rodada de posts em lote (11 x 2 sites)**: 4 taticos (cliente-nao-responde-whatsapp, follow-up-de-orcamento-automatico, recuperar-pedido-abandonado-whatsapp, numero-banido-whatsapp), 4 nichos novos (ia-para-oficinas-mecanicas, ia-para-assistencias-tecnicas, ia-para-clinicas-veterinarias, ia-para-corretoras-de-seguros), 3 golpes (golpe-pix-falso-comprovante, whatsapp-comercial-clonado, golpe-qr-code-falso). Gerados por _gen_batch.py + _postdata.py/_postdata_mavix.py (copies distintas, FAQ+FAQPage, semantic-native). Cards no blog index + sitemap (99+105 urls). IndexNow OK.
+- [23/dez] **semantic_html 182/182 >=10%**: divs genericas -> article/section/nav/aside/figure/header (_semantic_fix*.py). Fila semantica resolvida.
+
+### Backlog de temas (restantes da lista, aprovados pra proximas rodadas)
+- Nichos: farmacias, transportadoras, sindicos/condominios, oticas, cursos/idiomas, moveis planejados, eventos/buffets
+- Taticos: templates Meta aprovacao, selo verde, WhatsApp Flows, api-oficial-vs-baileys, msg fora de horario, LGPD+whatsapp, limite msgs/dia, pesquisa pos-atendimento, seguir-orcamento
+- Comparativos mavix: vs Take Blip, Zenvia, Chatwoot, Twilio, respond.io; 'planilha vs CRM'
+- Decisao: ROI automacao, checklist 12 perguntas, atendente vs IA custo real
+- Integracoes: whatsapp+sheets, +nuvemshop, +ifood, +conta-azul
