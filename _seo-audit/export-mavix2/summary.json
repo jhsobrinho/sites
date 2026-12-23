@@ -1,0 +1,46 @@
+{
+ "denominator_note": "coverage 分母=本次已审计页数(SF Coverage 口径简化:非全站页数;拒审([SKIP])页剔除)",
+ "audited": 97,
+ "rules": [
+  {
+   "slug": "title-too-short",
+   "area": "title",
+   "severity": "WARN",
+   "affected": 3,
+   "coverage": 0.0309,
+   "coverage_pct": "3.1%",
+   "file": "title-too-short.txt",
+   "example_message": "18 chars <20"
+  },
+  {
+   "slug": "description-too-long",
+   "area": "description",
+   "severity": "WARN",
+   "affected": 1,
+   "coverage": 0.0103,
+   "coverage_pct": "1%",
+   "file": "description-too-long.txt",
+   "example_message": "161 chars 超上限 155"
+  },
+  {
+   "slug": "semantic-html-low",
+   "area": "semantic-html",
+   "severity": "INFO",
+   "affected": 74,
+   "coverage": 0.7629,
+   "coverage_pct": "76.3%",
+   "file": "semantic-html-low.txt",
+   "example_message": "语义 HTML 比值 9.0% <10%(阈值自定,官方未公开)"
+  },
+  {
+   "slug": "canonical-external",
+   "area": "canonical",
+   "severity": "INFO",
+   "affected": 1,
+   "coverage": 0.0103,
+   "coverage_pct": "1%",
+   "file": "canonical-external.txt",
+   "example_message": "指向外域(联合发布?让渡权重)"
+  }
+ ]
+}
