@@ -84,7 +84,8 @@ Gaps com página dedicada necessária:
 - [23/dez] Warnings zerados: titles <=60c (keyword+marca), descs 77-155c, twitter cards completos em todas as paginas, H1s de nicho nas LPs dup, 2o h2 nas 12 ferramentas. Resta INFO: semantic-html<10% (estrutural, baixo impacto).
 
 - [x] Google Indexing API: SA `teste-jambonz-tts@telebrand.iam.gserviceaccount.com` (projeto telebrand) como Proprietario nos 2 GSC; chave em `.secrets/gcp-indexing.json`; script `algoritmovivo/_dev/build/indexing-submit.py`; 88+92 URLs submetidas com 200 OK (quota 200/dia esgotada)
-- [ ] Indexing API retry: `mavix-ai.com.br/solucoes/agente-de-ia.html` (429 quota — retentar amanha)
+- [x] ~~Indexing API retry: mavix/solucoes/agente-de-ia.html~~ — JA INDEXADA (verificado via GSC URL Inspection 23/dez)
+- [x] GSC auditoria 23/dez: mavix 12/12 URLs novas indexadas (Indexing API funcionou); algo 7/10 indexadas, 3 solicitadas via Request Indexing (gerador-link, mensagens-prontas, gerador-confirmacao). Removido sitemap invalido `/sitemaps.xml` (submetido em 21/dez com nome errado) das 2 propriedades. Acoes manuais e seguranca: limpas nos 2 sites. Relatorio Paginas do algo segue "em processamento" — rechecado amanha
 - [ ] GSC amanha: Request Indexing das 7 URLs novas (posts isca + golpe) quando cota renovar
 
 - [x] Bing WMT URL Submission API (SubmitUrlbatch): API key em `.secrets/bwt-apikey.txt`; 94 URLs mavix + 88 URLs algo submetidas (quota diaria 99->5 e 100->12). Bing so tinha 1 pagina/site indexado; IndexNow: 578 URLs recebidas nas 16h. URL Inspection no post do golpe mostrava "Discovered but not crawled" -> Request Indexing clicado. AI Performance (BETA): 0 citacoes — painel de analytics de citacao em Copilot/parceiros, revisitar depois da indexacao.
