@@ -80,3 +80,5 @@ Gaps com página dedicada necessária:
 - [23/dez] Post golpe-atualizacao-falsa-whatsapp nos 2 blogs (alerta seguranca). IndexNow OK. GSC retry amanha (cota).
 
 - [23/dez] Auditoria seo-suite (crawl+site_audit+sitemap nos 2 sites): score 100/100 ambos. Corrigidos: 30 links 404 i18n mavix, es-LP mavix com assets quebrados (../../ -> ../../../), metas com aspas nao escapadas no post golpe, 5+6 LPs orfas (strip segmentos), H1 duplicado i18n, JSON-LD faltando nos blog indexes i18n, 2 links 404 post imobiliario algo. Pendente (WARN, nao-urgente): 79 titles >60c, 21 descs >155c, twitter cards, H1 duplicado nas LPs de nicho.
+
+- [23/dez] Warnings zerados: titles <=60c (keyword+marca), descs 77-155c, twitter cards completos em todas as paginas, H1s de nicho nas LPs dup, 2o h2 nas 12 ferramentas. Resta INFO: semantic-html<10% (estrutural, baixo impacto).
