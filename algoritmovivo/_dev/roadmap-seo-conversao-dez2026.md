@@ -86,3 +86,6 @@ Gaps com página dedicada necessária:
 - [x] Google Indexing API: SA `teste-jambonz-tts@telebrand.iam.gserviceaccount.com` (projeto telebrand) como Proprietario nos 2 GSC; chave em `.secrets/gcp-indexing.json`; script `algoritmovivo/_dev/build/indexing-submit.py`; 88+92 URLs submetidas com 200 OK (quota 200/dia esgotada)
 - [ ] Indexing API retry: `mavix-ai.com.br/solucoes/agente-de-ia.html` (429 quota — retentar amanha)
 - [ ] GSC amanha: Request Indexing das 7 URLs novas (posts isca + golpe) quando cota renovar
+
+- [x] Bing WMT URL Submission API (SubmitUrlbatch): API key em `.secrets/bwt-apikey.txt`; 94 URLs mavix + 88 URLs algo submetidas (quota diaria 99->5 e 100->12). Bing so tinha 1 pagina/site indexado; IndexNow: 578 URLs recebidas nas 16h. URL Inspection no post do golpe mostrava "Discovered but not crawled" -> Request Indexing clicado. AI Performance (BETA): 0 citacoes — painel de analytics de citacao em Copilot/parceiros, revisitar depois da indexacao.
+- [ ] Bing: acompanhar cobertura (`site:` / BWT URL Inspection) nos proximos dias; algo esta cadastrado como `www.` (canonical e apex) — considerar adicionar propriedade apex se cobertura ficar estranha
