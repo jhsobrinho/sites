@@ -1,0 +1,7722 @@
+﻿{
+ "schema_version": 1,
+ "market": "pt",
+ "limits": {
+  "title": {
+   "unit": "chars",
+   "min": 20,
+   "max": 60,
+   "ideal_min": null
+  },
+  "description": {
+   "unit": "chars",
+   "min": 77,
+   "max": 155
+  }
+ },
+ "audited": 94,
+ "critical": 0,
+ "results": {
+  "https://algoritmovivo.com.br/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "161 chars 超上限 155"
+    }
+   ],
+   "meta": {
+    "title": "Algoritmo Vivo — Automação com IA e Sistemas Omnichannel",
+    "title_len": "56 chars/60",
+    "desc_len": "161 chars/155",
+    "words": 1017,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 34,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1648,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 16.5%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 1017(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1349 字(>100),直答短语未见,li 25 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/en/": {
+   "verdict": "pass",
+   "findings": [],
+   "meta": {
+    "title": "Algoritmo Vivo — AI Automation & Omnichannel Systems",
+    "title_len": "52 chars/60",
+    "desc_len": "152 chars/155",
+    "words": 837,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 33,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1672,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 16.7%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 837(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1111 字(>100),直答短语未见,li 24 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/es/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "157 chars 超上限 155"
+    }
+   ],
+   "meta": {
+    "title": "Algoritmo Vivo — Automatización con IA y Sistemas Omnicanal",
+    "title_len": "59 chars/60",
+    "desc_len": "157 chars/155",
+    "words": 886,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 33,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1672,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 16.7%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 886(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1210 字(>100),直答短语未见,li 24 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "84 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantos clientes você perdeu hoje? — Atendimento com IA no WhatsApp | Algoritmo Vivo",
+    "title_len": "84 chars/60",
+    "desc_len": "120 chars/155",
+    "words": 671,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 671(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 832 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/es/lp/whatsapp/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "78 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "¿Cuántos clientes perdiste hoy? — Atención con IA en WhatsApp | Algoritmo Vivo",
+    "title_len": "78 chars/60",
+    "desc_len": "126 chars/155",
+    "words": 652,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1512,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.1%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 652(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 809 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/solucoes/whatsapp-chatbot.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.3% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Chatbot para WhatsApp na API Oficial — Algoritmo Vivo",
+    "title_len": "53 chars/60",
+    "desc_len": "127 chars/155",
+    "words": 447,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0727,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.3%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 447(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 580 字(>100),直答短语未见,li 10 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/solucoes/agentes-de-ia.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.3% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Agentes de IA Personalizados para Empresas — Algoritmo Vivo",
+    "title_len": "59 chars/60",
+    "desc_len": "120 chars/155",
+    "words": 373,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0733,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.3%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 373(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 483 字(>100),直答短语未见,li 9 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/solucoes/voicebot.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "61 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.2% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Voicebot com Voz Humanizada para Atendimento — Algoritmo Vivo",
+    "title_len": "61 chars/60",
+    "desc_len": "121 chars/155",
+    "words": 355,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0724,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.2%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 355(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 474 字(>100),直答短语未见,li 10 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/solucoes/telefonia-voip.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.3% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Telefonia VoIP, 0800 e PABX Virtual — Algoritmo Vivo",
+    "title_len": "52 chars/60",
+    "desc_len": "133 chars/155",
+    "words": 339,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0728,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.3%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 339(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 450 字(>100),直答短语未见,li 9 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/solucoes/integracao-erp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "65 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.2% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Integração com Qualquer ERP e Automação de Dados — Algoritmo Vivo",
+    "title_len": "65 chars/60",
+    "desc_len": "131 chars/155",
+    "words": 358,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0724,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.2%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 358(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 469 字(>100),直答短语未见,li 10 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/solucoes/sistemas-clinicas.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "65 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.2% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Automação e Integração de Sistemas para Clínicas — Algoritmo Vivo",
+    "title_len": "65 chars/60",
+    "desc_len": "130 chars/155",
+    "words": 359,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0719,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.2%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 359(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 485 字(>100),直答短语未见,li 10 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "64 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Blog — Automação com IA, WhatsApp e Integrações | Algoritmo Vivo",
+    "title_len": "64 chars/60",
+    "desc_len": "143 chars/155",
+    "words": 1470,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1744,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 17.4%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 1470(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1734 字(>100),直答短语未见,li 4 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/chatbot-whatsapp-api-oficial.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "78 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.9% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Chatbot no WhatsApp: por que a API oficial faz diferença — Blog Algoritmo Vivo",
+    "title_len": "78 chars/60",
+    "desc_len": "141 chars/155",
+    "words": 673,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0788,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.9%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 673(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 835 字(>100),直答短语未见,li 13 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/agente-de-ia-atendimento.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "80 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.4% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "O que é um agente de IA no atendimento (e o que ele não é) — Blog Algoritmo Vivo",
+    "title_len": "80 chars/60",
+    "desc_len": "140 chars/155",
+    "words": 638,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0844,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.4%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 638(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 766 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/reduzir-faltas-clinicas.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "77 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.4% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Como clínicas reduzem faltas com confirmação automática — Blog Algoritmo Vivo",
+    "title_len": "77 chars/60",
+    "desc_len": "136 chars/155",
+    "words": 595,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0844,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.4%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 595(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 747 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/integracao-erp-sem-trocar-sistema.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "77 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 9.9% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Integração com ERP sem trocar de sistema: como funciona — Blog Algoritmo Vivo",
+    "title_len": "77 chars/60",
+    "desc_len": "142 chars/155",
+    "words": 536,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0987,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 9.9%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 536(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 669 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/voicebot-vs-ura.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "68 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.2% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Voicebot vs. URA tradicional: qual a diferença — Blog Algoritmo Vivo",
+    "title_len": "68 chars/60",
+    "desc_len": "143 chars/155",
+    "words": 550,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0823,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.2%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 550(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 687 字(>100),直答短语未见,li 12 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/como-escolher-chatbot-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "76 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Como escolher chatbot para WhatsApp sem cair em cilada — Blog Algoritmo Vivo",
+    "title_len": "76 chars/60",
+    "desc_len": "136 chars/155",
+    "words": 594,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.106,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 10.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 594(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 750 字(>100),直答短语未见,li 7 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/o-que-e-omnichannel.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "71 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.3% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "O que é omnichannel e por que sua empresa precisa — Blog Algoritmo Vivo",
+    "title_len": "71 chars/60",
+    "desc_len": "150 chars/155",
+    "words": 494,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0828,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.3%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 494(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 613 字(>100),直答短语未见,li 11 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/crm-embarcado-funil-vendas.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "76 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.8% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "CRM embarcado: o funil de vendas dentro do atendimento — Blog Algoritmo Vivo",
+    "title_len": "76 chars/60",
+    "desc_len": "139 chars/155",
+    "words": 521,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0784,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 521(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 651 字(>100),直答短语未见,li 9 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/pdv-cardapio-digital.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "72 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.5% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "PDV e cardápio digital: pedidos direto no WhatsApp — Blog Algoritmo Vivo",
+    "title_len": "72 chars/60",
+    "desc_len": "137 chars/155",
+    "words": 495,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0755,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.5%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 495(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 627 字(>100),直答短语未见,li 13 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/cardapio-digital-lojas-veiculos.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "92 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.9% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Catálogo digital para lojas de veículos: vitrine que vende no WhatsApp — Blog Algoritmo Vivo",
+    "title_len": "92 chars/60",
+    "desc_len": "135 chars/155",
+    "words": 531,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0789,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.9%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 531(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 662 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/quanto-custa-automatizar-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "69 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.0% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Quanto custa automatizar o WhatsApp da empresa? — Blog Algoritmo Vivo",
+    "title_len": "69 chars/60",
+    "desc_len": "140 chars/155",
+    "words": 575,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0798,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.0%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 575(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 747 字(>100),直答短语未见,li 14 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/mavix-como-funciona.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "77 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "160 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.1% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Mavix: como funciona a plataforma de atendimento com IA — Blog Algoritmo Vivo",
+    "title_len": "77 chars/60",
+    "desc_len": "160 chars/155",
+    "words": 484,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0811,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.1%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 484(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 598 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/automacao-para-imobiliarias.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "99 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.5% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Automação para imobiliárias: qualificar leads e agendar visitas no automático — Blog Algoritmo Vivo",
+    "title_len": "99 chars/60",
+    "desc_len": "155 chars/155",
+    "words": 489,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0755,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.5%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 489(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 646 字(>100),直答短语未见,li 13 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/automacao-para-advocacia.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "98 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "166 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.5% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Automação para escritórios de advocacia: triagem e agendamento no automático — Blog Algoritmo Vivo",
+    "title_len": "98 chars/60",
+    "desc_len": "166 chars/155",
+    "words": 478,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0755,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.5%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 478(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 627 字(>100),直答短语未见,li 13 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/automacao-para-escolas.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "89 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "158 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.6% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Automação para escolas: matrículas, pais e secretaria no automático — Blog Algoritmo Vivo",
+    "title_len": "89 chars/60",
+    "desc_len": "158 chars/155",
+    "words": 468,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0764,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 468(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 617 字(>100),直答短语未见,li 13 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/automacao-para-contabilidade.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "93 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.6% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Automação para contabilidades: cobrar documentos e prazos no automático — Blog Algoritmo Vivo",
+    "title_len": "93 chars/60",
+    "desc_len": "137 chars/155",
+    "words": 461,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0759,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 461(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 591 字(>100),直答短语未见,li 13 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/contratar-automacao-sem-cair-em-furada.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "80 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.7% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Como contratar automação de atendimento sem cair em furada — Blog Algoritmo Vivo",
+    "title_len": "80 chars/60",
+    "desc_len": "138 chars/155",
+    "words": 479,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0769,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.7%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 479(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 614 字(>100),直答短语未见,li 15 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/ia-para-clinicas.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "103 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.8% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "IA para clínicas: a performance de atendimento que sua equipe não alcança sozinha — Blog Algoritmo Vivo",
+    "title_len": "103 chars/60",
+    "desc_len": "135 chars/155",
+    "words": 450,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0784,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 450(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 571 字(>100),直答短语未见,li 12 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/ia-na-contabilidade.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "102 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.8% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "IA na contabilidade: o assistente que cobra documento e responde cliente sozinho — Blog Algoritmo Vivo",
+    "title_len": "102 chars/60",
+    "desc_len": "139 chars/155",
+    "words": 430,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0784,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 430(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 556 字(>100),直答短语未见,li 12 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/ia-para-revendas-de-veiculos.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "100 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.3% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "IA para revendas de veículos: responder o lead do anúncio antes do concorrente — Blog Algoritmo Vivo",
+    "title_len": "100 chars/60",
+    "desc_len": "126 chars/155",
+    "words": 409,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0733,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.3%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 409(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 517 字(>100),直答短语未见,li 9 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/ia-para-lanchonetes-pizzarias.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "95 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.2% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "IA para lanchonetes e pizzarias: pedido, cardápio e entrega no automático — Blog Algoritmo Vivo",
+    "title_len": "95 chars/60",
+    "desc_len": "134 chars/155",
+    "words": 395,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0719,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.2%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 395(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 515 字(>100),直答短语未见,li 13 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/ia-reducao-custos-funcionarios.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "81 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.6% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Como a IA reduz o custo com atendimento sem demitir ninguém — Blog Algoritmo Vivo",
+    "title_len": "81 chars/60",
+    "desc_len": "136 chars/155",
+    "words": 459,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0759,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 459(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 557 字(>100),直答短语未见,li 12 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/escala-6x1-custos-pessoal.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "100 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.6% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Fim da escala 6x1 no Brasil: como se preparar sem explodir o custo com pessoal — Blog Algoritmo Vivo",
+    "title_len": "100 chars/60",
+    "desc_len": "150 chars/155",
+    "words": 504,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0759,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 504(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 617 字(>100),直答短语未见,li 12 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/ia-para-estetica-e-saloes.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "92 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.2% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "IA para estética e salões: agenda cheia sem ficar respondendo WhatsApp — Blog Algoritmo Vivo",
+    "title_len": "92 chars/60",
+    "desc_len": "127 chars/155",
+    "words": 389,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0724,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.2%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 389(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 507 字(>100),直答短语未见,li 12 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/ia-para-petshops.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "84 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.4% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "IA para petshops: banho, tosa e venda recorrente no automático — Blog Algoritmo Vivo",
+    "title_len": "84 chars/60",
+    "desc_len": "127 chars/155",
+    "words": 391,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0743,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.4%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 391(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 493 字(>100),直答短语未见,li 9 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/ia-para-dentistas.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "81 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.4% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "IA para dentistas: confirmação, retorno e agenda sem buraco — Blog Algoritmo Vivo",
+    "title_len": "81 chars/60",
+    "desc_len": "131 chars/155",
+    "words": 370,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0743,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.4%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 370(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 481 字(>100),直答短语未见,li 9 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/ia-para-academias.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "79 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.4% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "IA para academias: matrícula, renovação e aluno que sumiu — Blog Algoritmo Vivo",
+    "title_len": "79 chars/60",
+    "desc_len": "130 chars/155",
+    "words": 376,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0743,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.4%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 376(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 482 字(>100),直答短语未见,li 9 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/ia-para-autopecas.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "77 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.4% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "IA para autopeças: \"tem a peça?\" respondido em segundos — Blog Algoritmo Vivo",
+    "title_len": "77 chars/60",
+    "desc_len": "129 chars/155",
+    "words": 374,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0743,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.4%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 374(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 478 字(>100),直答短语未见,li 9 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/privacidade.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Política de Privacidade — Algoritmo Vivo",
+    "title_len": "40 chars/60",
+    "desc_len": "136 chars/155",
+    "words": 492,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 10,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1364,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 13.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 492(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 687 字(>100),直答短语未见,li 16 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/calculadora.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "89 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 6.6% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Calculadora: quanto custa (e quanto economiza) automatizar o atendimento — Algoritmo Vivo",
+    "title_len": "89 chars/60",
+    "desc_len": "151 chars/155",
+    "words": 462,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0659,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 6.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 462(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 579 字(>100),直答短语未见,li 7 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/atender-leads-olx-revendas.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "88 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "157 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.5% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Lead da OLX morre em 5 minutos: como sua revenda responde primeiro — Blog Algoritmo Vivo",
+    "title_len": "88 chars/60",
+    "desc_len": "157 chars/155",
+    "words": 523,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0755,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.5%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 523(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 639 字(>100),直答短语未见,li 13 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/omnichannel-na-pratica.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "97 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "161 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.5% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Omnichannel na prática: WhatsApp, Instagram, OLX e LinkedIn em uma caixa só — Blog Algoritmo Vivo",
+    "title_len": "97 chars/60",
+    "desc_len": "161 chars/155",
+    "words": 586,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.075,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.5%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 586(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 700 字(>100),直答短语未见,li 13 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/live/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "70 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "192 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Mavix Live — Inteligência de dados para TikTok LIVE | Agências e lojas",
+    "title_len": "70 chars/60",
+    "desc_len": "192 chars/155",
+    "words": 536,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 14,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1094,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 10.9%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 536(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 0.50(pass≥0.5);首块 683 字(>100),直答短语未见,li 3 个(≤3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/clinicas/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "84 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantos pacientes você perdeu hoje? — IA no WhatsApp da sua clínica | Algoritmo Vivo",
+    "title_len": "84 chars/60",
+    "desc_len": "138 chars/155",
+    "words": 669,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 669(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 832 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/advocacia/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "79 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantos casos você perdeu hoje? — IA no WhatsApp do escritório | Algoritmo Vivo",
+    "title_len": "79 chars/60",
+    "desc_len": "140 chars/155",
+    "words": 672,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 672(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 824 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/contabilidade/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "76 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Cliente cobrando retorno? — IA no WhatsApp da contabilidade | Algoritmo Vivo",
+    "title_len": "76 chars/60",
+    "desc_len": "131 chars/155",
+    "words": 664,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 664(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 828 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/taxi/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "76 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantas corridas você perdeu hoje? — IA no WhatsApp do táxi | Algoritmo Vivo",
+    "title_len": "76 chars/60",
+    "desc_len": "125 chars/155",
+    "words": 667,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 667(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 823 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/vestuario/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "74 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantas vendas você perdeu hoje? — IA no WhatsApp da loja | Algoritmo Vivo",
+    "title_len": "74 chars/60",
+    "desc_len": "111 chars/155",
+    "words": 664,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 664(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 815 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/construcao/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "70 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantos orçamentos você perdeu hoje? — IA no WhatsApp | Algoritmo Vivo",
+    "title_len": "70 chars/60",
+    "desc_len": "122 chars/155",
+    "words": 659,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 659(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 815 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/farmacias/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "80 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantos clientes você perdeu hoje? — IA no WhatsApp da farmácia | Algoritmo Vivo",
+    "title_len": "80 chars/60",
+    "desc_len": "108 chars/155",
+    "words": 658,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 658(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 827 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/revendas/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "79 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantos clientes você perdeu hoje? — IA no WhatsApp da revenda | Algoritmo Vivo",
+    "title_len": "79 chars/60",
+    "desc_len": "140 chars/155",
+    "words": 682,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 682(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 837 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/academias/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "78 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantos alunos você perdeu hoje? — IA no WhatsApp da academia | Algoritmo Vivo",
+    "title_len": "78 chars/60",
+    "desc_len": "123 chars/155",
+    "words": 670,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 670(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 834 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/educacao/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "80 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantas matrículas você perdeu hoje? — IA no WhatsApp da escola | Algoritmo Vivo",
+    "title_len": "80 chars/60",
+    "desc_len": "124 chars/155",
+    "words": 662,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 662(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 822 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/imobiliarias/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "83 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantos clientes você perdeu hoje? — IA no WhatsApp da imobiliária | Algoritmo Vivo",
+    "title_len": "83 chars/60",
+    "desc_len": "132 chars/155",
+    "words": 659,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 659(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 830 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/lp/whatsapp/provedores/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "82 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Quantos assinantes você perdeu hoje? — IA no WhatsApp do provedor | Algoritmo Vivo",
+    "title_len": "82 chars/60",
+    "desc_len": "125 chars/155",
+    "words": 676,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1561,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 15.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 676(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 827 字(>100),直答短语未见,li 6 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/ferramentas/gerador-de-link-whatsapp/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "80 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "headings",
+     "message": "H2 仅 1 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 9.4% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Gerador de link para WhatsApp grátis — crie seu wa.me + QR code | Algoritmo Vivo",
+    "title_len": "80 chars/60",
+    "desc_len": "152 chars/155",
+    "words": 483,
+    "h1": 1,
+    "jsonld": 2,
+    "links": 8,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.094,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 9.4%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 483(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 574 字(>100),直答短语未见,li 5 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "80 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.9% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Vários atendentes no mesmo WhatsApp: como ter um número só — Blog Algoritmo Vivo",
+    "title_len": "80 chars/60",
+    "desc_len": "137 chars/155",
+    "words": 537,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0795,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.9%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 537(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 661 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/disparo-em-massa-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "73 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.8% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Disparo em massa no WhatsApp sem risco de banimento — Blog Algoritmo Vivo",
+    "title_len": "73 chars/60",
+    "desc_len": "140 chars/155",
+    "words": 508,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0779,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 508(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 623 字(>100),直答短语未见,li 9 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/chatbot-whatsapp-sem-codigo.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "82 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.3% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Chatbot para WhatsApp sem programar: o que dá pra fazer hoje — Blog Algoritmo Vivo",
+    "title_len": "82 chars/60",
+    "desc_len": "137 chars/155",
+    "words": 534,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0828,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.3%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 534(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 651 字(>100),直答短语未见,li 11 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/ferramentas/gerador-de-qr-code-whatsapp/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "80 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "156 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "headings",
+     "message": "H2 仅 1 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 9.3% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Gerador de QR code para WhatsApp grátis — QR wa.me pra imprimir | Algoritmo Vivo",
+    "title_len": "80 chars/60",
+    "desc_len": "156 chars/155",
+    "words": 489,
+    "h1": 1,
+    "jsonld": 2,
+    "links": 8,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0927,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 9.3%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 489(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 580 字(>100),直答短语未见,li 5 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/ferramentas/gerador-de-mensagem-de-cobranca/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "86 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "headings",
+     "message": "H2 仅 1 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 9.3% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Gerador de mensagem de cobrança para WhatsApp grátis — textos prontos | Algoritmo Vivo",
+    "title_len": "86 chars/60",
+    "desc_len": "153 chars/155",
+    "words": 479,
+    "h1": 1,
+    "jsonld": 2,
+    "links": 7,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0927,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 9.3%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 479(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 604 字(>100),直答短语未见,li 4 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/ferramentas/mensagens-prontas-whatsapp/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "82 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "166 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "headings",
+     "message": "H2 仅 1 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)"
+    }
+   ],
+   "meta": {
+    "title": "Mensagens prontas para WhatsApp Business — 70+ modelos pra copiar | Algoritmo Vivo",
+    "title_len": "82 chars/60",
+    "desc_len": "166 chars/155",
+    "words": 353,
+    "h1": 1,
+    "jsonld": 2,
+    "links": 7,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1048,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 10.5%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 353(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 0.50(pass≥0.5);首块 476 字(>100),直答短语未见,li 0 个(≤3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/ferramentas/gerador-de-mensagem-de-confirmacao/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "89 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "headings",
+     "message": "H2 仅 1 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.9% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Gerador de mensagem de confirmação de consulta grátis — modelos WhatsApp | Algoritmo Vivo",
+    "title_len": "89 chars/60",
+    "desc_len": "155 chars/155",
+    "words": 418,
+    "h1": 1,
+    "jsonld": 2,
+    "links": 7,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0793,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.9%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 418(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 547 字(>100),直答短语未见,li 4 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/ferramentas/calculadora-de-inadimplencia/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "84 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "157 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "headings",
+     "message": "H2 仅 1 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.3% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Calculadora de inadimplência grátis — quanto o atraso custa por ano | Algoritmo Vivo",
+    "title_len": "84 chars/60",
+    "desc_len": "157 chars/155",
+    "words": 503,
+    "h1": 1,
+    "jsonld": 2,
+    "links": 7,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0828,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.3%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 503(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 643 字(>100),直答短语未见,li 4 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/es/blog/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "67 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter:card 缺失(X 卡片;X 会回落用 og:*,Ahrefs X (Twitter) card missing)"
+    },
+    {
+     "severity": "WARN",
+     "area": "schema",
+     "message": "无 JSON-LD"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 9.1% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Blog — Automatización con IA, WhatsApp y Omnicanal | Algoritmo Vivo",
+    "title_len": "67 chars/60",
+    "desc_len": "109 chars/155",
+    "words": 251,
+    "h1": 1,
+    "jsonld": 0,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0909,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 9.1%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 251(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 400 字(>100),直答短语未见,li 4 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/es/blog/varios-agentes-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "93 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.1% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Varios agentes en el mismo WhatsApp: un solo número para todo el equipo — Blog Algoritmo Vivo",
+    "title_len": "93 chars/60",
+    "desc_len": "141 chars/155",
+    "words": 565,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0805,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.1%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 565(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 693 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/es/blog/envios-masivos-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "68 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.8% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Envíos masivos en WhatsApp sin riesgo de baneo — Blog Algoritmo Vivo",
+    "title_len": "68 chars/60",
+    "desc_len": "137 chars/155",
+    "words": 509,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0784,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 509(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 629 字(>100),直答短语未见,li 9 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/es/blog/chatbot-whatsapp-sin-codigo.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "77 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.4% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Chatbot para WhatsApp sin programar: lo que sí funciona — Blog Algoritmo Vivo",
+    "title_len": "77 chars/60",
+    "desc_len": "146 chars/155",
+    "words": 525,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0839,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.4%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 525(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 653 字(>100),直答短语未见,li 11 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/en/blog/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "61 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter:card 缺失(X 卡片;X 会回落用 og:*,Ahrefs X (Twitter) card missing)"
+    },
+    {
+     "severity": "WARN",
+     "area": "schema",
+     "message": "无 JSON-LD"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 9.1% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Blog — AI Automation, WhatsApp & Omnichannel | Algoritmo Vivo",
+    "title_len": "61 chars/60",
+    "desc_len": "116 chars/155",
+    "words": 234,
+    "h1": 1,
+    "jsonld": 0,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0909,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 9.1%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 234(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 400 字(>100),直答短语未见,li 4 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/en/blog/multiple-agents-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "97 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.1% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Multiple agents on one WhatsApp number: a single number for your whole team — Algoritmo Vivo Blog",
+    "title_len": "97 chars/60",
+    "desc_len": "149 chars/155",
+    "words": 533,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0805,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.1%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 533(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 657 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/en/blog/whatsapp-bulk-messaging.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "71 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.8% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Bulk messaging on WhatsApp without getting banned — Algoritmo Vivo Blog",
+    "title_len": "71 chars/60",
+    "desc_len": "139 chars/155",
+    "words": 481,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0784,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 481(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 587 字(>100),直答短语未见,li 9 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/en/blog/whatsapp-chatbot-no-code.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "74 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.4% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "WhatsApp chatbot without coding: what actually works — Algoritmo Vivo Blog",
+    "title_len": "74 chars/60",
+    "desc_len": "131 chars/155",
+    "words": 496,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0844,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.4%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 496(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 608 字(>100),直答短语未见,li 11 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/it/blog/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "65 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter:card 缺失(X 卡片;X 会回落用 og:*,Ahrefs X (Twitter) card missing)"
+    },
+    {
+     "severity": "WARN",
+     "area": "schema",
+     "message": "无 JSON-LD"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 9.8% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Blog — Automazione con IA, WhatsApp e Omnicanale | Algoritmo Vivo",
+    "title_len": "65 chars/60",
+    "desc_len": "105 chars/155",
+    "words": 224,
+    "h1": 1,
+    "jsonld": 0,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0982,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 9.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 224(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 0.50(pass≥0.5);首块 400 字(>100),直答短语未见,li 3 个(≤3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/it/blog/piu-operatori-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "98 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.8% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Più operatori sullo stesso numero WhatsApp: un solo numero per tutto il team — Blog Algoritmo Vivo",
+    "title_len": "98 chars/60",
+    "desc_len": "136 chars/155",
+    "words": 533,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 13,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0876,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 533(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 680 字(>100),直答短语未见,li 7 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/it/blog/invii-di-massa-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "69 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.5% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Invii di massa su WhatsApp senza rischio di ban — Blog Algoritmo Vivo",
+    "title_len": "69 chars/60",
+    "desc_len": "137 chars/155",
+    "words": 487,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 13,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0851,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.5%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 487(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 605 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/it/blog/chatbot-whatsapp-senza-codice.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "79 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 9.2% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Chatbot WhatsApp senza programmare: cosa funziona davvero — Blog Algoritmo Vivo",
+    "title_len": "79 chars/60",
+    "desc_len": "130 chars/155",
+    "words": 494,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 13,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0915,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 9.2%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 494(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 627 字(>100),直答短语未见,li 10 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/pt/blog/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "66 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter:card 缺失(X 卡片;X 会回落用 og:*,Ahrefs X (Twitter) card missing)"
+    },
+    {
+     "severity": "WARN",
+     "area": "schema",
+     "message": "无 JSON-LD"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 9.8% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Blog — Automatização com IA, WhatsApp e Omnicanal | Algoritmo Vivo",
+    "title_len": "66 chars/60",
+    "desc_len": "108 chars/155",
+    "words": 239,
+    "h1": 1,
+    "jsonld": 0,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0982,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 9.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 239(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 0.50(pass≥0.5);首块 400 字(>100),直答短语未见,li 3 个(≤3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/pt/blog/varios-agentes-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "97 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.6% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Vários agentes no mesmo número de WhatsApp: um só número para toda a equipa — Blog Algoritmo Vivo",
+    "title_len": "97 chars/60",
+    "desc_len": "139 chars/155",
+    "words": 556,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0857,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 556(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 661 字(>100),直答短语未见,li 7 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/pt/blog/envios-em-massa-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "72 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.3% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Envios em massa no WhatsApp sem risco de banimento — Blog Algoritmo Vivo",
+    "title_len": "72 chars/60",
+    "desc_len": "139 chars/155",
+    "words": 503,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0833,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.3%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 503(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 609 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/pt/blog/chatbot-whatsapp-sem-codigo.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "80 chars 超上限 60()"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.9% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Chatbot WhatsApp sem programação: o que realmente funciona — Blog Algoritmo Vivo",
+    "title_len": "80 chars/60",
+    "desc_len": "136 chars/155",
+    "words": 517,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 12,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.089,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.9%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 517(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 626 字(>100),直答短语未见,li 10 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/it/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "175 chars 超上限 155"
+    }
+   ],
+   "meta": {
+    "title": "Algoritmo Vivo — Automazione con IA e Sistemi Omnichannel",
+    "title_len": "57 chars/60",
+    "desc_len": "175 chars/155",
+    "words": 870,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 33,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1672,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 16.7%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 870(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1208 字(>100),直答短语未见,li 24 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/pt/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "177 chars 超上限 155"
+    }
+   ],
+   "meta": {
+    "title": "Algoritmo Vivo — Automatização com IA e Sistemas Omnicanal",
+    "title_len": "58 chars/60",
+    "desc_len": "177 chars/155",
+    "words": 907,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 33,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1672,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 16.7%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 907(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1202 字(>100),直答短语未见,li 24 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/vender-pecas-no-whatsapp-com-ia.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "95 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "164 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.9% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Vender peças no WhatsApp: a IA identifica a peça por foto e fecha a venda — Blog Algoritmo Vivo",
+    "title_len": "95 chars/60",
+    "desc_len": "164 chars/155",
+    "words": 577,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0886,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.9%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 577(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 710 字(>100),直答短语未见,li 10 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/cobranca-automatica-para-contadores.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "112 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "161 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 8.8% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Cobrança automática para contadores: aviso, boleto no WhatsApp e régua sem constrangimento — Blog Algoritmo Vivo",
+    "title_len": "112 chars/60",
+    "desc_len": "161 chars/155",
+    "words": 563,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0881,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 8.8%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 563(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 691 字(>100),直答短语未见,li 11 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/automacao-de-marketing-imobiliario.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "93 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "162 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 9.2% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Automação de marketing imobiliário: do lead do portal à visita agendada — Blog Algoritmo Vivo",
+    "title_len": "93 chars/60",
+    "desc_len": "162 chars/155",
+    "words": 520,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0921,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 9.2%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 520(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 670 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/blog/golpe-atualizacao-falsa-whatsapp.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "title",
+     "message": "96 chars 超上限 60()"
+    },
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "8 chars 低于下限 77(本套件口径)"
+    },
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    },
+    {
+     "severity": "INFO",
+     "area": "semantic-html",
+     "message": "语义 HTML 比值 7.6% <10%(阈值自定,官方未公开)"
+    }
+   ],
+   "meta": {
+    "title": "Golpe no WhatsApp: a falsa mensagem \"atualize o app\" que infecta o celular — Blog Algoritmo Vivo",
+    "title_len": "96 chars/60",
+    "desc_len": "8 chars/155",
+    "words": 672,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 85,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.0765,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": false,
+      "detail": "语义标签比值 7.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 672(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 844 字(>100),直答短语未见,li 19 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://www.algoritmovivo.com.br/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "161 chars 超上限 155"
+    },
+    {
+     "severity": "INFO",
+     "area": "canonical",
+     "message": "指向外域(联合发布?让渡权重)"
+    }
+   ],
+   "meta": {
+    "title": "Algoritmo Vivo — Automação com IA e Sistemas Omnichannel",
+    "title_len": "56 chars/60",
+    "desc_len": "161 chars/155",
+    "words": 1017,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 34,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    },
+    "final_url": "https://algoritmovivo.com.br/"
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1648,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 16.5%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 1017(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1349 字(>100),直答短语未见,li 25 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/index.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "161 chars 超上限 155"
+    }
+   ],
+   "meta": {
+    "title": "Algoritmo Vivo — Automação com IA e Sistemas Omnichannel",
+    "title_len": "56 chars/60",
+    "desc_len": "161 chars/155",
+    "words": 1017,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 34,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1648,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 16.5%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 1017(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1349 字(>100),直答短语未见,li 25 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/es/index.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "157 chars 超上限 155"
+    }
+   ],
+   "meta": {
+    "title": "Algoritmo Vivo — Automatización con IA y Sistemas Omnicanal",
+    "title_len": "59 chars/60",
+    "desc_len": "157 chars/155",
+    "words": 886,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 33,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1672,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 16.7%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 886(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1210 字(>100),直答短语未见,li 24 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/en/index.html": {
+   "verdict": "pass",
+   "findings": [],
+   "meta": {
+    "title": "Algoritmo Vivo — AI Automation & Omnichannel Systems",
+    "title_len": "52 chars/60",
+    "desc_len": "152 chars/155",
+    "words": 837,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 33,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1672,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 16.7%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 837(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1111 字(>100),直答短语未见,li 24 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/it/index.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "175 chars 超上限 155"
+    }
+   ],
+   "meta": {
+    "title": "Algoritmo Vivo — Automazione con IA e Sistemi Omnichannel",
+    "title_len": "57 chars/60",
+    "desc_len": "175 chars/155",
+    "words": 870,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 33,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1672,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 16.7%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 870(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1208 字(>100),直答短语未见,li 24 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://algoritmovivo.com.br/pt/index.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "WARN",
+     "area": "description",
+     "message": "177 chars 超上限 155"
+    }
+   ],
+   "meta": {
+    "title": "Algoritmo Vivo — Automatização com IA e Sistemas Omnicanal",
+    "title_len": "58 chars/60",
+    "desc_len": "177 chars/155",
+    "words": 907,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 33,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.1672,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 16.7%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 907(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 1202 字(>100),直答短语未见,li 24 个(>3)"
+     }
+    ]
+   }
+  }
+ },
+ "exports": {
+  "dir": "export-algo",
+  "files": [
+   "title-too-long.txt",
+   "description-too-long.txt",
+   "schema-jsonld-missing.txt",
+   "description-too-short.txt",
+   "twitter-card-incomplete.txt",
+   "semantic-html-low.txt",
+   "headings-h2-few.txt",
+   "twitter-card-missing.txt",
+   "canonical-external.txt",
+   "summary.json"
+  ]
+ }
+}

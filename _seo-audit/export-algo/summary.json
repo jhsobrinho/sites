@@ -1,0 +1,96 @@
+{
+ "denominator_note": "coverage 分母=本次已审计页数(SF Coverage 口径简化:非全站页数;拒审([SKIP])页剔除)",
+ "audited": 94,
+ "rules": [
+  {
+   "slug": "title-too-long",
+   "area": "title",
+   "severity": "WARN",
+   "affected": 79,
+   "coverage": 0.8404,
+   "coverage_pct": "84%",
+   "file": "title-too-long.txt",
+   "example_message": "84 chars 超上限 60()"
+  },
+  {
+   "slug": "description-too-long",
+   "area": "description",
+   "severity": "WARN",
+   "affected": 21,
+   "coverage": 0.2234,
+   "coverage_pct": "22.3%",
+   "file": "description-too-long.txt",
+   "example_message": "161 chars 超上限 155"
+  },
+  {
+   "slug": "schema-jsonld-missing",
+   "area": "schema",
+   "severity": "WARN",
+   "affected": 4,
+   "coverage": 0.0426,
+   "coverage_pct": "4.3%",
+   "file": "schema-jsonld-missing.txt",
+   "example_message": "无 JSON-LD"
+  },
+  {
+   "slug": "description-too-short",
+   "area": "description",
+   "severity": "WARN",
+   "affected": 1,
+   "coverage": 0.0106,
+   "coverage_pct": "1.1%",
+   "file": "description-too-short.txt",
+   "example_message": "8 chars 低于下限 77(本套件口径)"
+  },
+  {
+   "slug": "twitter-card-incomplete",
+   "area": "twitter",
+   "severity": "INFO",
+   "affected": 79,
+   "coverage": 0.8404,
+   "coverage_pct": "84%",
+   "file": "twitter-card-incomplete.txt",
+   "example_message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+  },
+  {
+   "slug": "semantic-html-low",
+   "area": "semantic-html",
+   "severity": "INFO",
+   "affected": 64,
+   "coverage": 0.6809,
+   "coverage_pct": "68.1%",
+   "file": "semantic-html-low.txt",
+   "example_message": "语义 HTML 比值 7.3% <10%(阈值自定,官方未公开)"
+  },
+  {
+   "slug": "headings-h2-few",
+   "area": "headings",
+   "severity": "INFO",
+   "affected": 6,
+   "coverage": 0.0638,
+   "coverage_pct": "6.4%",
+   "file": "headings-h2-few.txt",
+   "example_message": "H2 仅 1 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)"
+  },
+  {
+   "slug": "twitter-card-missing",
+   "area": "twitter",
+   "severity": "INFO",
+   "affected": 4,
+   "coverage": 0.0426,
+   "coverage_pct": "4.3%",
+   "file": "twitter-card-missing.txt",
+   "example_message": "twitter:card 缺失(X 卡片;X 会回落用 og:*,Ahrefs X (Twitter) card missing)"
+  },
+  {
+   "slug": "canonical-external",
+   "area": "canonical",
+   "severity": "INFO",
+   "affected": 1,
+   "coverage": 0.0106,
+   "coverage_pct": "1.1%",
+   "file": "canonical-external.txt",
+   "example_message": "指向外域(联合发布?让渡权重)"
+  }
+ ]
+}
