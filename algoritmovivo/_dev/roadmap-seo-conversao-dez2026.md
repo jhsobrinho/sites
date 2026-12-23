@@ -82,3 +82,7 @@ Gaps com página dedicada necessária:
 - [23/dez] Auditoria seo-suite (crawl+site_audit+sitemap nos 2 sites): score 100/100 ambos. Corrigidos: 30 links 404 i18n mavix, es-LP mavix com assets quebrados (../../ -> ../../../), metas com aspas nao escapadas no post golpe, 5+6 LPs orfas (strip segmentos), H1 duplicado i18n, JSON-LD faltando nos blog indexes i18n, 2 links 404 post imobiliario algo. Pendente (WARN, nao-urgente): 79 titles >60c, 21 descs >155c, twitter cards, H1 duplicado nas LPs de nicho.
 
 - [23/dez] Warnings zerados: titles <=60c (keyword+marca), descs 77-155c, twitter cards completos em todas as paginas, H1s de nicho nas LPs dup, 2o h2 nas 12 ferramentas. Resta INFO: semantic-html<10% (estrutural, baixo impacto).
+
+- [x] Google Indexing API: SA `teste-jambonz-tts@telebrand.iam.gserviceaccount.com` (projeto telebrand) como Proprietario nos 2 GSC; chave em `.secrets/gcp-indexing.json`; script `algoritmovivo/_dev/build/indexing-submit.py`; 88+92 URLs submetidas com 200 OK (quota 200/dia esgotada)
+- [ ] Indexing API retry: `mavix-ai.com.br/solucoes/agente-de-ia.html` (429 quota — retentar amanha)
+- [ ] GSC amanha: Request Indexing das 7 URLs novas (posts isca + golpe) quando cota renovar

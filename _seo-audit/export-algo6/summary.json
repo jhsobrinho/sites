@@ -1,0 +1,26 @@
+{
+ "denominator_note": "coverage 分母=本次已审计页数(SF Coverage 口径简化:非全站页数;拒审([SKIP])页剔除)",
+ "audited": 89,
+ "rules": [
+  {
+   "slug": "semantic-html-low",
+   "area": "semantic-html",
+   "severity": "INFO",
+   "affected": 64,
+   "coverage": 0.7191,
+   "coverage_pct": "71.9%",
+   "file": "semantic-html-low.txt",
+   "example_message": "语义 HTML 比值 7.1% <10%(阈值自定,官方未公开)"
+  },
+  {
+   "slug": "canonical-external",
+   "area": "canonical",
+   "severity": "INFO",
+   "affected": 1,
+   "coverage": 0.0112,
+   "coverage_pct": "1.1%",
+   "file": "canonical-external.txt",
+   "example_message": "指向外域(联合发布?让渡权重)"
+  }
+ ]
+}
