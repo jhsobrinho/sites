@@ -31,3 +31,4 @@ Thumbs.db
 desktop.ini
 
 .secrets/
+public-*.tar.gz
