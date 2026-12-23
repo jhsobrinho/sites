@@ -5,8 +5,15 @@
     <link>https://algoritmovivo.com.br/blog/</link>
     <description>Artigos sobre automação com IA, WhatsApp na API oficial, omnichannel e integração de sistemas.</description>
     <language>pt-br</language>
-    <lastBuildDate>Tue, 23 Dec 2026 10:00:00 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 23 Dec 2026 11:00:00 -0300</lastBuildDate>
     <atom:link href="https://algoritmovivo.com.br/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Golpe no WhatsApp: o falso "atualize o app" que infecta o celular</title>
+      <link>https://algoritmovivo.com.br/blog/golpe-atualizacao-falsa-whatsapp.html</link>
+      <guid>https://algoritmovivo.com.br/blog/golpe-atualizacao-falsa-whatsapp.html</guid>
+      <pubDate>Tue, 23 Dec 2026 11:00:00 -0300</pubDate>
+      <description>A mensagem de "versão incompatível" instala malware que rouba senhas e se propaga.</description>
+    </item>
     <item>
       <title>Vender peças no WhatsApp: da foto da peça à entrega</title>
       <link>https://algoritmovivo.com.br/blog/vender-pecas-no-whatsapp-com-ia.html</link>
