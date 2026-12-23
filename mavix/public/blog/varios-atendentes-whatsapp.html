@@ -132,6 +132,25 @@
           <h2>E se o vendedor sair da empresa?</h2>
           <p>A conversa é da empresa, não do celular dele. Histórico, clientes e negociações ficam na plataforma — quando alguém sai, o próximo atendente continua de onde parou.</p>
           <p>Seu número atual vira esse canal em dias, na API oficial da Meta — sem risco de bloqueio e sem o cliente perceber mudança nenhuma.</p>
+          <h2>Perguntas frequentes</h2>
+          <div class="faq">
+          <details class="faq__item">
+            <summary>Dá para ter vários atendentes num número só?</summary>
+            <p>Dá — na API oficial. Cada conversa vai para um atendente ou a IA, com histórico compartilhado e fila visível, sem atendimento pisado.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Como a conversa é distribuída?</summary>
+            <p>Por regras: chegada, departamento (vendas, suporte, financeiro), carga de cada atendente ou assunto detectado. O gestor vê tudo em tempo real.</p>
+          </details>
+          <details class="faq__item">
+            <summary>O cliente sabe que fala com pessoas diferentes?</summary>
+            <p>Ele fala com um número — quem assume se apresenta. A experiência é de atendimento único e organizado, não de mensagem duplicada.</p>
+          </details>
+          <details class="faq__item">
+            <summary>E quando precisa transferir?</summary>
+            <p>O histórico vai junto — quem recebe lê o que já foi dito. Com a Mavi, a transferência chega até resumida.</p>
+          </details>
+          </div>
           <div class="servico-cta">
             <p>Sua equipe inteira no <b>mesmo número</b>, com fila e histórico centralizados.</p>
             <a href="../lp/whatsapp/" class="btn btn--primary btn--lg">Ver demonstração gratuita</a>
@@ -217,5 +236,46 @@
   <script src="../assets/js/tracking.min.js?v=20261222" defer></script>
   <script src="../assets/js/cookies.min.js?v=20261222" defer></script>
   <script src="../assets/js/main.min.js?v=20261221" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Dá para ter vários atendentes num número só?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dá — na API oficial. Cada conversa vai para um atendente ou a IA, com histórico compartilhado e fila visível, sem atendimento pisado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como a conversa é distribuída?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Por regras: chegada, departamento (vendas, suporte, financeiro), carga de cada atendente ou assunto detectado. O gestor vê tudo em tempo real."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O cliente sabe que fala com pessoas diferentes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ele fala com um número — quem assume se apresenta. A experiência é de atendimento único e organizado, não de mensagem duplicada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "E quando precisa transferir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O histórico vai junto — quem recebe lê o que já foi dito. Com a Mavi, a transferência chega até resumida."
+      }
+    }
+  ]
+}
+</script>
 </body>
 </html>

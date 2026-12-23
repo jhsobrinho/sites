@@ -1,0 +1,559 @@
+{
+ "algo": {
+  "agente-de-ia-atendimento.html": {
+   "h1": "O que é um agente de IA no atendimento (e o que ele não é)",
+   "h2": [
+    "Chatbot de menu vs. agente de IA",
+    "O que um agente de IA bem implementado faz",
+    "O que ele não faz",
+    "Onde está a diferença de resultado"
+   ]
+  },
+  "atender-leads-olx-revendas.html": {
+   "h1": "Lead da OLX morre em 5 minutos: como sua revenda responde primeiro",
+   "h2": [
+    "Por que o lead da OLX é diferente",
+    "O que a IA faz quando o lead chama na OLX",
+    "O efeito prático"
+   ]
+  },
+  "automacao-para-advocacia.html": {
+   "h1": "Automação para escritórios de advocacia: triagem e agendamento no automático",
+   "h2": [
+    "Onde o escritório perde cliente",
+    "O que a automação assume",
+    "O advogado continua insubstituível"
+   ]
+  },
+  "automacao-para-contabilidade.html": {
+   "h1": "Automação para contabilidades: cobrar documentos e prazos no automático",
+   "h2": [
+    "Onde o escritório perde hora",
+    "O que a automação assume",
+    "O contador volta a ser contador"
+   ]
+  },
+  "automacao-para-escolas.html": {
+   "h1": "Automação para escolas: matrículas, pais e secretaria no automático",
+   "h2": [
+    "Onde a secretaria perde tempo",
+    "O que a automação resolve",
+    "A equipe continua cuidando de gente"
+   ]
+  },
+  "automacao-para-imobiliarias.html": {
+   "h1": "Automação para imobiliárias: qualificar leads e agendar visitas no automático",
+   "h2": [
+    "Onde o funil vaza",
+    "O que a automação faz no lugar",
+    "O corretor continua essencial"
+   ]
+  },
+  "cardapio-digital-lojas-veiculos.html": {
+   "h1": "Catálogo digital para lojas de veículos: vitrine que vende no WhatsApp",
+   "h2": [
+    "O que o catálogo entrega",
+    "Do clique ao lead no CRM",
+    "Quanto custa estar fora da busca"
+   ]
+  },
+  "chatbot-whatsapp-api-oficial.html": {
+   "h1": "Chatbot no WhatsApp: por que a API oficial faz diferença",
+   "h2": [
+    "O que é a API oficial do WhatsApp",
+    "O risco real das soluções não oficiais",
+    "O que muda na prática com a API oficial",
+    "Como migrar"
+   ]
+  },
+  "chatbot-whatsapp-sem-codigo.html": {
+   "h1": "Chatbot para WhatsApp sem programar: o que dá pra fazer hoje",
+   "h2": [
+    "O que \"sem código\" costuma significar",
+    "Como a Mavix faz diferente",
+    "Sem código e sem trabalho braçal",
+    "O que a Mavix garante na entrega"
+   ]
+  },
+  "como-escolher-chatbot-whatsapp.html": {
+   "h1": "Como escolher chatbot para WhatsApp sem cair em cilada",
+   "h2": [
+    "1. É API oficial? (a pergunta que decide tudo)",
+    "2. Multi-atendente de verdade",
+    "3. O bot entende ou só segue menu?",
+    "4. Integrações",
+    "5. Mensagens ativas (templates)",
+    "6. Transparência comercial"
+   ]
+  },
+  "contratar-automacao-sem-cair-em-furada.html": {
+   "h1": "Como contratar automação de atendimento sem cair em furada",
+   "h2": [
+    "O checklist antes de assinar",
+    "Sinais de alerta",
+    "O que uma entrega séria parece"
+   ]
+  },
+  "crm-embarcado-funil-vendas.html": {
+   "h1": "CRM embarcado: o funil de vendas dentro do atendimento",
+   "h2": [
+    "Como funciona na prática",
+    "Por que \"embarcado\" muda tudo",
+    "O efeito no fechamento"
+   ]
+  },
+  "disparo-em-massa-whatsapp.html": {
+   "h1": "Disparo em massa no WhatsApp sem risco de banimento",
+   "h2": [
+    "Como a Mavix dispara sem risco",
+    "A parte que a Mavix resolve e mais ninguém fala",
+    "Campanha boa vs. spam"
+   ]
+  },
+  "escala-6x1-custos-pessoal.html": {
+   "h1": "Fim da escala 6x1 no Brasil: como se preparar sem explodir o custo com pessoal",
+   "h2": [
+    "O que muda na prática",
+    "Onde a IA absorve a pressão",
+    "Quem se prepara agora paga menos depois"
+   ]
+  },
+  "ia-na-contabilidade.html": {
+   "h1": "IA na contabilidade: o assistente que cobra documento e responde cliente sozinho",
+   "h2": [
+    "Onde a IA entra na rotina contábil",
+    "O que muda nos números do escritório",
+    "Funciona junto com o que você já usa"
+   ]
+  },
+  "ia-para-academias.html": {
+   "h1": "IA para academias: matrícula, renovação e aluno que sumiu",
+   "h2": [
+    "O que a IA faz na academia",
+    "Retenção vale mais que matrícula"
+   ]
+  },
+  "ia-para-autopecas.html": {
+   "h1": "IA para autopeças: \"tem a peça?\" respondido em segundos",
+   "h2": [
+    "O que a IA assume no balcão digital",
+    "O balcão não para, o WhatsApp não espera"
+   ]
+  },
+  "ia-para-clinicas.html": {
+   "h1": "IA para clínicas: a performance de atendimento que sua equipe não alcança sozinh",
+   "h2": [
+    "As métricas que a IA melhora",
+    "O que o agente de IA faz na prática",
+    "Performance sem aumentar equipe"
+   ]
+  },
+  "ia-para-dentistas.html": {
+   "h1": "IA para dentistas: confirmação, retorno e agenda sem buraco",
+   "h2": [
+    "O que a IA resolve na clínica odonto",
+    "A recepção fica pra quem está na clínica"
+   ]
+  },
+  "ia-para-estetica-e-saloes.html": {
+   "h1": "IA para estética e salões: agenda cheia sem ficar respondendo WhatsApp",
+   "h2": [
+    "O que a IA assume no salão",
+    "O resultado que aparece no caixa"
+   ]
+  },
+  "ia-para-lanchonetes-pizzarias.html": {
+   "h1": "IA para lanchonetes e pizzarias: pedido, cardápio e entrega no automático",
+   "h2": [
+    "O que a IA assume no delivery",
+    "Números que o dono sente"
+   ]
+  },
+  "ia-para-petshops.html": {
+   "h1": "IA para petshops: banho, tosa e venda recorrente no automático",
+   "h2": [
+    "O que a IA faz pelo pet shop",
+    "Por que o pet recorrente vale mais"
+   ]
+  },
+  "ia-para-revendas-de-veiculos.html": {
+   "h1": "IA para revendas de veículos: responder o lead do anúncio antes do concorrente",
+   "h2": [
+    "O que a IA faz com cada lead",
+    "O vendedor só pega lead quente"
+   ]
+  },
+  "ia-reducao-custos-funcionarios.html": {
+   "h1": "Como a IA reduz o custo com atendimento sem demitir ninguém",
+   "h2": [
+    "O custo real de atender com gente",
+    "O que a IA muda na conta",
+    "Não é demitir — é parar de desperdiçar"
+   ]
+  },
+  "integracao-erp-sem-trocar-sistema.html": {
+   "h1": "Integração com ERP sem trocar de sistema: como funciona",
+   "h2": [
+    "Três caminhos para integrar qualquer ERP",
+    "O que muda na operação",
+    "Quanto custa não integrar"
+   ]
+  },
+  "mavix-como-funciona.html": {
+   "h1": "Mavix: como funciona a plataforma de atendimento com IA",
+   "h2": [
+    "As 4 peças — e o que cada uma faz",
+    "Como entra em produção",
+    "Pra quem é"
+   ]
+  },
+  "o-que-e-omnichannel.html": {
+   "h1": "O que é omnichannel e por que sua empresa precisa",
+   "h2": [
+    "Multicanal ≠ omnichannel",
+    "O que o cliente sente",
+    "O que a operação ganha",
+    "Não precisa ser tudo de uma vez"
+   ]
+  },
+  "omnichannel-na-pratica.html": {
+   "h1": "Omnichannel na prática: WhatsApp, Instagram, OLX e LinkedIn em uma caixa só",
+   "h2": [
+    "O problema não é volume — é fragmentação",
+    "Como fica com uma caixa omnichannel de verdade",
+    "Omnichannel ≠ \"estar em tudo\""
+   ]
+  },
+  "pdv-cardapio-digital.html": {
+   "h1": "PDV e cardápio digital: pedidos direto no WhatsApp",
+   "h2": [
+    "Como é o fluxo integrado",
+    "O que muda nos números",
+    "E quando o cliente prefere conversar?"
+   ]
+  },
+  "quanto-custa-automatizar-whatsapp.html": {
+   "h1": "Quanto custa automatizar o WhatsApp da empresa?",
+   "h2": [
+    "Os 4 componentes do custo",
+    "Faixas realistas",
+    "O que distorce comparações de preço",
+    "Como calcular se vale"
+   ]
+  },
+  "reduzir-faltas-clinicas.html": {
+   "h1": "Como clínicas reduzem faltas com confirmação automática",
+   "h2": [
+    "Por que o paciente falta",
+    "O fluxo automático que resolve",
+    "O efeito nos números",
+    "Por onde começar"
+   ]
+  },
+  "varios-atendentes-whatsapp.html": {
+   "h1": "Vários atendentes no mesmo WhatsApp: como ter um número só",
+   "h2": [
+    "O que a Mavix faz com o seu número",
+    "E antes da fila, a IA já resolveu metade",
+    "Por que não o app com vários dispositivos"
+   ]
+  },
+  "voicebot-vs-ura.html": {
+   "h1": "Voicebot vs. URA tradicional: qual a diferença",
+   "h2": [
+    "URA: roteamento por teclas",
+    "Voicebot: conversa com IA",
+    "O que muda nos números",
+    "Não é troca de telefonia"
+   ]
+  }
+ },
+ "mavix": {
+  "agente-de-ia-atendimento.html": {
+   "h1": "Agente de IA no atendimento: o que já dá pra delegar",
+   "h2": [
+    "O que a IA já resolve sozinha",
+    "O que continua com humano",
+    "A regra de ouro"
+   ]
+  },
+  "alternativa-ao-megazap.html": {
+   "h1": "Alternativa ao Megazap: mesma base oficial, IA de verdade",
+   "h2": [
+    "Onde o Megazap é forte (crédito onde é devido)",
+    "Onde a Mavi resolve o que o Megazap não resolve",
+    "Quando o Megazap faz mais sentido",
+    "Resumo direto"
+   ]
+  },
+  "atender-leads-olx-revendas.html": {
+   "h1": "Lead da OLX morre em 5 minutos: a Mavi responde em segundos",
+   "h2": [
+    "Por que o lead da OLX é diferente",
+    "O que a Mavi faz quando o lead chama na OLX",
+    "O vendedor só pega lead quente"
+   ]
+  },
+  "automacao-para-advocacia.html": {
+   "h1": "Automação para advocacia: triagem de cliente sem ocupar o advogado",
+   "h2": [
+    "O que a IA faz antes da consulta",
+    "Cuidado com o sigilo"
+   ]
+  },
+  "automacao-para-contabilidade.html": {
+   "h1": "Automação para contabilidade: fim da corrida atrás de documento",
+   "h2": [
+    "O que automatiza",
+    "Menos cobrança, mais consultoria"
+   ]
+  },
+  "automacao-para-escolas.html": {
+   "h1": "Automação para escolas: a secretaria que atende pai na hora",
+   "h2": [
+    "O que roda sozinho",
+    "Matrícula não espera segunda-feira"
+   ]
+  },
+  "automacao-para-imobiliarias.html": {
+   "h1": "Automação para imobiliárias: o lead do portal respondido em segundos",
+   "h2": [
+    "O que a IA faz com cada lead",
+    "O corretor fica na rua"
+   ]
+  },
+  "cardapio-digital-lojas-veiculos.html": {
+   "h1": "Cardápio digital pra revenda: o estoque respondendo sozinho",
+   "h2": [
+    "Como funciona com o estoque integrado",
+    "Estoque sempre certo"
+   ]
+  },
+  "chatbot-whatsapp-api-oficial.html": {
+   "h1": "Chatbot no WhatsApp pela API oficial — o caminho seguro",
+   "h2": [
+    "API oficial vs. gambiarra do QR",
+    "O que a API oficial libera",
+    "Por onde começar"
+   ]
+  },
+  "chatbot-whatsapp-sem-codigo.html": {
+   "h1": "Chatbot para WhatsApp sem programar: o que dá pra fazer hoje",
+   "h2": [
+    "O que você consegue montar sozinho",
+    "A diferença quando é IA de verdade",
+    "Sem código e sem trabalho braçal"
+   ]
+  },
+  "como-escolher-chatbot-whatsapp.html": {
+   "h1": "Como escolher chatbot pra WhatsApp sem cair em furada",
+   "h2": [
+    "1. Roda na API oficial da Meta?",
+    "2. A IA responde ou só joga menu?",
+    "3. Quantos atendentes cabem no número?",
+    "4. Tem CRM ou é só chat?",
+    "5. O que acontece quando a IA não sabe?",
+    "6. Quanto custa de verdade?"
+   ]
+  },
+  "contratar-automacao-sem-cair-em-furada.html": {
+   "h1": "Contratar automação de WhatsApp sem cair em furada",
+   "h2": [
+    "Sinais de alerta imediato",
+    "O que exigir antes de assinar",
+    "A pergunta que expõe tudo"
+   ]
+  },
+  "crm-embarcado-funil-vendas.html": {
+   "h1": "CRM embarcado: o funil que nasce dentro da conversa",
+   "h2": [
+    "Conversa vira card, automaticamente",
+    "Funil visível = venda gerenciável"
+   ]
+  },
+  "dados-tiktok-live-agencias.html": {
+   "h1": "TikTok LIVE: como agências usam dados para recrutar e escalar criadores",
+   "h2": [
+    "Seguidores não preveem live boa",
+    "Como avaliar um recruta antes de assinar",
+    "Gerenciar o elenco: o caos das planilhas",
+    "Mavix Live: inteligência de dados pra TikTok LIVE"
+   ]
+  },
+  "disparo-em-massa-whatsapp.html": {
+   "h1": "Disparo em massa no WhatsApp sem risco de banimento",
+   "h2": [
+    "Como a Mavi dispara sem arriscar seu número",
+    "O segredo não é disparar. É responder",
+    "O que uma boa campanha parece"
+   ]
+  },
+  "escala-6x1-custos-pessoal.html": {
+   "h1": "Escala 6x1 e custo com pessoal: como a Mavi protege sua operação",
+   "h2": [
+    "O que muda na prática",
+    "Onde a Mavi absorve a pressão",
+    "Quem se prepara agora paga menos depois"
+   ]
+  },
+  "ia-na-contabilidade.html": {
+   "h1": "IA na contabilidade: a Mavi cobra documento e responde cliente sozinha",
+   "h2": [
+    "O que a Mavi faz todo mês",
+    "O que muda nos números",
+    "Tudo no WhatsApp que o cliente já usa"
+   ]
+  },
+  "ia-para-academias.html": {
+   "h1": "IA para academias: a Mavi capta lead, resgata aluno e lembra renovação",
+   "h2": [
+    "O que a Mavi faz na academia",
+    "Retenção vale mais que matrícula"
+   ]
+  },
+  "ia-para-autopecas.html": {
+   "h1": "IA para autopeças: a Mavi responde \"tem a peça?\" em segundos",
+   "h2": [
+    "O que a Mavi assume no balcão digital",
+    "O balcão não para, o WhatsApp não espera"
+   ]
+  },
+  "ia-para-clinicas.html": {
+   "h1": "IA para clínicas: atendimento em segundos e agenda cheia",
+   "h2": [
+    "As métricas que a Mavi melhora",
+    "Como fica o dia a dia",
+    "Performance sem aumentar a recepção"
+   ]
+  },
+  "ia-para-dentistas.html": {
+   "h1": "IA para dentistas: a Mavi confirma consulta e zera cadeira vazia",
+   "h2": [
+    "O que a Mavi resolve na clínica odonto",
+    "A recepção fica pra quem está na clínica"
+   ]
+  },
+  "ia-para-estetica-e-saloes.html": {
+   "h1": "IA para estética e salões: a Mavi enche a agenda sozinha",
+   "h2": [
+    "O que a Mavi assume no salão",
+    "O resultado que aparece no caixa"
+   ]
+  },
+  "ia-para-lanchonetes-pizzarias.html": {
+   "h1": "IA para lanchonetes e pizzarias: a Mavi fecha pedido direto no WhatsApp",
+   "h2": [
+    "O que a Mavi assume no delivery",
+    "Números que o dono sente"
+   ]
+  },
+  "ia-para-petshops.html": {
+   "h1": "IA para petshops: a Mavi agenda banho e lembra a recompra",
+   "h2": [
+    "O que a Mavi faz pelo pet shop",
+    "O pet recorrente vale mais"
+   ]
+  },
+  "ia-para-revendas-de-veiculos.html": {
+   "h1": "IA para revendas de veículos: a Mavi responde o lead antes do concorrente",
+   "h2": [
+    "O que a Mavi faz com cada lead",
+    "O vendedor só pega lead quente"
+   ]
+  },
+  "ia-reducao-custos-funcionarios.html": {
+   "h1": "Redução de custos com atendimento: o que a Mavi corta sem cortar ninguém",
+   "h2": [
+    "O custo real de atender com gente",
+    "O que a Mavi muda na conta",
+    "Não é demitir — é parar de desperdiçar"
+   ]
+  },
+  "integracao-erp-sem-trocar-sistema.html": {
+   "h1": "Integrar WhatsApp ao ERP sem trocar de sistema",
+   "h2": [
+    "O que a integração responde sozinha",
+    "Os 3 caminhos de integração",
+    "Por onde começar"
+   ]
+  },
+  "mavix-como-funciona.html": {
+   "h1": "Como a Mavi funciona: o fluxo completo, da mensagem ao CRM",
+   "h2": [
+    "1. O cliente chama — a IA responde na hora",
+    "2. A IA entende o pedido",
+    "3. Resolve ou qualifica",
+    "4. Tudo vira registro no CRM",
+    "5. O humano entra no ponto certo"
+   ]
+  },
+  "mavix-vs-megazap-digisac-octadesk-huggy.html": {
+   "h1": "Mavix vs Megazap, Digisac, Octadesk e Huggy: comparativo honesto",
+   "h2": [
+    "Tabela comparativa",
+    "Megazap: forte em escala, fraco em IA",
+    "Digisac: omnichannel sólido, IA limitada",
+    "Octadesk (Locaweb): bom pra quem já é cliente Locaweb",
+    "Huggy: simples e barato pra começar",
+    "Por que a Mavi é diferente na prática"
+   ]
+  },
+  "o-que-e-omnichannel.html": {
+   "h1": "O que é omnichannel (e o que não é)",
+   "h2": [
+    "Omnichannel ≠ multicanal",
+    "Por que isso muda o jogo",
+    "Como é na Mavi"
+   ]
+  },
+  "omnichannel-na-pratica.html": {
+   "h1": "Omnichannel na prática: WhatsApp, Instagram, OLX e LinkedIn numa caixa só",
+   "h2": [
+    "O problema não é volume — é fragmentação",
+    "Como a Mavi resolve",
+    "Omnichannel ≠ \"estar em tudo\""
+   ]
+  },
+  "pdv-cardapio-digital.html": {
+   "h1": "Cardápio digital + PDV: pedido pelo WhatsApp sem app novo",
+   "h2": [
+    "Restaurante e delivery",
+    "Loja de veículos e revenda",
+    "O elo que falta"
+   ]
+  },
+  "quanto-custa-automatizar-whatsapp.html": {
+   "h1": "Quanto custa automatizar o WhatsApp — os números honestos",
+   "h2": [
+    "O que compõe o preço",
+    "Faixas realistas do mercado",
+    "A conta que ninguém faz"
+   ]
+  },
+  "reduzir-faltas-clinicas.html": {
+   "h1": "Como reduzir faltas em consulta — o trio que funciona",
+   "h2": [
+    "1. Confirmação ativa (D-2 e D-1)",
+    "2. Lista de espera que preenche a vaga",
+    "3. Lembrete que remove obstáculo",
+    "O número que muda"
+   ]
+  },
+  "varios-atendentes-whatsapp.html": {
+   "h1": "Vários atendentes no mesmo WhatsApp: como ter um número só",
+   "h2": [
+    "Uma caixa de entrada, a equipe inteira",
+    "A IA segura a fila antes do humano",
+    "E se o vendedor sair da empresa?"
+   ]
+  },
+  "voicebot-vs-ura.html": {
+   "h1": "Voicebot vs URA: o fim do 'digite 1 para vendas'",
+   "h2": [
+    "Na prática",
+    "Onde o voicebot ganha",
+    "Onde a URA ainda serve"
+   ]
+  }
+ }
+}

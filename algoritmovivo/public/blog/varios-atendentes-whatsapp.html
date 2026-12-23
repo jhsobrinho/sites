@@ -118,6 +118,25 @@
       <div style="margin-top:36px; padding:18px 20px; border-left:3px solid var(--teal); background:var(--paper-soft); border-radius:12px;">
         <p style="margin:0; font-size:14px; color:var(--muted);"><b style="color:var(--ink)">Sobre a Algoritmo Vivo</b> — empresa especializada em automações com IA e sistemas omnichannel, criadora do sistema Mavix. De São Luís - MA, do Brasil para o mundo. Pare de perder clientes.</p>
       </div>
+      <h2>Perguntas frequentes</h2>
+      <div class="faq">
+      <details class="faq__item">
+        <summary>Dá para ter vários atendentes no mesmo número de WhatsApp?</summary>
+        <p>Dá — na API oficial. Cada conversa é distribuída para um atendente (ou a IA), com histórico compartilhado, fila visível e ninguém pisando no atendimento do outro.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Como a conversa é distribuída entre a equipe?</summary>
+        <p>Por regras: ordem de chegada, departamento (vendas, suporte, financeiro), carga de cada atendente ou assunto detectado. O gestor vê quem está com o quê, em tempo real.</p>
+      </details>
+      <details class="faq__item">
+        <summary>O cliente sabe que fala com atendentes diferentes?</summary>
+        <p>Ele fala com um número só — quem assume cada conversa se apresenta. Para o cliente, a experiência é de um atendimento único e organizado, não de mensagens duplicadas.</p>
+      </details>
+      <details class="faq__item">
+        <summary>E quando o atendente precisa transferir a conversa?</summary>
+        <p>A transferência leva o histórico junto: quem recebe lê o que já foi dito, e o cliente não repete nada. Com a IA, a transferência já vem resumida.</p>
+      </details>
+      </div>
     </article>
 
     <section class="section" style="padding-top:0;">
@@ -203,5 +222,46 @@
   <script src="../assets/js/tracking.min.js?v=20261220" defer></script>
   <script src="../assets/js/cookies.min.js?v=20261220" defer></script>
   <script src="../assets/js/main.min.js?v=20261221" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Dá para ter vários atendentes no mesmo número de WhatsApp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dá — na API oficial. Cada conversa é distribuída para um atendente (ou a IA), com histórico compartilhado, fila visível e ninguém pisando no atendimento do outro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como a conversa é distribuída entre a equipe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Por regras: ordem de chegada, departamento (vendas, suporte, financeiro), carga de cada atendente ou assunto detectado. O gestor vê quem está com o quê, em tempo real."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O cliente sabe que fala com atendentes diferentes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ele fala com um número só — quem assume cada conversa se apresenta. Para o cliente, a experiência é de um atendimento único e organizado, não de mensagens duplicadas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "E quando o atendente precisa transferir a conversa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A transferência leva o histórico junto: quem recebe lê o que já foi dito, e o cliente não repete nada. Com a IA, a transferência já vem resumida."
+      }
+    }
+  ]
+}
+</script>
 </body>
 </html>
