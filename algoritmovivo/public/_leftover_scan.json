@@ -1,0 +1,660 @@
+{
+ "en\\index.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421, Brazil",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Do you serve companies outside São Luís?",
+  "From São Luís - MA, Brazil to the world.",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "Mensagem de cobrança",
+  "We serve companies in São Luís - MA, across Brazil, and worldwide.",
+  "Yes. We're based in São Luís, Brazil and serve companies worldwide, with 100% remote implementation and support.",
+  "JSONLD: ... 21, Residencial Pinheiros\",           \"addressLocality\": \"São Luís\",           \"addressRegion\": \"MA\",           \"postalC",
+  "JSONLD: ...tion\",             \"name\": \"Do you serve companies outside São Luís?\",             \"acceptedAnswer\": { \"@type\": \"Answer\",",
+  "JSONLD: ...Answer\": { \"@type\": \"Answer\", \"text\": \"Yes. We're based in São Luís, Brazil and serve companies worldwide, with 100% remo"
+ ],
+ "en\\blog\\ai-for-clinics.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\automatic-quote-follow-up.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\customer-not-replying-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\how-much-whatsapp-automation-costs.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\index.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "Mensagem de cobrança"
+ ],
+ "en\\blog\\mavix-how-it-works.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\meta-whatsapp-templates.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\multiple-agents-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "Mensagem de cobrança",
+  "— AI automation and omnichannel systems company, creator of the Mavix platform. From São Luís, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\official-api-vs-baileys.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\recover-abandoned-order-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\reduce-clinic-no-shows.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\whatsapp-bulk-messaging.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "Mensagem de cobrança",
+  "— AI automation and omnichannel systems company, creator of the Mavix platform. From São Luís, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\whatsapp-chatbot-no-code.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "Mensagem de cobrança",
+  "— AI automation and omnichannel systems company, creator of the Mavix platform. From São Luís, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\whatsapp-chatbot-official-api.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\whatsapp-flows.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "en\\blog\\whatsapp-number-banned.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Made with 💚 in São Luís - MA, Brazil",
+  "— a company specialized in AI automation and omnichannel systems, creator of the Mavix platform. From São Luís - MA, Brazil, to the world. Stop losing customers."
+ ],
+ "es\\index.html": [
+  "Atendemos empresas de São Luís - MA, de todo Brasil y del mundo.",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421, Brasil",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "De São Luís - MA, de Brasil para el mundo.",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "Mensagem de cobrança",
+  "Sí. Somos de São Luís - MA y atendemos empresas de todo el mundo, con implementación y soporte 100% remotos.",
+  "¿Atienden empresas fuera de São Luís?",
+  "JSONLD: ... 21, Residencial Pinheiros\",           \"addressLocality\": \"São Luís\",           \"addressRegion\": \"MA\",           \"postalC",
+  "JSONLD: ...uestion\",             \"name\": \"¿Atienden empresas fuera de São Luís?\",             \"acceptedAnswer\": { \"@type\": \"Answer\",",
+  "JSONLD: ...cceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Sí. Somos de São Luís - MA y atendemos empresas de todo el mundo, con imple"
+ ],
+ "es\\blog\\api-oficial-vs-baileys.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\chatbot-whatsapp-api-oficial.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\chatbot-whatsapp-sin-codigo.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "Mensagem de cobrança",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\cliente-no-responde-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\cuanto-cuesta-automatizar-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\envios-masivos-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "Mensagem de cobrança",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\follow-up-presupuesto-automatico.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\ia-para-clinicas.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\index.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "Mensagem de cobrança"
+ ],
+ "es\\blog\\mavix-como-funciona.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\numero-baneado-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\plantillas-meta-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\recuperar-pedido-abandonado-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\reducir-faltas-clinicas.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\varios-agentes-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "Mensagem de cobrança",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\blog\\whatsapp-flows.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Hecho con 💚 en São Luís - MA, Brasil",
+  "— empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes."
+ ],
+ "es\\lp\\whatsapp\\index.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Construção",
+  "Educação",
+  "Mensagem de cobrança"
+ ],
+ "it\\index.html": [
+  "Algoritmo Vivo costruisce automazioni con IA e sistemi omnichannel — con integrazione a qualsiasi ERP e sistema clinico, e IA su misura per la sua azienda.",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421, Brasile",
+  "Calculadora de inadimplência",
+  "Colleghiamo la sua operazione — da qualsiasi ERP ai sistemi clinici",
+  "Colleghiamo sistemi, ERP e canali alla sua operazione.",
+  "Confirmação de consulta",
+  "Costruiamo IA addestrata sul contesto della sua azienda — dall'assistenza alle operations.",
+  "Da São Luís - MA, Brasile, per il mondo.",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "Intelligenza artificiale addestrata sul contesto della sua azienda.",
+  "Mensagem de cobrança",
+  "Parli con Algoritmo Vivo e scopra cosa l'IA può fare per la sua azienda.",
+  "Pronta ad automatizzare la sua operazione?",
+  "Serviamo aziende a São Luís - MA, in tutto il Brasile e nel mondo.",
+  "Servite aziende fuori da São Luís?",
+  "Sviluppo di sistemi e integrazioni personalizzate per la realtà della sua operazione.",
+  "Sì. Abbiamo sede a São Luís, in Brasile, e serviamo aziende in tutto il mondo, con implementazione e supporto 100% da remoto.",
+  "Tecnologia che lavora per la sua azienda",
+  "JSONLD: ... 21, Residencial Pinheiros\",           \"addressLocality\": \"São Luís\",           \"addressRegion\": \"MA\",           \"postalC",
+  "JSONLD: ... \"Question\",             \"name\": \"Servite aziende fuori da São Luís?\",             \"acceptedAnswer\": { \"@type\": \"Answer\",",
+  "JSONLD: ...dAnswer\": { \"@type\": \"Answer\", \"text\": \"Sì. Abbiamo sede a São Luís, in Brasile, e serviamo aziende in tutto il mondo, co"
+ ],
+ "it\\blog\\api-ufficiale-vs-baileys.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\chatbot-whatsapp-api-ufficiale.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\chatbot-whatsapp-senza-codice.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "Il \"senza programmare\" di Mavix va oltre: non configura nemmeno lei. L'implementazione si fa insieme — API ufficiale di Meta, addestramento dell'IA su servizi e prezzi, test — e in pochi giorni il bot è attivo. La sua parte è solo spiegare come funziona la sua azienda.",
+  "Mensagem de cobrança",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\cliente-non-risponde-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\follow-up-preventivo-automatico.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\ia-per-cliniche.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\index.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "Mensagem de cobrança"
+ ],
+ "it\\blog\\invii-di-massa-whatsapp.html": [
+  "\"risponda STOP per non ricevere più\" protegge la sua reputazione con Meta.",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "Mensagem de cobrança",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\mavix-come-funziona.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\numero-bannato-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\piu-operatori-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Calculadora de inadimplência",
+  "Confirmação de consulta",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "Mensagem de cobrança",
+  "un solo numero, tutto il team che risponde, nessun cliente che ripete la sua storia.",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\quanto-costa-automatizzare-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\recuperare-ordine-abbandonato-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\ridurre-assenze-cliniche.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\template-meta-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "it\\blog\\whatsapp-flows.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fatto con 💚 a São Luís - MA, Brasile",
+  "— azienda specializzata in automazioni con IA e sistemi omnichannel, creatrice della piattaforma Mavix. Da São Luís - MA, Brasile, per il mondo. Smetta di perdere clienti."
+ ],
+ "fr\\index.html": [
+  "Automatisation et service sur WhatsApp en omnichannel — bureau à São Luís - MA, au service d'entreprises de tout le Brésil.",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "De São Luís - MA, du Brésil vers le monde.",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "Je veux voir ça marcher →",
+  "Je veux ça sur mon WhatsApp →",
+  "Nous servons des entreprises de São Luís - MA, de tout le Brésil et du monde.",
+  "Oui. Nous sommes basés à São Luís - MA et servons des entreprises de tout le Brésil et du monde, avec implémentation et support 100 % à distance.",
+  "Servez-vous des entreprises hors de São Luís ?",
+  "JSONLD: ...go.png\" },         \"description\": \"Empresa especializada em automações com inteligência artificial e sistemas omnichannel. Criador",
+  "JSONLD: ...mnichannel. Criadora do sistema Mavix.\",         \"slogan\": \"Automação com IA e sistemas omnichannel\",         \"email\": \"contato@a",
+  "JSONLD: ... 21, Residencial Pinheiros\",           \"addressLocality\": \"São Luís\",           \"addressRegion\": \"MA\",           \"postalC",
+  "JSONLD: ...,             \"name\": \"Servez-vous des entreprises hors de São Luís ?\",             \"acceptedAnswer\": { \"@type\": \"Answer\"",
+  "JSONLD: ...r\": { \"@type\": \"Answer\", \"text\": \"Oui. Nous sommes basés à São Luís - MA et servons des entreprises de tout le Brésil et "
+ ],
+ "fr\\blog\\api-officielle-vs-baileys.html": [
+  ". Ça marche, c'est gratuit ou pas cher, et ça promet tout ce que l'API officielle facture. Jusqu'au jour où le compte s'arrête tout simplement —",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Ce n'est pas illégal, mais ça viole les conditions de service de WhatsApp — Meta bannit les comptes détectés avec une automatisation non officielle. Le risque n'est pas une amende : c'est perdre le numéro professionnel sans préavis.",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "La bonne question n'est pas « ça marche ? » — c'est",
+  "Parce que ça marche gratuitement et vite — ça attire ceux qui veulent tester ou économiser. Mais le compte reste toujours sous risque ; ceux qui montent en charge finissent bannis ou migrent vers l'API officielle après avoir perdu le numéro.",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients.",
+  "JSONLD: ...ype\": \"Answer\",         \"text\": \"Ce n'est pas illégal, mais ça viole les conditions de service de WhatsApp — Meta bannit l",
+  "JSONLD: ...r\": {         \"@type\": \"Answer\",         \"text\": \"Parce que ça marche gratuitement et vite — ça attire ceux qui veulent te",
+  "JSONLD: ...        \"text\": \"Parce que ça marche gratuitement et vite — ça attire ceux qui veulent tester ou économiser. Mais le compt"
+ ],
+ "fr\\blog\\chatbot-whatsapp-api-officielle.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "Ça facture par conversation, aux tarifs Meta par catégorie — pour la plupart des activités, moins qu'un employé de plus dans l'équipe. Et ça élimine le risque de perdre le numéro, qui est le vrai coût du bidouillage.",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients.",
+  "JSONLD: ...eptedAnswer\": {         \"@type\": \"Answer\",         \"text\": \"Ça facture par conversation, aux tarifs Meta par catégorie — p",
+  "JSONLD: ...es activités, moins qu'un employé de plus dans l'équipe. Et ça élimine le risque de perdre le numéro, qui est le vrai coût"
+ ],
+ "fr\\blog\\chatbot-whatsapp-sans-code.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Dans les règles métier très spécifiques (calcul de livraison complexe, flux d'approbation propre, système legacy sans API) — là, ça demande de la personnalisation ponctuelle, pas l'abandon du projet.",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "Les constructeurs no-code vous laissent monter le bot en blocs : le client tape 1 → voit le menu, tape 2 → parle à un agent. Pour les questions prévisibles, ça marche. Les limites apparaissent vite :",
+  "« Je veux un chatbot sur WhatsApp, mais je ne sais pas coder. » Mavix résout ça sans que vous touchiez au code — et sans que vous dessiniez de flux non plus.",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients.",
+  "— quand ça passe à l'humain, la conversation part avec.",
+  "JSONLD: ..., flux d'approbation propre, système legacy sans API) — là, ça demande de la personnalisation ponctuelle, pas l'abandon du"
+ ],
+ "fr\\blog\\client-ne-repond-pas-whatsapp.html": [
+  "24 heures, c'est le point de départ pour les devis et propositions. Pour une question produit simple, quelques heures suffisent. L'erreur classique, c'est d'envoyer « vous avez vu mon message ? » le jour même — ça fait relance forcée, pas aide.",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "Pas quand elle est contextuelle : elle mentionne ce que le client a demandé, respecte les horaires et s'arrête au premier signe d'opt-out. Ce qui fait spam, c'est le message générique « une question ? » envoyé en masse — une bonne cadence ressemble à un vendeur attentionné, parce qu'elle réplique exactement ça.",
+  "Trois touches, c'est le plafond sain : rappel à J+1, valeur ajoutée à J+3 et conclusion honnête à J+7. Après, le client passe en nurturing mensuel. Insister au-delà, ça vaut un blocage, pas une vente.",
+  "« j'ai vu que vous demandiez {item} » — trop générique, ça fait robot",
+  "« si ça n'a pas de sens maintenant, dites-le-moi et j'arrête là » — le respect reconquiert plus que l'insistance",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients.",
+  "JSONLD: ...est d'envoyer « vous avez vu mon message ? » le jour même — ça fait relance forcée, pas aide.\"       }     },     {       ",
+  "JSONLD: ...ès, le client passe en nurturing mensuel. Insister au-delà, ça vaut un blocage, pas une vente.\"       }     },     {      ",
+  "JSONLD: ...à un vendeur attentionné, parce qu'elle réplique exactement ça.\"       }     }   ] } "
+ ],
+ "fr\\blog\\combien-coute-automatiser-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Comment calculer si ça vaut le coup",
+  "Comment savoir si ça vaut le coup ?",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "Mavix : comment ça marche",
+  "réponses rapides et message d'absence. Ça va pour celui qui gère seul — pas d'API, pas de vrai multi-agents, pas d'automatisation.",
+  "Ça dépend du périmètre : plateforme (abonnement), coût des conversations Meta par catégorie et implémentation. Pour la plupart des activités, l'ensemble coûte moins qu'une fraction d'un agent dédié — et couvre le canal 24h/24.",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients.",
+  "JSONLD: ...eptedAnswer\": {         \"@type\": \"Answer\",         \"text\": \"Ça dépend du périmètre : plateforme (abonnement), coût des con",
+  "JSONLD: ...      \"@type\": \"Question\",       \"name\": \"Comment savoir si ça vaut le coup ?\",       \"acceptedAnswer\": {         \"@type\":"
+ ],
+ "fr\\blog\\envois-en-masse-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "Meta fonctionne par niveaux de qualité du numéro : ça commence à ~1 000 conversations/24h et monte selon le taux de qualité (blocages et signalements bas). Un numéro sain monte à 10 000, 100 000.",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients.",
+  "JSONLD: ...\"text\": \"Meta fonctionne par niveaux de qualité du numéro : ça commence à ~1 000 conversations/24h et monte selon le taux "
+ ],
+ "fr\\blog\\ia-pour-cliniques.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Combien ça coûte",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients."
+ ],
+ "fr\\blog\\index.html": [
+  "\"Disque 1\" virou passado. O voicebot entende fala natural, resolve durante a ligação e só chama humano quando precisa.",
+  "19 de dezembro de 2026 · 5 min de leitura",
+  "19 de dezembro de 2026 · 6 min de leitura",
+  "20 de dezembro de 2026 · 5 min de leitura",
+  "20 de dezembro de 2026 · 6 min de leitura",
+  "21 de dezembro de 2026 · 6 min de leitura",
+  "23 de dezembro de 2026 · 4 min de leitura",
+  "23 de dezembro de 2026 · 5 min de leitura",
+  "23 de dezembro de 2026 · 6 min de leitura",
+  "24 de dezembro de 2026 · 5 min de leitura",
+  "A IA avisa o vencimento, envia o boleto no WhatsApp e cobra no tom certo — e a régua ainda vira serviço pros seus clientes.",
+  "A IA responde, agenda e confirma enquanto você atende — sem tocar no celular.",
+  "A discussão avança no Congresso — a IA cobre turnos sem novas contratações.",
+  "A mensagem de \"versão incompatível\" instala malware que rouba senhas e se propaga. Os sinais pra reconhecer e o que fazer se clicou.",
+  "API oficial, chatbot, IA e integrações — o que entra no preço e como comparar propostas sem cilada.",
+  "Agendamento, lembrete de ciclo e ração acabando — fluxo que não esquece.",
+  "Agente de IA não é um chatbot de menu. Veja como uma IA treinada com o contexto da sua empresa atende, qualifica e resolve — de verdade.",
+  "Assistência técnica com IA: status da ordem de serviço, orçamento aprovado no chat e retorno de garantia — tudo no WhatsApp, sem atendente parado.",
+  "Atendimento omnichannel não é estar em vários canais — é conectá-los. O conceito, a diferença pro multicanal e os passos pra integrar WhatsApp, Instagram e site.",
+  "Automação de marketing imobiliário: do anúncio à visita",
+  "Automação para contabilidades: cobrar documentos no automático",
+  "Automação para escolas: matrículas e pais no automático",
+  "Automação para escritórios de advocacia",
+  "Automação para imobiliárias: qualificar e agendar no automático",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Baileys e automações \"piratas\" de WhatsApp funcionam até serem banidas — o custo real da gambiarra vs a API oficial, e por que a conta some sem aviso.",
+  "Blog — automação com IA na prática",
+  "Cada conversa já nasce um card. Kanban por etapas, histórico completo e follow-up automático — sem CRM separado.",
+  "Checklist: API oficial, multi-atendente, IA de verdade, integrações e os sinais de alerta que indicam solução pirata.",
+  "Cliente manda foto da peça e a IA identifica no catálogo, confirma o veículo certo e resolve a entrega — o balcão digital 24h.",
+  "Cliente montou o pedido e sumiu? Recuperar carrinho abandonado por WhatsApp converte mais que e-mail — veja o roteiro em 3 mensagens.",
+  "Clonagem de WhatsApp comercial expõe clientes, orçamentos e a reputação da empresa. Como clonam, como prevenir e o que fazer se acontecer.",
+  "Cobrança",
+  "Cobrança automática para contadores: honorários em dia, sem desgaste",
+  "Como contratar automação sem cair em furada",
+  "Construtores no-code, onde eles param e o salto da IA que conversa de verdade.",
+  "Corretora de seguros com IA: coleta dados pra cotação, acompanha proposta, lembra renovação e organiza sinistro — tudo pelo WhatsApp.",
+  "Disponibilidade, preço e prazo respondidos na hora — balcão sem fila.",
+  "Dúvidas respondidas na hora, matrícula que não esfria, rematrícula lembrada.",
+  "Educação",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "IA para academias: matrícula, renovação e resgate",
+  "IA para buffet e eventos no WhatsApp: verificar data, dar pré-orçamento, apresentar cardápio e fechar visita — sem o cliente contratar o concorrente enquanto espera.",
+  "IA para buffets e eventos: orçamento, data e cardápio sem perder a festa no WhatsApp",
+  "IA para condomínio no WhatsApp: segunda via de boleto, reserva de área comum, registro de reclamação e avisos — sem a portaria ou o síndico virarem central de atendimento.",
+  "IA para condomínios e síndicos: boleto, reserva e reclamação sem sobrecarregar a portaria",
+  "IA para corretoras de seguros: cotação e renovação no automático",
+  "IA para dentistas: confirmação e agenda sem buraco",
+  "IA para escolas de idiomas: matrícula, mensalidade e o aluno que não abandona",
+  "IA para estética e salões: agenda cheia",
+  "IA para farmácia no WhatsApp: responder sobre remédio, orçamento de receita, recompra de uso contínuo e delivery — sem tirar ninguém do balcão.",
+  "IA para farmácias: atender receita, recompra e delivery sem segurar o balcão",
+  "IA para marcenaria e móveis planejados no WhatsApp: receber foto/medida, qualificar o projeto, dar pré-orçamento e agendar visita — sem a serralheria virar call center.",
+  "IA para móveis planejados: o orçamento por foto que não morre no WhatsApp",
+  "IA para oficinas mecânicas: orçamento e status sem tocar no telefone",
+  "IA para transportadora no WhatsApp: rastreio automático, status de coleta e entrega, documentação e comunicação com motorista — sem atendente repetindo status o dia todo.",
+  "IA para transportadoras: o fim do \"onde tá minha carga?\" no telefone",
+  "IA para ótica no WhatsApp: orçamento de armação e lente, aviso de \"seus óculos chegaram\", retorno anual de exame e agendamento — automatizado.",
+  "IA para óticas: orçamento, status da lente e retorno sem perder cliente no WhatsApp",
+  "IA qualifica, agenda visita e faz follow-up — o corretor só atende quem está pronto pra comprar.",
+  "IA tria casos e marca reuniões 24/7 — sem sobrecarregar a secretaria.",
+  "Integração com ERP sem trocar de sistema: como funciona",
+  "Integrações",
+  "Lead da OLX morre em 5 minutos: como sua revenda responde primeiro",
+  "Lead das 22h respondido, aluno inativo reativado, renovação lembrada.",
+  "Lembretes automáticos e dúvidas respondidas — o contador deixa de ser central de cobrança.",
+  "Lembretes automáticos liberam o contador da cobrança manual de fechamento.",
+  "No-show é o maior vazamento de receita de uma clínica. Veja como confirmação por WhatsApp e remarcação automática mantêm a agenda cheia.",
+  "Número comercial banido no WhatsApp trava a operação inteira. Entenda por que banem, como recuperar a conta e o que previne de verdade.",
+  "O cliente filtra, favorita e chama no WhatsApp já identificando o carro — cada veículo vira um lead qualificado no CRM.",
+  "O comprador manda mensagem pra 5 lojas e fecha com quem responde primeiro. A IA atende o lead da OLX em segundos, qualifica e agenda visita.",
+  "O que é omnichannel e por que sua empresa precisa",
+  "O que é um agente de IA no atendimento (e o que ele não é)",
+  "O selo verde do WhatsApp (check de conta verificada) não é pra todo mundo: requisitos reais, diferença pra conta comum e o caminho pra solicitar.",
+  "Oficina mecânica com IA: o cliente recebe status do serviço, aprova orçamento e agenda revisão pelo WhatsApp — sem parar a equipe.",
+  "Omnichannel na prática: WhatsApp, Instagram, OLX e LinkedIn em uma caixa só",
+  "Omnichannel não é ter vários canais — é integrá-los. Entenda a diferença na prática e o que muda na operação.",
+  "Omnichannel, agente de IA, CRM embarcado e follow-up automático — por dentro das 4 peças do Mavix.",
+  "Orçamento enviado e silêncio? A cadência D+1, D+3 e D+7 que reativa proposta parada — e como automatizar o follow-up sem virar spam.",
+  "Preço",
+  "QR code falso está em todo lugar: maquininha, estacionamento, \"suporte\" e até WhatsApp Web. Os tipos, os sinais e como verificar antes de escanear.",
+  "Resposta imediata ao lead do portal, nutrição por perfil de busca, reativação da base fria e visita agendada sozinha.",
+  "Soluções piratas colocam seu número em risco de banimento. Entenda o que muda quando o bot roda na API oficial da Meta — e por que isso importa para o seu negócio.",
+  "Templates de mensagem do WhatsApp Business: o que a Meta aprova, o que rejeita e a estrutura que passa de primeira — pra disparo e automação.",
+  "Um número só atendido por toda a equipe — fila, histórico e supervisão de verdade na API oficial.",
+  "Vender peças no WhatsApp: da foto da peça à entrega",
+  "Você não precisa trocar de ERP para automatizar. Os três caminhos técnicos: API, banco de dados e automação de interface.",
+  "JSONLD: ...goritmo Vivo\",         \"description\": \"Guias práticos sobre automação com IA, chatbot para WhatsApp, voicebot e integração de sis",
+  "JSONLD: ...s sobre automação com IA, chatbot para WhatsApp, voicebot e integração de sistemas.\",         \"inLanguage\": \"pt-BR\",         \"publ"
+ ],
+ "fr\\blog\\mavix-comment-ca-marche.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Comment ça passe en production",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "Mavix : comment ça marche",
+  "Mavix : comment ça marche | Algoritmo Vivo",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients.",
+  "JSONLD: ...-marche.html#article\",         \"headline\": \"Mavix : comment ça marche\",         \"description\": \"Dans les coulisses de Mavi",
+  "JSONLD: ...@type\": \"ListItem\", \"position\": 3, \"name\": \"Mavix : comment ça marche\", \"item\": \"https://algoritmovivo.com.br/fr/blog/mavi"
+ ],
+ "fr\\blog\\numero-banni-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "C'est plus sûr que l'app classique, mais ça reste lié à un téléphone et soumis aux mêmes règles anti-spam. Pour une activité critique — plusieurs agents, volume, historique — l'API officielle est la voie structurelle : elle tourne sur serveur, pas sur un appareil.",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients.",
+  "JSONLD: ...,         \"text\": \"C'est plus sûr que l'app classique, mais ça reste lié à un téléphone et soumis aux mêmes règles anti-sp"
+ ],
+ "fr\\blog\\plusieurs-agents-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "Mavix résout exactement ça :",
+  "WhatsApp Business permet jusqu'à 4 appareils sur le même numéro — ça dépanne, mais sans file, sans transfert et sans supervision : chaque message apparaît pour tout le monde et personne ne sait qui a pris quoi. Et les outils qui se connectent via QR code exposent votre numéro au bannissement — on explique le risque",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients."
+ ],
+ "fr\\blog\\recuperer-commande-abandonnee-whatsapp.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Envoyer juste « salut, ça va ? » :",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "Le client a choisi le produit, donné l'adresse, même demandé le mode de paiement — et a disparu. En e-commerce, on appelle ça l'abandon de panier ; sur WhatsApp, c'est la commande presque conclue laissée derrière. Et le chiffre est brutal : la plupart des paniers commencés ne deviennent jamais des achats. Mais une bonne partie revient —",
+  "sans mentionner l'article, ça devient un message générique ignorable.",
+  "Ça marche pour les services, pas juste les produits ?",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients.",
+  "JSONLD: ...   }     },     {       \"@type\": \"Question\",       \"name\": \"Ça marche pour les services, pas juste les produits ?\",       "
+ ],
+ "fr\\blog\\reduire-absences-cliniques.html": [
+  "(essentiel — un numéro de clinique banni, c'est un désastre). Puis ça évolue vers la replanification, la liste d'attente et même un",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "La bonne nouvelle : c'est l'un des problèmes les plus faciles à résoudre avec l'automatisation. Ça n'exige ni changement de système, ni embauche supplémentaire.",
+  "Le schéma classique de l'accueil manuel : quelqu'un appelle la veille pour confirmer. Dans les cliniques avec du volume, ça mange des heures d'équipe et ne couvre quand même pas tout le monde.",
+  "Point important : ça fonctionne",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients."
+ ],
+ "fr\\blog\\relance-devis-automatique.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "anticipez le doute qu'il n'a pas posé. « Beaucoup demandent {garantie/délai/mensualité} — dans votre cas ça marche comme ça : {réponse}. »",
+  "Ça marche même mieux : le gros ticket exige plus de touches avant la décision, et l'erreur la plus chère est d'oublier de revenir. L'automatisation garantit la cadence ; la négociation finale reste humaine — et c'est là que votre équipe entre avec le contexte déjà chaud.",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients.",
+  "JSONLD: ...eptedAnswer\": {         \"@type\": \"Answer\",         \"text\": \"Ça marche même mieux : le gros ticket exige plus de touches av"
+ ],
+ "fr\\blog\\templates-meta-whatsapp.html": [
+  ": « Bonjour {{1}}, à propos de votre commande au Magasin X... » — le client sait d'où ça vient.",
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "« si je recevais ça d'un numéro que je connais, je trouverais ça OK ou spam ? »",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients."
+ ],
+ "fr\\blog\\whatsapp-flows.html": [
+  "Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203",
+  "Fait avec 💚 à São Luís - MA, Brésil",
+  "Toutes les entreprises ont vécu ça : le client veut réserver/deviser/s'inscrire, vous envoyez un lien — et la conversation meurt là.",
+  "résout ça en mettant le formulaire",
+  "— entreprise spécialisée en automatisation IA et systèmes omnicanal, créatrice de la plateforme Mavix. De São Luís - MA, Brésil, vers le monde. Arrêtez de perdre des clients."
+ ],
+ "pt\\blog\\api-oficial-vs-baileys.html": [
+  ": não tem a quem recorrer — você usou um método não-autorizado."
+ ],
+ "pt\\blog\\chatbot-whatsapp-api-oficial.html": [
+  "(hoje chamada de WhatsApp Business Platform) é o canal que a Meta abriu oficialmente para empresas automatizarem o atendimento. Em vez de conectar um celular ou emular um navegador, o sistema conversa diretamente com os servidores da Meta — com contrato, regras claras e garantia de funcionamento.",
+  "Se você pesquisou \"chatbot para WhatsApp\" nos últimos anos, já viu de tudo: extensões de navegador, plataformas que pedem para escanear um QR code, scripts que simulam o WhatsApp Web. Todas funcionam — até o dia em que o número da sua empresa é banido e você perde o canal que seus clientes conhecem.",
+  "a equipe inteira atende no mesmo número, com fila e histórico centralizados.",
+  "um celular conectado só suporta sessões limitadas."
+ ],
+ "pt\\blog\\chatbot-whatsapp-sem-codigo.html": [
+  "Você torna-se o programador:"
+ ],
+ "pt\\blog\\cliente-nao-responde-whatsapp.html": [
+  "\"vi que você perguntou do {item}\" — genérico demais parece robô",
+  "Depois do terceiro toque sem resposta, o cliente vai pra base de nutrição: recebe conteúdo ou reativação daqui a 30-60 dias, não cobrança. O problema é operacional: quem atende 30 conversas por dia não lembra de dar 3 toques em 30 pessoas. É aí que o follow-up vira automação — a IA executa a cadência por você, respeitando resposta, contexto e opt-out.",
+  "Estudos de vendas apontam que a maioria dos contatos precisa de 3 a 5 toques pra fechar — mas a maioria dos vendedores desiste no primeiro. O cliente que some normalmente está em uma destas situações:",
+  "Por que o cliente some (e não é o que você pensa)",
+  "Você respondeu rápido, tirou a dúvida, mandou preço — e o cliente desapareceu. Sem \"não\", sem \"vou pensar\", só silêncio. Isso não é desinteresse: é a regra do jogo. A maioria dos orçamentos morre não por preço, mas porque"
+ ],
+ "pt\\blog\\follow-up-orcamento-automatico.html": [
+  "Funciona até melhor: ticket alto exige mais toques antes da decisão, e o erro mais caro é esquecer de voltar. A automação garante a cadência; a negociação final continua humana — e é aí que sua equipe entra com o contexto já quente.",
+  "O cliente que pede orçamento está comparando — você, o concorrente e a opção mais barata de todas:",
+  "JSONLD: ...dência; a negociação final continua humana — e é aí que sua equipe entra com o contexto já quente.\"       }     },     {      "
+ ],
+ "pt\\blog\\ia-para-clinicas.html": [
+  "A recepção continua essencial — pro acolhimento, pro caso delicado, pra quem está na sala de espera. A IA absorve o volume repetitivo que hoje consome o dia inteiro, e a clínica atende mais pacientes com a mesma equipe. É o que entregamos com o",
+  "Aceita para agenda e logística — que é o que ele quer resolver rápido. Questão clínica vai para a equipe. O paciente percebe é que a clínica atende rápido e não esquece dele.",
+  "Faz triagem inicial e encaminha urgências pra equipe;",
+  "IA para clínicas: a performance de atendimento que sua equipe não alcança sozinha",
+  "Performance sem aumentar equipe",
+  "mesma equipe",
+  "JSONLD: ... o que ele quer resolver rápido. Questão clínica vai para a equipe. O paciente percebe é que a clínica atende rápido e não esq"
+ ],
+ "pt\\blog\\mavix-como-funciona.html": [
+  "A implantação é guiada e leva dias, não meses: conectamos seu número na API oficial, configuramos os fluxos e a IA com as informações do seu negócio, e sua equipe começa a operar com onboarding junto. Sem troca de número, sem parar a operação.",
+  "Não — a Mavi roda na web, acessada pelo navegador da equipe. O cliente continua no WhatsApp normal dele; nada muda do lado de fora.",
+  "Sim — é a base da plataforma: a API oficial permite que equipe inteira e IA operem o mesmo número comercial, com distribuição automática de conversas.",
+  "WhatsApp (API oficial), telefonia, SMS e redes sociais chegam na mesma caixa de entrada. O cliente escolhe o canal; você vê uma conversa só.",
+  "JSONLD: ...\": \"Sim — é a base da plataforma: a API oficial permite que equipe inteira e IA operem o mesmo número comercial, com distribui",
+  "JSONLD: ...ext\": \"Não — a Mavi roda na web, acessada pelo navegador da equipe. O cliente continua no WhatsApp normal dele; nada muda do l"
+ ],
+ "pt\\blog\\numero-banido-whatsapp.html": [
+  "A Meta não publica número exato, mas a métrica chave é a taxa de bloqueio/denúncia por mensagem enviada — poucos por cento já deterioram a qualidade do número. Disparo pra quem nunca falou com você é o caminho mais rápido pra faixa vermelha.",
+  "Instagram, e-mail, telefone. A base de contatos exportada salva aqui — por isso backup de conversa importa.",
+  "Se o número da sua empresa é canal de receita, trate-o como infraestrutura — não como app de celular. É a mesma lógica que leva empresas à API oficial com plataformas como a Mavix.",
+  "Você abre o WhatsApp da empresa e encontra:",
+  "listas compradas ou disparos pra quem nunca falou com você geram denúncia — e denúncia acumulada derruba o número.",
+  "o WhatsApp pessoal de um funcionário carregando atendimento da empresa é um ponto único de falha — banido o celular, morre a operação.",
+  "É mais seguro que o app comum, mas continua dependente de um celular e sujeito às mesmas regras de anti-spam. Pra operação crítica — vários atendentes, volume, histórico — a API oficial é o caminho estrutural: roda em servidor, não em aparelho.",
+  "JSONLD: ...ram a qualidade do número. Disparo pra quem nunca falou com você é o caminho mais rápido pra faixa vermelha.\"       }     },",
+  "JSONLD: ... mais seguro que o app comum, mas continua dependente de um celular e sujeito às mesmas regras de anti-spam. Pra operação críti"
+ ],
+ "pt\\blog\\quanto-custa-automatizar-whatsapp.html": [
+  "A pergunta mais comum que recebemos — e a mais mal respondida da internet. Respostas vão de \"grátis\" a \"milhares por mês\", e as duas podem estar certas dependendo do que você está comparando. Vamos destrinchar o que realmente entra no preço.",
+  "Licença da plataforma, configuração dos fluxos, integração com seus sistemas, treinamento da equipe e suporte. Cuidado com preço que esconde taxa por conversa ou cobra a 'implantação' separada depois.",
+  "Some as horas que sua equipe gasta hoje respondendo as mesmas perguntas, qualificando leads e fazendo follow-up manual. Multiplique pelo custo-hora. Na prática, quem recebe volume razoável de mensagens recupera o investimento em semanas — e o resto é escala sem contratar.",
+  "Some o custo do que se perde hoje: leads sem resposta, horas de equipe em pergunta repetida, faltas sem confirmação, cobrança manual. A automação que custa menos que essa soma se paga sozinha.",
+  "a interface onde sua equipe responde — fila, multi-atendente, histórico. Plataformas como o Mavix cobram mensalidade por esse conjunto.",
+  "o pacote completo — IA respondendo, funil automático, sistema integrado. Mensalidade maior, mas é o que substitui horas de equipe.",
+  "— volume de mensagens, canais e integrações que você precisa, sem compromisso.",
+  "JSONLD: ...ão dos fluxos, integração com seus sistemas, treinamento da equipe e suporte. Cuidado com preço que esconde taxa por conversa ",
+  "JSONLD: ... o custo do que se perde hoje: leads sem resposta, horas de equipe em pergunta repetida, faltas sem confirmação, cobrança manu"
+ ],
+ "pt\\blog\\recuperar-pedido-abandonado-whatsapp.html": [
+  "\"Oi {nome}, vi que o {produto} ficou separado pra você. Ficou alguma dúvida pra fechar?\" A maioria das vendas recuperadas sai aqui — às vezes era só uma dúvida de frete.",
+  "ofereça o caminho curto. \"O {produto} ainda tá reservado. Quer que eu já monte o pedido com {forma de pagamento} pra você só confirmar?\""
+ ],
+ "pt\\blog\\reduzir-faltas-clinicas.html": [
+  "O padrão clássico da recepção manual: alguém liga um dia antes para confirmar. Em clínicas com volume, isso consome horas da equipe e ainda assim não cobre todo mundo."
+ ],
+ "pt\\blog\\templates-meta-whatsapp.html": [
+  "A categoria importa porque muda o custo por mensagem e a chance de aprovação — e a Meta recategoriza automaticamente se achar que você classificou errado.",
+  "Não — dentro da janela de 24h (cliente mandou mensagem nas últimas 24h) você responde livre. Template só é obrigatório pra iniciar conversa fora da janela: disparo, lembrete, notificação.",
+  "JSONLD: ... da janela de 24h (cliente mandou mensagem nas últimas 24h) você responde livre. Template só é obrigatório pra iniciar conve"
+ ],
+ "pt\\blog\\whatsapp-flows.html": [
+  "Toda empresa já passou por isso: cliente quer agendar/orçar/cadastrar, você manda um link — e a conversa morre ali.",
+  "JSONLD: ...pp Flows é o formulário nativo do WhatsApp: agendar, orçar, cadastrar sem o cliente sair da conversa — e sem o abandono do link e"
+ ]
+}

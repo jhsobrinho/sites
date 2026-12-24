@@ -1,10 +1,12 @@
 # -*- coding: utf-8 -*-
 # Poda titles >60 e descriptions >155 em todo mavix/public (idempotente).
 # Rodar depois de qualquer gerador (gen_mavix_i18n.py, gen_nichos*.py).
-import io, re, os, glob, json
+import io, re, os, glob, json, sys
 
-MV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..",
-                  "mavix", "public")
+# uso: python _trim_meta.py [pasta-raiz]  (default: mavix/public)
+MV = (sys.argv[1] if len(sys.argv) > 1 else
+      os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..",
+                   "mavix", "public"))
 MAX_T, MAX_D = 60, 155
 
 def trim_title(t):

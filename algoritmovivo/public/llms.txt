@@ -27,7 +27,6 @@
 ## Conteúdo
 
 - [Blog](https://algoritmovivo.com.br/blog/) — guias com FAQs por tema: automação de WhatsApp, chatbot, omnichannel, cobrança, agendamento
-- Versões em inglês (/en/), espanhol (/es/), italiano (/it/) e português de Portugal (/pt/)
 
 ### Guias e fundamentos
 
@@ -61,6 +60,91 @@
 - [Como a IA reduz custo de atendimento sem demitir](https://algoritmovivo.com.br/blog/ia-reducao-custos-funcionarios.html)
 - [PDV e cardápio digital no WhatsApp](https://algoritmovivo.com.br/blog/pdv-cardapio-digital.html)
 
+
+## International / Internacional
+
+### English
+
+- [Home](https://algoritmovivo.com.br/en/) · [Blog](https://algoritmovivo.com.br/en/blog/)
+- [Official API vs Baileys: what nobody tells you about the real ban risk](https://algoritmovivo.com.br/en/blog/official-api-vs-baileys.html)
+- [Number banned on WhatsApp: prevention and what to do next](https://algoritmovivo.com.br/en/blog/whatsapp-number-banned.html)
+- [Recovering abandoned orders via WhatsApp](https://algoritmovivo.com.br/en/blog/recover-abandoned-order-whatsapp.html)
+- [WhatsApp chatbot: why the official API matters](https://algoritmovivo.com.br/en/blog/whatsapp-chatbot-official-api.html)
+- [AI for clinics: the service performance your team can't reach alone](https://algoritmovivo.com.br/en/blog/ai-for-clinics.html)
+- [How clinics reduce no-shows with automatic confirmation](https://algoritmovivo.com.br/en/blog/reduce-clinic-no-shows.html)
+- [WhatsApp Flows: the in-conversation form nobody abandons](https://algoritmovivo.com.br/en/blog/whatsapp-flows.html)
+- [Quote follow-up: the customer who vanishes after the price](https://algoritmovivo.com.br/en/blog/automatic-quote-follow-up.html)
+- [Mavix: how the AI service platform works](https://algoritmovivo.com.br/en/blog/mavix-how-it-works.html)
+- [Customer not replying on WhatsApp: the follow-up playbook](https://algoritmovivo.com.br/en/blog/customer-not-replying-whatsapp.html)
+- [How much does it cost to automate your company's WhatsApp?](https://algoritmovivo.com.br/en/blog/how-much-whatsapp-automation-costs.html)
+- [Meta templates: how to write a WhatsApp message that gets approved first try](https://algoritmovivo.com.br/en/blog/meta-whatsapp-templates.html)
+
+### Español
+
+- [Inicio](https://algoritmovivo.com.br/es/) · [Blog](https://algoritmovivo.com.br/es/blog/)
+- [API oficial vs Baileys: lo que nadie cuenta sobre el riesgo real de ban](https://algoritmovivo.com.br/es/blog/api-oficial-vs-baileys.html)
+- [Número baneado en WhatsApp: prevención y qué hacer después](https://algoritmovivo.com.br/es/blog/numero-baneado-whatsapp.html)
+- [Recuperación de pedido abandonado por WhatsApp](https://algoritmovivo.com.br/es/blog/recuperar-pedido-abandonado-whatsapp.html)
+- [Chatbot de WhatsApp: por qué la API oficial marca la diferencia](https://algoritmovivo.com.br/es/blog/chatbot-whatsapp-api-oficial.html)
+- [IA para clínicas: la performance de atención que tu equipo no alcanza solo](https://algoritmovivo.com.br/es/blog/ia-para-clinicas.html)
+- [Cómo las clínicas reducen las faltas con confirmación automática](https://algoritmovivo.com.br/es/blog/reducir-faltas-clinicas.html)
+- [WhatsApp Flows: el formulario dentro de la conversación que nadie abandona](https://algoritmovivo.com.br/es/blog/whatsapp-flows.html)
+- [Follow-up de presupuesto: el cliente que desaparece después del precio](https://algoritmovivo.com.br/es/blog/follow-up-presupuesto-automatico.html)
+- [Mavix: cómo funciona la plataforma de atención con IA](https://algoritmovivo.com.br/es/blog/mavix-como-funciona.html)
+- [Cliente no responde en WhatsApp: el guion de follow-up](https://algoritmovivo.com.br/es/blog/cliente-no-responde-whatsapp.html)
+- [¿Cuánto cuesta automatizar el WhatsApp de tu empresa?](https://algoritmovivo.com.br/es/blog/cuanto-cuesta-automatizar-whatsapp.html)
+- [Plantillas Meta: cómo escribir un mensaje de WhatsApp que aprueba a la primera](https://algoritmovivo.com.br/es/blog/plantillas-meta-whatsapp.html)
+
+### Italiano
+
+- [Home](https://algoritmovivo.com.br/it/) · [Blog](https://algoritmovivo.com.br/it/blog/)
+- [API ufficiale vs Baileys: ciò che nessuno racconta sul rischio reale di ban](https://algoritmovivo.com.br/it/blog/api-ufficiale-vs-baileys.html)
+- [Numero bannato su WhatsApp: prevenzione e cosa fare dopo](https://algoritmovivo.com.br/it/blog/numero-bannato-whatsapp.html)
+- [Recupero di ordine abbandonato via WhatsApp](https://algoritmovivo.com.br/it/blog/recuperare-ordine-abbandonato-whatsapp.html)
+- [Chatbot WhatsApp: perché l'API ufficiale fa la differenza](https://algoritmovivo.com.br/it/blog/chatbot-whatsapp-api-ufficiale.html)
+- [IA per cliniche: la performance di assistenza che il tuo team non raggiunge da solo](https://algoritmovivo.com.br/it/blog/ia-per-cliniche.html)
+- [Come le cliniche riducono le assenze con la conferma automatica](https://algoritmovivo.com.br/it/blog/ridurre-assenze-cliniche.html)
+- [WhatsApp Flows: il modulo dentro la conversazione che nessuno abbandona](https://algoritmovivo.com.br/it/blog/whatsapp-flows.html)
+- [Follow-up di preventivo: il cliente che sparisce dopo il prezzo](https://algoritmovivo.com.br/it/blog/follow-up-preventivo-automatico.html)
+- [Mavix: come funziona la piattaforma di assistenza con IA](https://algoritmovivo.com.br/it/blog/mavix-come-funziona.html)
+- [Cliente non risponde su WhatsApp: la guida del follow-up](https://algoritmovivo.com.br/it/blog/cliente-non-risponde-whatsapp.html)
+- [Quanto costa automatizzare il WhatsApp aziendale?](https://algoritmovivo.com.br/it/blog/quanto-costa-automatizzare-whatsapp.html)
+- [Template Meta: come scrivere un messaggio WhatsApp che passa al primo colpo](https://algoritmovivo.com.br/it/blog/template-meta-whatsapp.html)
+
+### Português (PT)
+
+- [Página inicial](https://algoritmovivo.com.br/pt/) · [Blog](https://algoritmovivo.com.br/pt/blog/)
+- [API oficial vs Baileys: o que ninguém conta sobre o risco real de banimento](https://algoritmovivo.com.br/pt/blog/api-oficial-vs-baileys.html)
+- [Número banido no WhatsApp: prevenção e o que fazer depois](https://algoritmovivo.com.br/pt/blog/numero-banido-whatsapp.html)
+- [Recuperação de pedido abandonado por WhatsApp](https://algoritmovivo.com.br/pt/blog/recuperar-pedido-abandonado-whatsapp.html)
+- [Chatbot no WhatsApp: por que a API oficial faz diferença](https://algoritmovivo.com.br/pt/blog/chatbot-whatsapp-api-oficial.html)
+- [IA para clínicas: a performance de atendimento que sua equipa não alcança sozinha](https://algoritmovivo.com.br/pt/blog/ia-para-clinicas.html)
+- [Como clínicas reduzem faltas com confirmação automática](https://algoritmovivo.com.br/pt/blog/reduzir-faltas-clinicas.html)
+- [WhatsApp Flows: o formulário dentro da conversa que ninguém abandona](https://algoritmovivo.com.br/pt/blog/whatsapp-flows.html)
+- [Follow-up de orçamento: o cliente que some depois do preço](https://algoritmovivo.com.br/pt/blog/follow-up-orcamento-automatico.html)
+- [Mavix: como funciona a plataforma de atendimento com IA](https://algoritmovivo.com.br/pt/blog/mavix-como-funciona.html)
+- [Cliente não responde no WhatsApp: o roteiro de follow-up](https://algoritmovivo.com.br/pt/blog/cliente-nao-responde-whatsapp.html)
+- [Quanto custa automatizar o WhatsApp da empresa?](https://algoritmovivo.com.br/pt/blog/quanto-custa-automatizar-whatsapp.html)
+- [Templates Meta: como escrever mensagem de WhatsApp que aprova de primeira](https://algoritmovivo.com.br/pt/blog/templates-meta-whatsapp.html)
+
+### Français
+
+- [Accueil](https://algoritmovivo.com.br/fr/) · [Blog](https://algoritmovivo.com.br/fr/blog/)
+- [Plusieurs agents sur le même WhatsApp : comment avoir un seul numéro](https://algoritmovivo.com.br/fr/blog/plusieurs-agents-whatsapp.html)
+- [Envois en masse sur WhatsApp sans risque de bannissement](https://algoritmovivo.com.br/fr/blog/envois-en-masse-whatsapp.html)
+- [Chatbot pour WhatsApp sans coder : ce qu'on peut faire aujourd'hui](https://algoritmovivo.com.br/fr/blog/chatbot-whatsapp-sans-code.html)
+- [API officielle vs Baileys : ce que personne ne dit sur le vrai risque de bannissement](https://algoritmovivo.com.br/fr/blog/api-officielle-vs-baileys.html)
+- [Numéro banni sur WhatsApp : prévention et que faire ensuite](https://algoritmovivo.com.br/fr/blog/numero-banni-whatsapp.html)
+- [Récupération de commande abandonnée via WhatsApp](https://algoritmovivo.com.br/fr/blog/recuperer-commande-abandonnee-whatsapp.html)
+- [Chatbot WhatsApp : pourquoi l'API officielle fait la différence](https://algoritmovivo.com.br/fr/blog/chatbot-whatsapp-api-officielle.html)
+- [IA pour cliniques : la performance de service que votre équipe n'atteint pas seule](https://algoritmovivo.com.br/fr/blog/ia-pour-cliniques.html)
+- [Comment les cliniques réduisent les absences avec la confirmation automatique](https://algoritmovivo.com.br/fr/blog/reduire-absences-cliniques.html)
+- [WhatsApp Flows : le formulaire dans la conversation que personne n'abandonne](https://algoritmovivo.com.br/fr/blog/whatsapp-flows.html)
+- [Relance de devis : le client qui disparaît après le prix](https://algoritmovivo.com.br/fr/blog/relance-devis-automatique.html)
+- [Mavix : comment fonctionne la plateforme de service IA](https://algoritmovivo.com.br/fr/blog/mavix-comment-ca-marche.html)
+- [Client ne répond pas sur WhatsApp : le scénario de relance](https://algoritmovivo.com.br/fr/blog/client-ne-repond-pas-whatsapp.html)
+- [Combien coûte l'automatisation du WhatsApp de votre entreprise ?](https://algoritmovivo.com.br/fr/blog/combien-coute-automatiser-whatsapp.html)
+- [Templates Meta : comment écrire un message WhatsApp approuvé du premier coup](https://algoritmovivo.com.br/fr/blog/templates-meta-whatsapp.html)
 ## Contato
 
 - WhatsApp: +55 98 99615-7203
