@@ -51,6 +51,28 @@
 - [Golpe da falsa atualização de WhatsApp — alerta e checklist](https://mavix-ai.com.br/blog/golpe-atualizacao-falsa-whatsapp.html)
 - [Dados de TikTok LIVE para agências de criadores](https://mavix-ai.com.br/blog/dados-tiktok-live-agencias.html)
 
+### WhatsApp e API Meta
+
+- [API oficial vs Baileys](https://mavix-ai.com.br/blog/api-oficial-vs-baileys.html)
+- [Templates Meta no WhatsApp](https://mavix-ai.com.br/blog/templates-meta-whatsapp.html)
+- [WhatsApp Flows](https://mavix-ai.com.br/blog/whatsapp-flows.html)
+- [Selo verde do WhatsApp](https://mavix-ai.com.br/blog/selo-verde-whatsapp.html)
+- [WhatsApp comercial clonado](https://mavix-ai.com.br/blog/whatsapp-comercial-clonado.html)
+- [Número banido no WhatsApp](https://mavix-ai.com.br/blog/numero-banido-whatsapp.html)
+- [Golpe do Pix com comprovante falso](https://mavix-ai.com.br/blog/golpe-pix-falso-comprovante.html) · [Golpe do QR code falso](https://mavix-ai.com.br/blog/golpe-qr-code-falso.html)
+
+### Vendas e operação
+
+- [Cliente não responde no WhatsApp](https://mavix-ai.com.br/blog/cliente-nao-responde-whatsapp.html)
+- [Follow-up de orçamento automático](https://mavix-ai.com.br/blog/follow-up-de-orcamento-automatico.html)
+- [Recuperar pedido abandonado no WhatsApp](https://mavix-ai.com.br/blog/recuperar-pedido-abandonado-whatsapp.html)
+- [Atendimento omnichannel](https://mavix-ai.com.br/blog/atendimento-omnichannel.html)
+
+### Atualidade
+
+- [IA em português do cliente — registro de linguagem e conversão](https://mavix-ai.com.br/blog/ia-portugues-do-cliente.html)
+- [Reforma tributária para serviços e atendimento](https://mavix-ai.com.br/blog/reforma-tributaria-servicos-atendimento.html)
+
 ### IA por segmento
 
 - [Clínicas](https://mavix-ai.com.br/blog/ia-para-clinicas.html) · [Dentistas](https://mavix-ai.com.br/blog/ia-para-dentistas.html) · [Reduzir faltas](https://mavix-ai.com.br/blog/reduzir-faltas-clinicas.html)
@@ -59,12 +81,25 @@
 - [Imobiliárias](https://mavix-ai.com.br/blog/automacao-para-imobiliarias.html) · [Automação de marketing imobiliário](https://mavix-ai.com.br/blog/automacao-de-marketing-imobiliario.html)
 - [Contabilidade](https://mavix-ai.com.br/blog/ia-na-contabilidade.html) · [Cobrança automática para contadores](https://mavix-ai.com.br/blog/cobranca-automatica-para-contadores.html) · [Automação para contabilidade](https://mavix-ai.com.br/blog/automacao-para-contabilidade.html)
 - [Escolas](https://mavix-ai.com.br/blog/automacao-para-escolas.html) · [Academias](https://mavix-ai.com.br/blog/ia-para-academias.html) · [Petshops](https://mavix-ai.com.br/blog/ia-para-petshops.html) · [Estética e salões](https://mavix-ai.com.br/blog/ia-para-estetica-e-saloes.html) · [Lanchonetes e pizzarias](https://mavix-ai.com.br/blog/ia-para-lanchonetes-pizzarias.html) · [Advocacia](https://mavix-ai.com.br/blog/automacao-para-advocacia.html)
+- [Farmácias](https://mavix-ai.com.br/blog/ia-para-farmacias.html) · [Óticas](https://mavix-ai.com.br/blog/ia-para-oticas.html) · [Clínicas veterinárias](https://mavix-ai.com.br/blog/ia-para-clinicas-veterinarias.html) · [Escolas de idiomas](https://mavix-ai.com.br/blog/ia-para-escolas-de-idiomas.html)
+- [Assistências técnicas](https://mavix-ai.com.br/blog/ia-para-assistencias-tecnicas.html) · [Oficinas mecânicas](https://mavix-ai.com.br/blog/ia-para-oficinas-mecanicas.html) · [Transportadoras](https://mavix-ai.com.br/blog/ia-para-transportadoras.html) · [Corretoras de seguros](https://mavix-ai.com.br/blog/ia-para-corretoras-de-seguros.html)
+- [Condomínios](https://mavix-ai.com.br/blog/ia-para-condominios.html) · [Móveis planejados](https://mavix-ai.com.br/blog/ia-para-moveis-planejados.html) · [Buffets e eventos](https://mavix-ai.com.br/blog/ia-para-buffets-e-eventos.html)
 
 ### Operação e custos
 
 - [Escala 6x1 e custo com pessoal](https://mavix-ai.com.br/blog/escala-6x1-custos-pessoal.html)
 - [Redução de custos com atendimento](https://mavix-ai.com.br/blog/ia-reducao-custos-funcionarios.html)
 - [Cardápio digital + PDV](https://mavix-ai.com.br/blog/pdv-cardapio-digital.html)
+
+## Internacional
+
+O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, Français), cada um com home, blog e a landing de WhatsApp + 13 landing pages de nicho sob /<locale>/lp/whatsapp/<nicho>/:
+
+- [English](https://mavix-ai.com.br/en/) · [blog](https://mavix-ai.com.br/en/blog/) · [WhatsApp LP](https://mavix-ai.com.br/en/lp/whatsapp/)
+- [Español](https://mavix-ai.com.br/es/) · [blog](https://mavix-ai.com.br/es/blog/) · [WhatsApp LP](https://mavix-ai.com.br/es/lp/whatsapp/)
+- [Italiano](https://mavix-ai.com.br/it/) · [blog](https://mavix-ai.com.br/it/blog/) · [WhatsApp LP](https://mavix-ai.com.br/it/lp/whatsapp/)
+- [Português (Portugal)](https://mavix-ai.com.br/pt/) · [blog](https://mavix-ai.com.br/pt/blog/) · [WhatsApp LP](https://mavix-ai.com.br/pt/lp/whatsapp/)
+- [Français](https://mavix-ai.com.br/fr/) · [blog](https://mavix-ai.com.br/fr/blog/) · [WhatsApp LP](https://mavix-ai.com.br/fr/lp/whatsapp/)
 
 ## Empresa
 
