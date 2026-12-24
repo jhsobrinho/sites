@@ -432,7 +432,7 @@ META_T = {
 BLOGIDX_T = {
 "title": {"en":"Blog — Mavi: AI customer service, WhatsApp and automation","es":"Blog — Mavi: atención con IA, WhatsApp y automatización","it":"Blog — Mavi: assistenza con IA, WhatsApp e automazione","pt":"Blog — Mavi: atendimento com IA, WhatsApp e automação"},
 "desc": {"en":"Practical guides on AI customer service, WhatsApp Business and automation for companies that want to sell more and serve better.","es":"Guías prácticas sobre atención con IA, WhatsApp Business y automatización para empresas que quieren vender más y atender mejor.","it":"Guide pratiche su assistenza con IA, WhatsApp Business e automazione per aziende che vogliono vendere di più e assistere meglio.","pt":"Guias práticos sobre atendimento com IA, WhatsApp Business e automação para empresas que querem vender mais e atender melhor."},
-"heading": {"en":"Blog","es":"Blog","it":"Blog","pt":"Blog"},
+"heading": {"en":"Mavi Blog","es":"Blog de Mavi","it":"Blog di Mavi","pt":"Blog da Mavi","fr":"Blog de Mavi"},
 "sub": {"en":"Guides and practical content on AI, WhatsApp and customer service automation.","es":"Guías y contenido práctico sobre IA, WhatsApp y automatización de la atención.","it":"Guide e contenuti pratici su IA, WhatsApp e automazione dell'assistenza.","pt":"Guias e conteúdo prático sobre IA, WhatsApp e automação de atendimento."},
 "read": {"en":"Read →","es":"Leer →","it":"Leggi →","pt":"Ler →"},
 "back": {"en":"Back to all posts","es":"Volver a todos los posts","it":"Torna a tutti i post","pt":"Voltar a todos os posts"},

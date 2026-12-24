@@ -57,7 +57,12 @@ def sectores(slug):
 
 
 def fix_mae(html):
-    """Corrige a mae ES: msgs do demo e wa links ainda em PT."""
+    """Corrige a mae ES: msgs do demo, wa links ainda em PT e profundidade
+    (mae esta em /es/lp/whatsapp/ -> raiz e ../../../; ../../ resolve em /es/)."""
+    # assets e secoes da raiz PT (nao existem em /es/)
+    html = html.replace('"../../assets', '"../../../assets')
+    for sec in ('solucoes/', 'ferramentas/', 'privacidade', 'termos-uso'):
+        html = html.replace('"../../' + sec, '"../../../' + sec)
     for old, new in WA_MAE:
         html = html.replace(old, new)
     d = SEG_ES['clinicas']  # mesma conversa demo da mae PT, em ES
@@ -111,7 +116,7 @@ def build(slug, d, base):
             '<span class="card__icon">%s</span>\n            <h3>%s</h3>\n            <p>%s</p>' % (icon, t, p),
             '<span class="card__icon">%s</span>\n            <h3>%s</h3>\n            <p>%s</p>' % (ni, nt, np_), 1)
     # faixa de sectores -> links irmaos ES
-    html = re.sub(r'<section aria-label="Segmentos".*?</section>', sectores(slug), html, count=1, flags=re.S)
+    html = re.sub(r'<section aria-label="(?:Sectores|Segmentos)[^"]*".*?</section>', sectores(slug), html, count=1, flags=re.S)
     return html
 
 

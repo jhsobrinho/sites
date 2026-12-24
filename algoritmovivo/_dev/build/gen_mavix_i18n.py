@@ -167,6 +167,18 @@ def build_post(slug, loc):
     h = h.replace('href="../../blog/"', 'href="/%s/blog/"' % loc)
     for s2, m in SLUGS.items():
         h = h.replace('href="../../blog/%s.html"' % s2, 'href="/%s/blog/%s.html"' % (loc, m[loc]))
+    # posts sem versao local -> aponta pro index do blog do idioma (evita 404)
+    h = re.sub(r'href="\.\./\.\./blog/[a-z0-9-]+\.html"', 'href="/%s/blog/"' % loc, h)
+    # links de posts irmaos no mesmo dir (href="slug-pt.html")
+    loc_slugs = {m[loc] for m in SLUGS.values()}
+    def _fix_rel(m):
+        s = m.group(1)
+        if s in SLUGS:
+            return 'href="%s.html"' % SLUGS[s][loc]
+        if s in loc_slugs:
+            return m.group(0)
+        return 'href="/%s/blog/"' % loc
+    h = re.sub(r'href="([a-z0-9-]+)\.html"', _fix_rel, h)
     h = h.replace('"item": "%s/"' % SITE, '"item": "%s/%s/"' % (SITE, loc))
     h = h.replace('"item": "%s/blog/"' % SITE, '"item": "%s/%s/blog/"' % (SITE, loc))
     h = h.replace('"inLanguage": "pt-BR"', '"inLanguage": "%s"' % L["lang"])
@@ -217,7 +229,7 @@ def build_blog_index(loc):
     h = h.replace('"item": "%s/blog/"' % SITE, '"item": "%s/%s/blog/"' % (SITE, loc))
     h = _switch(h, loc, 2)
     h = _t(h, [HOME_T] + list(POST_T.values()), loc)
-    h = re.sub(r'<h1>Blog Mavi</h1>', '<h1>' + BLOGIDX_T["heading"][loc] + ' Mavi</h1>', h)
+    h = re.sub(r'<h1>Blog Mavi</h1>', '<h1>' + BLOGIDX_T["heading"][loc] + '</h1>', h)
     h = re.sub(r'<span>Guias práticos[^<]*</span>', '<span>' + BLOGIDX_T["sub"][loc] + '</span>', h)
     d = os.path.join(MV, loc, "blog")
     os.makedirs(d, exist_ok=True)
@@ -236,7 +248,11 @@ def build_es_lp():
     h = h.replace('og:locale" content="pt_BR"', 'og:locale" content="es_ES"')
     h = re.sub(r'og:title" content="[^"]*"', 'og:title" content="' + LP_T["Quantos clientes você perdeu hoje?"]["es"] + '"', h, count=1)
     h = re.sub(r'og:description" content="[^"]*"', 'og:description" content="' + META_T["es-lp"]["desc"]["es"] + '"', h, count=1)
-    # links: solucoes/blog/ferramentas ficam em PT (prefixo ../../../ ja correto p/ /es/lp/whatsapp/)
+    # links: solucoes/blog/ferramentas ficam em PT — a mae ES esta um nivel mais
+    # fundo (/es/lp/whatsapp/), entao a raiz e ../../../ (nao ../../)
+    h = h.replace('"../../assets', '"../../../assets')
+    for sec in ('solucoes/', 'ferramentas/', 'privacidade', 'termos-uso'):
+        h = h.replace('"../../' + sec, '"../../../' + sec)
     nav, foot = lang_switcher("es")
     h = h.replace('</header>', nav + '\n</header>', 1)
     h = h.replace('<span>Feito com 💚 por', foot + '\n          <span>Feito com 💚 por', 1)
