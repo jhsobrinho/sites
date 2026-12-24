@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot de WhatsApp por la API oficial | Mavi</title>
+  <meta name="description" content="Un chatbot de WhatsApp solo es seguro en la API oficial de Meta. Entiende la diferencia con el QR pirata, lo que la API permite y cómo empezar sin perder el número." />
+  <link rel="canonical" href="https://mavix-ai.com.br/es/blog/chatbot-whatsapp-api-oficial.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/blog/chatbot-whatsapp-api-oficial.html" />
+  <link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/blog/whatsapp-chatbot-official-api.html" />
+  <link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/blog/chatbot-whatsapp-api-oficial.html" />
+  <link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/blog/chatbot-whatsapp-api-ufficiale.html" />
+  <link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/blog/chatbot-whatsapp-api-oficial.html" />
+  <link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/blog/chatbot-whatsapp-api-officielle.html" />
+  <link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/blog/chatbot-whatsapp-api-oficial.html" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#101418" />
+  <link rel="icon" type="image/png" sizes="48x48" href="../../assets/img/favicon-48.png" /><link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png" />
+  <meta name="google-site-verification" content="google3a3bd6ad4b521e66" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Mavi" />
+  <meta property="og:title" content="Chatbot de WhatsApp por la API oficial" />
+  <meta property="og:description" content="Un chatbot de WhatsApp solo es seguro en la API oficial de Meta. Entiende la diferencia con el QR pirata, lo que la API permite y cómo empezar sin perder el número." />
+  <meta property="og:url" content="https://mavix-ai.com.br/es/blog/chatbot-whatsapp-api-oficial.html" />
+  <meta property="og:image" content="https://mavix-ai.com.br/assets/img/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Chatbot no WhatsApp pela API oficial: o caminho sem risco de banimento" />
+  <meta name="twitter:description" content="Chatbot WhatsApp só é seguro na API oficial da Meta. Entenda a diferença pro QR pirata, o que a API permite e como começar sem perder o número." />
+  <meta name="twitter:image" content="https://mavix-ai.com.br/assets/img/og-image.png" />
+  <link rel="preconnect" href="https://www.googletagmanager.com" />
+  <link rel="preload" href="../../assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="../../assets/css/fonts.css?v=20261222" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Blog Mavi" href="https://mavix-ai.com.br/blog/feed.xml" />
+  <link rel="stylesheet" href="../../assets/css/style.min.css?v=20261222" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://mavix-ai.com.br/es/blog/chatbot-whatsapp-api-oficial.html#article",
+        "headline": "Chatbot no WhatsApp pela API oficial: o caminho sem risco de banimento",
+        "description": "Un chatbot de WhatsApp solo es seguro en la API oficial de Meta. Entiende la diferencia con el QR pirata, lo que la API permite y cómo empezar sin perder el número.",
+        "datePublished": "2026-12-22",
+        "dateModified": "2026-12-22",
+        "inLanguage": "es",
+        "author": { "@id": "https://mavix-ai.com.br/#organization" },
+        "publisher": { "@id": "https://mavix-ai.com.br/#organization" },
+        "mainEntityOfPage": "https://mavix-ai.com.br/es/blog/chatbot-whatsapp-api-oficial.html",
+        "image": "https://mavix-ai.com.br/assets/img/og-image.png"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://mavix-ai.com.br/es/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mavix-ai.com.br/es/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Chatbot de WhatsApp por la API oficial", "item": "https://mavix-ai.com.br/es/blog/chatbot-whatsapp-api-oficial.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+   <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"4EchFnQuSPkStQP58Qtx2H",debug:false});</script>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__links">
+        <a href="../../#contato">Acceso gestor</a>
+        <a href="../../#contato">Acceso agente</a>
+        <a href="../../#contato">Factura</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="../../" class="brand" aria-label="Mavi — início" title="Mavi — início">
+        <img src="../../assets/img/logo.png" alt="Logo da Mavi" class="brand__logo" width="44" height="44" />
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="../../#solucoes" class="nav__link">Soluciones</a></li>
+          <li><a href="../../#crm" class="nav__link">CRM</a></li>
+          <li><a href="./" class="nav__link">Blog</a></li>
+          <li><a href="../../#contato" class="nav__link">Contacto</a></li>
+        </ul>
+        <a href="../../#contato" class="btn btn--primary nav__cta">Habla con nosotros</a> <span class="nav__lang"><a href="/" hreflang="pt-BR" title="Português" aria-label="Português">🇧🇷</a><a href="/en/" hreflang="en" title="English" aria-label="English">🇺🇸</a><b title="Español">🇪🇸</b><a href="/it/" hreflang="it" title="Italiano" aria-label="Italiano">🇮🇹</a><a href="/pt/" hreflang="pt-PT" title="Português" aria-label="Português">🇵🇹</a><a href="/fr/" hreflang="fr" title="Français" aria-label="Français">🇫🇷</a></span>
+      </nav>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container page-head__inner">
+        <nav class="breadcrumb" aria-label="Trilha de navegação">
+          <a href="../../">Inicio</a>
+          <span class="sep">/</span>
+          <a href="./">Blog</a>
+          <span class="sep">/</span>
+          <span class="current">API oficial do WhatsApp</span>
+        </nav>
+        <h1>Chatbot de WhatsApp por la API oficial — el camino seguro</h1>
+        <div class="article-meta">
+          <time datetime="2026-12-22">22 de diciembre de 2026</time>
+          <span>6 min de lectura</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="servico-prose">
+          <p>Todo chatbot de WhatsApp entrega resultados parecidos en la superficie. La diferencia real está debajo: <strong>por qué puerta entra en WhatsApp</strong>. Y solo existe una puerta legítima — la API oficial de Meta.</p>
+          <h2>API oficial vs. el truco del QR</h2>
+          <ul>
+            <li><b>API oficial (Meta):</b> conexión autorizada, número verificado, templates aprobados, envíos permitidos y cero riesgo de baneo por automatización.</li>
+            <li><b>Apps piratas vía QR:</b> emulan WhatsApp Web. Funcionan hasta que Meta las detecta — y cuando detecta, el número cae. Con él caen el historial y la confianza de los clientes.</li>
+          </ul>
+          <h2>Lo que la API oficial habilita</h2>
+          <ul>
+            <li>Varios agentes y sistemas en el mismo número, simultáneos.</li>
+            <li>Envío proactivo con templates aprobados (recordatorio, cobranza, campaña).</li>
+            <li>Sello de verificación en el perfil — el cliente ve que es una empresa de verdad.</li>
+            <li>Automatización de verdad: IA, integraciones, colas — sin miedo a caídas.</li>
+          </ul>
+          <h2>Por dónde empezar</h2>
+          <p>No tienes que lidiar con la burocracia de Meta: Mavi ya funciona sobre la API oficial — la implementación es en días, con tu número actual migrado o uno nuevo. El riesgo técnico es nuestro.</p>
+          <h2>Preguntas frecuentes</h2>
+          <section class="faq">
+          <details class="faq__item">
+            <summary>¿Por qué importa tanto la API oficial?</summary>
+            <p>Porque es la única forma autorizada por Meta: número protegido, recursos homologados, sin riesgo de baneo. El truco del QR clonado pone todo el canal de ventas en riesgo permanente.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿La API oficial cuesta más caro?</summary>
+            <p>Hay un costo por conversación definido por Meta — menor que un agente más, e infinitamente menor que perder el número que tus clientes conocen.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Qué permite hacer la API oficial?</summary>
+            <p>Atención automatizada completa en la ventana de 24h, envío activo con templates aprobados, múltiples agentes en el mismo número e integraciones — todo dentro de las reglas.</p>
+          </details>
+          <details class="faq__item">
+            <summary>¿Cómo confirmo que Mavi usa la API oficial?</summary>
+            <p>Por el onboarding: verificación del número en el Business Manager de Meta y templates aprobados. Si fuera un truco, bastaría escanear un QR — no es el caso.</p>
+          </details>
+          </section>
+          <aside class="servico-cta">
+            <p>Automatización <b>sin apostar tu número</b>.</p>
+            <a href="../../solucoes/whatsapp-chatbot.html" class="btn btn--primary btn--lg">Ver WhatsApp + ChatBot</a>
+          </aside>
+          <aside><p style="border-left:3px solid var(--teal); padding:14px 18px; background:var(--paper-soft); border-radius:10px; font-size:14px;"><b>Sobre Mavi</b> — plataforma de atención con IA y omnicanal creada por <a href="https://algoritmovivo.com.br">Algoritmo Vivo</a> — de São Luís - MA, Brasil, para el mundo. Deja de perder clientes.</p></aside>
+          <nav class="related">
+            <a class="related__link" href="../../solucoes/whatsapp-chatbot.html"><b>WhatsApp + ChatBot</b><small>API oficial lista</small></a>
+            <a class="related__link" href="varios-agentes-whatsapp.html"><b>Vários atendentes</b><small>Un número, todo el equipo</small></a>
+            <a class="related__link" href="envios-masivos-whatsapp.html"><b>Disparo em massa</b><small>La forma correcta de enviar</small></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="../../assets/img/logo.png" alt="Logo da Mavi" class="footer__logo" width="44" height="44" loading="lazy" decoding="async" />
+        <p>Plataforma de atención con IA y omnicanal para empresas que quieren vender más y atender mejor.</p>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Soluciones</strong>
+        <a href="../../solucoes/agente-de-ia.html">Agente de IA</a>
+        <a href="../../solucoes/whatsapp-chatbot.html">WhatsApp + ChatBot</a>
+        <a href="../../solucoes/crm-embarcado.html">CRM integrado</a>
+        <a href="../../solucoes/plataforma-omnichannel.html">Omnichannel</a>
+        <a href="../../solucoes/voicebot.html">Voicebot</a>
+        <a href="../../solucoes/telefonia-voip.html">Telefonía VoIP</a>
+        <a href="../../solucoes/integracao-erp.html">Integración ERP</a>
+        <a href="../../solucoes/sistemas-clinicas.html">Sistemas de clínicas</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Institucional</strong>
+        <a href="../../#quem-somos">Quiénes somos</a>
+        <a href="./">Blog</a>
+        <a href="../../privacidade.html">Privacidad</a>
+        <a href="../../calculadora.html">Calculadora</a>
+        <a href="../../live/">Mavix Live</a>
+        <a href="../../termos-uso.html">Términos de uso</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Herramientas</strong>
+        <a href="../../ferramentas/gerador-de-link-whatsapp/">Generador de link de WhatsApp</a>
+        <a href="../../ferramentas/gerador-de-qr-code-whatsapp/">Generador de QR code</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-cobranca/">Mensaje de cobranza</a>
+        <a href="../../ferramentas/mensagens-prontas-whatsapp/">Mensajes listos</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-confirmacao/">Confirmación de cita</a>
+        <a href="../../ferramentas/calculadora-de-inadimplencia/">Calculadora de morosidad</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Contacto</strong>
+        <a href="mailto:contato@algoritmovivo.com.br">contato@algoritmovivo.com.br</a>
+        <a href="https://wa.me/5598996157203" target="_blank" rel="noopener">(98) 99615-7203</a>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <div class="container footer__bar-inner">
+        <span>© 2026 Mavi · CNPJ 58.647.562/0001-01 · Todos los derechos reservados.</span>
+        <span class="footer__nap">Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421, Brasil · (98) 99615-7203</span>
+          <span class="footer__lang"><a href="/" hreflang="pt-BR">🇧🇷 Português</a> · <a href="/en/" hreflang="en">🇺🇸 English</a> · <b>🇪🇸 Español</b> · <a href="/it/" hreflang="it">🇮🇹 Italiano</a> · <a href="/pt/" hreflang="pt-PT">🇵🇹 Português</a> · <a href="/fr/" hreflang="fr">🇫🇷 Français</a></span>
+          <span>Hecho con 💚 por <a href="https://algoritmovivo.com.br" target="_blank" rel="noopener">Algoritmo Vivo</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5598996157203" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp" title="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.1.2-.1.3-.3.5-.2.2-.4.4-.5.5-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.2.5.3.6.4.1.2.1.8-.1 1.4z"/></svg>
+  </a>
+
+  <div class="cookie-banner" id="cookie-banner" hidden>
+    <div class="cookie-banner__inner">
+      <p>🍪 Usamos cookies para medir accesos y mejorar el sitio, en conformidad con la LGPD. Ve nuestra <a href="../../privacidade.html">Política de Privacidad</a>.</p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--ghost" id="cookie-reject">Rechazar</button>
+        <button class="btn btn--primary" id="cookie-accept">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.MAVI_TRACKING = { gtmId: '', ga4Id: 'G-R67S4S8V2M' };
+  </script>
+  <script src="../../assets/js/tracking.min.js?v=20261222" defer></script>
+  <script src="../../assets/js/cookies.min.js?v=20261222" defer></script>
+  <script src="../../assets/js/main.min.js?v=20261221" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Por qué importa tanto la API oficial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Porque es la única forma autorizada por Meta: número protegido, recursos homologados, sin riesgo de baneo. El truco del QR clonado pone todo el canal de ventas en riesgo permanente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿La API oficial cuesta más caro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hay un costo por conversación definido por Meta — menor que un agente más, e infinitamente menor que perder el número que tus clientes conocen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué permite hacer la API oficial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Atención automatizada completa en la ventana de 24h, envío activo con templates aprobados, múltiples agentes en el mismo número e integraciones — todo dentro de las reglas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo confirmo que Mavi usa la API oficial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Por el onboarding: verificación del número en el Business Manager de Meta y templates aprobados. Si fuera un truco, bastaría escanear un QR — no es el caso."
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>

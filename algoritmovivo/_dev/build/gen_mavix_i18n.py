@@ -45,12 +45,23 @@ def apply_t(html, tdict, loc):
     for pt, tr in tdict.items():
         tr = tr if isinstance(tr, str) else tr[loc]
         html = html.replace(">" + pt + "<", ">" + tr + "<")
+        if '"' not in pt:
+            html = html.replace('"' + pt + '"', '"' + tr + '"')
     return html
 
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from i18n_dict import HOME_T, POST_T, META_T, BLOGIDX_T
 from _fr_map import FR as FRMAP
+
+# posts traduzidos fora do i18n_dict (i18n_p_*.py)
+import glob as _glob
+for _f in sorted(_glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "i18n_p_*.py"))):
+    _mod = __import__(os.path.basename(_f)[:-3])
+    POST_T.update(_mod.POST_T)
+    META_T.update(_mod.META_T)
+    if hasattr(_mod, "HOME_T"):
+        HOME_T.update(_mod.HOME_T)
 
 def _inject_fr():
     missing = []
@@ -74,6 +85,25 @@ _inject_fr()
 
 SLUGS = {s: t["slug"] for s, t in POST_T.items()}
 
+# data + tempo de leitura originais (PT) de cada post, p/ montar o meta do card
+POSTDATE = {
+ "varios-atendentes-whatsapp": ("21 de dezembro de 2026", "6 min de leitura"),
+ "disparo-em-massa-whatsapp": ("21 de dezembro de 2026", "6 min de leitura"),
+ "chatbot-whatsapp-sem-codigo": ("21 de dezembro de 2026", "6 min de leitura"),
+ "ia-portugues-do-cliente": ("24 de dezembro de 2026", "6 min de leitura"),
+ "reforma-tributaria-servicos-atendimento": ("24 de dezembro de 2026", "7 min de leitura"),
+ "quanto-custa-automatizar-whatsapp": ("22 de dezembro de 2026", "6 min de leitura"),
+ "chatbot-whatsapp-api-oficial": ("22 de dezembro de 2026", "6 min de leitura"),
+ "templates-meta-whatsapp": ("24 de dezembro de 2026", "5 min de leitura"),
+ "numero-banido-whatsapp": ("23 de dezembro de 2026", "5 min de leitura"),
+ "cliente-nao-responde-whatsapp": ("23 de dezembro de 2026", "5 min de leitura"),
+ "reduzir-faltas-clinicas": ("22 de dezembro de 2026", "5 min de leitura"),
+ "ia-para-clinicas": ("20 de dezembro de 2026", "5 min de leitura"),
+ "whatsapp-flows": ("24 de dezembro de 2026", "5 min de leitura"),
+ "follow-up-de-orcamento-automatico": ("23 de dezembro de 2026", "4 min de leitura"),
+ "mavix-como-funciona": ("22 de dezembro de 2026", "5 min de leitura"),
+}
+
 def _t(html, dicts, loc):
     # 1) text nodes (whitespace flexivel)  2) raw pass p/ strings longas (attrs, JSON-LD)
     for d in dicts:
@@ -88,6 +118,11 @@ def _t(html, dicts, loc):
                 continue
             if len(pt) >= 25:
                 html = html.replace(pt, tr[loc])
+                if '"' in pt:
+                    html = html.replace(pt.replace('"', '\\"'),
+                                        tr[loc].replace('"', '\\"'))
+            elif len(pt) >= 8 and '"' not in pt:
+                html = html.replace('"' + pt + '"', '"' + tr[loc] + '"')
     return html
 
 def _links_home(h):
@@ -161,11 +196,12 @@ def build_post(slug, loc):
     h = h.replace('%s/blog/%s.html' % (SITE, slug), '%s/%s/blog/%s.html' % (SITE, loc, lslug))
     # canonical + hreflang (pt-BR/x-default apontam pro post PT)
     old_can = '<link rel="canonical" href="%s/%s/blog/%s.html" />' % (SITE, loc, lslug)
-    new_can = (old_can + '\n'
-               '  <link rel="alternate" hreflang="%s" href="%s/%s/blog/%s.html" />\n'
-               '  <link rel="alternate" hreflang="pt-BR" href="%s/blog/%s.html" />\n'
-               '  <link rel="alternate" hreflang="x-default" href="%s/blog/%s.html" />'
-               % (L["lang"], SITE, loc, lslug, SITE, slug, SITE, slug))
+    block = ['<link rel="alternate" hreflang="pt-BR" href="%s/blog/%s.html" />' % (SITE, slug)]
+    for loc2 in LOCALES:
+        block.append('<link rel="alternate" hreflang="%s" href="%s/%s/blog/%s.html" />'
+                     % (LOCALES[loc2]["lang"], SITE, loc2, t["slug"][loc2]))
+    block.append('<link rel="alternate" hreflang="x-default" href="%s/blog/%s.html" />' % (SITE, slug))
+    new_can = old_can + '\n  ' + '\n  '.join(block)
     h = h.replace(old_can, new_can, 1)
     h = h.replace('og:locale" content="pt_BR"', 'og:locale" content="' + L["og"] + '"')
     # profundidade: /blog/ -> /loc/blog/
@@ -191,6 +227,11 @@ def build_post(slug, loc):
     h = h.replace('"inLanguage": "pt-BR"', '"inLanguage": "%s"' % L["lang"])
     h = _switch(h, loc, 2)
     h = _t(h, [HOME_T, t], loc)
+    # JSON-LD: description + breadcrumb do post
+    h = re.sub(r'("description": ")[^"]*(")',
+               lambda mm: mm.group(1) + META_T[slug]["desc"][loc] + mm.group(2), h)
+    h = re.sub(r'("position":\s*3[^}]*?"name":\s*")[^"]*(")',
+               lambda mm: mm.group(1) + t["title"][loc] + mm.group(2), h)
     d = os.path.join(MV, loc, "blog")
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, lslug + ".html"), "w", encoding="utf-8").write(h)
@@ -221,18 +262,17 @@ def build_blog_index(loc):
     # profundidade + links
     h = h.replace('href="../', 'href="../../').replace('src="../', 'src="../../')
     h = h.replace('href="../../index.html"', 'href="/%s/"' % loc)
-    DATEMETA = {"en":"December 22, 2026 · 6 min read","es":"22 de diciembre de 2026 · 6 min de lectura",
-                "it":"22 dicembre 2026 · 6 min di lettura","pt":"22 de dezembro de 2026 · 6 min de leitura",
-                "fr":"22 décembre 2026 · 6 min de lecture"}
     for s2, m in SLUGS.items():
         t = POST_T[s2]
+        dp, mp = POSTDATE.get(s2, ("22 de dezembro de 2026", "6 min de leitura"))
+        datemeta = HOME_T[dp][loc] + " · " + HOME_T[mp][loc]
         newcard = ('<a class="post-card" href="%s.html">\n'
                    '          <span class="post-card__tag">%s</span>\n'
                    '          <h2>%s</h2>\n'
                    '          <p>%s</p>\n'
                    '          <span class="post-card__meta">%s</span>\n'
                    '        </a>' % (m[loc], t["tag"][loc], t["title"][loc],
-                                    t["excerpt"][loc], DATEMETA[loc]))
+                                    t["excerpt"][loc], datemeta))
         h = re.sub(r'<a class="post-card" href="%s\.html">.*?</a>' % re.escape(s2),
                    lambda mm: newcard, h, flags=re.S)
     h = h.replace('href="../../blog/"', 'href="/%s/blog/"' % loc)
