@@ -1,0 +1,361 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-24T13:25:43+00:00",
+  "site": "https://noticias.voipsimples.com.br/",
+  "repo": "F:\\projetos_novos\\sites\\voipsimples",
+  "site_scan": {
+    "reachable": true,
+    "homepage": {
+      "url": "https://noticias.voipsimples.com.br/",
+      "final_url": "https://noticias.voipsimples.com.br/",
+      "status": 200,
+      "title": "VoipSimples Blog | SaaS e microSaaS em português",
+      "description": "Publicação sobre sistemas SaaS e microSaaS: fundamentos, métricas, escolha de ferramentas e software para pequenos negócios.",
+      "h1": [
+        "SaaS e microSaaS, em português e sem jargão"
+      ],
+      "h2": [
+        "O que é SaaS e por que ele dominou o software",
+        "O que é microSaaS: a empresa de software de uma pessoa só",
+        "microSaaS vs SaaS: quando o pequeno ganha do gigante",
+        "Assinatura mensal vs licença perpétua: quando cada modelo compensa",
+        "MRR, churn e LTV: os 3 números que todo SaaS acompanha",
+        "Como escolher um SaaS sem cair em furada: o checklist de 10 pontos",
+        "Ideias de microSaaS que funcionam no Brasil: o mapa dos nichos órfãos",
+        "SaaS ou desenvolver software próprio: quando cada um vale a pena",
+        "A stack de SaaS de uma pequena empresa: o essencial sem exagero",
+        "Segurança e LGPD: onde ficam seus dados dentro de um SaaS",
+        "O que é API e por que a integração entre sistemas mudou tudo"
+      ],
+      "lang": "pt-BR",
+      "hreflang_count": 0,
+      "og_site_name": "VoipSimples Blog",
+      "jsonld_types": [
+        "Organization"
+      ],
+      "same_as": [],
+      "prices": [],
+      "ctas": [],
+      "noindex": false,
+      "word_count": 523
+    },
+    "robots": {
+      "status": 200,
+      "disallow_all": false,
+      "sitemaps": [
+        "https://noticias.voipsimples.com.br/sitemap.xml"
+      ]
+    },
+    "sitemap": {
+      "url_count": 16,
+      "sources": [
+        "https://noticias.voipsimples.com.br/sitemap.xml"
+      ],
+      "truncated": false
+    },
+    "llms": {
+      "llms_txt": true,
+      "llms_full": false,
+      "title": "VoipSimples Blog",
+      "summary": "Publicação editorial em português sobre SaaS (Software as a Service) e microSaaS: fundamentos do modelo, métricas (MRR, churn, LTV), escolha de ferramentas e software para pequenos negócios.",
+      "sections": {
+        "Conteúdo": [],
+        "URLs": []
+      }
+    },
+    "page_types": {
+      "other": 13,
+      "compare": 3
+    },
+    "locales": {},
+    "samples": [
+      {
+        "type": "compare",
+        "url": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+        "final_url": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+        "status": 200,
+        "title": "microSaaS vs SaaS | VoipSimples Blog",
+        "description": "A comparação entre SaaS amplo e microSaaS de nicho: onde cada modelo vence — e por que o pequeno focado às vezes é a escolha certa.",
+        "h1": [
+          "microSaaS vs SaaS: quando o pequeno ganha do gigante"
+        ],
+        "h2": [
+          "Quando o SaaS amplo ganha",
+          "Quando o microSaaS ganha",
+          "A decisão pra quem compra",
+          "Perguntas frequentes"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "VoipSimples Blog",
+        "jsonld_types": [
+          "BlogPosting",
+          "BreadcrumbList",
+          "Organization",
+          "FAQPage"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 448
+      },
+      {
+        "type": "section",
+        "url": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+        "final_url": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+        "status": 200,
+        "title": "O que é SaaS | VoipSimples Blog",
+        "description": "SaaS (Software as a Service) é software por assinatura, acessado no navegador — o modelo que praticamente aposentou o CD de instalação.",
+        "h1": [
+          "O que é SaaS e por que ele dominou o software"
+        ],
+        "h2": [
+          "O que muda na prática",
+          "As características do modelo",
+          "Por que o SaaS venceu",
+          "Onde o SaaS cobra o preço dele",
+          "Perguntas frequentes"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "VoipSimples Blog",
+        "jsonld_types": [
+          "BlogPosting",
+          "BreadcrumbList",
+          "Organization",
+          "FAQPage"
+        ],
+        "same_as": [],
+        "prices": [
+          "R$ 50",
+          "R$ 200"
+        ],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 559
+      },
+      {
+        "type": "section",
+        "url": "https://noticias.voipsimples.com.br/contato.html",
+        "final_url": "https://noticias.voipsimples.com.br/contato.html",
+        "status": 200,
+        "title": "Contato | VoipSimples Blog",
+        "description": "Fale com a equipe do VoipSimples Blog.",
+        "h1": [
+          "Contato"
+        ],
+        "h2": [],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "VoipSimples Blog",
+        "jsonld_types": [],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 69
+      },
+      {
+        "type": "section",
+        "url": "https://noticias.voipsimples.com.br/privacidade.html",
+        "final_url": "https://noticias.voipsimples.com.br/privacidade.html",
+        "status": 200,
+        "title": "Política de Privacidade | VoipSimples Blog",
+        "description": "Como o VoipSimples Blog trata dados dos leitores.",
+        "h1": [
+          "Política de Privacidade"
+        ],
+        "h2": [],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "VoipSimples Blog",
+        "jsonld_types": [],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 101
+      },
+      {
+        "type": "section",
+        "url": "https://noticias.voipsimples.com.br/sobre.html",
+        "final_url": "https://noticias.voipsimples.com.br/sobre.html",
+        "status": 200,
+        "title": "Sobre | VoipSimples Blog",
+        "description": "Quem escreve o VoipSimples Blog e por que existe.",
+        "h1": [
+          "Sobre"
+        ],
+        "h2": [],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "VoipSimples Blog",
+        "jsonld_types": [],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 119
+      }
+    ],
+    "first_seen": null,
+    "fetched": [
+      {
+        "url": "https://noticias.voipsimples.com.br/",
+        "status": 200
+      },
+      {
+        "url": "https://noticias.voipsimples.com.br/robots.txt",
+        "status": 200
+      },
+      {
+        "url": "https://noticias.voipsimples.com.br/sitemap.xml",
+        "status": 200
+      },
+      {
+        "url": "https://noticias.voipsimples.com.br/llms.txt",
+        "status": 200
+      },
+      {
+        "url": "https://noticias.voipsimples.com.br/llms-full.txt",
+        "status": 404
+      },
+      {
+        "url": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+        "status": 200
+      },
+      {
+        "url": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+        "status": 200
+      },
+      {
+        "url": "https://noticias.voipsimples.com.br/contato.html",
+        "status": 200
+      },
+      {
+        "url": "https://noticias.voipsimples.com.br/privacidade.html",
+        "status": 200
+      },
+      {
+        "url": "https://noticias.voipsimples.com.br/sobre.html",
+        "status": 200
+      },
+      {
+        "url": "https://noticias.voipsimples.com.br/artigos/",
+        "status": 403
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=noticias.voipsimples.com.br&timestamp=19960101",
+        "status": 200
+      }
+    ],
+    "sections": {
+      "artigos": 11
+    }
+  },
+  "repo_scan": {
+    "framework": "unknown",
+    "rendering": "unknown",
+    "routes": [],
+    "route_count": 0,
+    "content_files": 0,
+    "locales": [],
+    "seo_files": {
+      "robots": [
+        "public/robots.txt"
+      ],
+      "sitemap": [
+        "public/sitemap.xml"
+      ],
+      "llms": [
+        "public/llms.txt"
+      ]
+    },
+    "analytics": [],
+    "readme_summary": null,
+    "package": {
+      "name": null,
+      "description": null,
+      "homepage": null
+    },
+    "app_root": ".",
+    "analytics_sources": {},
+    "pages": {},
+    "migration_plans": []
+  },
+  "existing_context": [],
+  "errors": [],
+  "facts": [
+    {
+      "key": "product.name",
+      "value": "VoipSimples Blog",
+      "source": "https://noticias.voipsimples.com.br/",
+      "kind": "fact"
+    },
+    {
+      "key": "product.one_liner",
+      "value": "Publicação editorial em português sobre SaaS (Software as a Service) e microSaaS: fundamentos do modelo, métricas (MRR, churn, LTV), escolha de ferramentas e software para pequenos negócios.",
+      "source": "https://noticias.voipsimples.com.br/llms.txt",
+      "kind": "fact"
+    },
+    {
+      "key": "product.lines",
+      "value": [
+        "Artigos"
+      ],
+      "source": "https://noticias.voipsimples.com.br/sitemap.xml",
+      "kind": "inferred",
+      "note": "按 sitemap 里有子页的一级目录猜的(名字取栏目页的大标题,读不到就用目录名)"
+    },
+    {
+      "key": "pricing.model",
+      "value": null,
+      "kind": "unknown",
+      "note": "定价页、首页、仓库里都没读到价格或收费方式的原文",
+      "source": "查过:https://noticias.voipsimples.com.br/"
+    },
+    {
+      "key": "market.languages",
+      "value": [
+        "pt-BR"
+      ],
+      "source": "https://noticias.voipsimples.com.br/",
+      "kind": "fact"
+    },
+    {
+      "key": "site.page_types",
+      "value": [
+        "other:13",
+        "compare:3"
+      ],
+      "source": "https://noticias.voipsimples.com.br/sitemap.xml",
+      "kind": "inferred"
+    },
+    {
+      "key": "site.url_count",
+      "value": "16",
+      "source": "https://noticias.voipsimples.com.br/sitemap.xml",
+      "kind": "inferred"
+    }
+  ],
+  "signals": {
+    "site_live": true,
+    "homepage_noindex": false,
+    "robots_block_all": false,
+    "url_count": 16,
+    "first_seen": null,
+    "repo_public_routes": 0,
+    "analytics": [],
+    "has_llms_txt": true,
+    "has_jsonld": true,
+    "jsonld_types": [
+      "Organization",
+      "BlogPosting",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "hreflang_locales": [],
+    "same_as": []
+  }
+}

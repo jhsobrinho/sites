@@ -1,0 +1,138 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-24T13:34:00Z",
+ "stage": {
+  "stage": 2,
+  "name": "刚上线",
+  "base_stage": 2,
+  "base_name": "刚上线",
+  "confidence": "confirmed",
+  "why": [
+   "没有 GSC 数据,按 URL 数 16,站龄未知猜;请用户确认"
+  ],
+  "candidates": [
+   {
+    "id": 2,
+    "name": "刚上线"
+   },
+   {
+    "id": 3,
+    "name": "增长期"
+   },
+   {
+    "id": 4,
+    "name": "成熟期"
+   }
+  ],
+  "missing": [
+   "metrics.gsc_impressions_28d",
+   "metrics.gsc_clicks_28d",
+   "metrics.gsc_clicks_prev_28d"
+  ],
+  "conflicts": []
+ },
+ "maturity": {
+  "technical": {
+   "name": "技术",
+   "level": 3,
+   "status": "partial",
+   "missing": [
+    "metrics.cwv_pass"
+   ],
+   "next": "主分到 80、Core Web Vitals 达标",
+   "cmd": "field_data.py",
+   "basis": [
+    "L1:signals.site_live=True",
+    "L2:signals.robots_block_all=False,signals.homepage_noindex=False,signals.url_count=16",
+    "L3:health.critical=0"
+   ]
+  },
+  "content": {
+   "name": "内容",
+   "level": 1,
+   "status": "ok",
+   "missing": [],
+   "next": "补产品 / 定价 / 文档这类核心页",
+   "cmd": "",
+   "basis": [
+    "L1:signals.url_count=16"
+   ]
+  },
+  "authority": {
+   "name": "外链与品牌",
+   "level": 1,
+   "status": "ok",
+   "missing": [],
+   "next": "Organization 结构化数据加 sameAs(各平台主页)",
+   "cmd": "schema_lint.py",
+   "basis": [
+    "L1:signals.brand_name=VoipSimples Blog"
+   ]
+  },
+  "geo": {
+   "name": "AI 可见度",
+   "level": 3,
+   "status": "partial",
+   "missing": [
+    "metrics.ai_visibility_measured"
+   ],
+   "next": "开始量 AI 引荐和引用(GA4 AI Assistant 渠道、引用面板)",
+   "cmd": "citation_panel.py",
+   "basis": [
+    "L1:signals.robots_block_all=False",
+    "L2:signals.has_llms_txt=True",
+    "L3:signals.has_jsonld=True,signals.brand_name=VoipSimples Blog"
+   ]
+  },
+  "measurement": {
+   "name": "团队与测量",
+   "level": 1,
+   "status": "ok",
+   "missing": [],
+   "next": "装统计埋点",
+   "cmd": "ga4_api.py",
+   "basis": [
+    "L1:profile.ring1_confirmed=True"
+   ]
+  }
+ },
+ "weakest": "authority",
+ "next": {
+  "dim": "authority",
+  "level_to": 2,
+  "action": "Organization 结构化数据加 sameAs(各平台主页)",
+  "cmd": "schema_lint.py"
+ },
+ "stage_focus": [
+  "收录:GSC 和 Bing 提交 sitemap、IndexNow",
+  "冷启动外链:目录、产品上架平台、社区、合作页",
+  "品牌实体档案(各平台主页、Organization sameAs)",
+  "第一批核心页:产品、定价、文档、对比",
+  "被 AI 读到:llms.txt、实体信息一致"
+ ],
+ "unknown_dims": [],
+ "evidence_keys": [
+  "health.critical",
+  "health.score",
+  "ops.weekly_runs",
+  "page_types.core",
+  "page_types.editorial",
+  "page_types.intent",
+  "profile.conversion_defined",
+  "profile.kpi_defined",
+  "profile.ring1_confirmed",
+  "signals.analytics",
+  "signals.brand_name",
+  "signals.has_jsonld",
+  "signals.has_llms_txt",
+  "signals.homepage_noindex",
+  "signals.hreflang_locales",
+  "signals.jsonld_types",
+  "signals.repo_public_routes",
+  "signals.robots_block_all",
+  "signals.same_as",
+  "signals.same_as_count",
+  "signals.site_live",
+  "signals.url_count"
+ ]
+}

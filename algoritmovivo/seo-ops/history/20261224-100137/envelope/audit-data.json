@@ -1,0 +1,40 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-24T13:03:15+00:00",
+ "source_urls": [
+  "https://algoritmovivo.com.br/",
+  "https://algoritmovivo.com.br/en/",
+  "https://algoritmovivo.com.br/es/",
+  "https://algoritmovivo.com.br/lp/whatsapp/",
+  "https://algoritmovivo.com.br/es/lp/whatsapp/"
+ ],
+ "inputs": {
+  "audit": "ok",
+  "health": "ok",
+  "priority": "ok"
+ },
+ "summary": {
+  "main_score": 100.0,
+  "band": "Excellent",
+  "ai_search_health": 100.0,
+  "top_findings": [],
+  "quick_wins": []
+ },
+ "categories": [],
+ "action_plan": {
+  "phases": [
+   {
+    "name": "立即(本周)",
+    "items": []
+   },
+   {
+    "name": "短期(月内)",
+    "items": []
+   },
+   {
+    "name": "持续",
+    "items": []
+   }
+  ]
+ }
+}

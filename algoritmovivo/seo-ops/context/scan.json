@@ -1,0 +1,554 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-24T12:51:17+00:00",
+  "site": "https://algoritmovivo.com.br/",
+  "repo": "F:\\projetos_novos\\sites\\algoritmovivo",
+  "site_scan": {
+    "reachable": true,
+    "homepage": {
+      "url": "https://algoritmovivo.com.br/",
+      "final_url": "https://algoritmovivo.com.br/",
+      "status": 200,
+      "title": "Algoritmo Vivo — Automação com IA e Sistemas Omnichannel",
+      "description": "Automações com IA que aumentam a performance do atendimento e reduzem custos com pessoal. Integração com qualquer ERP ou sistema de clínicas.",
+      "h1": [
+        "Automação de atendimento com IA — WhatsApp, telefonia e todos os seus canais."
+      ],
+      "h2": [
+        "Veja a IA atendendo de verdade",
+        "Tecnologia que trabalha pelo seu negócio",
+        "Mavix: atendimento com IA, CRM e omnichannel",
+        "Mavix Live — inteligência de dados para TikTok LIVE",
+        "O que a Algoritmo Vivo entrega",
+        "Conectamos a sua operação — de qualquer ERP a sistemas de clínicas",
+        "Parceiro técnico do começo ao fim",
+        "Condição especial de lançamento",
+        "Perguntas e respostas",
+        "Vamos automatizar a sua operação?",
+        "Vamos conversar?"
+      ],
+      "lang": "pt-BR",
+      "hreflang_count": 6,
+      "og_site_name": "Algoritmo Vivo",
+      "jsonld_types": [
+        "Organization",
+        "ProfessionalService",
+        "WebSite",
+        "WebPage",
+        "SoftwareApplication",
+        "FAQPage"
+      ],
+      "same_as": [
+        "https://www.instagram.com/mavixtecnologia/"
+      ],
+      "prices": [],
+      "ctas": [],
+      "noindex": false,
+      "word_count": 1009
+    },
+    "robots": {
+      "status": 200,
+      "disallow_all": false,
+      "sitemaps": [
+        "https://algoritmovivo.com.br/sitemap.xml"
+      ]
+    },
+    "sitemap": {
+      "url_count": 111,
+      "sources": [
+        "https://algoritmovivo.com.br/sitemap.xml"
+      ],
+      "truncated": false
+    },
+    "llms": {
+      "llms_txt": true,
+      "llms_full": false,
+      "title": null,
+      "summary": "Empresa brasileira de automação com inteligência artificial e sistemas omnichannel, sediada em São Luís - MA. Criadora da Mavi — plataforma de atendimento com IA, CRM e canais unificados (WhatsApp, Instagram, VoIP). Atende clínicas, revendas, escolas, academias, imobiliárias e provedores de internet.",
+      "sections": {
+        "Produto principal": [
+          "Mavi — central de atendimento com IA",
+          "Mavi (site do produto)"
+        ],
+        "Soluções": [
+          "Chatbot WhatsApp (API oficial)",
+          "Agentes de IA",
+          "Voicebot",
+          "Telefonia VoIP / PABX",
+          "Integração com ERP e sistemas de clínicas"
+        ],
+        "Ferramentas grátis": [
+          "Gerador de link pra WhatsApp",
+          "Gerador de QR code pra WhatsApp",
+          "Gerador de mensagem de cobrança",
+          "Mensagens prontas pra WhatsApp Business",
+          "Gerador de confirmação de consulta",
+          "Calculadora de inadimplência"
+        ],
+        "Conteúdo": [
+          "Blog",
+          "O que é um agente de IA no atendimento",
+          "Chatbot no WhatsApp: por que a API oficial faz diferença",
+          "Chatbot para WhatsApp sem programar",
+          "Como escolher chatbot para WhatsApp sem cair em cilada",
+          "Como contratar automação sem cair em furada",
+          "Quanto custa automatizar o WhatsApp",
+          "Vários atendentes no mesmo WhatsApp",
+          "Disparo em massa sem risco de banimento",
+          "O que é omnichannel",
+          "Voicebot vs. URA tradicional",
+          "Integração com ERP sem trocar de sistema",
+          "CRM embarcado: funil dentro do atendimento",
+          "Como funciona a plataforma Mavi",
+          "Golpe da falsa atualização de WhatsApp — como identificar e se proteger",
+          "Clínicas",
+          "Revendas de veículos",
+          "Autopeças",
+          "Imobiliárias",
+          "Contabilidade",
+          "Escolas",
+          "Fim da escala 6x1: como se preparar",
+          "Como a IA reduz custo de atendimento sem demitir",
+          "PDV e cardápio digital no WhatsApp"
+        ],
+        "Contato": []
+      }
+    },
+    "page_types": {
+      "blog": 75,
+      "other": 34,
+      "compare": 2
+    },
+    "locales": {
+      "es": 6,
+      "en": 5,
+      "it": 5,
+      "pt": 5
+    },
+    "samples": [
+      {
+        "type": "blog",
+        "url": "https://algoritmovivo.com.br/blog/",
+        "final_url": "https://algoritmovivo.com.br/blog/",
+        "status": 200,
+        "title": "Blog | Algoritmo Vivo",
+        "description": "Guias práticos sobre automação com IA, chatbot para WhatsApp, voicebot e integração de sistemas para empresas. Por quem faz — a Algoritmo Vivo.",
+        "h1": [
+          "Blog — automação com IA na prática"
+        ],
+        "h2": [
+          "Selo verde no WhatsApp: o que é, quem consegue e como pedir o verificado",
+          "WhatsApp Flows: o formulário dentro da conversa que ninguém abandona",
+          "Templates Meta: como escrever mensagem de WhatsApp que aprova de primeira",
+          "API oficial vs Baileys: o que ninguém conta sobre o risco real de banimento",
+          "IA para farmácias: atender receita, recompra e delivery sem segurar o balcão",
+          "IA para transportadoras: o fim do \"onde tá minha carga?\" no telefone",
+          "IA para condomínios e síndicos: boleto, reserva e reclamação sem sobrecarregar a portaria",
+          "IA para óticas: orçamento, status da lente e retorno sem perder cliente no WhatsApp",
+          "IA para escolas de idiomas: matrícula, mensalidade e o aluno que não abandona",
+          "IA para móveis planejados: o orçamento por foto que não morre no WhatsApp",
+          "IA para buffets e eventos: orçamento, data e cardápio sem perder a festa no WhatsApp",
+          "Atendimento omnichannel: o que é e como conectar os canais da empresa"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Algoritmo Vivo",
+        "jsonld_types": [
+          "Blog",
+          "BreadcrumbList"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 2493
+      },
+      {
+        "type": "compare",
+        "url": "https://algoritmovivo.com.br/blog/voicebot-vs-ura.html",
+        "final_url": "https://algoritmovivo.com.br/blog/voicebot-vs-ura.html",
+        "status": 200,
+        "title": "Voicebot vs. URA tradicional | Algoritmo Vivo",
+        "description": "Disque 1 para vendas virou coisa do passado. Entenda a diferença entre URA tradicional e voicebot com IA — e por que o cliente percebe na hora.",
+        "h1": [
+          "Voicebot vs. URA tradicional: qual a diferença"
+        ],
+        "h2": [
+          "URA: roteamento por teclas",
+          "Voicebot: conversa com IA",
+          "O que muda nos números",
+          "Não é troca de telefonia",
+          "Perguntas frequentes"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Algoritmo Vivo",
+        "jsonld_types": [
+          "BlogPosting",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 701
+      },
+      {
+        "type": "section",
+        "url": "https://algoritmovivo.com.br/lp/whatsapp/",
+        "final_url": "https://algoritmovivo.com.br/lp/whatsapp/",
+        "status": 200,
+        "title": "Quantos clientes você perdeu hoje? | Algoritmo Vivo",
+        "description": "IA que atende, qualifica e agenda no seu WhatsApp 24h por dia — API oficial, no ar em dias. Veja a demonstração ao vivo.",
+        "h1": [
+          "Quantos clientes você perdeu hoje?"
+        ],
+        "h2": [
+          "O WhatsApp não espera — e o cliente também não",
+          "No ar em dias, sem trocar seu número",
+          "Condição especial de lançamento",
+          "Antes de perguntar",
+          "Pare de perder cliente por demora."
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Algoritmo Vivo",
+        "jsonld_types": [
+          "WebPage"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 675
+      },
+      {
+        "type": "section",
+        "url": "https://algoritmovivo.com.br/ferramentas/gerador-de-link-whatsapp/",
+        "final_url": "https://algoritmovivo.com.br/ferramentas/gerador-de-link-whatsapp/",
+        "status": 200,
+        "title": "Gerador de link para WhatsApp grátis | Algoritmo Vivo",
+        "description": "Crie grátis o link direto do seu WhatsApp (wa.me) com mensagem pronta + QR code para imprimir. Funciona na bio do Instagram, Google, anúncios e cartões.",
+        "h1": [
+          "Gerador de link para WhatsApp + QR code"
+        ],
+        "h2": [
+          "Gere seu link de WhatsApp",
+          "Sobre links de WhatsApp"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Algoritmo Vivo",
+        "jsonld_types": [
+          "WebApplication",
+          "FAQPage"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 474
+      },
+      {
+        "type": "section",
+        "url": "https://algoritmovivo.com.br/solucoes/voicebot.html",
+        "final_url": "https://algoritmovivo.com.br/solucoes/voicebot.html",
+        "status": 200,
+        "title": "Voicebot com Voz Humanizada | Algoritmo Vivo",
+        "description": "Voicebot com IA e voz humanizada: atende, qualifica e agenda por telefone 24/7. Reduza filas e custos do seu call center.",
+        "h1": [
+          "Voicebot com voz humanizada"
+        ],
+        "h2": [
+          "O que o voicebot faz",
+          "Voz humanizada, não robótica",
+          "Onde se encaixa"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Algoritmo Vivo",
+        "jsonld_types": [
+          "Service",
+          "WebPage",
+          "BreadcrumbList"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 347
+      },
+      {
+        "type": "section",
+        "url": "https://algoritmovivo.com.br/calculadora.html",
+        "final_url": "https://algoritmovivo.com.br/calculadora.html",
+        "status": 200,
+        "title": "Calculadora | Algoritmo Vivo",
+        "description": "Simule o custo real da sua equipe de atendimento e quanto a IA economiza por mês. Atendentes, encargos e volume resolvido automaticamente — em números.",
+        "h1": [
+          "Quanto custa sua equipe de atendimento — e quanto a IA economiza"
+        ],
+        "h2": [
+          "Sua operação hoje",
+          "Com a IA da Algoritmo Vivo",
+          "Como ler o resultado"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Algoritmo Vivo",
+        "jsonld_types": [
+          "WebPage",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "same_as": [],
+        "prices": [
+          "R$ 2.200",
+          "R$ 2.000",
+          "R$ 0"
+        ],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 451
+      }
+    ],
+    "first_seen": null,
+    "fetched": [
+      {
+        "url": "https://algoritmovivo.com.br/",
+        "status": 200
+      },
+      {
+        "url": "https://algoritmovivo.com.br/robots.txt",
+        "status": 200
+      },
+      {
+        "url": "https://algoritmovivo.com.br/sitemap.xml",
+        "status": 200
+      },
+      {
+        "url": "https://algoritmovivo.com.br/llms.txt",
+        "status": 200
+      },
+      {
+        "url": "https://algoritmovivo.com.br/llms-full.txt",
+        "status": 404
+      },
+      {
+        "url": "https://algoritmovivo.com.br/blog/",
+        "status": 200
+      },
+      {
+        "url": "https://algoritmovivo.com.br/blog/voicebot-vs-ura.html",
+        "status": 200
+      },
+      {
+        "url": "https://algoritmovivo.com.br/lp/whatsapp/",
+        "status": 200
+      },
+      {
+        "url": "https://algoritmovivo.com.br/ferramentas/gerador-de-link-whatsapp/",
+        "status": 200
+      },
+      {
+        "url": "https://algoritmovivo.com.br/solucoes/voicebot.html",
+        "status": 200
+      },
+      {
+        "url": "https://algoritmovivo.com.br/calculadora.html",
+        "status": 200
+      },
+      {
+        "url": "https://algoritmovivo.com.br/lp/",
+        "status": 403
+      },
+      {
+        "url": "https://algoritmovivo.com.br/ferramentas/",
+        "status": 403
+      },
+      {
+        "url": "https://algoritmovivo.com.br/solucoes/",
+        "status": 403
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=algoritmovivo.com.br&timestamp=19960101",
+        "status": 200
+      }
+    ],
+    "sections": {
+      "blog": 77,
+      "en": 1,
+      "es": 1,
+      "ferramentas": 6,
+      "it": 1,
+      "live": 1,
+      "lp": 1,
+      "pt": 1,
+      "solucoes": 6,
+      "whatsapp": 13
+    }
+  },
+  "repo_scan": {
+    "framework": "unknown",
+    "rendering": "unknown",
+    "routes": [],
+    "route_count": 0,
+    "content_files": 0,
+    "locales": [],
+    "seo_files": {
+      "robots": [
+        "public/robots.txt"
+      ],
+      "sitemap": [
+        "public/sitemap.xml"
+      ],
+      "llms": [
+        "public/llms.txt"
+      ]
+    },
+    "analytics": [
+      "gtag",
+      "ga4",
+      "googletagmanager"
+    ],
+    "readme_summary": null,
+    "package": {
+      "name": null,
+      "description": null,
+      "homepage": null
+    },
+    "app_root": ".",
+    "analytics_sources": {
+      "ga4": "public/calculadora.html",
+      "googletagmanager": "public/privacidade.html",
+      "gtag": "public/assets/js/main.js"
+    },
+    "pages": {},
+    "migration_plans": []
+  },
+  "existing_context": [],
+  "errors": [],
+  "facts": [
+    {
+      "key": "product.name",
+      "value": "Algoritmo Vivo",
+      "source": "https://algoritmovivo.com.br/",
+      "kind": "fact"
+    },
+    {
+      "key": "product.one_liner",
+      "value": "Empresa brasileira de automação com inteligência artificial e sistemas omnichannel, sediada em São Luís - MA. Criadora da Mavi — plataforma de atendimento com IA, CRM e canais unificados (WhatsApp, Instagram, VoIP). Atende clínicas, revendas, escolas, academias, imobiliárias e provedores de internet.",
+      "source": "https://algoritmovivo.com.br/llms.txt",
+      "kind": "fact"
+    },
+    {
+      "key": "product.lines",
+      "value": null,
+      "kind": "unknown",
+      "note": "llms.txt 没有产品段,网址里没有 /products/<x> 这类子页;首页的 11 个小标题多半是卖点句,不当产品线",
+      "source": "查过:https://algoritmovivo.com.br/llms.txt、https://algoritmovivo.com.br/sitemap.xml、https://algoritmovivo.com.br/"
+    },
+    {
+      "key": "pricing.model",
+      "value": null,
+      "kind": "unknown",
+      "note": "定价页、首页、仓库里都没读到价格或收费方式的原文",
+      "source": "查过:https://algoritmovivo.com.br/"
+    },
+    {
+      "key": "market.languages",
+      "value": [
+        "pt-BR",
+        "en",
+        "es",
+        "it",
+        "pt-PT",
+        "x-default"
+      ],
+      "source": "https://algoritmovivo.com.br/",
+      "kind": "fact"
+    },
+    {
+      "key": "site.page_types",
+      "value": [
+        "blog:75",
+        "other:34",
+        "compare:2"
+      ],
+      "source": "https://algoritmovivo.com.br/sitemap.xml",
+      "kind": "inferred"
+    },
+    {
+      "key": "site.url_count",
+      "value": "111",
+      "source": "https://algoritmovivo.com.br/sitemap.xml",
+      "kind": "inferred"
+    },
+    {
+      "key": "measurement.analytics",
+      "value": [
+        "gtag",
+        "ga4",
+        "googletagmanager"
+      ],
+      "source": "public/assets/js/main.js",
+      "kind": "fact"
+    },
+    {
+      "key": "measurement.analytics",
+      "value": [
+        "ga4"
+      ],
+      "source": "https://algoritmovivo.com.br/",
+      "kind": "fact"
+    },
+    {
+      "key": "entity.same_as",
+      "value": [
+        "https://www.instagram.com/mavixtecnologia/"
+      ],
+      "source": "https://algoritmovivo.com.br/",
+      "kind": "fact"
+    }
+  ],
+  "signals": {
+    "site_live": true,
+    "homepage_noindex": false,
+    "robots_block_all": false,
+    "url_count": 111,
+    "first_seen": null,
+    "repo_public_routes": 0,
+    "analytics": [
+      "gtag",
+      "ga4",
+      "googletagmanager"
+    ],
+    "has_llms_txt": true,
+    "has_jsonld": true,
+    "jsonld_types": [
+      "Organization",
+      "ProfessionalService",
+      "WebSite",
+      "WebPage",
+      "SoftwareApplication",
+      "FAQPage",
+      "Blog",
+      "BreadcrumbList",
+      "BlogPosting",
+      "WebApplication",
+      "Service"
+    ],
+    "hreflang_locales": [
+      "pt-BR",
+      "en",
+      "es",
+      "it",
+      "pt-PT",
+      "x-default"
+    ],
+    "same_as": [
+      "https://www.instagram.com/mavixtecnologia/"
+    ]
+  }
+}

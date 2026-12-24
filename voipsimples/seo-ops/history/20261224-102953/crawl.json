@@ -1,0 +1,1187 @@
+{
+ "schema_version": 1,
+ "domain": "voipsimples.com.br",
+ "subdomains": [],
+ "discovery": {
+  "mode": "robots+sitemap",
+  "counts": {
+   "robots": 1,
+   "sitemap": 16,
+   "crawl": 1
+  },
+  "crawl_fallback": true,
+  "links_followed": true
+ },
+ "pages": [
+  {
+   "url": "https://noticias.voipsimples.com.br/",
+   "status": 200,
+   "title": "VoipSimples Blog | SaaS e microSaaS em português",
+   "canonical": "https://noticias.voipsimples.com.br/",
+   "depth": 0,
+   "inlinks": 16,
+   "out_internal": 17,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "Publicação sobre sistemas SaaS e microSaaS: fundamentos, métricas, escolha de ferramentas e software para pequenos negócios.",
+   "h1": "SaaS e microSaaS, em português e sem jargão",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/",
+   "bytes": 9602,
+   "load_ms": 547,
+   "ttfb_ms": 531,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "status": 200,
+   "title": "O que é SaaS | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "depth": 1,
+   "inlinks": 5,
+   "out_internal": 9,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "SaaS (Software as a Service) é software por assinatura, acessado no navegador — o modelo que praticamente aposentou o CD de instalação.",
+   "h1": "O que é SaaS e por que ele dominou o software",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "bytes": 10620,
+   "load_ms": 531,
+   "ttfb_ms": 531,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "status": 200,
+   "title": "O que é microSaaS | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "depth": 1,
+   "inlinks": 5,
+   "out_internal": 9,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "microSaaS é um SaaS pequeno e focado: resolve um problema só, pra um público só — e por isso viabiliza negócio de software com 1-2 pessoas.",
+   "h1": "O que é microSaaS: a empresa de software de uma pessoa só",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "bytes": 10190,
+   "load_ms": 547,
+   "ttfb_ms": 547,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "status": 200,
+   "title": "microSaaS vs SaaS | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "depth": 1,
+   "inlinks": 2,
+   "out_internal": 9,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "A comparação entre SaaS amplo e microSaaS de nicho: onde cada modelo vence — e por que o pequeno focado às vezes é a escolha certa.",
+   "h1": "microSaaS vs SaaS: quando o pequeno ganha do gigante",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "bytes": 9972,
+   "load_ms": 516,
+   "ttfb_ms": 516,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "status": 200,
+   "title": "Assinatura vs licença perpétua | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "depth": 1,
+   "inlinks": 5,
+   "out_internal": 9,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "Assinatura SaaS ou licença vitalícia? A conta honesta dos dois lados — e os cenários onde cada modelo de cobrança faz mais sentido.",
+   "h1": "Assinatura mensal vs licença perpétua: quando cada modelo compensa",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "bytes": 10230,
+   "load_ms": 531,
+   "ttfb_ms": 531,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "status": 200,
+   "title": "MRR, churn e LTV | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "depth": 1,
+   "inlinks": 4,
+   "out_internal": 9,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "As três métricas fundamentais de qualquer SaaS: receita recorrente mensal, taxa de cancelamento e valor do cliente — e como elas conversam entre si.",
+   "h1": "MRR, churn e LTV: os 3 números que todo SaaS acompanha",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "bytes": 10021,
+   "load_ms": 516,
+   "ttfb_ms": 516,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "status": 200,
+   "title": "Como escolher SaaS | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "depth": 1,
+   "inlinks": 7,
+   "out_internal": 9,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "Os 10 pontos que separam um bom SaaS de uma furada: exportação de dados, suporte real, preço escondido e o que testar no trial antes de pagar.",
+   "h1": "Como escolher um SaaS sem cair em furada: o checklist de 10 pontos",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "bytes": 10178,
+   "load_ms": 547,
+   "ttfb_ms": 547,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "status": 200,
+   "title": "Ideias de microSaaS | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "depth": 1,
+   "inlinks": 3,
+   "out_internal": 9,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "Os nichos brasileiros ignorados pelos grandes SaaS: onde existe demanda real, pouca concorrência e oportunidade de microSaaS — e como avaliar uma ideia.",
+   "h1": "Ideias de microSaaS que funcionam no Brasil: o mapa dos nichos órfãos",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "bytes": 10819,
+   "load_ms": 516,
+   "ttfb_ms": 516,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "status": 200,
+   "title": "SaaS vs software próprio | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "depth": 1,
+   "inlinks": 5,
+   "out_internal": 9,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "A decisão honesta entre comprar SaaS pronto e construir software próprio: custo real, controle, velocidade e o erro clássico da \"solução interna\".",
+   "h1": "SaaS ou desenvolver software próprio: quando cada um vale a pena",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "bytes": 10643,
+   "load_ms": 516,
+   "ttfb_ms": 516,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "status": 200,
+   "title": "Stack SaaS para pequena empresa | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "depth": 1,
+   "inlinks": 3,
+   "out_internal": 9,
+   "out_external": 1,
+   "source": "sitemap",
+   "description": "As 5 categorias de SaaS que uma pequena empresa realmente precisa — gestão, comunicação, vendas, documentos e financeiro — sem comprar ferramenta a mais.",
+   "h1": "A stack de SaaS de uma pequena empresa: o essencial sem exagero",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "bytes": 10704,
+   "load_ms": 516,
+   "ttfb_ms": 516,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "status": 200,
+   "title": "Segurança e LGPD em SaaS | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "depth": 1,
+   "inlinks": 3,
+   "out_internal": 9,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "Seus dados dentro de um SaaS: o que a LGPD exige do fornecedor, o que verificar antes de assinar e o que ainda é sua responsabilidade como empresa.",
+   "h1": "Segurança e LGPD: onde ficam seus dados dentro de um SaaS",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "bytes": 10767,
+   "load_ms": 531,
+   "ttfb_ms": 516,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "status": 200,
+   "title": "O que é API | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "depth": 1,
+   "inlinks": 2,
+   "out_internal": 9,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "API é como os sistemas conversam entre si — a base invisível de toda automação moderna, do Pix à IA de atendimento. O conceito sem jargão.",
+   "h1": "O que é API e por que a integração entre sistemas mudou tudo",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "bytes": 10590,
+   "load_ms": 532,
+   "ttfb_ms": 532,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/sobre.html",
+   "status": 200,
+   "title": "Sobre | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/sobre.html",
+   "depth": 1,
+   "inlinks": 16,
+   "out_internal": 6,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "Quem escreve o VoipSimples Blog e por que existe.",
+   "h1": "Sobre",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/sobre.html",
+   "bytes": 2916,
+   "load_ms": 500,
+   "ttfb_ms": 500,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/contato.html",
+   "status": 200,
+   "title": "Contato | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/contato.html",
+   "depth": 1,
+   "inlinks": 16,
+   "out_internal": 6,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "Fale com a equipe do VoipSimples Blog.",
+   "h1": "Contato",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/contato.html",
+   "bytes": 2630,
+   "load_ms": 531,
+   "ttfb_ms": 531,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/privacidade.html",
+   "status": 200,
+   "title": "Política de Privacidade | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/privacidade.html",
+   "depth": 1,
+   "inlinks": 16,
+   "out_internal": 6,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "Como o VoipSimples Blog trata dados dos leitores.",
+   "h1": "Política de Privacidade",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/privacidade.html",
+   "bytes": 2915,
+   "load_ms": 547,
+   "ttfb_ms": 547,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/termos.html",
+   "status": 200,
+   "title": "Termos de Uso | VoipSimples Blog",
+   "canonical": "https://noticias.voipsimples.com.br/termos.html",
+   "depth": 1,
+   "inlinks": 16,
+   "out_internal": 6,
+   "out_external": 0,
+   "source": "sitemap",
+   "description": "Termos de uso do VoipSimples Blog.",
+   "h1": "Termos de Uso",
+   "lang": "pt-BR",
+   "og_url": "https://noticias.voipsimples.com.br/termos.html",
+   "bytes": 2798,
+   "load_ms": 500,
+   "ttfb_ms": 500,
+   "html": true,
+   "encoding": "gzip"
+  },
+  {
+   "url": "https://noticias.voipsimples.com.br/feed.xml",
+   "status": 200,
+   "title": "VoipSimples BlogO que é SaaS e por que ele dominou o softwareO que é microSaaS: a empresa de software de uma pessoa sómicroSaaS vs SaaS: quando o pequeno ganha do giganteAssinatura mensal vs licença perpétua: quando cada modelo compensaMRR, churn e LTV: os 3 números que todo SaaS acompanhaComo escolher um SaaS sem cair em furada: o checklist de 10 pontosIdeias de microSaaS que funcionam no Brasil: o mapa dos nichos órfãosSaaS ou desenvolver software próprio: quando cada um vale a penaA stack de SaaS de uma pequena empresa: o essencial sem exageroSegurança e LGPD: onde ficam seus dados dentro de um SaaSO que é API e por que a integração entre sistemas mudou tudo",
+   "canonical": null,
+   "depth": 1,
+   "inlinks": 16,
+   "out_internal": 0,
+   "out_external": 0,
+   "source": "crawl",
+   "title_count": 12,
+   "bytes": 6696,
+   "load_ms": 532,
+   "ttfb_ms": 532
+  }
+ ],
+ "edges": [
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "anchor": "Fundamentos O que é API e por que a integração entre sistemas mudou tudo API é c"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "anchor": "Modelos Assinatura mensal vs licença perpétua: quando cada modelo compensa Assin"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "anchor": "Operação Como escolher um SaaS sem cair em furada: o checklist de 10 pontos Os 1"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "anchor": "Estratégia Ideias de microSaaS que funcionam no Brasil: o mapa dos nichos órfãos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "anchor": "Métricas MRR, churn e LTV: os 3 números que todo SaaS acompanha As três métricas"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "anchor": "Fundamentos microSaaS vs SaaS: quando o pequeno ganha do gigante A comparação en"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "anchor": "Fundamentos O que é microSaaS: a empresa de software de uma pessoa só microSaaS "
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "anchor": "Fundamentos O que é SaaS e por que ele dominou o software SaaS (Software as a Se"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "anchor": "Operação SaaS ou desenvolver software próprio: quando cada um vale a pena A deci"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "anchor": "Operação Segurança e LGPD: onde ficam seus dados dentro de um SaaS Seus dados de"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "anchor": "Operação A stack de SaaS de uma pequena empresa: o essencial sem exagero As 5 ca"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "anchor": "O que é SaaS e por que ele dominou o software"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "anchor": "SaaS ou desenvolver software próprio: quando cada um vale a pena"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "anchor": "A stack de SaaS de uma pequena empresa: o essencial sem exagero"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "anchor": "Como escolher um SaaS sem cair em furada: o checklist de 10 pontos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "anchor": "O que é SaaS e por que ele dominou o software"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "anchor": "SaaS ou desenvolver software próprio: quando cada um vale a pena"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "anchor": "Assinatura mensal vs licença perpétua: quando cada modelo compensa"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "anchor": "SaaS ou desenvolver software próprio: quando cada um vale a pena"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "anchor": "Segurança e LGPD: onde ficam seus dados dentro de um SaaS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "anchor": "MRR, churn e LTV: os 3 números que todo SaaS acompanha"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "anchor": "O que é microSaaS: a empresa de software de uma pessoa só"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "anchor": "A stack de SaaS de uma pequena empresa: o essencial sem exagero"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "anchor": "Como escolher um SaaS sem cair em furada: o checklist de 10 pontos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "anchor": "O que é microSaaS: a empresa de software de uma pessoa só"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "anchor": "O que é SaaS e por que ele dominou o software"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "anchor": "Como escolher um SaaS sem cair em furada: o checklist de 10 pontos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "anchor": "Ideias de microSaaS que funcionam no Brasil: o mapa dos nichos órfãos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "anchor": "O que é microSaaS: a empresa de software de uma pessoa só"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html",
+   "anchor": "Ideias de microSaaS que funcionam no Brasil: o mapa dos nichos órfãos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "anchor": "MRR, churn e LTV: os 3 números que todo SaaS acompanha"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+   "anchor": "microSaaS vs SaaS: quando o pequeno ganha do gigante"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "anchor": "Assinatura mensal vs licença perpétua: quando cada modelo compensa"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+   "anchor": "O que é microSaaS: a empresa de software de uma pessoa só"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "anchor": "Segurança e LGPD: onde ficam seus dados dentro de um SaaS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/api-e-integracao.html",
+   "anchor": "O que é API e por que a integração entre sistemas mudou tudo"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "anchor": "Assinatura mensal vs licença perpétua: quando cada modelo compensa"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "anchor": "Como escolher um SaaS sem cair em furada: o checklist de 10 pontos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "anchor": "Como escolher um SaaS sem cair em furada: o checklist de 10 pontos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/metricas-saas.html",
+   "anchor": "MRR, churn e LTV: os 3 números que todo SaaS acompanha"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+   "anchor": "SaaS ou desenvolver software próprio: quando cada um vale a pena"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+   "anchor": "Assinatura mensal vs licença perpétua: quando cada modelo compensa"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html",
+   "anchor": "Como escolher um SaaS sem cair em furada: o checklist de 10 pontos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "dst": "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+   "anchor": "O que é SaaS e por que ele dominou o software"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/contato.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/contato.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/contato.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/contato.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/contato.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/contato.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/privacidade.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/privacidade.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/privacidade.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/privacidade.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/privacidade.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/privacidade.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/sobre.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/sobre.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/sobre.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/sobre.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/sobre.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/sobre.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/termos.html",
+   "dst": "https://noticias.voipsimples.com.br/",
+   "anchor": "VoipSimples Blog"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/termos.html",
+   "dst": "https://noticias.voipsimples.com.br/contato.html",
+   "anchor": "Contato"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/termos.html",
+   "dst": "https://noticias.voipsimples.com.br/feed.xml",
+   "anchor": "RSS"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/termos.html",
+   "dst": "https://noticias.voipsimples.com.br/privacidade.html",
+   "anchor": "Privacidade"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/termos.html",
+   "dst": "https://noticias.voipsimples.com.br/sobre.html",
+   "anchor": "Sobre"
+  },
+  {
+   "src": "https://noticias.voipsimples.com.br/termos.html",
+   "dst": "https://noticias.voipsimples.com.br/termos.html",
+   "anchor": "Termos"
+  }
+ ],
+ "orphans": [],
+ "external_domains": {
+  "algoritmovivo.com.br": 1
+ },
+ "stats": {
+  "pages": 17,
+  "total_inlinks": 140,
+  "total_outlinks": 141,
+  "total_out_internal": 140,
+  "total_out_external": 1,
+  "redirected_pages": 0,
+  "errors": 0,
+  "redirects": 0,
+  "duration_s": 34.3
+ },
+ "warnings": [],
+ "orphans_partial": false,
+ "rate_limited_pages": 0,
+ "link_issues": {
+  "redirect_target_no_direct_inlinks": [],
+  "http_page_links_to_https": [],
+  "https_page_links_to_http": [],
+  "https_to_http_redirects": []
+ },
+ "site_issues": {
+  "double_slash_in_url": [],
+  "oversized_html": [],
+  "html_file_size_too_large": [],
+  "noindex_page": [],
+  "nofollow_page": [],
+  "noindex_in_html_and_header": [],
+  "nofollow_in_html_and_header": [],
+  "canonical_points_to_4xx": [],
+  "canonical_points_to_5xx": [],
+  "canonical_points_to_redirect": [],
+  "canonical_from_http_to_https": [],
+  "canonical_from_https_to_http": [],
+  "non_canonical_page_specified_as_canonical": [],
+  "canonical_points_to_noindex": [],
+  "duplicate_title": [],
+  "duplicate_meta_description": [],
+  "duplicate_h1": [],
+  "duplicate_content_bad": [],
+  "duplicate_pages_without_canonical": [],
+  "canonical_url_no_incoming_internal_links": [],
+  "nofollow_incoming_internal_links_only": [],
+  "nofollow_and_dofollow_incoming_internal_links": [],
+  "nofollow_outgoing_internal_links": [],
+  "no_outgoing_links": [],
+  "links_to_redirect": [],
+  "links_to_broken_page": [],
+  "links_to_4xx_page": [],
+  "redirect_302": [],
+  "broken_redirect": [],
+  "redirect_chain": [],
+  "redirect_chain_too_long": [],
+  "http_to_https_redirect": [],
+  "meta_refresh_redirect": [],
+  "soft_404": [],
+  "multiple_title_tags": [
+   {
+    "url": "https://noticias.voipsimples.com.br/feed.xml",
+    "count": 12
+   }
+  ],
+  "multiple_meta_description_tags": [],
+  "og_url_not_matching_canonical": [],
+  "html_lang_invalid": [],
+  "page_referenced_for_more_than_one_language": [],
+  "hreflang_and_html_lang_mismatch": [],
+  "hreflang_to_non_canonical": [],
+  "slow_page": [],
+  "not_compressed": [],
+  "too_slow_or_heavy_for_ai_crawlers": [],
+  "https_page_links_to_http_image": [],
+  "https_page_links_to_http_javascript": [],
+  "https_page_links_to_http_css": [],
+  "counts": {
+   "double_slash_in_url": 0,
+   "oversized_html": 0,
+   "html_file_size_too_large": 0,
+   "noindex_page": 0,
+   "nofollow_page": 0,
+   "noindex_in_html_and_header": 0,
+   "nofollow_in_html_and_header": 0,
+   "canonical_points_to_4xx": 0,
+   "canonical_points_to_5xx": 0,
+   "canonical_points_to_redirect": 0,
+   "canonical_from_http_to_https": 0,
+   "canonical_from_https_to_http": 0,
+   "non_canonical_page_specified_as_canonical": 0,
+   "canonical_points_to_noindex": 0,
+   "duplicate_title": 0,
+   "duplicate_meta_description": 0,
+   "duplicate_h1": 0,
+   "duplicate_content_bad": 0,
+   "duplicate_pages_without_canonical": 0,
+   "canonical_url_no_incoming_internal_links": 0,
+   "nofollow_incoming_internal_links_only": 0,
+   "nofollow_and_dofollow_incoming_internal_links": 0,
+   "nofollow_outgoing_internal_links": 0,
+   "no_outgoing_links": 0,
+   "links_to_redirect": 0,
+   "links_to_broken_page": 0,
+   "links_to_4xx_page": 0,
+   "redirect_302": 0,
+   "broken_redirect": 0,
+   "redirect_chain": 0,
+   "redirect_chain_too_long": 0,
+   "http_to_https_redirect": 0,
+   "meta_refresh_redirect": 0,
+   "soft_404": 0,
+   "multiple_title_tags": 1,
+   "multiple_meta_description_tags": 0,
+   "og_url_not_matching_canonical": 0,
+   "html_lang_invalid": 0,
+   "page_referenced_for_more_than_one_language": 0,
+   "hreflang_and_html_lang_mismatch": 0,
+   "hreflang_to_non_canonical": 0,
+   "slow_page": 0,
+   "not_compressed": 0,
+   "too_slow_or_heavy_for_ai_crawlers": 0,
+   "https_page_links_to_http_image": 0,
+   "https_page_links_to_http_javascript": 0,
+   "https_page_links_to_http_css": 0
+  }
+ },
+ "subdomain_robots": {
+  "main_host": "noticias.voipsimples.com.br",
+  "main_status": 200,
+  "main_rules": 0,
+  "hosts": []
+ }
+}

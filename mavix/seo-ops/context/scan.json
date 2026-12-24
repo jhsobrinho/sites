@@ -1,0 +1,568 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-24T13:09:34+00:00",
+  "site": "https://mavix-ai.com.br/",
+  "repo": "F:\\projetos_novos\\sites\\mavix",
+  "site_scan": {
+    "reachable": true,
+    "homepage": {
+      "url": "https://mavix-ai.com.br/",
+      "final_url": "https://mavix-ai.com.br/",
+      "status": 200,
+      "title": "Mavi — Atendimento com IA, CRM e Omnichannel",
+      "description": "Atendimento com IA que aumenta performance e reduz custo com equipe: chatbot WhatsApp (API oficial), CRM, voicebot e follow-up automático.",
+      "h1": [
+        "Atendimento com IA e omnichannel em uma só plataforma."
+      ],
+      "h2": [
+        "Tudo o que sua operação precisa para atender melhor",
+        "Mavix Live — inteligência de dados para TikTok LIVE",
+        "Seu anúncio de olho no resultado:o Pixel da Meta já vem na Mavi",
+        "A Mavi nasceu para humanizar a tecnologia de atendimento",
+        "Do primeiro contato à implantação em 3 passos",
+        "Seu funil inteiro dentro da Mavi",
+        "Seu funil não dorme.Seu vendedor, sim.",
+        "Feito para o seu segmento",
+        "Quem usa, recomenda",
+        "Perguntas frequentes",
+        "Descubra onde sua operação está perdendo vendas — de graça",
+        "Vamos conversar?"
+      ],
+      "lang": "pt-BR",
+      "hreflang_count": 6,
+      "og_site_name": "Mavi",
+      "jsonld_types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "FAQPage",
+        "ItemList"
+      ],
+      "same_as": [
+        "https://www.instagram.com/mavixtecnologia/"
+      ],
+      "prices": [
+        "R$ 2.400"
+      ],
+      "ctas": [],
+      "noindex": false,
+      "word_count": 2071
+    },
+    "robots": {
+      "status": 200,
+      "disallow_all": false,
+      "sitemaps": [
+        "https://mavix-ai.com.br/sitemap.xml"
+      ]
+    },
+    "sitemap": {
+      "url_count": 117,
+      "sources": [
+        "https://mavix-ai.com.br/sitemap.xml"
+      ],
+      "truncated": false
+    },
+    "llms": {
+      "llms_txt": true,
+      "llms_full": false,
+      "title": null,
+      "summary": "Plataforma de atendimento com inteligência artificial para empresas brasileiras: vários atendentes no mesmo número de WhatsApp, IA que responde em segundos 24h, CRM integrado, canais omnichannel (WhatsApp, Instagram, VoIP), régua de cobrança automática e agendamento para clínicas. Produto da Algoritmo Vivo (CNPJ 58.647.562/0001-01), São Luís - MA.",
+      "sections": {
+        "Produto": [
+          "Central de atendimento WhatsApp com IA"
+        ],
+        "Soluções": [
+          "Chatbot WhatsApp (API oficial)",
+          "Agentes de IA",
+          "Voicebot",
+          "Telefonia VoIP / PABX",
+          "Integração com ERP e sistemas de clínicas"
+        ],
+        "Ferramentas grátis": [
+          "Gerador de link pra WhatsApp",
+          "Gerador de QR code pra WhatsApp",
+          "Gerador de mensagem de cobrança",
+          "Mensagens prontas pra WhatsApp Business",
+          "Gerador de confirmação de consulta",
+          "Calculadora de inadimplência"
+        ],
+        "Conteúdo": [
+          "Blog",
+          "Mavix vs Megazap, Digisac, Octadesk e Huggy — comparativo honesto",
+          "Alternativa ao Megazap",
+          "Como escolher chatbot pra WhatsApp sem cair em furada",
+          "Contratar automação de WhatsApp sem cair em furada",
+          "Quanto custa automatizar o WhatsApp — números honestos",
+          "Agente de IA no atendimento: o que já dá pra delegar",
+          "Como a Mavi funciona — da mensagem ao CRM",
+          "Chatbot no WhatsApp pela API oficial",
+          "Chatbot sem programar",
+          "Vários atendentes no mesmo WhatsApp",
+          "Disparo em massa sem risco de banimento",
+          "O que é omnichannel",
+          "Voicebot vs URA",
+          "Integrar WhatsApp ao ERP sem trocar de sistema",
+          "CRM embarcado",
+          "Golpe da falsa atualização de WhatsApp — alerta e checklist",
+          "Dados de TikTok LIVE para agências de criadores",
+          "Clínicas",
+          "Revendas de veículos",
+          "Autopeças",
+          "Imobiliárias",
+          "Contabilidade",
+          "Escolas",
+          "Escala 6x1 e custo com pessoal",
+          "Redução de custos com atendimento",
+          "Cardápio digital + PDV"
+        ],
+        "Empresa": [
+          "Algoritmo Vivo"
+        ],
+        "Contato": []
+      }
+    },
+    "page_types": {
+      "blog": 77,
+      "other": 37,
+      "compare": 3
+    },
+    "locales": {
+      "es": 6,
+      "en": 5,
+      "it": 5,
+      "pt": 5
+    },
+    "samples": [
+      {
+        "type": "blog",
+        "url": "https://mavix-ai.com.br/blog/",
+        "final_url": "https://mavix-ai.com.br/blog/",
+        "status": 200,
+        "title": "Blog Mavi — IA, atendimento e automação para empresas",
+        "description": "Guias práticos sobre IA no atendimento: clínicas, contabilidade, revendas de veículos, delivery e redução de custos com pessoal.",
+        "h1": [
+          "Blog Mavi"
+        ],
+        "h2": [
+          "Selo verde no WhatsApp: requisitos reais e como pedir",
+          "WhatsApp Flows: formulário dentro do chat que ninguém abandona",
+          "Templates Meta: a estrutura de mensagem que aprova de primeira",
+          "API oficial vs Baileys: o custo real de automatizar WhatsApp na gambiarra",
+          "IA para farmácias: responda preço, receita e delivery sem tirar ninguém do balcão",
+          "IA para transportadoras: status de carga automático no WhatsApp",
+          "IA para condomínios: boleto, reserva e reclamação sem sobrecarregar a portaria",
+          "IA para óticas: orçamento, chegada dos óculos e retorno anual no automático",
+          "IA para escolas de idiomas: captação, mensalidade e retenção no automático",
+          "IA para móveis planejados: orçamento por foto que não morre no WhatsApp",
+          "IA para buffets: data, orçamento e cardápio respondidos antes do concorrente",
+          "Atendimento omnichannel: o conceito e como conectar seus canais"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Mavi",
+        "jsonld_types": [
+          "Blog"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 2748
+      },
+      {
+        "type": "compare",
+        "url": "https://mavix-ai.com.br/blog/voicebot-vs-ura.html",
+        "final_url": "https://mavix-ai.com.br/blog/voicebot-vs-ura.html",
+        "status": 200,
+        "title": "Voicebot vs URA: por que 'digite 1' está morrendo | Mavi",
+        "description": "URA de menu frustra e perde ligação; voicebot com IA entende o pedido falado e resolve. Compare os dois e veja quando cada um faz sentido.",
+        "h1": [
+          "Voicebot vs URA: o fim do 'digite 1 para vendas'"
+        ],
+        "h2": [
+          "Na prática",
+          "Onde o voicebot ganha",
+          "Onde a URA ainda serve",
+          "Perguntas frequentes"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Mavi",
+        "jsonld_types": [
+          "BlogPosting",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 493
+      },
+      {
+        "type": "section",
+        "url": "https://mavix-ai.com.br/lp/whatsapp/",
+        "final_url": "https://mavix-ai.com.br/lp/whatsapp/",
+        "status": 200,
+        "title": "Quantos clientes você perdeu hoje? | Mavi",
+        "description": "IA que atende, qualifica e agenda no seu WhatsApp 24h por dia — API oficial, no ar em dias. Veja a demonstração ao vivo.",
+        "h1": [
+          "Quantos clientes você perdeu hoje?"
+        ],
+        "h2": [
+          "O WhatsApp não espera — e o cliente também não",
+          "No ar em dias, sem trocar seu número",
+          "Condição especial de lançamento",
+          "Antes de perguntar",
+          "Pare de perder cliente por demora."
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Mavi",
+        "jsonld_types": [
+          "WebPage"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 677
+      },
+      {
+        "type": "section",
+        "url": "https://mavix-ai.com.br/solucoes/voicebot.html",
+        "final_url": "https://mavix-ai.com.br/solucoes/voicebot.html",
+        "status": 200,
+        "title": "Voicebot com IA: telefone que atende sozinho, 24h — Mavi",
+        "description": "Voicebot com inteligência artificial que atende ligações, entende o que o cliente quer e resolve — ou transfere com contexto pro time. Sem URA de menu.",
+        "h1": [
+          "Voicebot com IA — o telefone que atende sozinho"
+        ],
+        "h2": [
+          "O que o voicebot faz",
+          "Pra quem ainda depende de telefone"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Mavi",
+        "jsonld_types": [
+          "Service",
+          "WebPage",
+          "BreadcrumbList"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 344
+      },
+      {
+        "type": "section",
+        "url": "https://mavix-ai.com.br/ferramentas/gerador-de-link-whatsapp/",
+        "final_url": "https://mavix-ai.com.br/ferramentas/gerador-de-link-whatsapp/",
+        "status": 200,
+        "title": "Gerador de link para WhatsApp grátis | Mavi",
+        "description": "Crie grátis o link direto do seu WhatsApp (wa.me) com mensagem pronta + QR code para imprimir. Funciona na bio do Instagram, Google, anúncios e cartões.",
+        "h1": [
+          "Gerador de link para WhatsApp + QR code"
+        ],
+        "h2": [
+          "Gere seu link de WhatsApp",
+          "Sobre links de WhatsApp"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Mavi",
+        "jsonld_types": [
+          "WebApplication",
+          "FAQPage"
+        ],
+        "same_as": [],
+        "prices": [],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 473
+      },
+      {
+        "type": "section",
+        "url": "https://mavix-ai.com.br/calculadora.html",
+        "final_url": "https://mavix-ai.com.br/calculadora.html",
+        "status": 200,
+        "title": "Calculadora de economia com IA na operacao | Mavi",
+        "description": "Simule o custo real da sua equipe de atendimento e quanto a Mavi economiza por mês. Atendentes, encargos e volume resolvido pela IA — em números.",
+        "h1": [
+          "Quanto a Mavi economiza na sua operação"
+        ],
+        "h2": [
+          "Sua operação hoje",
+          "Com a Mavi",
+          "Como ler o resultado"
+        ],
+        "lang": "pt-BR",
+        "hreflang_count": 0,
+        "og_site_name": "Mavi",
+        "jsonld_types": [
+          "WebPage",
+          "BreadcrumbList",
+          "FAQPage"
+        ],
+        "same_as": [],
+        "prices": [
+          "R$ 2.200",
+          "R$ 2.000",
+          "R$ 0"
+        ],
+        "ctas": [],
+        "noindex": false,
+        "word_count": 439
+      }
+    ],
+    "first_seen": null,
+    "fetched": [
+      {
+        "url": "https://mavix-ai.com.br/",
+        "status": 200
+      },
+      {
+        "url": "https://mavix-ai.com.br/robots.txt",
+        "status": 200
+      },
+      {
+        "url": "https://mavix-ai.com.br/sitemap.xml",
+        "status": 200
+      },
+      {
+        "url": "https://mavix-ai.com.br/llms.txt",
+        "status": 200
+      },
+      {
+        "url": "https://mavix-ai.com.br/llms-full.txt",
+        "status": 404
+      },
+      {
+        "url": "https://mavix-ai.com.br/blog/",
+        "status": 200
+      },
+      {
+        "url": "https://mavix-ai.com.br/blog/voicebot-vs-ura.html",
+        "status": 200
+      },
+      {
+        "url": "https://mavix-ai.com.br/lp/whatsapp/",
+        "status": 200
+      },
+      {
+        "url": "https://mavix-ai.com.br/solucoes/voicebot.html",
+        "status": 200
+      },
+      {
+        "url": "https://mavix-ai.com.br/ferramentas/gerador-de-link-whatsapp/",
+        "status": 200
+      },
+      {
+        "url": "https://mavix-ai.com.br/calculadora.html",
+        "status": 200
+      },
+      {
+        "url": "https://mavix-ai.com.br/lp/",
+        "status": 403
+      },
+      {
+        "url": "https://mavix-ai.com.br/solucoes/",
+        "status": 403
+      },
+      {
+        "url": "https://mavix-ai.com.br/ferramentas/",
+        "status": 403
+      },
+      {
+        "url": "https://archive.org/wayback/available?url=mavix-ai.com.br&timestamp=19960101",
+        "status": 200
+      }
+    ],
+    "sections": {
+      "blog": 80,
+      "en": 1,
+      "es": 1,
+      "ferramentas": 6,
+      "it": 1,
+      "live": 1,
+      "lp": 1,
+      "pt": 1,
+      "solucoes": 8,
+      "whatsapp": 13
+    }
+  },
+  "repo_scan": {
+    "framework": "unknown",
+    "rendering": "unknown",
+    "routes": [],
+    "route_count": 0,
+    "content_files": 0,
+    "locales": [],
+    "seo_files": {
+      "robots": [
+        "public/robots.txt"
+      ],
+      "sitemap": [
+        "public/sitemap.xml"
+      ],
+      "llms": [
+        "public/llms.txt"
+      ]
+    },
+    "analytics": [
+      "gtag",
+      "ga4",
+      "googletagmanager"
+    ],
+    "readme_summary": null,
+    "package": {
+      "name": null,
+      "description": null,
+      "homepage": null
+    },
+    "app_root": ".",
+    "analytics_sources": {
+      "ga4": "public/calculadora.html",
+      "googletagmanager": "public/index.html",
+      "gtag": "public/assets/js/main.js"
+    },
+    "pages": {},
+    "migration_plans": []
+  },
+  "existing_context": [],
+  "errors": [],
+  "facts": [
+    {
+      "key": "product.name",
+      "value": "Mavi",
+      "source": "https://mavix-ai.com.br/",
+      "kind": "fact"
+    },
+    {
+      "key": "product.one_liner",
+      "value": "Plataforma de atendimento com inteligência artificial para empresas brasileiras: vários atendentes no mesmo número de WhatsApp, IA que responde em segundos 24h, CRM integrado, canais omnichannel (WhatsApp, Instagram, VoIP), régua de cobrança automática e agendamento para clínicas. Produto da Algoritmo Vivo (CNPJ 58.647.562/0001-01), São Luís - MA.",
+      "source": "https://mavix-ai.com.br/llms.txt",
+      "kind": "fact"
+    },
+    {
+      "key": "product.lines",
+      "value": null,
+      "kind": "unknown",
+      "note": "llms.txt 没有产品段,网址里没有 /products/<x> 这类子页;首页的 12 个小标题多半是卖点句,不当产品线",
+      "source": "查过:https://mavix-ai.com.br/llms.txt、https://mavix-ai.com.br/sitemap.xml、https://mavix-ai.com.br/"
+    },
+    {
+      "key": "pricing.prices",
+      "value": [
+        "R$ 2.400"
+      ],
+      "source": "https://mavix-ai.com.br/",
+      "kind": "fact"
+    },
+    {
+      "key": "pricing.model",
+      "value": "assinatura pendente: R$ 2.400",
+      "source": "https://mavix-ai.com.br/",
+      "kind": "fact",
+      "enum": "paid",
+      "billing": []
+    },
+    {
+      "key": "market.languages",
+      "value": [
+        "pt-BR",
+        "en",
+        "es",
+        "it",
+        "pt-PT",
+        "x-default"
+      ],
+      "source": "https://mavix-ai.com.br/",
+      "kind": "fact"
+    },
+    {
+      "key": "site.page_types",
+      "value": [
+        "blog:77",
+        "other:37",
+        "compare:3"
+      ],
+      "source": "https://mavix-ai.com.br/sitemap.xml",
+      "kind": "inferred"
+    },
+    {
+      "key": "site.url_count",
+      "value": "117",
+      "source": "https://mavix-ai.com.br/sitemap.xml",
+      "kind": "inferred"
+    },
+    {
+      "key": "measurement.analytics",
+      "value": [
+        "gtag",
+        "ga4",
+        "googletagmanager"
+      ],
+      "source": "public/assets/js/main.js",
+      "kind": "fact"
+    },
+    {
+      "key": "measurement.analytics",
+      "value": [
+        "ga4",
+        "googletagmanager"
+      ],
+      "source": "https://mavix-ai.com.br/",
+      "kind": "fact"
+    },
+    {
+      "key": "entity.same_as",
+      "value": [
+        "https://www.instagram.com/mavixtecnologia/"
+      ],
+      "source": "https://mavix-ai.com.br/",
+      "kind": "fact"
+    }
+  ],
+  "signals": {
+    "site_live": true,
+    "homepage_noindex": false,
+    "robots_block_all": false,
+    "url_count": 117,
+    "first_seen": null,
+    "repo_public_routes": 0,
+    "analytics": [
+      "gtag",
+      "ga4",
+      "googletagmanager"
+    ],
+    "has_llms_txt": true,
+    "has_jsonld": true,
+    "jsonld_types": [
+      "Organization",
+      "LocalBusiness",
+      "WebSite",
+      "FAQPage",
+      "ItemList",
+      "Blog",
+      "BlogPosting",
+      "BreadcrumbList",
+      "WebPage",
+      "Service",
+      "WebApplication"
+    ],
+    "hreflang_locales": [
+      "pt-BR",
+      "en",
+      "es",
+      "it",
+      "pt-PT",
+      "x-default"
+    ],
+    "same_as": [
+      "https://www.instagram.com/mavixtecnologia/"
+    ]
+  }
+}

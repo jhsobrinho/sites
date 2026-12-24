@@ -1,0 +1,474 @@
+{
+ "schema": 1,
+ "version": 20,
+ "created": "2026-12-24T13:25:43Z",
+ "updated": "2026-12-24T13:33:59Z",
+ "site": "https://noticias.voipsimples.com.br",
+ "repo": "..",
+ "market": null,
+ "rings": {
+  "1": {
+   "status": "confirmed",
+   "answers": {
+    "profile_ok": "A - tudo certo",
+    "main_line": "Artigos",
+    "conversion": "leads/demo agendada;exposicao de marca",
+    "customers": "dono de pequeno negocio pesquisando saas, whatsapp, automacao com IA"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T13:27:15Z",
+     "text": "1 A / 2 C e D / 3 ok isso ai pesquisando saas, whatsapp, automacao IA"
+    }
+   ],
+   "asked_at": "2026-12-24T13:25:43Z",
+   "confirmed_at": "2026-12-24T13:27:15Z"
+  },
+  "2": {
+   "status": "confirmed",
+   "answers": {
+    "jargon": "automacao de whatsapp;atendimento;multicanal;omnichannel;IA para negocios e servicos",
+    "pre_purchase_questions": "pesquisar em conjunto com usuario e ajustar com o tempo",
+    "seasonality": "nao tem"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T13:28:33Z",
+     "text": "1 A autoimacao de whatsapp, atendioemnnto, multicanal, ominichannel, Ia para negocios e servicvos / 2) precisamos pesquisar isso juntos deixar de forma a ajustarmos com o tempo / 3) A"
+    }
+   ],
+   "asked_at": "2026-12-24T13:28:33Z",
+   "confirmed_at": "2026-12-24T13:28:33Z"
+  },
+  "3": {
+   "status": "confirmed",
+   "answers": {
+    "ignore": "nao informado",
+    "compliance": "nao citar nem expor ligacao com Mavi/Algoritmo Vivo; links sempre do satelite para nossos sites, nunca de volta (regra anti-footprint do PRD)",
+    "real_competitors": "(用户不知道)"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T13:29:49Z",
+     "text": "1 B / 3 B / 4 A"
+    }
+   ],
+   "asked_at": "2026-12-24T13:28:42Z",
+   "confirmed_at": "2026-12-24T13:29:49Z"
+  },
+  "4": {
+   "status": "confirmed",
+   "answers": {
+    "capacity": "45 a 60 conteudos por mes",
+    "history": "(已答,存在 context/private/)",
+    "team_budget": "(已答,存在 context/private/)",
+    "access": "tudo - GSC na conta perito.holanda, sem GA4 (decisao anti-footprint)"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T13:32:15Z",
+     "text": "(含敏感内容,原话存 context/private/,sha ce20979f4fee)"
+    }
+   ],
+   "asked_at": "2026-12-24T13:30:44Z",
+   "confirmed_at": "2026-12-24T13:32:15Z"
+  },
+  "5": {
+   "status": "confirmed",
+   "answers": {
+    "market_first": "pt-BR",
+    "deny_topics": "nenhum",
+    "formats": "artigos;paginas comparativas;ferramentas e calculadoras;paginas programaticas;video"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T13:32:59Z",
+     "text": "1 A / 2 A / 3 todos formatos sugeridos"
+    }
+   ],
+   "asked_at": "2026-12-24T13:32:19Z",
+   "confirmed_at": "2026-12-24T13:32:59Z"
+  },
+  "6": {
+   "status": "confirmed",
+   "answers": {
+    "approve_plan": "aprovado",
+    "deadline": "nao tem",
+    "kpi_target": "(用户不知道)"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T13:33:59Z",
+     "text": "1 A / 2 A / 3 B"
+    }
+   ],
+   "asked_at": "2026-12-24T13:33:00Z",
+   "confirmed_at": "2026-12-24T13:33:59Z"
+  }
+ },
+ "facts": [
+  {
+   "key": "product.name",
+   "value": "VoipSimples Blog",
+   "source": "https://noticias.voipsimples.com.br/",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 1,
+   "at": "2026-12-24T13:25:43Z",
+   "confirmed_at": "2026-12-24T13:27:15Z"
+  },
+  {
+   "key": "product.one_liner",
+   "value": "Publicação editorial em português sobre SaaS (Software as a Service) e microSaaS: fundamentos do modelo, métricas (MRR, churn, LTV), escolha de ferramentas e software para pequenos negócios.",
+   "source": "https://noticias.voipsimples.com.br/llms.txt",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 1,
+   "at": "2026-12-24T13:25:43Z",
+   "confirmed_at": "2026-12-24T13:27:15Z"
+  },
+  {
+   "key": "product.lines",
+   "value": [
+    "Artigos"
+   ],
+   "source": "https://noticias.voipsimples.com.br/sitemap.xml",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 1,
+   "at": "2026-12-24T13:25:43Z",
+   "note": "按 sitemap 里有子页的一级目录猜的(名字取栏目页的大标题,读不到就用目录名)",
+   "confirmed_at": "2026-12-24T13:27:15Z"
+  },
+  {
+   "key": "market.languages",
+   "value": [
+    "pt-BR"
+   ],
+   "source": "https://noticias.voipsimples.com.br/",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 5,
+   "at": "2026-12-24T13:25:43Z",
+   "confirmed_at": "2026-12-24T13:32:59Z"
+  },
+  {
+   "key": "site.page_types",
+   "value": [
+    "other:13",
+    "compare:3"
+   ],
+   "source": "https://noticias.voipsimples.com.br/sitemap.xml",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-24T13:25:43Z",
+   "confirmed_at": "2026-12-24T13:32:15Z"
+  },
+  {
+   "key": "site.url_count",
+   "value": "16",
+   "source": "https://noticias.voipsimples.com.br/sitemap.xml",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-24T13:25:43Z",
+   "confirmed_at": "2026-12-24T13:32:15Z"
+  },
+  {
+   "key": "pricing.model",
+   "value": "sem cobranca - publicacao editorial gratuita; valor = backlinks e autoridade pro dominio (satelite)",
+   "source": "algoritmovivo/_dev/PRD-blog-satelite-backlink.md",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 1,
+   "at": "2026-12-24T13:25:49Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T13:27:15Z"
+  },
+  {
+   "key": "search_intents",
+   "value": "aprender: o que e saas, o que e microsaas, o que e api;comparar: microsaas vs saas, assinatura vs licenca, saas vs software proprio;comprar/escolher: como escolher saas, stack saas pequena empresa;operar: metricas saas, seguranca lgpd, integracao api;empreender: ideias microsaas brasil",
+   "source": "11 posts seed do site",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 2,
+   "at": "2026-12-24T13:27:10Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T13:28:33Z"
+  },
+  {
+   "key": "conversion.primary",
+   "kind": "fact",
+   "ring": 1,
+   "value": "leads/demo agendada;exposicao de marca",
+   "status": "confirmed",
+   "quote": "1 A / 2 C e D / 3 ok isso ai pesquisando saas, whatsapp, automacao IA",
+   "at": "2026-12-24T13:27:15Z",
+   "source": "用户回答(第 1 环 conversion)"
+  },
+  {
+   "key": "customers",
+   "kind": "fact",
+   "ring": 1,
+   "value": [
+    "dono de pequeno negocio pesquisando saas",
+    "whatsapp",
+    "automacao com IA"
+   ],
+   "status": "confirmed",
+   "quote": "1 A / 2 C e D / 3 ok isso ai pesquisando saas, whatsapp, automacao IA",
+   "at": "2026-12-24T13:27:15Z",
+   "source": "用户回答(第 1 环 customers)"
+  },
+  {
+   "key": "competitors.serp",
+   "value": "sebrae.com.br;rockcontent.com;resultadosdigitais.com.br;zendesk.com.br/blog;neilpatel.com;br.technologytucson.com;portaltech.com.br",
+   "source": "inferido - SERPs de conteudo SaaS/automacao em pt-BR (sem SERP API)",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 3,
+   "at": "2026-12-24T13:28:38Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T13:29:49Z"
+  },
+  {
+   "key": "competitors.business",
+   "value": "sem concorrente de negocio direto - site e publicacao editorial, nao vende nada; 'concorrentes' sao sites de conteudo SaaS por atencao/SERP",
+   "source": "PRD-satelite",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 3,
+   "at": "2026-12-24T13:28:38Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T13:29:49Z"
+  },
+  {
+   "key": "answer.real_competitors",
+   "kind": "fact",
+   "ring": 3,
+   "value": null,
+   "status": "unknown",
+   "quote": "1 B / 3 B / 4 A",
+   "at": "2026-12-24T13:29:49Z",
+   "source": "用户不知道",
+   "id": "real_competitors"
+  },
+  {
+   "key": "audit_result",
+   "value": "triage 24/dez: crawl 17 pgs, 5/5 steps OK; 1 finding INFO: twitter cards faltando em 5 pags (og:* ja cobre fallback); tipo: doc/dev site (baixa confianca)",
+   "source": "seo-ops/history/20261224-102953",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-24T13:30:44Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T13:32:15Z"
+  },
+  {
+   "key": "topic_clusters",
+   "value": "fundamentos-saas (fechado: o-que-e-saas, microsaas, vs, licenca);metricas-e-operacao (metricas, seguranca-lgpd, api-integracao);escolha-e-stack (como-escolher, stack, software-proprio);empreender (ideias microsaas);proximos: whatsapp/atendimento/automacao-IA como ponte pro nosso ICP, reviews de ferramentas, comparativos de SaaS",
+   "source": "posts seed + PRD satelite",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 5,
+   "at": "2026-12-24T13:32:16Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T13:32:59Z"
+  },
+  {
+   "key": "answer.kpi_target",
+   "kind": "fact",
+   "ring": 6,
+   "value": null,
+   "status": "unknown",
+   "quote": "1 A / 2 A / 3 B",
+   "at": "2026-12-24T13:33:59Z",
+   "source": "用户不知道",
+   "id": "kpi_target"
+  }
+ ],
+ "stage": {
+  "value": 2,
+  "rule_value": 2,
+  "confidence": "guess",
+  "confirmed": true,
+  "id": 2
+ },
+ "events": [],
+ "metrics": {},
+ "deny": [
+  {
+   "item": "nenhum",
+   "at": "2026-12-24T13:32:59Z",
+   "quote": "1 A / 2 A / 3 todos formatos sugeridos"
+  }
+ ],
+ "existing_context": [],
+ "changelog": [
+  {
+   "version": 1,
+   "at": "2026-12-24T13:25:43Z",
+   "change": "开局:从 product_scan 起草 7 条事实(全部未确认)"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-24T13:25:43Z",
+   "change": "阶段初判:刚上线(guess)"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-24T13:25:43Z",
+   "change": "第 1 环发给用户"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-24T13:25:49Z",
+   "change": "agent 记:pricing.model(第 1 环,未确认)"
+  },
+  {
+   "version": 5,
+   "at": "2026-12-24T13:27:10Z",
+   "change": "agent 记:search_intents(第 2 环,未确认)"
+  },
+  {
+   "version": 6,
+   "at": "2026-12-24T13:27:15Z",
+   "change": "第 1 环记答案 4 条,确认"
+  },
+  {
+   "version": 7,
+   "at": "2026-12-24T13:28:33Z",
+   "change": "第 2 环发给用户"
+  },
+  {
+   "version": 8,
+   "at": "2026-12-24T13:28:33Z",
+   "change": "第 2 环记答案 3 条,确认"
+  },
+  {
+   "version": 9,
+   "at": "2026-12-24T13:28:38Z",
+   "change": "agent 记:competitors.serp(第 3 环,未确认)"
+  },
+  {
+   "version": 10,
+   "at": "2026-12-24T13:28:38Z",
+   "change": "agent 记:competitors.business(第 3 环,未确认)"
+  },
+  {
+   "version": 11,
+   "at": "2026-12-24T13:28:42Z",
+   "change": "第 3 环发给用户"
+  },
+  {
+   "version": 12,
+   "at": "2026-12-24T13:29:49Z",
+   "change": "第 3 环记答案 3 条,确认"
+  },
+  {
+   "version": 13,
+   "at": "2026-12-24T13:30:44Z",
+   "change": "agent 记:audit_result(第 4 环,未确认)"
+  },
+  {
+   "version": 14,
+   "at": "2026-12-24T13:30:44Z",
+   "change": "第 4 环发给用户"
+  },
+  {
+   "version": 15,
+   "at": "2026-12-24T13:32:15Z",
+   "change": "第 4 环记答案 4 条,确认"
+  },
+  {
+   "version": 16,
+   "at": "2026-12-24T13:32:16Z",
+   "change": "agent 记:topic_clusters(第 5 环,未确认)"
+  },
+  {
+   "version": 17,
+   "at": "2026-12-24T13:32:19Z",
+   "change": "第 5 环发给用户"
+  },
+  {
+   "version": 18,
+   "at": "2026-12-24T13:32:59Z",
+   "change": "第 5 环记答案 3 条,确认"
+  },
+  {
+   "version": 19,
+   "at": "2026-12-24T13:33:00Z",
+   "change": "第 6 环发给用户"
+  },
+  {
+   "version": 20,
+   "at": "2026-12-24T13:33:59Z",
+   "change": "第 6 环记答案 3 条,确认"
+  }
+ ],
+ "_schema": {
+  "product.name": [
+   "facts",
+   {
+    "key": "product.name"
+   }
+  ],
+  "product.one_liner": [
+   "facts",
+   {
+    "key": "product.one_liner"
+   }
+  ],
+  "product.lines": [
+   "facts",
+   {
+    "key": "product.lines"
+   }
+  ],
+  "pricing.model": [
+   "facts",
+   {
+    "key": "pricing.model"
+   }
+  ],
+  "conversion.primary": [
+   "facts",
+   {
+    "key": "conversion.primary"
+   }
+  ],
+  "customers": [
+   "facts",
+   {
+    "key": "customers"
+   }
+  ],
+  "market.languages": [
+   "facts",
+   {
+    "key": "market.languages"
+   }
+  ],
+  "stage": "stage.id"
+ },
+ "current_ring": null,
+ "_integrity": {
+  "by": "seo-suite",
+  "sha256": "8f812ffbb8a659307b4e718c1024f4f33a9ad388f422954678868446b2e025a1",
+  "rings": {
+   "1": "64841e7ea2731bf903f70ed39d3e8084ae1f62c0552e7876e7ca9fc72e7d7097",
+   "2": "0da802ef67cfa0b952df25bbb44547556300049585205e7d04d26c3c2c1fbd1c",
+   "3": "a2551b426d6ad5483787a1763fa468e10bc88b12842f4631454c4a8fe2737920",
+   "4": "db4f4d1572fdc26c6f53e7ff0e6e1224ace1c9a7075645be6656d1d16aa0d49c",
+   "5": "b5bc5a073aa0c91c3b10bf80248c4dfe24659926e60196e130e1b958d4a3a256",
+   "6": "85b973b76f2719aaebb72fb6ecd92c5dadccfe93372f082701c20bc74742fef3"
+  }
+ },
+ "audit": {
+  "ran": true,
+  "triage": "history\\20261224-102953",
+  "baseline": null,
+  "at": "2026-12-24T13:32:15Z"
+ }
+}

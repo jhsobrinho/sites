@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "market": "en",
+ "limits": {
+  "title": {
+   "unit": "chars",
+   "min": 20,
+   "max": 60,
+   "ideal_min": null
+  },
+  "description": {
+   "unit": "chars",
+   "min": 77,
+   "max": 155
+  }
+ },
+ "audited": 5,
+ "critical": 0,
+ "results": {
+  "https://noticias.voipsimples.com.br/": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "VoipSimples Blog | SaaS e microSaaS em português",
+    "title_len": "48 chars/60",
+    "desc_len": "124 chars/155",
+    "words": 530,
+    "h1": 1,
+    "jsonld": 1,
+    "links": 9,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.4255,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 42.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 530(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 621 字(>100),直答短语未见,li 11 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "O que é SaaS | VoipSimples Blog",
+    "title_len": "31 chars/60",
+    "desc_len": "135 chars/155",
+    "words": 565,
+    "h1": 1,
+    "jsonld": 2,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.2727,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 27.3%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 565(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 698 字(>100),直答短语未见,li 8 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "O que é microSaaS | VoipSimples Blog",
+    "title_len": "36 chars/60",
+    "desc_len": "139 chars/155",
+    "words": 512,
+    "h1": 1,
+    "jsonld": 2,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.2763,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 27.6%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 512(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 624 字(>100),直答短语未见,li 7 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "microSaaS vs SaaS | VoipSimples Blog",
+    "title_len": "36 chars/60",
+    "desc_len": "131 chars/155",
+    "words": 453,
+    "h1": 1,
+    "jsonld": 2,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.2469,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 24.7%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 453(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 572 字(>100),直答短语未见,li 11 个(>3)"
+     }
+    ]
+   }
+  },
+  "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html": {
+   "verdict": "pass",
+   "findings": [
+    {
+     "severity": "INFO",
+     "area": "twitter",
+     "message": "twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)"
+    }
+   ],
+   "meta": {
+    "title": "Assinatura vs licença perpétua | VoipSimples Blog",
+    "title_len": "49 chars/60",
+    "desc_len": "131 chars/155",
+    "words": 492,
+    "h1": 1,
+    "jsonld": 2,
+    "links": 11,
+    "serp_title_check": {
+     "checked": false,
+     "reason": "未提供 --serp-titles(搜索结果里显示的标题只能来自 SERP 导出;GSC Search Analytics API 不返回标题),title 与 SERP 标题一致性未检查"
+    }
+   },
+   "ai_search_health": {
+    "score": 100,
+    "bots": {
+     "allowed": [
+      "ChatGPT-User",
+      "OAI-SearchBot",
+      "Googlebot",
+      "Google-Extended",
+      "Perplexity-User",
+      "PerplexityBot",
+      "Claude-User",
+      "Claude-SearchBot"
+     ],
+     "blocked": []
+    },
+    "last_modified_days": 0,
+    "semantic_ratio": 0.2917,
+    "checks": [
+     {
+      "id": "bots",
+      "pass": true,
+      "detail": "8 bot 全放行(Semrush 名单)"
+     },
+     {
+      "id": "llms_txt",
+      "pass": true,
+      "detail": "llms.txt 存在"
+     },
+     {
+      "id": "freshness",
+      "pass": true,
+      "detail": "Last-Modified 0 天前(>183 天=6 个月触发,Semrush 官方)"
+     },
+     {
+      "id": "semantic_html",
+      "pass": true,
+      "detail": "语义标签比值 29.2%(<10% 触发;阈值自定[推断],官方未公开)"
+     },
+     {
+      "id": "content_length",
+      "pass": true,
+      "detail": "词数 492(>15000 触发内容过长;阈值自定[推断])"
+     },
+     {
+      "id": "bluf",
+      "pass": true,
+      "detail": "score 1.00(pass≥0.5);首块 612 字(>100),直答短语未见,li 5 个(>3)"
+     }
+    ]
+   }
+  }
+ }
+}

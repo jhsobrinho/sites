@@ -1,0 +1,40 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-24T13:21:25+00:00",
+ "source_urls": [
+  "https://mavix-ai.com.br/",
+  "https://mavix-ai.com.br/solucoes/agente-de-ia.html",
+  "https://mavix-ai.com.br/solucoes/whatsapp-chatbot.html",
+  "https://mavix-ai.com.br/solucoes/crm-embarcado.html",
+  "https://mavix-ai.com.br/solucoes/plataforma-omnichannel.html"
+ ],
+ "inputs": {
+  "audit": "ok",
+  "health": "ok",
+  "priority": "ok"
+ },
+ "summary": {
+  "main_score": 100.0,
+  "band": "Excellent",
+  "ai_search_health": 100.0,
+  "top_findings": [],
+  "quick_wins": []
+ },
+ "categories": [],
+ "action_plan": {
+  "phases": [
+   {
+    "name": "立即(本周)",
+    "items": []
+   },
+   {
+    "name": "短期(月内)",
+    "items": []
+   },
+   {
+    "name": "持续",
+    "items": []
+   }
+  ]
+ }
+}

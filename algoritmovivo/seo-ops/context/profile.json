@@ -1,0 +1,511 @@
+{
+ "schema": 1,
+ "version": 20,
+ "created": "2026-12-24T12:51:17Z",
+ "updated": "2026-12-24T13:09:04Z",
+ "site": "https://algoritmovivo.com.br",
+ "repo": "..",
+ "market": null,
+ "rings": {
+  "1": {
+   "status": "confirmed",
+   "answers": {
+    "profile_ok": "A - tudo certo",
+    "main_line": "Mavi - plataforma de atendimento com IA (SaaS)",
+    "conversion": "leads/demo agendada;exposicao de marca",
+    "customers": "pessoas juridicas: clinicas, medicos, escritorios de advocacia, escritorios de cobranca, contadores, distribuidoras, qualquer empresa que atende clientes"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T12:56:45Z",
+     "text": "1) A - mas importante o dois algo e mavix / 2) C e D / 3) pessoas juridicas clinicas, medicos, esc de advocacia, esc de cobranca, contadores, qualquer empresa que atende a clientes, distribuidoras"
+    }
+   ],
+   "asked_at": "2026-12-24T12:51:17Z",
+   "confirmed_at": "2026-12-24T12:56:45Z"
+  },
+  "2": {
+   "status": "confirmed",
+   "answers": {
+    "jargon": "nao informado",
+    "pre_purchase_questions": "nao informado",
+    "seasonality": "nao tem"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T12:59:48Z",
+     "text": "1) A / 2) A / 3) A"
+    }
+   ],
+   "asked_at": "2026-12-24T12:56:48Z",
+   "confirmed_at": "2026-12-24T12:59:48Z"
+  },
+  "3": {
+   "status": "confirmed",
+   "answers": {
+    "real_competitors": "megazap;kommo;sacmais",
+    "compliance": "nao tem",
+    "ignore": "(用户不知道)"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T13:01:29Z",
+     "text": "A megazap, kommo, sacmais / 2) B / 3) A"
+    }
+   ],
+   "asked_at": "2026-12-24T12:59:52Z",
+   "confirmed_at": "2026-12-24T13:01:29Z"
+  },
+  "4": {
+   "status": "confirmed",
+   "answers": {
+    "capacity": "2 conteudos por dia",
+    "history": "(已答,存在 context/private/)",
+    "team_budget": "(已答,存在 context/private/)",
+    "access": "tudo - acesso com Devin agora (GSC, GA4, DNS, CMS)"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T13:05:38Z",
+     "text": "(含敏感内容,原话存 context/private/,sha ff81b633f3a7)"
+    }
+   ],
+   "asked_at": "2026-12-24T13:01:32Z",
+   "confirmed_at": "2026-12-24T13:05:38Z"
+  },
+  "5": {
+   "status": "confirmed",
+   "answers": {
+    "market_first": "pt-BR primeiro; tambem produzir em es, en, pt-PT, it",
+    "deny_topics": "nenhum",
+    "formats": "artigos;paginas comparativas;ferramentas e calculadoras;paginas programaticas;video"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T13:07:47Z",
+     "text": "1) A aprincipio, mas escreva tb em ES, EN, PT,IT / 2) A / 3 - todos os formatos propostos"
+    }
+   ],
+   "asked_at": "2026-12-24T13:05:41Z",
+   "confirmed_at": "2026-12-24T13:07:47Z"
+  },
+  "6": {
+   "status": "confirmed",
+   "answers": {
+    "approve_plan": "aprovado",
+    "deadline": "nao tem",
+    "kpi_target": "organico crescer 50% a cada mes"
+   },
+   "quotes": [
+    {
+     "at": "2026-12-24T13:09:04Z",
+     "text": "1 A / 2 A / 3 A organico crescer 50% a cada mes"
+    }
+   ],
+   "asked_at": "2026-12-24T13:07:50Z",
+   "confirmed_at": "2026-12-24T13:09:04Z"
+  }
+ },
+ "facts": [
+  {
+   "key": "product.name",
+   "value": "Algoritmo Vivo",
+   "source": "https://algoritmovivo.com.br/",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 1,
+   "at": "2026-12-24T12:51:17Z",
+   "confirmed_at": "2026-12-24T12:56:45Z"
+  },
+  {
+   "key": "product.one_liner",
+   "value": "Empresa brasileira de automação com inteligência artificial e sistemas omnichannel, sediada em São Luís - MA. Criadora da Mavi — plataforma de atendimento com IA, CRM e canais unificados (WhatsApp, Instagram, VoIP). Atende clínicas, revendas, escolas, academias, imobiliárias e provedores de internet.",
+   "source": "https://algoritmovivo.com.br/llms.txt",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 1,
+   "at": "2026-12-24T12:51:17Z",
+   "confirmed_at": "2026-12-24T12:56:45Z"
+  },
+  {
+   "key": "pricing.model",
+   "value": "assinatura mensal (SaaS)",
+   "source": "用户纠正",
+   "kind": "unknown",
+   "status": "corrected",
+   "ring": 1,
+   "at": "2026-12-24T12:56:45Z",
+   "quote": "1) A - mas importante o dois algo e mavix / 2) C e D / 3) pessoas juridicas clinicas, medicos, esc de advocacia, esc de cobranca, contadores, qualquer empresa que atende a clientes, distribuidoras"
+  },
+  {
+   "key": "market.languages",
+   "value": [
+    "pt-BR",
+    "en",
+    "es",
+    "it",
+    "pt-PT",
+    "x-default"
+   ],
+   "source": "https://algoritmovivo.com.br/",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 5,
+   "at": "2026-12-24T12:51:17Z",
+   "confirmed_at": "2026-12-24T13:07:47Z"
+  },
+  {
+   "key": "site.page_types",
+   "value": [
+    "blog:75",
+    "other:34",
+    "compare:2"
+   ],
+   "source": "https://algoritmovivo.com.br/sitemap.xml",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-24T12:51:17Z",
+   "confirmed_at": "2026-12-24T13:05:38Z"
+  },
+  {
+   "key": "site.url_count",
+   "value": "111",
+   "source": "https://algoritmovivo.com.br/sitemap.xml",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-24T12:51:17Z",
+   "confirmed_at": "2026-12-24T13:05:38Z"
+  },
+  {
+   "key": "measurement.analytics",
+   "value": [
+    "gtag",
+    "ga4",
+    "googletagmanager"
+   ],
+   "source": "public/assets/js/main.js",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-24T12:51:17Z",
+   "confirmed_at": "2026-12-24T13:05:38Z"
+  },
+  {
+   "key": "measurement.analytics",
+   "value": [
+    "ga4"
+   ],
+   "source": "https://algoritmovivo.com.br/",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-24T12:51:17Z",
+   "confirmed_at": "2026-12-24T13:05:38Z"
+  },
+  {
+   "key": "entity.same_as",
+   "value": [
+    "https://www.instagram.com/mavixtecnologia/"
+   ],
+   "source": "https://algoritmovivo.com.br/",
+   "kind": "fact",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-24T12:51:17Z",
+   "confirmed_at": "2026-12-24T13:05:38Z"
+  },
+  {
+   "key": "product.lines",
+   "value": [
+    "Mavi - plataforma de atendimento com IA (SaaS)",
+    "Solucoes de automacao: chatbot WhatsApp API oficial, agentes de IA, voicebot, telefonia VoIP/PABX, integracao ERP"
+   ],
+   "source": "https://algoritmovivo.com.br/llms.txt",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 1,
+   "at": "2026-12-24T12:51:47Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T12:56:45Z"
+  },
+  {
+   "key": "conversion.primary",
+   "kind": "fact",
+   "ring": 1,
+   "value": "leads/demo agendada;exposicao de marca",
+   "status": "confirmed",
+   "quote": "1) A - mas importante o dois algo e mavix / 2) C e D / 3) pessoas juridicas clinicas, medicos, esc de advocacia, esc de cobranca, contadores, qualquer empresa que atende a clientes, distribuidoras",
+   "at": "2026-12-24T12:56:45Z",
+   "source": "用户回答(第 1 环 conversion)"
+  },
+  {
+   "key": "customers",
+   "kind": "fact",
+   "ring": 1,
+   "value": [
+    "pessoas juridicas: clinicas",
+    "medicos",
+    "escritorios de advocacia",
+    "escritorios de cobranca",
+    "contadores",
+    "distribuidoras",
+    "qualquer empresa que atende clientes"
+   ],
+   "status": "confirmed",
+   "quote": "1) A - mas importante o dois algo e mavix / 2) C e D / 3) pessoas juridicas clinicas, medicos, esc de advocacia, esc de cobranca, contadores, qualquer empresa que atende a clientes, distribuidoras",
+   "at": "2026-12-24T12:56:45Z",
+   "source": "用户回答(第 1 环 customers)"
+  },
+  {
+   "key": "search_intents",
+   "value": "aprender: o que e omnichannel, o que e agente de ia, selo verde whatsapp, whatsapp flows;comparar: alternativa ao megazap, megazap vs digisac, api oficial vs baileys, mavix vs take blip;comprar: quanto custa automatizar whatsapp, como contratar automacao, plataforma de atendimento whatsapp, chatbot whatsapp api oficial;achar ferramenta: gerador de link whatsapp, disparo em massa whatsapp, chatbot sem codigo, templates meta;resolver problema: numero banido whatsapp, whatsapp clonado, cliente nao responde, golpe pix falso",
+   "source": "pautas-seo.md",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 2,
+   "at": "2026-12-24T12:56:56Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T12:59:48Z"
+  },
+  {
+   "key": "competitors.business",
+   "value": "Take Blip;Zenvia;Megazap;Digisac;Octadesk;Huggy;Chatwoot;Twilio;respond.io;Kommo;ManyChat;JivoChat;Zendesk",
+   "source": "pautas-seo.md comparativos + mercado conhecido",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 3,
+   "at": "2026-12-24T13:00:08Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T13:01:29Z"
+  },
+  {
+   "key": "competitors.serp",
+   "value": "takeblip.net;zenvia.com;octadesk.com;zendesk.com.br;jivochat.com.br;chatwoot.com;sebrae.com.br;rockcontent.com;hostgator.com.br",
+   "source": "inferido das SERPs conhecidas das keywords das pautas (sem SERP API)",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 3,
+   "at": "2026-12-24T13:00:12Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T13:01:29Z"
+  },
+  {
+   "key": "answer.ignore",
+   "kind": "fact",
+   "ring": 3,
+   "value": null,
+   "status": "unknown",
+   "quote": "A megazap, kommo, sacmais / 2) B / 3) A",
+   "at": "2026-12-24T13:01:29Z",
+   "source": "用户不知道",
+   "id": "ignore"
+  },
+  {
+   "key": "audit_result",
+   "value": "triage 24/dez: crawl 50 pgs 87s, health_score 100 (Excellent), zero issues CRITICAL/WARN confirmadas nas 5 pgs auditadas; tipo sugerido: site de conteudo (62%)",
+   "source": "seo-ops/history/20261224-100137",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 4,
+   "at": "2026-12-24T13:03:26Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T13:05:38Z"
+  },
+  {
+   "key": "topic_clusters",
+   "value": "nichos-ia-para-X (12/12 fechado);taticos-whatsapp (4/10);comparativos-concorrentes (1/6);decisao-compra (0/3);integracoes (0/4);golpes-seguranca (3/3);pilares-categoria-mae (0/3: atendimento automatico whatsapp, automacao whatsapp empresa, plataforma de atendimento whatsapp)",
+   "source": "pautas-seo.md",
+   "kind": "inferred",
+   "status": "confirmed",
+   "ring": 5,
+   "at": "2026-12-24T13:05:49Z",
+   "by": "agent",
+   "confirmed_at": "2026-12-24T13:07:47Z"
+  }
+ ],
+ "stage": {
+  "value": 3,
+  "rule_value": 3,
+  "confidence": "guess",
+  "confirmed": true,
+  "id": 3
+ },
+ "events": [],
+ "metrics": {},
+ "deny": [
+  {
+   "item": "nenhum",
+   "at": "2026-12-24T13:07:47Z",
+   "quote": "1) A aprincipio, mas escreva tb em ES, EN, PT,IT / 2) A / 3 - todos os formatos propostos"
+  }
+ ],
+ "existing_context": [],
+ "changelog": [
+  {
+   "version": 1,
+   "at": "2026-12-24T12:51:17Z",
+   "change": "开局:从 product_scan 起草 10 条事实(全部未确认)"
+  },
+  {
+   "version": 2,
+   "at": "2026-12-24T12:51:17Z",
+   "change": "阶段初判:增长期(guess)"
+  },
+  {
+   "version": 3,
+   "at": "2026-12-24T12:51:17Z",
+   "change": "第 1 环发给用户"
+  },
+  {
+   "version": 4,
+   "at": "2026-12-24T12:51:47Z",
+   "change": "agent 记:product.lines(第 1 环,未确认)"
+  },
+  {
+   "version": 5,
+   "at": "2026-12-24T12:56:45Z",
+   "change": "第 1 环记答案 4 条,纠正 pricing.model,确认"
+  },
+  {
+   "version": 6,
+   "at": "2026-12-24T12:56:48Z",
+   "change": "第 2 环发给用户"
+  },
+  {
+   "version": 7,
+   "at": "2026-12-24T12:56:56Z",
+   "change": "agent 记:search_intents(第 2 环,未确认)"
+  },
+  {
+   "version": 8,
+   "at": "2026-12-24T12:59:48Z",
+   "change": "第 2 环记答案 3 条,确认"
+  },
+  {
+   "version": 9,
+   "at": "2026-12-24T12:59:52Z",
+   "change": "第 3 环发给用户"
+  },
+  {
+   "version": 10,
+   "at": "2026-12-24T13:00:08Z",
+   "change": "agent 记:competitors.business(第 3 环,未确认)"
+  },
+  {
+   "version": 11,
+   "at": "2026-12-24T13:00:12Z",
+   "change": "agent 记:competitors.serp(第 3 环,未确认)"
+  },
+  {
+   "version": 12,
+   "at": "2026-12-24T13:01:29Z",
+   "change": "第 3 环记答案 3 条,确认"
+  },
+  {
+   "version": 13,
+   "at": "2026-12-24T13:01:32Z",
+   "change": "第 4 环发给用户"
+  },
+  {
+   "version": 14,
+   "at": "2026-12-24T13:03:26Z",
+   "change": "agent 记:audit_result(第 4 环,未确认)"
+  },
+  {
+   "version": 15,
+   "at": "2026-12-24T13:05:38Z",
+   "change": "第 4 环记答案 4 条,确认"
+  },
+  {
+   "version": 16,
+   "at": "2026-12-24T13:05:41Z",
+   "change": "第 5 环发给用户"
+  },
+  {
+   "version": 17,
+   "at": "2026-12-24T13:05:49Z",
+   "change": "agent 记:topic_clusters(第 5 环,未确认)"
+  },
+  {
+   "version": 18,
+   "at": "2026-12-24T13:07:47Z",
+   "change": "第 5 环记答案 3 条,确认"
+  },
+  {
+   "version": 19,
+   "at": "2026-12-24T13:07:50Z",
+   "change": "第 6 环发给用户"
+  },
+  {
+   "version": 20,
+   "at": "2026-12-24T13:09:04Z",
+   "change": "第 6 环记答案 3 条,确认"
+  }
+ ],
+ "_schema": {
+  "product.name": [
+   "facts",
+   {
+    "key": "product.name"
+   }
+  ],
+  "product.one_liner": [
+   "facts",
+   {
+    "key": "product.one_liner"
+   }
+  ],
+  "product.lines": [
+   "facts",
+   {
+    "key": "product.lines"
+   }
+  ],
+  "pricing.model": [
+   "facts",
+   {
+    "key": "pricing.model"
+   }
+  ],
+  "conversion.primary": [
+   "facts",
+   {
+    "key": "conversion.primary"
+   }
+  ],
+  "customers": [
+   "facts",
+   {
+    "key": "customers"
+   }
+  ],
+  "market.languages": [
+   "facts",
+   {
+    "key": "market.languages"
+   }
+  ],
+  "stage": "stage.id"
+ },
+ "current_ring": null,
+ "_integrity": {
+  "by": "seo-suite",
+  "sha256": "3c684b329a140f69ea61b4575ae01c54ac1796590445ea3dc8e8236b5c60dad4",
+  "rings": {
+   "1": "e62920d9c72e2aba80b69b4bce12a963aa10714dcdaac5a0d5881a69dc8f2826",
+   "2": "b410a73d2b0f75625818a1bd6cd9ef40e1a5cd008eaf14d13285fce3214f3287",
+   "3": "24fc76fb4b0777aa187766760fe06f61914067a1f8e55e931ee29b560783a22b",
+   "4": "af4081ecbb0a226d364258a760c41552b3bf5821c21107c71d1d4daf538e438a",
+   "5": "7c5fff25277682d25ad0a21e182fb672ae457828f4d1167aa7c7058eae01d276",
+   "6": "6bc281fb5df1380f929d7f2f102d7ba22f44838f90d10ac10e4baed9c6a34b20"
+  }
+ },
+ "audit": {
+  "ran": true,
+  "triage": "history\\20261224-100137",
+  "baseline": null,
+  "at": "2026-12-24T13:05:38Z"
+ }
+}

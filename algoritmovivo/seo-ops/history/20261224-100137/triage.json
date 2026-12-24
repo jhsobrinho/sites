@@ -1,0 +1,119 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-24T13:03:15+00:00",
+ "site": "https://algoritmovivo.com.br",
+ "market": "en",
+ "run_dir": "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137",
+ "steps": [
+  {
+   "name": "crawl",
+   "cmd": [
+    "D:\\apps\\Python\\Python312\\python.exe",
+    "C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\site_crawl.py",
+    "https://algoritmovivo.com.br",
+    "--max",
+    "50",
+    "--delay",
+    "1.0",
+    "--out",
+    "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137\\crawl.json",
+    "--urls-out",
+    "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137\\urls.txt"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": null,
+   "error": null,
+   "duration_s": 87.45
+  },
+  {
+   "name": "audit",
+   "cmd": [
+    "D:\\apps\\Python\\Python312\\python.exe",
+    "C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\site_audit.py",
+    "https://algoritmovivo.com.br/",
+    "https://algoritmovivo.com.br/en/",
+    "https://algoritmovivo.com.br/es/",
+    "https://algoritmovivo.com.br/lp/whatsapp/",
+    "https://algoritmovivo.com.br/es/lp/whatsapp/",
+    "--market",
+    "en",
+    "--json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137\\audit.json",
+   "error": null,
+   "duration_s": 10.64
+  },
+  {
+   "name": "health",
+   "cmd": [
+    "D:\\apps\\Python\\Python312\\python.exe",
+    "C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\health_score.py",
+    "--input",
+    "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137\\audit.json",
+    "--json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137\\health.json",
+   "error": null,
+   "duration_s": 0.08
+  },
+  {
+   "name": "prioritize",
+   "cmd": [
+    "D:\\apps\\Python\\Python312\\python.exe",
+    "C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\prioritize.py",
+    "--audit",
+    "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137\\audit.json",
+    "--json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137\\priority.json",
+   "error": null,
+   "duration_s": 0.16
+  },
+  {
+   "name": "envelope",
+   "cmd": [
+    "D:\\apps\\Python\\Python312\\python.exe",
+    "C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\envelope.py",
+    "--audit",
+    "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137\\audit.json",
+    "--out-dir",
+    "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137\\envelope",
+    "--health",
+    "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137\\health.json",
+    "--priority",
+    "F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops\\history\\20261224-100137\\priority.json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": null,
+   "error": null,
+   "duration_s": 0.09
+  }
+ ],
+ "findings": [],
+ "verdict": {
+  "site_type": {
+   "suggested": "媒体 / 新闻 / 内容站",
+   "share": 0.62,
+   "candidates": [
+    "媒体 / 新闻 / 内容站"
+   ],
+   "note": "信号占比 62%(31/50 页)"
+  },
+  "top_actions": [],
+  "basis": "envelope summary",
+  "recheck": "python3 C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\project.py run triage --dir F:\\projetos_novos\\sites\\algoritmovivo\\seo-ops"
+ }
+}

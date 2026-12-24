@@ -1,0 +1,77 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-24T13:30:39+00:00",
+ "source_urls": [
+  "https://noticias.voipsimples.com.br/",
+  "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+  "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+  "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+  "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html"
+ ],
+ "inputs": {
+  "audit": "ok",
+  "health": "ok",
+  "priority": "ok"
+ },
+ "summary": {
+  "main_score": 100.0,
+  "band": "Excellent",
+  "ai_search_health": 100.0,
+  "top_findings": [
+   {
+    "rule_id": "twitter",
+    "title": "X 卡片缺失/不完整",
+    "severity": "INFO",
+    "affected": 5
+   }
+  ],
+  "quick_wins": []
+ },
+ "categories": [
+  {
+   "name": "rankability",
+   "findings": [
+    {
+     "rule_id": "twitter",
+     "title": "X 卡片缺失/不完整",
+     "severity": "INFO",
+     "description": "命中 5/5 URL(100%);最常见表现: twitter 卡片不完整,缺 twitter:title, twitter:description, twitter:image(Ahrefs X (Twitter) card incomplete)",
+     "recommendation": "补 twitter:card/title/description/image(X 会回落用 og:*,补齐更稳)",
+     "affected_urls": [
+      "https://noticias.voipsimples.com.br/",
+      "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+      "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+      "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+      "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html"
+     ],
+     "affected": 5
+    }
+   ]
+  }
+ ],
+ "action_plan": {
+  "phases": [
+   {
+    "name": "立即(本周)",
+    "items": []
+   },
+   {
+    "name": "短期(月内)",
+    "items": []
+   },
+   {
+    "name": "持续",
+    "items": [
+     {
+      "rule_id": "twitter",
+      "title": "X 卡片缺失/不完整",
+      "severity": "INFO",
+      "impact": 1.0,
+      "impact_source": "estimated",
+      "action": "补 twitter:card/title/description/image(X 会回落用 og:*,补齐更稳)"
+     }
+    ]
+   }
+  ]
+ }
+}

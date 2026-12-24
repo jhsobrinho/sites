@@ -1,0 +1,128 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-24T13:30:39+00:00",
+ "site": "https://noticias.voipsimples.com.br",
+ "market": "en",
+ "run_dir": "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953",
+ "steps": [
+  {
+   "name": "crawl",
+   "cmd": [
+    "D:\\apps\\Python\\Python312\\python.exe",
+    "C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\site_crawl.py",
+    "https://noticias.voipsimples.com.br",
+    "--max",
+    "50",
+    "--delay",
+    "1.0",
+    "--out",
+    "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953\\crawl.json",
+    "--urls-out",
+    "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953\\urls.txt"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": null,
+   "error": null,
+   "duration_s": 34.55
+  },
+  {
+   "name": "audit",
+   "cmd": [
+    "D:\\apps\\Python\\Python312\\python.exe",
+    "C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\site_audit.py",
+    "https://noticias.voipsimples.com.br/",
+    "https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html",
+    "https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html",
+    "https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html",
+    "https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html",
+    "--market",
+    "en",
+    "--json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953\\audit.json",
+   "error": null,
+   "duration_s": 10.76
+  },
+  {
+   "name": "health",
+   "cmd": [
+    "D:\\apps\\Python\\Python312\\python.exe",
+    "C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\health_score.py",
+    "--input",
+    "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953\\audit.json",
+    "--json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953\\health.json",
+   "error": null,
+   "duration_s": 0.08
+  },
+  {
+   "name": "prioritize",
+   "cmd": [
+    "D:\\apps\\Python\\Python312\\python.exe",
+    "C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\prioritize.py",
+    "--audit",
+    "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953\\audit.json",
+    "--json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953\\priority.json",
+   "error": null,
+   "duration_s": 0.12
+  },
+  {
+   "name": "envelope",
+   "cmd": [
+    "D:\\apps\\Python\\Python312\\python.exe",
+    "C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\envelope.py",
+    "--audit",
+    "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953\\audit.json",
+    "--out-dir",
+    "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953\\envelope",
+    "--health",
+    "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953\\health.json",
+    "--priority",
+    "F:\\projetos_novos\\sites\\voipsimples\\seo-ops\\history\\20261224-102953\\priority.json"
+   ],
+   "rc": 0,
+   "ok": true,
+   "skipped": null,
+   "artifact": null,
+   "error": null,
+   "duration_s": 0.08
+  }
+ ],
+ "findings": [],
+ "verdict": {
+  "site_type": {
+   "suggested": "文档 / 开发者站",
+   "share": 0.118,
+   "candidates": [
+    "文档 / 开发者站"
+   ],
+   "note": "模糊(首位占比 12% < 30%),列前二请确认;信号: 信号占比 12%(2/17 页)"
+  },
+  "top_actions": [
+   {
+    "rule_id": "twitter",
+    "title": "X 卡片缺失/不完整",
+    "severity": "INFO",
+    "affected": 5,
+    "category": "rankability",
+    "reason": "补 twitter:card/title/description/image(X 会回落用 og:*,补齐更稳)"
+   }
+  ],
+  "basis": "envelope summary",
+  "recheck": "python3 C:\\Users\\monit\\.agents\\skills\\seo-suite\\scripts\\project.py run triage --dir F:\\projetos_novos\\sites\\voipsimples\\seo-ops"
+ }
+}
