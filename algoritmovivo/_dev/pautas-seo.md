@@ -28,19 +28,19 @@ Volumes são estimativas qualitativas [est] até o GSC dar dados reais.
 | ✅ | Golpe do comprovante de Pix falso | comprovante pix falso | golpe pix whatsapp, comprovante falso como identificar | Golpe |
 | ✅ | WhatsApp comercial clonado | whatsapp comercial clonado | whatsapp business clonado, recuperar conta clonada | Golpe |
 | ✅ | Golpe do QR code falso | golpe qr code falso | qr code pix falso, qr whatsapp golpe | Golpe |
+| ✅ | Atendimento omnichannel: como conectar os canais | conceito de atendimento omnichannel | experiência omnichannel, canais integrados | O que é + Guia |
+| ✅ | IA para farmácias | ia para farmácia | whatsapp farmácia delivery | Nicho |
+| ✅ | IA para transportadoras | ia para transportadora | rastreio whatsapp cliente | Nicho |
+| ✅ | IA para condomínios/síndicos | ia para condomínio | atendimento síndico whatsapp | Nicho |
+| ✅ | IA para óticas | ia para ótica | whatsapp ótica | Nicho |
+| ✅ | IA para escolas de idiomas | ia para curso de idiomas | rematrícula whatsapp | Nicho |
+| ✅ | IA para móveis planejados | ia para marcenaria | orçamento móveis whatsapp | Nicho |
+| ✅ | IA para buffets e eventos | ia para buffet | orçamento evento whatsapp | Nicho |
 
 ## Backlog aprovado (próximas rodadas)
 
 ### Nichos
-| Pauta | KW primária | Secundárias | Ângulo que falta |
-|---|---|---|---|
-| IA para farmácias | ia para farmácia | whatsapp farmácia delivery | receita/controlado + recompra |
-| IA para transportadoras | ia para transportadora | rastreio whatsapp cliente | "onde tá minha carga" sem ligar |
-| IA para síndicos/condomínios | ia para condomínio | atendimento síndico whatsapp | boleto, reserva, reclamação |
-| IA para óticas | ia para ótica | whatsapp ótica | armação/lente/prazo de entrega |
-| IA para escolas de idiomas | ia para curso de idiomas | rematrícula whatsapp | mensalidade + reengajamento |
-| IA para móveis planejados | ia para marcenaria | orçamento móveis whatsapp | orçamento por foto/medida |
-| IA para eventos/buffets | ia para buffet | orçamento evento whatsapp | data, cardápio, convidados |
+**Todos publicados** (12/12).
 
 ### Táticos
 | Pauta | KW primária | Ângulo |
