@@ -107,7 +107,12 @@ Fonte de verdade: `_dev/pautas-seo.md` (formato pauta). Resumo:
 - **Integracoes (4)**: whatsapp+google sheets, +nuvemshop, +ifood, +conta azul
 - **Gaps fora da pauta**: keywords de categoria-mae sem post-pilar (atendimento automatico whatsapp, automacao whatsapp empresa, plataforma de atendimento whatsapp); marcas concorrentes sem post (respond.io, Kommo, ManyChat)
 
+- [24/dez] **Blog satelite blog.voipsimples.com.br** — nicho SaaS/microSaaS (PRD em `_dev/PRD-blog-satelite-backlink.md`). Stack propria `/opt/stacks/voipsimples` (nginx+Traefik), template editorial 100% diferente (classes/paleta/tipografia anti-footprint), 11 posts seed sem links pros nossos sites (exceto 1 citacao contextual a ferramenta gratis, permitida p/ ~post 5+). Gerador: `_voip_build.py` + `_voipdata.py`. **Pendente: registro `blog` no Cloudflare aponta pra origem errada → trocar A record p/ 94.72.125.233** (cert LE sai automatico depois). IndexNow key propria `b3f8a2c7...`.
+
 ### Fila operacional pendente
+- [ ] blog.voipsimples.com.br: ajustar A record no Cloudflare p/ 94.72.125.233 → cert LE + validar 200 + IndexNow + GSC proprio
+- [ ] blog.voipsimples.com.br: GA4 property separada (criar)
+- [ ] blog.voipsimples.com.br: comecar linkagem contextual p/ nossos sites a partir do ~post 15 (regra §4 do PRD)
 - [ ] Indexing API resubmit: 12 URLs novas (8 posts 23/dez + 4 taticos 24/dez) — quota renovada
 - [ ] GSC Request Indexing das URLs nao-indexadas quando cota renovar
 - [ ] Relatorio Paginas do algo seguia "em processamento" 23/dez — recheck (recalc pos-troca de owner)

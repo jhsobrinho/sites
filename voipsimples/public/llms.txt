@@ -1,0 +1,14 @@
+# VoipSimples Blog
+
+> Publicação editorial em português sobre SaaS (Software as a Service) e microSaaS: fundamentos do modelo, métricas (MRR, churn, LTV), escolha de ferramentas e software para pequenos negócios.
+
+## Conteúdo
+- Artigos fundamentais sobre o modelo SaaS e microSaaS
+- Métricas de negócio de software por assinatura
+- Guias de escolha e segurança de SaaS pra empresas
+
+## URLs
+- Home: https://blog.voipsimples.com.br/
+- Artigos: https://blog.voipsimples.com.br/artigos/
+- Feed RSS: https://blog.voipsimples.com.br/feed.xml
+- Sitemap: https://blog.voipsimples.com.br/sitemap.xml

@@ -1,0 +1,65 @@
+/* VoipSimples Blog — estilo editorial proprio */
+:root{
+  --papel:#faf6ee; --tinta:#221c15; --suave:#6f6455;
+  --destaque:#5b21b6; --acento:#b45309; --linha:#e3dccd; --cartao:#fffdf7;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--papel);color:var(--tinta);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.7}
+.cabecalho{border-bottom:2px solid var(--tinta);background:var(--cartao)}
+.menu{max-width:780px;margin:0 auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center}
+.marca{font-family:Georgia,"Times New Roman",serif;font-size:22px;font-weight:700;color:var(--tinta);text-decoration:none}
+.marca em{color:var(--destaque);font-style:normal}
+.menu-links{display:flex;gap:22px}
+.menu-links a{color:var(--suave);text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.3px}
+.menu-links a:hover{color:var(--destaque)}
+.conteudo{max-width:780px;margin:0 auto;padding:48px 24px 64px}
+.manchete{border-bottom:1px solid var(--linha);padding-bottom:40px;margin-bottom:40px}
+.manchete-tag{font-size:12px;font-weight:700;color:var(--acento);text-transform:uppercase;letter-spacing:1.5px}
+.manchete h1{font-family:Georgia,serif;font-size:42px;line-height:1.15;margin:10px 0 14px}
+.manchete p{color:var(--suave);font-size:19px}
+.lista{list-style:none}
+.lista li{border-bottom:1px solid var(--linha);padding:26px 0;display:flex;gap:24px;align-items:baseline}
+.lista .num{font-family:Georgia,serif;font-size:26px;color:var(--linha);min-width:44px;font-weight:700}
+.lista a{color:var(--tinta);text-decoration:none}
+.lista a:hover .lista-titulo{color:var(--destaque)}
+.lista-titulo{font-family:Georgia,serif;font-size:22px;font-weight:700;line-height:1.3;display:block;margin:2px 0}
+.lista-desc{color:var(--suave);font-size:15px;margin-top:6px;display:block}
+.lista-data{color:var(--suave);font-size:12px;display:block;margin-top:8px}
+.lista-cat{font-size:11px;font-weight:700;color:var(--acento);text-transform:uppercase;letter-spacing:1.2px}
+.artigo{max-width:720px;margin:0 auto}
+.trilha{font-size:13px;color:var(--suave);margin-bottom:28px}
+.trilha a{color:var(--suave);text-decoration:none}
+.trilha a:hover{color:var(--destaque)}
+.artigo-tag{font-size:12px;font-weight:700;color:var(--acento);text-transform:uppercase;letter-spacing:1.5px}
+.artigo h1{font-family:Georgia,serif;font-size:38px;line-height:1.2;margin:10px 0 18px}
+.artigo .meta{color:var(--suave);font-size:14px;border-bottom:1px solid var(--linha);padding-bottom:22px;margin-bottom:32px}
+.corpo h2{font-family:Georgia,serif;font-size:26px;margin:40px 0 14px;color:var(--tinta)}
+.corpo p{margin:0 0 20px;color:#3d362d}
+.corpo ul,.corpo ol{margin:0 0 22px 24px;color:#3d362d}
+.corpo li{margin-bottom:10px}
+.corpo a{color:var(--destaque)}
+.corpo strong{color:var(--tinta)}
+.perguntas{margin-top:48px;border-top:2px solid var(--tinta);padding-top:30px}
+.perguntas h2{font-family:Georgia,serif;font-size:24px;margin-bottom:18px}
+.pergunta{border:1px solid var(--linha);background:var(--cartao);border-radius:6px;margin-bottom:12px;padding:0}
+.pergunta summary{font-weight:600;padding:16px 18px;cursor:pointer;list-style:none}
+.pergunta summary::-webkit-details-marker{display:none}
+.pergunta summary::before{content:"+ ";color:var(--destaque);font-weight:700}
+.pergunta[open] summary::before{content:"− "}
+.pergunta p{padding:0 18px 16px;color:var(--suave);font-size:15px}
+.leia{margin-top:44px;background:var(--cartao);border:1px solid var(--linha);border-radius:8px;padding:26px 28px}
+.leia h3{font-family:Georgia,serif;font-size:19px;margin-bottom:14px}
+.leia ul{list-style:none;margin:0}
+.leia li{margin-bottom:8px}
+.leia a{color:var(--destaque);text-decoration:none}
+.leia a:hover{text-decoration:underline}
+.rodape{border-top:2px solid var(--tinta);background:var(--cartao);margin-top:64px}
+.rodape-interno{max-width:780px;margin:0 auto;padding:36px 24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px}
+.rodape p{color:var(--suave);font-size:13px}
+.rodape-nav{display:flex;gap:20px}
+.rodape-nav a{color:var(--suave);text-decoration:none;font-size:13px}
+.rodape-nav a:hover{color:var(--destaque)}
+.colofao{max-width:780px;margin:0 auto;padding:0 24px 32px;color:var(--suave);font-size:12px}
+.pagina h1{font-family:Georgia,serif;font-size:36px;margin-bottom:24px}
+.pagina .corpo p,.pagina .corpo li{color:#3d362d}
+@media(max-width:640px){.manchete h1{font-size:32px}.artigo h1{font-size:30px}.menu{flex-direction:column;gap:10px}}

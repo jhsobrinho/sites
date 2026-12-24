@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MRR, churn e LTV | VoipSimples Blog</title>
+  <meta name="description" content="As três métricas fundamentais de qualquer SaaS: receita recorrente mensal, taxa de cancelamento e valor do cliente — e como elas conversam entre si.">
+  <link rel="canonical" href="https://blog.voipsimples.com.br/artigos/metricas-saas.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#5b21b6">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="VoipSimples Blog">
+  <meta property="og:title" content="MRR, churn e LTV: os 3 números que todo SaaS acompanha">
+  <meta property="og:description" content="As três métricas fundamentais de qualquer SaaS: receita recorrente mensal, taxa de cancelamento e valor do cliente — e como elas conversam entre si.">
+  <meta property="og:url" content="https://blog.voipsimples.com.br/artigos/metricas-saas.html">
+  <meta property="og:image" content="https://blog.voipsimples.com.br/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/css/estilo.css">
+  <link rel="alternate" type="application/rss+xml" title="VoipSimples Blog" href="/feed.xml">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://blog.voipsimples.com.br/artigos/metricas-saas.html#artigo",
+      "headline": "MRR, churn e LTV: os 3 números que todo SaaS acompanha",
+      "description": "As três métricas fundamentais de qualquer SaaS: receita recorrente mensal, taxa de cancelamento e valor do cliente — e como elas conversam entre si.",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@type": "Organization",
+        "name": "VoipSimples Blog",
+        "@id": "https://blog.voipsimples.com.br/#organizacao"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "VoipSimples Blog",
+        "@id": "https://blog.voipsimples.com.br/#organizacao"
+      },
+      "mainEntityOfPage": "https://blog.voipsimples.com.br/artigos/metricas-saas.html",
+      "image": "https://blog.voipsimples.com.br/assets/img/og.png"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://blog.voipsimples.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Métricas de SaaS",
+          "item": "https://blog.voipsimples.com.br/artigos/metricas-saas.html"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://blog.voipsimples.com.br/#organizacao",
+      "name": "VoipSimples Blog",
+      "url": "https://blog.voipsimples.com.br/",
+      "logo": "https://blog.voipsimples.com.br/assets/img/favicon.png"
+    }
+  ]
+}</script>
+</head><body>
+<header class="cabecalho">
+  <nav class="menu" aria-label="Navegação principal">
+    <a class="marca" href="/">VoipSimples <em>Blog</em></a>
+    <div class="menu-links">
+      <a href="/">Artigos</a>
+      <a href="/sobre.html">Sobre</a>
+      <a href="/contato.html">Contato</a>
+    </div>
+  </nav>
+</header>
+<main class="conteudo">
+  <article class="artigo">
+    <nav class="trilha" aria-label="Trilha"><a href="/">Início</a> / <a href="/">Artigos</a> / Métricas de SaaS</nav>
+    <span class="artigo-tag">Métricas</span>
+    <h1>MRR, churn e LTV: os 3 números que todo SaaS acompanha</h1>
+    <p class="meta"><time datetime="2026-12-24">24 de dezembro de 2026</time> · 6 min de leitura · Equipe VoipSimples Blog</p>
+    <div class="corpo">
+
+        <p>SaaS vive de receita recorrente — e por isso mede saúde de um jeito diferente de negócio tradicional. Três números contam a história toda: <strong>quanto entra por mês, quanta gente sai e quanto vale cada cliente.</strong></p>
+
+        <h2>MRR — Monthly Recurring Revenue</h2>
+        <p>A receita recorrente mensal: a soma do que todos os clientes pagam por mês, normalizada. Cliente anual de R$ 1.200/ano conta R$ 100 de MRR. É o número de referência — todo o resto (crescimento, churn, expansão) é medido contra ele.</p>
+
+        <h2>Churn — taxa de cancelamento</h2>
+        <p>O percentual de clientes (ou de receita) que vai embora por período. Churn de 5%/mês significa que a cada 20 clientes, 1 sai. É a métrica mais mortal do SaaS: <strong>churn alto torna crescimento impossível</strong> — você enche um balde furado. Churn "aceitável" varia: 2-3%/mês é bom pra SMB; acima de 5%/mês a base derrete rápido.</p>
+
+        <h2>LTV — Lifetime Value</h2>
+        <p>Quanto um cliente vale durante toda a vida dele como cliente. Aproximação: ticket médio × tempo médio de permanência (que é ~1/churn). Um cliente que paga R$ 100/mês e fica 20 meses vale R$ 2.000. O LTV é o teto do que você pode gastar pra adquirir cliente — regra prática: <strong>CAC tem que ser bem menor que LTV</strong> (ideal: LTV ≥ 3× CAC).</p>
+
+        <h2>Como elas conversam</h2>
+        <p>MRR diz onde você está; churn diz a velocidade da fuga; LTV diz quanto você pode investir. Um SaaS com churn alto precisa parar de gastar em aquisição e consertar retenção — crescer com churn alto é acelerar a morte. Churn baixo + LTV alto = licença pra investir pesado em crescimento.</p>
+    </div>
+    <section class="perguntas" aria-label="Perguntas frequentes">
+      <h2>Perguntas frequentes</h2>
+      <details class="pergunta">
+        <summary>O que é MRR?</summary>
+        <p>MRR (Monthly Recurring Revenue) é a receita recorrente mensal: o total que os clientes pagam por mês, com planos anuais normalizados pra valor mensal. É a métrica de referência pra medir crescimento de um SaaS.</p>
+      </details>
+      <details class="pergunta">
+        <summary>O que é churn e qual é um valor bom?</summary>
+        <p>Churn é a taxa de cancelamento por período. Pra SaaS de pequenas empresas, 2-3%/mês é considerado bom; acima de 5%/mês a base de clientes derrete rápido. Churn alto torna crescimento impossível — é encher balde furado.</p>
+      </details>
+      <details class="pergunta">
+        <summary>Como calcular o LTV?</summary>
+        <p>Aproximação: ticket médio mensal × tempo médio de permanência (≈ 1/churn). Cliente de R$ 100/mês que fica 20 meses = LTV de R$ 2.000. Regra prática: o custo de aquisição (CAC) deve ser bem menor que o LTV — ideal LTV ≥ 3× CAC.</p>
+      </details>
+      <details class="pergunta">
+        <summary>Qual métrica olhar primeiro?</summary>
+        <p>Churn — antes de crescer. Um SaaS com churn alto precisa consertar retenção antes de investir em aquisição, porque crescer com churn alto é acelerar a própria morte.</p>
+      </details>
+
+    </section>
+  </article>
+  <aside class="leia">
+    <h3>Leia também</h3>
+    <ul>
+        <li><a href="o-que-e-saas.html">O que é SaaS e por que ele dominou o software</a></li>
+        <li><a href="o-que-e-microsaas.html">O que é microSaaS: a empresa de software de uma pessoa só</a></li>
+        <li><a href="como-escolher-saas.html">Como escolher um SaaS sem cair em furada: o checklist de 10 pontos</a></li>
+    </ul>
+  </aside>
+</main>
+<footer class="rodape">
+  <div class="rodape-interno">
+    <p><b>VoipSimples Blog</b> — publicação sobre SaaS, microSaaS e software para pequenos negócios.</p>
+    <nav class="rodape-nav" aria-label="Rodapé">
+      <a href="/sobre.html">Sobre</a>
+      <a href="/contato.html">Contato</a>
+      <a href="/privacidade.html">Privacidade</a>
+      <a href="/termos.html">Termos</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <p class="colofao">© 2026 VoipSimples Blog. Conteúdo editorial sobre sistemas de software.</p>
+</footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O que é MRR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MRR (Monthly Recurring Revenue) é a receita recorrente mensal: o total que os clientes pagam por mês, com planos anuais normalizados pra valor mensal. É a métrica de referência pra medir crescimento de um SaaS."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é churn e qual é um valor bom?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Churn é a taxa de cancelamento por período. Pra SaaS de pequenas empresas, 2-3%/mês é considerado bom; acima de 5%/mês a base de clientes derrete rápido. Churn alto torna crescimento impossível — é encher balde furado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como calcular o LTV?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aproximação: ticket médio mensal × tempo médio de permanência (≈ 1/churn). Cliente de R$ 100/mês que fica 20 meses = LTV de R$ 2.000. Regra prática: o custo de aquisição (CAC) deve ser bem menor que o LTV — ideal LTV ≥ 3× CAC."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual métrica olhar primeiro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Churn — antes de crescer. Um SaaS com churn alto precisa consertar retenção antes de investir em aquisição, porque crescer com churn alto é acelerar a própria morte."
+      }
+    }
+  ]
+}
+  </script>
+</body>
+</html>

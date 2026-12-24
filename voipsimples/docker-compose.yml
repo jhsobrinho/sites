@@ -1,0 +1,19 @@
+services:
+  app:
+    image: nginx:1.27-alpine
+    container_name: voipsimples
+    restart: always
+    volumes:
+      - ./public:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    networks: [proxy]
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=proxy"
+      - "traefik.http.routers.voipsimples.rule=Host(`blog.voipsimples.com.br`)"
+      - "traefik.http.routers.voipsimples.entrypoints=websecure"
+      - "traefik.http.routers.voipsimples.tls.certresolver=le"
+      - "traefik.http.services.voipsimples.loadbalancer.server.port=80"
+
+networks:
+  proxy:    { external: true }

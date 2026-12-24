@@ -28,16 +28,16 @@ tratado como publicação real.
 
 ---
 
-## 1. Decisões pendentes (travar antes de codar)
+## 1. Decisões travadas (24/dez)
 
-| # | Decisão | Opções / recomendação |
+| # | Decisão | Definido |
 |---|---|---|
-| 1.1 | **Nome/domínio** | Não pode conter "mavix", "algoritmo", "mavi" — marca editorial nova. Sugestão de família: nome genérico de nicho (ex.: `pequenonegocio.digital`, `vendamais.blog`, `guiaatendimento.com.br`). Verificar disponibilidade + registro com dados corretos (não whois falso). |
-| 1.2 | **Nicho editorial** | Recomendado: **"tecnologia e gestão para pequenos negócios"** — guarda-chuva amplo que justifica falar de WhatsApp, vendas, automação, IA, ferramentas, golpes — e atrai o mesmo público das LPs sem ser 1:1 com os produtos. Alternativas: blog de nicho vertical (ex.: gestão de clínicas e serviços), blog local (negócios em São Luís/MA). |
-| 1.3 | **Identidade/autoria** | Redação editorial sob marca própria ("equipe X") ou persona autoral. Precisa de página Sobre real, política de privacidade, contato — sinais de site legítimo. |
-| 1.4 | **Stack** | Recomendado manter padrão do monorepo: **HTML estático + gerador Python** (mesmo workflow de `_post_templates`), MAS com **template HTML/CSS visualmente e estruturalmente diferente** — classes, layout, tipografia próprios (anti-footprint). Alternativa: WordPress num host separado (mais credível como "blog independente", mas adiciona manutenção/segurança). |
-| 1.5 | **Hospedagem** | **Host/IP diferente** do nginx atual (`94.72.125.233`) — idealmente outro provedor (Cloudflare Pages, Netlify, Vercel, Hostinger). Mesmo IP/C-block entre os 3 sites é o fingerprint mais barato de detectar. |
-| 1.6 | **Analytics/Search** | GA4 e GSC em **propriedade/conta separada** (não a mesma property dos 2 sites). IndexNow com key própria. |
+| 1.1 | **Domínio** | `blog.voipsimples.com.br` — subdomínio do VoipSimples (marca própria já existente). DNS já está no Cloudflare (proxy ativo → IP público é o da CF, não o do servidor). Referring domain pros backlinks = `voipsimples.com.br` ✅ |
+| 1.2 | **Nicho editorial** | **Sistemas SaaS e microSaaS** — cobre ferramentas, modelos de negócio, atendimento, automação. Mavix *é* um SaaS → citações como "exemplo de microSaaS de atendimento" são naturalíssimas. |
+| 1.3 | **Identidade** | Marca editorial "VoipSimples Blog" — página Sobre/Contato/Privacidade/Termos próprios. |
+| 1.4 | **Stack** | HTML estático no monorepo (`voipsimples/public`), mesmo padrão docker+nginx+Traefik, mas **template HTML/CSS 100% diferente** dos outros 2 sites (classes, layout, tipografia, paleta próprios). |
+| 1.5 | **Hospedagem** | Mesmo servidor (`94.72.125.233`) — o proxy Cloudflare já mascara o IP público, mitigando o fingerprint de IP. Stack própria `/opt/stacks/voipsimples`. |
+| 1.6 | **Analytics/Search** | GA4 property própria (a criar), GSC separado, IndexNow com key nova. |
 
 ---
 

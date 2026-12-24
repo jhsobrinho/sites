@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Segurança e LGPD em SaaS | VoipSimples Blog</title>
+  <meta name="description" content="Seus dados dentro de um SaaS: o que a LGPD exige do fornecedor, o que verificar antes de assinar e o que ainda é sua responsabilidade como empresa.">
+  <link rel="canonical" href="https://blog.voipsimples.com.br/artigos/seguranca-saas-lgpd.html">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#5b21b6">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="VoipSimples Blog">
+  <meta property="og:title" content="Segurança e LGPD: onde ficam seus dados dentro de um SaaS">
+  <meta property="og:description" content="Seus dados dentro de um SaaS: o que a LGPD exige do fornecedor, o que verificar antes de assinar e o que ainda é sua responsabilidade como empresa.">
+  <meta property="og:url" content="https://blog.voipsimples.com.br/artigos/seguranca-saas-lgpd.html">
+  <meta property="og:image" content="https://blog.voipsimples.com.br/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/css/estilo.css">
+  <link rel="alternate" type="application/rss+xml" title="VoipSimples Blog" href="/feed.xml">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://blog.voipsimples.com.br/artigos/seguranca-saas-lgpd.html#artigo",
+      "headline": "Segurança e LGPD: onde ficam seus dados dentro de um SaaS",
+      "description": "Seus dados dentro de um SaaS: o que a LGPD exige do fornecedor, o que verificar antes de assinar e o que ainda é sua responsabilidade como empresa.",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@type": "Organization",
+        "name": "VoipSimples Blog",
+        "@id": "https://blog.voipsimples.com.br/#organizacao"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "VoipSimples Blog",
+        "@id": "https://blog.voipsimples.com.br/#organizacao"
+      },
+      "mainEntityOfPage": "https://blog.voipsimples.com.br/artigos/seguranca-saas-lgpd.html",
+      "image": "https://blog.voipsimples.com.br/assets/img/og.png"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://blog.voipsimples.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Segurança e LGPD",
+          "item": "https://blog.voipsimples.com.br/artigos/seguranca-saas-lgpd.html"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://blog.voipsimples.com.br/#organizacao",
+      "name": "VoipSimples Blog",
+      "url": "https://blog.voipsimples.com.br/",
+      "logo": "https://blog.voipsimples.com.br/assets/img/favicon.png"
+    }
+  ]
+}</script>
+</head><body>
+<header class="cabecalho">
+  <nav class="menu" aria-label="Navegação principal">
+    <a class="marca" href="/">VoipSimples <em>Blog</em></a>
+    <div class="menu-links">
+      <a href="/">Artigos</a>
+      <a href="/sobre.html">Sobre</a>
+      <a href="/contato.html">Contato</a>
+    </div>
+  </nav>
+</header>
+<main class="conteudo">
+  <article class="artigo">
+    <nav class="trilha" aria-label="Trilha"><a href="/">Início</a> / <a href="/">Artigos</a> / Segurança e LGPD</nav>
+    <span class="artigo-tag">Operação</span>
+    <h1>Segurança e LGPD: onde ficam seus dados dentro de um SaaS</h1>
+    <p class="meta"><time datetime="2026-12-24">24 de dezembro de 2026</time> · 6 min de leitura · Equipe VoipSimples Blog</p>
+    <div class="corpo">
+
+        <p>Assinar um SaaS é entregar seus dados — e os dos seus clientes — pra outra empresa guardar. <strong>A LGPD faz disso uma responsabilidade compartilhada</strong>: o fornecedor tem deveres, mas a empresa que coleta os dados também responde.</p>
+
+        <h2>O que a LGPD exige</h2>
+        <ul>
+          <li><b>Propósito claro</b>: o dado é coletado pra um fim específico e usado só pra ele</li>
+          <li><b>Base legal</b>: consentimento, contrato ou legítimo interesse — tem que haver fundamento pra ter o dado</li>
+          <li><b>Segurança</b>: proteção proporcional ao risco — criptografia, acesso controlado</li>
+          <li><b>Direitos do titular</b>: seu cliente pode pedir acesso, correção e exclusão dos dados dele</li>
+        </ul>
+
+        <h2>O que verificar no fornecedor (antes de assinar)</h2>
+        <ul>
+          <li><b>Onde ficam os dados</b>: país, datacenter — dados no exterior têm regra específica</li>
+          <li><b>Criptografia</b>: em trânsito (HTTPS) e em repouso</li>
+          <li><b>Quem acessa</b>: controle de usuário, log de acesso, permissões por função</li>
+          <li><b>Backup e continuidade</b>: o que acontece se o fornecedor sumir amanhã</li>
+          <li><b>Política de retenção e exclusão</b>: por quanto tempo os dados ficam, como são apagados</li>
+          <li><b>DPA (Data Processing Agreement)</b>: o contrato de tratamento de dados — SaaS sério oferece</li>
+        </ul>
+
+        <h2>O que continua sendo sua responsabilidade</h2>
+        <p>A LGPD não terceiriza: você continua sendo o <strong>controlador</strong> dos dados dos seus clientes. Isso significa: coletar só o necessário, informar o que você faz com o dado, garantir o direito do titular (quando ele pedir exclusão, você tem que garantir — inclusive no SaaS), e responder por vazamento mesmo que a falha tenha sido do fornecedor.</p>
+
+        <h2>O mínimo viável</h2>
+        <p>Pra pequena empresa, o essencial é: escolha SaaS com DPA e política clara, colete só o dado que precisa, e saiba responder "o que acontece com os dados do meu cliente" sem gaguejar. O resto é maturidade que vem com o tempo.</p>
+    </div>
+    <section class="perguntas" aria-label="Perguntas frequentes">
+      <h2>Perguntas frequentes</h2>
+      <details class="pergunta">
+        <summary>Meu SaaS precisa estar em conformidade com a LGPD?</summary>
+        <p>Sim — o fornecedor SaaS que trata dados pessoais de brasileiros precisa cumprir a LGPD, e a empresa que contrata também responde como controladora. Verifique DPA, localização dos dados e política de exclusão antes de assinar.</p>
+      </details>
+      <details class="pergunta">
+        <summary>O que verificar num SaaS sobre segurança de dados?</summary>
+        <p>Onde os dados ficam (país/datacenter), criptografia em trânsito e repouso, controle de acesso por usuário, backup e continuidade, política de retenção/exclusão e existência de DPA (contrato de tratamento de dados).</p>
+      </details>
+      <details class="pergunta">
+        <summary>Se o SaaS vazar dados, a responsabilidade é minha ou dele?</summary>
+        <p>De ambos — você continua sendo o controlador dos dados dos seus clientes perante a lei e os titulares, mesmo que a falha técnica tenha sido do fornecedor. Por isso a escolha de SaaS com boas práticas de segurança importa.</p>
+      </details>
+      <details class="pergunta">
+        <summary>O que é DPA?</summary>
+        <p>Data Processing Agreement — o contrato de tratamento de dados entre você e o fornecedor, definindo como ele processa os dados que você confia a ele. SaaS sério oferece; a ausência dele é sinal amarelo.</p>
+      </details>
+
+    </section>
+  </article>
+  <aside class="leia">
+    <h3>Leia também</h3>
+    <ul>
+        <li><a href="como-escolher-saas.html">Como escolher um SaaS sem cair em furada: o checklist de 10 pontos</a></li>
+        <li><a href="saas-vs-software-proprio.html">SaaS ou desenvolver software próprio: quando cada um vale a pena</a></li>
+        <li><a href="metricas-saas.html">MRR, churn e LTV: os 3 números que todo SaaS acompanha</a></li>
+    </ul>
+  </aside>
+</main>
+<footer class="rodape">
+  <div class="rodape-interno">
+    <p><b>VoipSimples Blog</b> — publicação sobre SaaS, microSaaS e software para pequenos negócios.</p>
+    <nav class="rodape-nav" aria-label="Rodapé">
+      <a href="/sobre.html">Sobre</a>
+      <a href="/contato.html">Contato</a>
+      <a href="/privacidade.html">Privacidade</a>
+      <a href="/termos.html">Termos</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <p class="colofao">© 2026 VoipSimples Blog. Conteúdo editorial sobre sistemas de software.</p>
+</footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Meu SaaS precisa estar em conformidade com a LGPD?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim — o fornecedor SaaS que trata dados pessoais de brasileiros precisa cumprir a LGPD, e a empresa que contrata também responde como controladora. Verifique DPA, localização dos dados e política de exclusão antes de assinar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que verificar num SaaS sobre segurança de dados?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Onde os dados ficam (país/datacenter), criptografia em trânsito e repouso, controle de acesso por usuário, backup e continuidade, política de retenção/exclusão e existência de DPA (contrato de tratamento de dados)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Se o SaaS vazar dados, a responsabilidade é minha ou dele?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "De ambos — você continua sendo o controlador dos dados dos seus clientes perante a lei e os titulares, mesmo que a falha técnica tenha sido do fornecedor. Por isso a escolha de SaaS com boas práticas de segurança importa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é DPA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Data Processing Agreement — o contrato de tratamento de dados entre você e o fornecedor, definindo como ele processa os dados que você confia a ele. SaaS sério oferece; a ausência dele é sinal amarelo."
+      }
+    }
+  ]
+}
+  </script>
+</body>
+</html>
