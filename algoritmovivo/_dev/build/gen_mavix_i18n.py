@@ -54,14 +54,21 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from i18n_dict import HOME_T, POST_T, META_T, BLOGIDX_T
 from _fr_map import FR as FRMAP
 
+LIVE_T, LIVE_META, LIVE_JS = {}, {}, {}
 # posts traduzidos fora do i18n_dict (i18n_p_*.py)
 import glob as _glob
-for _f in sorted(_glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "i18n_p_*.py"))):
+for _f in sorted(_glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "i18n_*.py"))):
+    if not os.path.basename(_f).startswith(("i18n_p_", "i18n_live")):
+        continue
     _mod = __import__(os.path.basename(_f)[:-3])
-    POST_T.update(_mod.POST_T)
-    META_T.update(_mod.META_T)
+    POST_T.update(getattr(_mod, "POST_T", {}))
+    META_T.update(getattr(_mod, "META_T", {}))
     if hasattr(_mod, "HOME_T"):
         HOME_T.update(_mod.HOME_T)
+    if hasattr(_mod, "LIVE_T"):
+        LIVE_T.update(_mod.LIVE_T)
+        LIVE_META.update(_mod.LIVE_META)
+        LIVE_JS.update(getattr(_mod, "LIVE_JS", {}))
 
 def _inject_fr():
     missing = []
@@ -165,6 +172,9 @@ def build_home(loc):
     # navegacao fica no idioma: /blog/ e ../blog/ -> /<loc>/blog/
     h = h.replace('href="/blog/"', 'href="/%s/blog/"' % loc)
     h = h.replace('href="../blog/"', 'href="/%s/blog/"' % loc)
+    if loc in ("en", "es"):
+        h = h.replace('href="/live/"', 'href="/%s/live/"' % loc)
+        h = h.replace('href="../live/"', 'href="/%s/live/"' % loc)
     h = _switch(h, loc, 1)
     h = _t(h, [HOME_T], loc)
     if 'lp/whatsapp/"' not in h:
@@ -224,6 +234,8 @@ def build_post(slug, loc):
     h = re.sub(r'href="([a-z0-9-]+)\.html"', _fix_rel, h)
     h = h.replace('"item": "%s/"' % SITE, '"item": "%s/%s/"' % (SITE, loc))
     h = h.replace('"item": "%s/blog/"' % SITE, '"item": "%s/%s/blog/"' % (SITE, loc))
+    if loc in ("en", "es"):
+        h = h.replace('href="../../live/"', 'href="/%s/live/"' % loc)
     h = h.replace('"inLanguage": "pt-BR"', '"inLanguage": "%s"' % L["lang"])
     h = _switch(h, loc, 2)
     h = _t(h, [HOME_T, t], loc)
@@ -278,6 +290,8 @@ def build_blog_index(loc):
     h = h.replace('href="../../blog/"', 'href="/%s/blog/"' % loc)
     h = h.replace('"item": "%s/"' % SITE, '"item": "%s/%s/"' % (SITE, loc))
     h = h.replace('"item": "%s/blog/"' % SITE, '"item": "%s/%s/blog/"' % (SITE, loc))
+    if loc in ("en", "es"):
+        h = h.replace('href="../../live/"', 'href="/%s/live/"' % loc)
     h = _switch(h, loc, 2)
     h = _t(h, [HOME_T] + list(POST_T.values()), loc)
     h = re.sub(r'<h1>Blog Mavi</h1>', '<h1>' + BLOGIDX_T["heading"][loc] + '</h1>', h)
@@ -364,6 +378,68 @@ def patch_br_blog():
         h = _switch(h, "", 2)
         open(p, "w", encoding="utf-8").write(h)
 
+def live_hreflang():
+    out = ['<link rel="alternate" hreflang="pt-BR" href="%s/live/" />' % SITE]
+    for loc2 in ("en", "es"):
+        out.append('<link rel="alternate" hreflang="%s" href="%s/%s/live/" />'
+                   % (LOCALES[loc2]["lang"], SITE, loc2))
+    out.append('<link rel="alternate" hreflang="x-default" href="%s/live/" />' % SITE)
+    return "\n  ".join(out)
+
+def build_live(loc):
+    L = LOCALES[loc]
+    h = open(os.path.join(MV, "live", "index.html"), encoding="utf-8").read()
+    h = re.sub(r'\s*<link rel="alternate" hreflang="[^"]+" href="[^"]*" />', '', h)
+    h = h.replace('<html lang="pt-BR"', '<html lang="' + L["lang"] + '"')
+    h = re.sub(r'<title>[^<]*</title>', '<title>' + LIVE_META["title"][loc] + '</title>', h, count=1)
+    h = re.sub(r'name="description" content="[^"]*"',
+               'name="description" content="' + LIVE_META["desc"][loc] + '"', h, count=1)
+    h = re.sub(r'og:description" content="[^"]*"',
+               'og:description" content="' + LIVE_META["ogdesc"][loc] + '"', h, count=1)
+    h = re.sub(r'twitter:description" content="[^"]*"',
+               'twitter:description" content="' + LIVE_META["ogdesc"][loc] + '"', h, count=1)
+    h = re.sub(r'og:title" content="[^"]*"',
+               'og:title" content="' + LIVE_META["title"][loc] + '"', h, count=1)
+    h = re.sub(r'twitter:title" content="[^"]*"',
+               'twitter:title" content="' + LIVE_META["title"][loc] + '"', h, count=1)
+    h = h.replace('<link rel="canonical" href="%s/live/" />' % SITE,
+                  '<link rel="canonical" href="%s/%s/live/" />\n  %s'
+                  % (SITE, loc, live_hreflang()), 1)
+    h = h.replace('og:url" content="%s/live/"' % SITE,
+                  'og:url" content="%s/%s/live/"' % (SITE, loc))
+    # profundidade: assets sobem 1 nivel
+    h = h.replace('"../assets/', '"../../assets/')
+    # home/anchors/blog do idioma
+    h = h.replace('href="../#', 'href="/%s/#' % loc)
+    h = h.replace('href="../blog/"', 'href="/%s/blog/"' % loc)
+    h = h.replace('href="../"', 'href="/%s/"' % loc)
+    # resto (solucoes/ferramentas/privacidade/termos/calculadora) -> raiz PT
+    for sec in ('solucoes/', 'ferramentas/', 'privacidade', 'termos-uso', 'calculadora'):
+        h = h.replace('href="../' + sec, 'href="../../' + sec)
+    h = h.replace('"item": "%s/"' % SITE, '"item": "%s/%s/"' % (SITE, loc))
+    h = h.replace('"item": "%s/live/"' % SITE, '"item": "%s/%s/live/"' % (SITE, loc))
+    h = _t(h, [HOME_T, LIVE_T], loc)
+    h = h.replace('"name": "Início"', '"name": "%s"' % LIVE_T["Início"][loc])
+    # strings inteiras do JS em aspas simples + fragmentos do feed
+    for pt, tr in LIVE_T.items():
+        if "'" in pt:
+            continue
+        h = h.replace("'" + pt + "'", "'" + tr[loc] + "'")
+    for pt, tr in LIVE_JS.items():
+        h = h.replace(pt, tr[loc])
+    d = os.path.join(MV, loc, "live")
+    os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(h)
+
+def patch_br_live():
+    f = os.path.join(MV, "live", "index.html")
+    h = open(f, encoding="utf-8").read()
+    h = re.sub(r'\s*<link rel="alternate" hreflang="[^"]+" href="[^"]*" />', '', h)
+    h = h.replace('<link rel="canonical" href="%s/live/" />' % SITE,
+                  '<link rel="canonical" href="%s/live/" />\n  %s'
+                  % (SITE, live_hreflang()), 1)
+    open(f, "w", encoding="utf-8").write(h)
+
 NEW_URLS = []
 if __name__ == "__main__":
     for loc in LOCALES:
@@ -374,8 +450,12 @@ if __name__ == "__main__":
         for slug in POST_T:
             build_post(slug, loc)
             NEW_URLS.append("/%s/blog/%s.html" % (loc, POST_T[slug]["slug"][loc]))
+        if loc in ("en", "es"):
+            build_live(loc)
+            NEW_URLS.append("/%s/live/" % loc)
     build_es_lp()
     NEW_URLS.append("/es/lp/whatsapp/")
     patch_br_home()
     patch_br_blog()
+    patch_br_live()
     print("geradas:", len(NEW_URLS) + 1, "(+home BR patcheada)")
