@@ -134,7 +134,7 @@ def head(title_tag, desc, canonical, extra_ld='', og_title=None, og_desc=None):
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/assets/css/estilo.css">
   <link rel="alternate" type="application/rss+xml" title="{BRAND}" href="/feed.xml">
-  <!-- ADSENSE: quando aprovado (conta separada perito.holanda), inserir aqui o script adsbygoogle.js com o pub-id -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6060653582496436" crossorigin="anonymous"></script>
   {'<script type="application/ld+json">'+extra_ld+'</script>' if extra_ld else ''}
 </head>'''
 
@@ -311,11 +311,8 @@ Sitemap: https://noticias.voipsimples.com.br/sitemap.xml
 ''')
 print('robots')
 
-# ads.txt placeholder — preencher com o pub-id quando o AdSense for aprovado
-open(os.path.join(ROOT,'ads.txt'),'w',encoding='utf-8').write('''# ads.txt — VoipSimples Blog
-# Aguardando aprovacao do Google AdSense.
-# Quando aprovado, substituir por:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# ads.txt — conta AdSense perito.holanda (pub-6060653582496436)
+open(os.path.join(ROOT,'ads.txt'),'w',encoding='utf-8').write('''google.com, pub-6060653582496436, DIRECT, f08c47fec0942fa0
 ''')
 print('ads.txt')
 
