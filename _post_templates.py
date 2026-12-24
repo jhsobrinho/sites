@@ -1,9 +1,11 @@
 # -*- coding: utf-8 -*-
 # templates compartilhados dos posts (extraido de _gen_batch.py)
-import json
+import json, datetime
 
-DATE = '2026-12-23'
-DATE_HUMAN = '23 de dezembro de 2026'
+_hoje = datetime.date.today()
+DATE = _hoje.isoformat()
+_MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro']
+DATE_HUMAN = f'{_hoje.day} de {_MESES[_hoje.month-1]} de {_hoje.year}'
 
 def esc(s):  # para atributos HTML
     return s.replace('&','&amp;').replace('"','&quot;').replace('<','&lt;').replace('>','&gt;')

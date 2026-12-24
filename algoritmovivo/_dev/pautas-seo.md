@@ -13,7 +13,7 @@ Volumes são estimativas qualitativas [est] até o GSC dar dados reais.
 
 ---
 
-## Publicadas — rodada 23/dez
+## Publicadas — rodadas 23–24/dez
 
 | # | Pauta | KW primária | KW secundárias | Tipo |
 |---|---|---|---|---|
@@ -36,6 +36,10 @@ Volumes são estimativas qualitativas [est] até o GSC dar dados reais.
 | ✅ | IA para escolas de idiomas | ia para curso de idiomas | rematrícula whatsapp | Nicho |
 | ✅ | IA para móveis planejados | ia para marcenaria | orçamento móveis whatsapp | Nicho |
 | ✅ | IA para buffets e eventos | ia para buffet | orçamento evento whatsapp | Nicho |
+| ✅ | Selo verde no WhatsApp | selo verificado whatsapp | oba whatsapp, conta verificada whatsapp | Tático |
+| ✅ | WhatsApp Flows | whatsapp flows | formulário whatsapp, flow whatsapp business | Tático |
+| ✅ | Templates Meta: mensagem que aprova | template whatsapp business | template rejeitado meta, modelo mensagem whatsapp | Tático |
+| ✅ | API oficial vs Baileys | api oficial whatsapp vs baileys | baileys banimento, conexão pirata whatsapp | Tático |
 
 ## Backlog aprovado (próximas rodadas)
 
@@ -45,10 +49,6 @@ Volumes são estimativas qualitativas [est] até o GSC dar dados reais.
 ### Táticos
 | Pauta | KW primária | Ângulo |
 |---|---|---|
-| Templates Meta: mensagem que aprova | template whatsapp business | o que a Meta rejeita e por quê |
-| Selo verde no WhatsApp | selo verificado whatsapp | requisitos reais + pedido |
-| WhatsApp Flows | whatsapp flows | formulário dentro do chat |
-| API oficial vs Baileys | api oficial whatsapp vs baileys | risco real de banimento |
 | Mensagem fora de horário | mensagem automática whatsapp fora do horário | resposta que converte à noite |
 | LGPD e WhatsApp | lgpd whatsapp empresas | o que pode guardar do cliente |
 | Limite de mensagens WhatsApp Business | limite de mensagens whatsapp | tiers de envio da Meta |
