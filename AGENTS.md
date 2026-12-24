@@ -14,6 +14,7 @@ Repositório: https://github.com/jhsobrinho/sites (branch `main`)
 
 1. **Todo deploy = commit + push.** Ao deployar qualquer mudança pro servidor, antes ou logo depois: `git add -A && git commit && git push origin main`. Nada vai a produção sem ficar versionado.
 2. **CSS/JS editado → rodar `node minify.cjs`** em `<site>/_dev/build/` e bump `?v=` nos HTMLs (cache 30 dias no nginx).
+   - **Após rodar qualquer gerador de páginas** (`gen_nichos*.py`, `gen_mavix*.py`), rodar `python algoritmovivo/_dev/build/_trim_meta.py` — poda titles>60 e descriptions>155 em todo `mavix/public` (idempotente; `gen_mavix_i18n.py` já chama no final).
 3. **Nunca commitar `.env`** — segredos ficam em `F:\projetos_novos\sites\<app>\.env` (local) e `/opt/stacks/<app>/.env` (servidor). Está no `.gitignore`; conferir com `git status` antes de commitar.
 4. **Commits em português**, mensagem descrevendo o "porquê" da mudança.
 

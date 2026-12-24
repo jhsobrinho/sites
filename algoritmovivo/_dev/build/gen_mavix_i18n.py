@@ -459,4 +459,7 @@ if __name__ == "__main__":
     patch_br_home()
     patch_br_blog()
     patch_br_live()
+    # poda titles>60/descs>155 em tudo (idempotente)
+    import subprocess as _sp, sys as _sys
+    _sp.call([_sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "_trim_meta.py")])
     print("geradas:", len(NEW_URLS) + 1, "(+home BR patcheada)")
