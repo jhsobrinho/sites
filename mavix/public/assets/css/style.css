@@ -110,6 +110,10 @@ button { font-family: inherit; cursor: pointer; }
   box-shadow: var(--shadow); opacity: 0; visibility: hidden; pointer-events: none;
   transition: opacity .2s ease, transform .2s ease, visibility .2s;
 }
+/* ponte invisivel cobrindo o gap de 12px entre o botao e o menu (evita fechar ao mover o mouse) */
+.dropdown::before {
+  content: ""; position: absolute; top: -20px; left: 0; right: 0; height: 20px;
+}
 .has-dropdown:hover .dropdown,
 .has-dropdown.open .dropdown { opacity: 1; visibility: visible; pointer-events: auto; transform: translateX(-50%) translateY(0); }
 .has-dropdown:hover .chev { transform: rotate(180deg); }
@@ -403,6 +407,7 @@ button { font-family: inherit; cursor: pointer; }
   .nav__list { flex-direction: column; align-items: stretch; gap: 4px; }
   .nav__link { justify-content: space-between; width: 100%; font-size: 16px; padding: 14px 12px; }
   .dropdown { position: static; transform: none; min-width: 0; box-shadow: none; border: none; padding: 4px 0 8px 14px; opacity: 1; visibility: visible; pointer-events: auto; display: none; flex-direction: column; gap: 4px; }
+  .dropdown::before { display: none; }
   .has-dropdown.open .dropdown { display: flex; }
   .has-dropdown:hover .dropdown { display: none; }
   .nav__cta { display: flex; margin-top: 14px; }
