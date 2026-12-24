@@ -5,7 +5,7 @@
   <link>https://noticias.voipsimples.com.br/</link>
   <description>SaaS e microSaaS em português — fundamentos, métricas e ferramentas de software para pequenos negócios.</description>
   <language>pt-br</language>
-  <lastBuildDate>Thu, 24 Dec 2026 10:45:20 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 10:52:04 GMT</lastBuildDate>
   <atom:link href="https://noticias.voipsimples.com.br/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>O que é SaaS e por que ele dominou o software</title>
@@ -182,6 +182,70 @@
     <description>Ideia de microSaaS não nasce na inspiração — nasce na validação: dor real, nicho grande o suficiente, alguém pagando antes de existir produto.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Estratégia</category>
+  </item>
+  <item>
+    <title>SaaS vs planilha: quando a planilha vira o problema</title>
+    <link>https://noticias.voipsimples.com.br/artigos/saas-vs-planilha.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/saas-vs-planilha.html</guid>
+    <description>A planilha é o primeiro &quot;sistema&quot; de toda empresa — e o primeiro a quebrar. Os sinais exatos de que ela virou o gargalo.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Escolha</category>
+  </item>
+  <item>
+    <title>O que é ERP: o sistema que liga as partes da empresa</title>
+    <link>https://noticias.voipsimples.com.br/artigos/erp-o-que-e.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/erp-o-que-e.html</guid>
+    <description>ERP é o sistema que integra financeiro, estoque, vendas e operação num dado só — a diferença entre &quot;cada setor com sua planilha&quot; e &quot;uma verdade só&quot;.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>Agendamento online: como tirar a marcação de horário do telefone</title>
+    <link>https://noticias.voipsimples.com.br/artigos/agendamento-online.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/agendamento-online.html</guid>
+    <description>Toda clínica, salão e consultório conhece o custo: telefone tocando pra marcar horário. O agendamento online transforma isso em fluxo que se resolve sozinho.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>LGPD para pequenas empresas: o que você precisa fazer (sem pânico)</title>
+    <link>https://noticias.voipsimples.com.br/artigos/lgpd-pequenas-empresas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/lgpd-pequenas-empresas.html</guid>
+    <description>A LGPD vale pra empresa de 2 pessoas também. O mínimo honesto pra estar do lado certo da lei sem projeto de compliance de multinacional.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>Churn: como descobrir e reduzir a taxa de cancelamento</title>
+    <link>https://noticias.voipsimples.com.br/artigos/churn-reduzir.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/churn-reduzir.html</guid>
+    <description>Churn é a métrica que decide se SaaS vive ou morre — e as alavancas pra baixá-la são mais comportamentais que tecnológicas.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Métricas</category>
+  </item>
+  <item>
+    <title>Ferramentas de trabalho remoto: o stack mínimo pra equipe distribuída</title>
+    <link>https://noticias.voipsimples.com.br/artigos/trabalho-remoto-ferramentas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/trabalho-remoto-ferramentas.html</guid>
+    <description>Equipe remota não precisa de 15 ferramentas — precisa de 4 funções resolvidas: conversar, organizar, documentar e atender.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>Como precificar um microSaaS: o preço que sustenta o negócio</title>
+    <link>https://noticias.voipsimples.com.br/artigos/precificar-microsaas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/precificar-microsaas.html</guid>
+    <description>Preço de microSaaS não é &quot;o que o mercado cobra&quot; — é o que sustenta o negócio no nicho: a conta reversa que todo fundador devia fazer antes.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Modelos</category>
+  </item>
+  <item>
+    <title>Marketing no WhatsApp: o que a Meta permite (e o que bane seu número)</title>
+    <link>https://noticias.voipsimples.com.br/artigos/marketing-whatsapp-permitido.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/marketing-whatsapp-permitido.html</guid>
+    <description>Disparo em massa, templates, opt-in: a linha entre o marketing no WhatsApp que a Meta permite e o que ban o número da empresa.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "deny": [
+  {
+   "item": "link-neutro-concorrentes",
+   "terms": [
+    "links externos para concorrentes"
+   ],
+   "quote": "nao mande link neutro apra concorrentes, mnade para a meta pra o google para o whatsapp, para instagram etc",
+   "at": "2026-12-24T13:48:50Z",
+   "source": "teach",
+   "rule": "R1"
+  }
+ ]
+}

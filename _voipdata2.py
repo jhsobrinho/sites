@@ -335,8 +335,8 @@ POSTS2 = [
 
         <h2>As três famílias</h2>
         <ul>
-          <li><b>As gigantes globais</b>: <a href="https://www.zendesk.com.br/" rel="noopener">Zendesk</a>, Intercom — completas, caras, pensadas pra operação grande. IA forte, mas o setup é projeto, não tarde de terça</li>
-          <li><b>As brasileiras consolidadas</b>: <a href="https://www.jivochat.com.br/" rel="noopener">JivoChat</a>, Take Blip — presença local, preço médio, foco em WhatsApp</li>
+          <li><b>As gigantes globais</b>: Zendesk, Intercom — completas, caras, pensadas pra operação grande. IA forte, mas o setup é projeto, não tarde de terça</li>
+          <li><b>As brasileiras consolidadas</b>: JivoChat, Take Blip — presença local, preço médio, foco em WhatsApp</li>
           <li><b>As plataformas IA-nativas</b>: nasceram com IA no centro em vez de bolá-la depois — <a href="https://mavix-ai.com.br/" rel="noopener">Mavi</a> e similares. Proposta: atendimento resolvido pela IA com humano na exceção</li>
         </ul>
 

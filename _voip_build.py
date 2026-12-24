@@ -5,7 +5,8 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='repla
 sys.path.insert(0, r'F:\projetos_novos\sites')
 from _voipdata import POSTS
 from _voipdata2 import POSTS2
-POSTS = POSTS + POSTS2
+from _voipdata3 import POSTS3
+POSTS = POSTS + POSTS2 + POSTS3
 
 ROOT = r'F:\projetos_novos\sites\voipsimples\public'
 DOM = 'noticias.voipsimples.com.br'
