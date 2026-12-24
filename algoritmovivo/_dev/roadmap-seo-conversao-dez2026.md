@@ -94,10 +94,24 @@ Gaps com página dedicada necessária:
 
 - [23/dez] **Rodada de posts em lote (11 x 2 sites)**: 4 taticos (cliente-nao-responde-whatsapp, follow-up-de-orcamento-automatico, recuperar-pedido-abandonado-whatsapp, numero-banido-whatsapp), 4 nichos novos (ia-para-oficinas-mecanicas, ia-para-assistencias-tecnicas, ia-para-clinicas-veterinarias, ia-para-corretoras-de-seguros), 3 golpes (golpe-pix-falso-comprovante, whatsapp-comercial-clonado, golpe-qr-code-falso). Gerados por _gen_batch.py + _postdata.py/_postdata_mavix.py (copies distintas, FAQ+FAQPage, semantic-native). Cards no blog index + sitemap (99+105 urls). IndexNow OK.
 - [23/dez] **semantic_html 182/182 >=10%**: divs genericas -> article/section/nav/aside/figure/header (_semantic_fix*.py). Fila semantica resolvida.
+- [23/dez] **Pauta editorial estruturada** (`_dev/pautas-seo.md`): formato titulo/KW primaria+secundarias/por-que-agora/serp/angulo/tipo/status — posts escritos+backlog registrados. Post `atendimento-omnichannel` (angulo "como conectar" pra nao canibalizar os 2 existentes) x2 sites.
+- [23/dez] **Rodada 2 — nichos FECHADOS 12/12** (7 x 2 sites): ia-para-farmacias, ia-para-transportadoras, ia-para-condominios, ia-para-oticas, ia-para-escolas-de-idiomas, ia-para-moveis-planejados, ia-para-buffets-e-eventos. Index 56+59 cards, sitemaps 107+113. IndexNow 200.
+- [24/dez] **Rodada 3 — taticos alta intencao** (4 x 2 sites): selo-verde-whatsapp (requisitos reais OBA), whatsapp-flows (formulario no chat), templates-meta-whatsapp (estrutura que aprova), api-oficial-vs-baileys (risco de banimento). Index 60+63 cards, sitemaps 111+117. IndexNow 200.
 
-### Backlog de temas (restantes da lista, aprovados pra proximas rodadas)
-- Nichos: farmacias, transportadoras, sindicos/condominios, oticas, cursos/idiomas, moveis planejados, eventos/buffets
-- Taticos: templates Meta aprovacao, selo verde, WhatsApp Flows, api-oficial-vs-baileys, msg fora de horario, LGPD+whatsapp, limite msgs/dia, pesquisa pos-atendimento, seguir-orcamento
-- Comparativos mavix: vs Take Blip, Zenvia, Chatwoot, Twilio, respond.io; 'planilha vs CRM'
-- Decisao: ROI automacao, checklist 12 perguntas, atendente vs IA custo real
-- Integracoes: whatsapp+sheets, +nuvemshop, +ifood, +conta-azul
+### Backlog de temas (restantes, aprovados pra proximas rodadas)
+Fonte de verdade: `_dev/pautas-seo.md` (formato pauta). Resumo:
+
+- **Taticos (6)**: mensagem automatica fora de horario, LGPD+whatsapp, limite de mensagens whatsapp business, quantas msgs/dia whatsapp, pesquisa nps pos-atendimento, reativacao de base 90 dias
+- **Comparativos mavix (5)**: vs Take Blip, vs Zenvia, vs Chatwoot, vs Twilio, planilha-de-clientes vs CRM
+- **Decisao (3)**: ROI de automacao de atendimento, checklist 12 perguntas antes de contratar IA, atendente humano vs IA custo real
+- **Integracoes (4)**: whatsapp+google sheets, +nuvemshop, +ifood, +conta azul
+- **Gaps fora da pauta**: keywords de categoria-mae sem post-pilar (atendimento automatico whatsapp, automacao whatsapp empresa, plataforma de atendimento whatsapp); marcas concorrentes sem post (respond.io, Kommo, ManyChat)
+
+### Fila operacional pendente
+- [ ] Indexing API resubmit: 12 URLs novas (8 posts 23/dez + 4 taticos 24/dez) — quota renovada
+- [ ] GSC Request Indexing das URLs nao-indexadas quando cota renovar
+- [ ] Relatorio Paginas do algo seguia "em processamento" 23/dez — recheck (recalc pos-troca de owner)
+- [ ] Cadastrar Mavi em G2/Capterra/GetApp (textos prontos em `_dev/cadastro-diretorios-ia.md`)
+- [ ] GA4: marcar whatsapp_click + formulario_enviado como key events
+- [ ] Pagina alternativa/comparativa vs concorrentes (extensao: pauta comparativos mavix)
+- [ ] Decisao pendente: blog.algoritmovivo.com.br (Vercel/Supabase) — consolidar com 301 ou corrigir RSS vazio + listagem client-side
