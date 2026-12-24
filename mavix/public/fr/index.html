@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mavi — Service client IA, CRM et Omnicanal</title>
+  <meta name="description" content="Service client IA qui booste la performance et réduit les coûts de personnel : chatbot WhatsApp (API officielle), CRM, voicebot et suivi automatique. Démo gratuite." />
+  <link rel="canonical" href="https://mavix-ai.com.br/fr/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/" />
+  <link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/" />
+  <link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/" />
+  <link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/" />
+  <link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/" />
+  <link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/" />
+  <link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#101418" />
+  <meta name="author" content="Mavi" />
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png" /><link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
+
+  <!-- Google Search Console (substitua pelo código de verificação) -->
+  <meta name="google-site-verification" content="google3a3bd6ad4b521e66" />
+
+  <!-- Open Graph (WhatsApp / Facebook / LinkedIn) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mavi" />
+  <meta property="og:title" content="Mavi — Service client IA, CRM et Omnicanal" />
+  <meta property="og:description" content="Service client IA qui booste la performance et réduit les coûts de personnel : chatbot WhatsApp (API officielle), CRM, voicebot et suivi automatique. Démo gratuite." />
+  <meta property="og:url" content="https://mavix-ai.com.br/fr/" />
+  <meta property="og:image" content="https://mavix-ai.com.br/assets/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="fr_FR" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mavi — Service client IA, CRM et Omnicanal" />
+  <meta name="twitter:description" content="Atendimento com IA, CRM embarcado e omnichannel em uma só plataforma." />
+  <meta name="twitter:image" content="https://mavix-ai.com.br/assets/img/og-image.png" />
+
+  <!-- Fontes e performance -->
+  <link rel="preconnect" href="https://www.googletagmanager.com" />
+  <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+  <link rel="preload" href="../assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="../assets/css/fonts.css?v=20261222" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.min.css?v=20261222" />
+
+  <!-- Dados estruturados Schema.org (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://mavix-ai.com.br/#organization",
+        "name": "Mavi",
+        "url": "https://mavix-ai.com.br/",
+        "logo": { "@type": "ImageObject", "url": "https://mavix-ai.com.br/assets/img/logo.png" },
+        "description": "Plataforma de atendimento com inteligência artificial, CRM e canais omnichannel.",
+        "email": "contato@mavix-ai.com.br",
+        "telephone": "+55-98-99615-7203",
+        "sameAs": ["https://www.instagram.com/mavixtecnologia/"],
+        "parentOrganization": { "@id": "https://algoritmovivo.com.br/#organization" }      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://mavix-ai.com.br/#localbusiness",
+        "name": "Mavi",
+        "image": "https://mavix-ai.com.br/assets/img/logo.png",
+        "url": "https://mavix-ai.com.br/",
+        "telephone": "+55-98-99615-7203",
+        "email": "contato@algoritmovivo.com.br",
+        "taxID": "58.647.562/0001-01",
+        "sameAs": ["https://www.instagram.com/mavixtecnologia/"],
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Um, Qd. 29, Nº 21, Residencial Pinheiros",
+          "addressLocality": "São Luís",
+          "addressRegion": "MA",
+          "postalCode": "65064-421",
+          "addressCountry": "BR"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": -2.5307, "longitude": -44.3068 },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+          "opens": "00:00",
+          "closes": "23:59"
+        },
+        "areaServed": { "@type": "Country", "name": "Brasil" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://mavix-ai.com.br/#website",
+        "url": "https://mavix-ai.com.br/",
+        "name": "Mavi",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://mavix-ai.com.br/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://mavix-ai.com.br/#faq",
+        "mainEntity": [
+          {"@type":"Question","name":"Combien de temps pour déployer ?","acceptedAnswer":{"@type":"Answer","text":"La plupart des clients sont en ligne en quelques jours. Le délai exact dépend du nombre de canaux et du niveau de personnalisation des flux."}},
+          {"@type":"Question","name":"L'IA remplace-t-elle le service humain ?","acceptedAnswer":{"@type":"Answer","text":"Non. L'IA résout les demandes répétitives et passe à un humain quand nécessaire, toujours avec le contexte complet de la conversation."}},
+          {"@type":"Question","name":"Puis-je utiliser mon numéro actuel ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Nous intégrons le numéro que vous utilisez déjà ou en fournissons un nouveau, selon vos besoins."}},
+          {"@type":"Question","name":"Utilisez-vous l'API officielle WhatsApp ?","acceptedAnswer":{"@type":"Answer","text":"Sim. Trabalhamos exclusivamente com a API oficial do WhatsApp (Meta), o que garante conformidade, estabilidade e segurança."}},
+          {"@type":"Question","name":"Y a-t-il un engagement ou un long contrat ?","acceptedAnswer":{"@type":"Answer","text":"Nous n'exigeons pas d'engagement. Vous vous inscrivez en toute flexibilité et montez les modules au rythme de votre croissance."}},
+          {"@type":"Question","name":"Combien ça coûte ? L'investissement vaut-il le coup ?","acceptedAnswer":{"@type":"Answer","text":"O valor depende dos módulos e do volume de atendimento. Na prática, a maioria dos clientes recupera o investimento nos primeiros meses."}},
+          {"@type":"Question","name":"Les données de mes clients sont-elles sûres ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Nous travaillons avec chiffrement, contrôle d'accès et conformité totale RGPD/LGPD."}}
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://mavix-ai.com.br/#solucoes",
+        "name": "Soluções da Mavi",
+        "itemListElement": [
+          {"@type":"ListItem","position":1,"item":{"@type":"Service","name":"Agente de IA","url":"https://mavix-ai.com.br/solucoes/agente-de-ia.html","description":"Automatisez le service client avec intelligence artificial."}},
+          {"@type":"ListItem","position":2,"item":{"@type":"Service","name":"WhatsApp + ChatBot","url":"https://mavix-ai.com.br/solucoes/whatsapp-chatbot.html","description":"Service 24/7 sur l'API officielle do WhatsApp."}},
+          {"@type":"ListItem","position":3,"item":{"@type":"Service","name":"CRM embarcado","url":"https://mavix-ai.com.br/solucoes/crm-embarcado.html","description":"Funil de vendas completo dentro da plataforma."}},
+          {"@type":"ListItem","position":4,"item":{"@type":"Service","name":"Plataforma Omnichannel","url":"https://mavix-ai.com.br/solucoes/plataforma-omnichannel.html","description":"Tous les canaux dans une seule plateforme."}}
+        ]
+      }
+    ]
+  }
+  </script>
+   <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"4EchFnQuSPkStQP58Qtx2H",debug:false});</script>
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__social">
+        <a href="#" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+        <a href="https://www.instagram.com/mavixtecnologia/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4 1.3-.1 1.7-.1 4.9-.1zm0 2c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.4a6.4 6.4 0 1 1 0 12.8 6.4 6.4 0 0 1 0-12.8zm0 2.2a4.2 4.2 0 1 0 0 8.4 4.2 4.2 0 0 0 0-8.4zm6.7-3a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg></a>
+        <a href="#" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.1 2.4 4.1 5.4v6.2zM5.3 7.4a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm1.8 13H3.6V9h3.5v11.4z"/></svg></a>
+      </div>
+      <div class="topbar__links">
+        <a href="#contato">Espace gestionnaire</a>
+        <a href="#contato">Espace agent</a>
+        <a href="#contato">Facture</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="Mavi — início" title="Mavi — início">
+        <img src="../assets/img/logo.png" alt="Logo da Mavi" class="brand__logo" width="44" height="44" />
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#quem-somos" class="nav__link">Qui sommes-nous</a></li>
+          <li class="nav__item has-dropdown">
+            <button class="nav__link nav__dropbtn" aria-expanded="false" aria-haspopup="true">Solutions
+              <svg viewBox="0 0 24 24" width="14" height="14" class="chev"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="dropdown">
+              <div class="dropdown__col">
+                <p class="dropdown__label">Produits</p>
+                <a class="dropdown__item" href="/live/"><span class="dot">✦</span><span><strong>Mavix Live · Nouveau</strong><small>Intelligence de données pour TikTok LIVE</small></span></a>
+                <a class="dropdown__item" href="#solucoes"><span class="dot">✦</span><span><strong>Agent IA</strong><small>Automatisez le service client avec intelligence</small></span></a>
+                <a class="dropdown__item" href="#crm"><span class="dot">✦</span><span><strong>CRM intégré</strong><small>Pipeline commercial dans la plateforme</small></span></a>
+                <a class="dropdown__item" href="#solucoes"><span class="dot">✦</span><span><strong>Plateforme Omnicanal</strong><small>Tous les canaux dans une seule plateforme</small></span></a>
+                <a class="dropdown__item" href="#solucoes"><span class="dot">✦</span><span><strong>WhatsApp + ChatBot</strong><small>Service 24/7 sur l'API officielle</small></span></a>
+                <a class="dropdown__item" href="#solucoes"><span class="dot">✦</span><span><strong>VoIP numéro vert</strong><small>Appels illimités avec la technologie VoIP</small></span></a>
+                <a class="dropdown__item" href="#solucoes"><span class="dot">✦</span><span><strong>Plateforme SMS</strong><small>Envois en masse pour engager les clients</small></span></a>
+              </div>
+              <div class="dropdown__col">
+                <p class="dropdown__label">Plus de solutions</p>
+                <a class="dropdown__item" href="#solucoes"><span class="dot">✦</span><span><strong>PABX virtuel</strong><small>Centralisez les appels en toute flexibilité</small></span></a>
+                <a class="dropdown__item" href="#solucoes"><span class="dot">✦</span><span><strong>Voicebot</strong><small>Bot intelligent à la voix humaine</small></span></a>
+                <a class="dropdown__item" href="#solucoes"><span class="dot">✦</span><span><strong>Composeur automatique</strong><small>Boostez la productivité avec l'automatisation</small></span></a>
+                <a class="dropdown__item" href="#solucoes"><span class="dot">✦</span><span><strong>Gestionnaire de tâches</strong><small>Gestion facile pour équipes et activités</small></span></a>
+                <a class="dropdown__item" href="#solucoes"><span class="dot">✦</span><span><strong>Externalisation du service client</strong><small>Support sur mesure pour votre entreprise</small></span></a>
+              </div>
+            </div>
+          </li>
+          <li><a href="#segmentos" class="nav__link">Secteurs</a></li>
+          <li><a href="#como-funciona" class="nav__link">Comment ça marche</a></li>
+          <li><a href="/blog/" class="nav__link">Blog</a></li>
+            <li><a href="/live/" class="nav__link nav__link--live">Mavix Live<span class="nav__new">Nouveau</span></a></li>
+          <li><a href="#contato" class="nav__link">Contact</a></li>
+        </ul>
+        <a href="#contato" class="btn btn--primary nav__cta">Parlez-nous</a> <span class="nav__lang"><a href="/" hreflang="pt-BR" title="Português" aria-label="Português">🇧🇷</a><a href="/en/" hreflang="en" title="English" aria-label="English">🇺🇸</a><a href="/es/" hreflang="es" title="Español" aria-label="Español">🇪🇸</a><a href="/it/" hreflang="it" title="Italiano" aria-label="Italiano">🇮🇹</a><a href="/pt/" hreflang="pt-PT" title="Português" aria-label="Português">🇵🇹</a><b title="Français">🇫🇷</b></span>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="grid-overlay"></span>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="badge"><span class="badge__dot"></span> Service client + CRM + Automatisation IA</span>
+          <h1 class="hero__title">Service client avec <span class="grad">IA</span> et <span class="grad">omnicanal</span> dans une seule plateforme.</h1>
+          <p class="hero__sub">Mavi centralise WhatsApp (via <b>API officielle</b>), la téléphonie, les SMS et les réseaux sociaux dans un seul panneau. Automatisez les conversations avec une IA à la voix humaine, servez 24/7, réduisez les coûts de personnel et arrêtez de perdre des ventes par lenteur.</p>
+          <div class="hero__actions">
+            <a href="#contato" class="btn btn--primary btn--lg">Je veux une démo gratuite</a>
+            <a href="#solucoes" class="btn btn--ghost btn--lg">Explorer les solutions</a>
+          </div>
+          <div class="hero__rating">
+            <span class="stars">★★★★★</span>
+            <span><b>4,9/5</b> note · <b>+2 000 entreprises</b> servies par Mavi</span>
+          </div>
+          <ul class="hero__proof">
+            <li><strong>+99%</strong> disponibilité</li>
+            <li><strong>−60%</strong> temps de réponse</li>
+            <li><strong>24/7</strong> service</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="phone">
+            <div class="phone__head">
+              <span class="phone__cam"></span>
+              <div class="phone__user">
+                <div class="avatar">M</div>
+                <div><b>IA Mavi</b><small>en ligne</small></div>
+              </div>
+              <div class="phone__dots"><i></i><i></i><i></i></div>
+            </div>
+            <div class="phone__body">
+              <div class="msg msg--in"><span>Bonjour ! 👋 Je suis l'assistante virtuelle de Mavi. Comment puis-je vous aider ?</span></div>
+              <div class="msg msg--out"><span>J'ai besoin d'aide avec ma commande</span></div>
+              <div class="msg msg--in"><span>Bien sûr ! J'ai trouvé votre commande #2841. Elle est déjà en cours de livraison 🚚</span></div>
+              <div class="msg msg--in"><span>Puis-je vous aider avec autre chose ?</span></div>
+              <div class="msg msg--typing"><i></i><i></i><i></i></div>
+            </div>
+            <div class="phone__foot">
+              <input type="text" placeholder="Digite sua mensagem…" disabled />
+              <button class="send" tabindex="-1" aria-hidden="true">➤</button>
+            </div>
+          </div>
+
+          <div class="float-card float-card--1">
+            <span class="float-card__icon">🤖</span>
+            <div><b>Agent IA</b><small>Réponses en secondes</small></div>
+          </div>
+          <div class="float-card float-card--2">
+            <span class="float-card__icon">📈</span>
+            <div><b>+40 % de conversion</b><small>du service client</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Canais / marquee -->
+    <section class="channels">
+      <div class="container">
+        <p class="channels__title">Tous vos canaux au même endroit</p>
+        <div class="channels__row">
+          <span class="channel">
+            <span class="channel__mark" style="background:#25d366"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.1.2-.1.3-.3.5-.2.2-.4.4-.5.5-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.2.5.3.6.4.1.2.1.8-.1 1.4z"/></svg></span>
+            WhatsApp <em class="channel__note">API officielle</em>
+          </span>
+          <span class="channel">
+            <span class="channel__mark" style="background:linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%)"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="#fff" d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg></span>
+            Instagram
+          </span>
+          <span class="channel">
+            <span class="channel__mark" style="background:#1877f2"><svg viewBox="0 0 320 512" width="11" height="18"><path fill="#fff" d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></span>
+            Facebook
+          </span>
+          <span class="channel">
+            <span class="channel__mark" style="background:#8dc63f"><svg viewBox="0 0 40 40" width="26" height="26"><text x="20" y="26" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="19" fill="#fff" letter-spacing="-0.5">olx</text></svg></span>
+            OLX
+          </span>
+          <span class="channel">
+            <span class="channel__mark" style="background:#0a66c2"><svg viewBox="0 0 448 512" width="15" height="17"><path fill="#fff" d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></span>
+            LinkedIn
+          </span>
+          <span class="channel">
+            <span class="channel__mark" style="background:#1a73e8"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="#fff" d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/><circle cx="8" cy="10" r="1.5" fill="#1a73e8"/><circle cx="12" cy="10" r="1.5" fill="#1a73e8"/><circle cx="16" cy="10" r="1.5" fill="#1a73e8"/></svg></span>
+            RCS
+          </span>
+          <span class="channel">
+            <span class="channel__mark"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2z"/></svg></span>
+            Téléphonie VoIP
+          </span>
+          <span class="channel">
+            <span class="channel__mark"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M20 2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14l4 4V4a2 2 0 0 0-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg></span>
+            SMS
+          </span>
+          <span class="channel">
+            <span class="channel__mark"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M23 3.5a1 1 0 0 0-1-1h-20a1 1 0 0 0-1 1v17a1 1 0 0 0 1 1h20a1 1 0 0 0 1-1v-17zm-2 16h-18v-14h18v14zM20 5h-2v3h2V5zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/></svg></span>
+            E-mail
+          </span>
+          <span class="channel">
+            <span class="channel__mark"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M21.7 18.6 18.9 9.6a.5.5 0 0 0-.9 0l-3 8.1-3.6-7.3a.5.5 0 0 0-.9 0L6.9 18.1 4.1 9.6a.5.5 0 0 0-.9.3l3.2 10.7c.1.4.6.5.9.2l4.1-8.5 3.3 6.7c.2.3.6.3.8.1l3.2-7.4 2.4 6.9a.5.5 0 0 0 .9-.3l-.3.3z"/></svg></span>
+            Chat web
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Soluções -->
+    <section class="section" id="solucoes">
+      <div class="container">
+        <header class="section__head">
+          <span class="eyebrow">Solutions</span>
+          <h2 class="section__title">Tout ce dont votre opération a besoin pour mieux servir</h2>
+          <p class="section__sub">De l'agent IA au hub de relation complet — plus de performance, moins de coûts de personnel et des résultats à votre rythme.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card">
+            <span class="card__icon">🤖</span>
+            <span class="card__tag">Nouveau</span>
+            <h3>Agent IA</h3>
+            <p>Automatisez le service avec une IA qui comprend le contexte et répond en secondes.</p>
+            <a href="#contato" class="card__link">En savoir plus →</a>
+          </article>
+          <article class="card">
+            <span class="card__icon">📊</span>
+            <span class="card__tag">Inclus</span>
+            <h3>CRM intégré</h3>
+            <p>Pipeline commercial complet dans Mavi : kanban par étapes, fiches avec l'historique de chaque lead et suivi automatique — sans payer un CRM à part.</p>
+            <a href="#copilot" class="card__link">Voir Copilot en action →</a>
+          </article>
+          <article class="card">
+            <span class="card__icon">💬</span>
+            <span class="card__tag">API officielle</span>
+            <h3>WhatsApp + ChatBot</h3>
+            <p>Service 24/7 rapide et humain sur l'API officielle WhatsApp, avec automatisations intelligentes et conformité totale.</p>
+            <a href="#contato" class="card__link">En savoir plus →</a>
+          </article>
+          <article class="card">
+            <span class="card__icon">🧩</span>
+            <h3>Plateforme Omnicanal</h3>
+            <p>Tous les canaux dans une seule plateforme : une file, un historique, une vue complète du client.</p>
+            <a href="#contato" class="card__link">En savoir plus →</a>
+          </article>
+          <article class="card">
+            <span class="card__icon">☎️</span>
+            <h3>VoIP numéro vert</h3>
+            <p>Appels illimités en VoIP, enregistrement des appels et qualité vocale cristalline.</p>
+            <a href="#contato" class="card__link">En savoir plus →</a>
+          </article>
+          <article class="card">
+            <span class="card__icon">✉️</span>
+            <h3>Plateforme SMS</h3>
+            <p>Envois en masse pour engager les clients, campagnes segmentées et confirmations de rendez-vous.</p>
+            <a href="#contato" class="card__link">En savoir plus →</a>
+          </article>
+          <article class="card">
+            <span class="card__icon">📞</span>
+            <h3>PABX virtuel</h3>
+            <p>Centralisez les appels en toute flexibilité : extensions cloud, SVI et transfert intelligent.</p>
+            <a href="#contato" class="card__link">En savoir plus →</a>
+          </article>
+          <article class="card">
+            <span class="card__icon">🎙️</span>
+            <h3>Voicebot</h3>
+            <p>Bot intelligent à la voix humaine pour répondre, qualifier et résoudre les appels sans intervention.</p>
+            <a href="#contato" class="card__link">En savoir plus →</a>
+          </article>
+          <article class="card">
+            <span class="card__icon">⚡</span>
+            <h3>Composeur automatique</h3>
+            <p>Boostez la productivité de l'équipe avec l'automatisation des appels sortants et des relances.</p>
+            <a href="#contato" class="card__link">En savoir plus →</a>
+          </article>
+          <article class="card">
+            <span class="card__icon">🗂️</span>
+            <h3>Gestionnaire de tâches</h3>
+            <p>Gestion facile pour équipes et activités : organisez demandes, échéances et responsables.</p>
+            <a href="#contato" class="card__link">En savoir plus →</a>
+          </article>
+          <article class="card card--feature">
+            <span class="card__icon">💬</span>
+            <div>
+              <span class="card--feature__badge">À la une</span>
+              <h3>Gestion et automatisation des commentaires Instagram</h3>
+              <p>Répondez aux commentaires automatiquement, modérez avec des règles intelligentes, transformez chaque commentaire en conversation Direct et capturez des leads sans effort — votre marque présente 24/7 sans équipe complète.</p>
+            </div>
+            <a href="#contato" class="btn btn--light">Je veux automatiser mes commentaires</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pixel da Meta (destaque) -->
+    <!-- Mavix Live -->
+    <section class="section section--alt">
+      <div class="container" style="text-align:center">
+        <span class="eyebrow">Nouveau produit</span>
+        <h2 class="section__title">Mavix Live — intelligence de données pour TikTok LIVE</h2>
+        <p class="section__sub">Classements, gifters, battles et ventes en temps réel. Pour agences de créateurs et boutiques de live commerce. Liste d'attente ouverte.</p>
+        <a href="/live/" class="btn btn--primary btn--lg">Découvrir Mavix Live →</a>
+      </div>
+    </section>
+
+    <section class="pixel" id="pixel-meta">
+      <div class="container">
+        <div class="pixel__grid">
+          <div class="pixel__intro">
+            <span class="pixel__badge"><i></i> À la une · Meta Pixel</span>
+            <h2 class="pixel__title">Vos pubs axées résultats :<br />le <span class="pixel__grad">Meta Pixel</span> déjà dans Mavi</h2>
+            <p class="pixel__lead">Suivez chaque clic, inscription et vente. Découvrez ce qui produit vraiment des résultats, auto-optimisez vos pubs et trouvez des clients qui ressemblent à ceux qui achètent déjà chez vous.</p>
+            <div class="pixel__cta-wrap">
+              <a href="#contato" class="btn btn--primary btn--lg">Je veux mesurer mes campagnes</a>
+            </div>
+          </div>
+          <div class="pixel__benefits">
+            <div class="pixel__benefit">
+              <span class="pixel__icon">🎯</span>
+              <h3>Sachez exactement ce qui se vend</h3>
+              <p>Suivi de conversion : voyez combien de ventes, d'inscriptions et de clics chaque pub a vraiment générés. Pas de suppositions — que des chiffres.</p>
+            </div>
+            <div class="pixel__benefit">
+              <span class="pixel__icon">⚡</span>
+              <h3>Des pubs qui s'optimisent toutes seules</h3>
+              <p>Meta commence à cibler les personnes les plus susceptibles de faire l'action voulue. Moins de dépense, plus de retour.</p>
+            </div>
+            <div class="pixel__benefit">
+              <span class="pixel__icon">🔁</span>
+              <h3>Réengagez les gens qui vous connaissent déjà</h3>
+              <p>Audiences personnalisées : reparlez aux gens qui ont visité votre site ou abandonné le panier et transformez les presque-clients en ventes.</p>
+            </div>
+            <div class="pixel__benefit">
+              <span class="pixel__icon">✨</span>
+              <h3>Trouvez des clients comme vos meilleurs</h3>
+              <p>Audiences similaires : Meta trouve de nouveaux acheteurs au profil de ceux qui achètent déjà chez vous — la bonne audience en pilote automatique.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quem somos / diferenciais -->
+    <section class="section section--dark" id="quem-somos">
+      <div class="container">
+        <div class="split">
+          <div class="split__media reveal">
+            <div class="stats-card">
+              <div class="stats-card__top">
+                <span class="stats-card__logo"><img src="../assets/img/logo.png" alt="Mavi" loading="lazy" decoding="async" /></span>
+                <span class="stats-card__live"><i></i> en direct</span>
+              </div>
+              <div class="stats-card__grid">
+                <div><b>+12k</b><small>conversations/jour</small></div>
+                <div><b>98%</b><small>satisfaction</small></div>
+                <div><b>−60%</b><small>temps de réponse</small></div>
+                <div><b>24/7</b><small>disponibilité</small></div>
+              </div>
+            </div>
+          </div>
+          <div class="split__content">
+            <span class="eyebrow">Qui sommes-nous</span>
+            <h2 class="section__title">Mavi est née pour humaniser la technologie du service client</h2>
+            <p class="section__sub">Nous sommes une plateforme brésilienne de service client combinant IA et omnicanal pour les entreprises qui veulent vendre plus et mieux servir — nous servons des entreprises depuis São Luís, Brésil, et le monde — sans perdre la proximité avec le client.</p>
+            <ul class="features">
+              <li><span class="features__icon">✓</span><div><b>IA à la voix humaine</b><p>Des conversations naturelles qui comprennent intention, contexte et émotion.</p></div></li>
+              <li><span class="features__icon">✓</span><div><b>Tous les canaux intégrés</b><p>WhatsApp (API officielle), voix, SMS et web dans un seul panneau avec historique unifié.</p></div></li>
+              <li><span class="features__icon">✓</span><div><b>Déploiement rapide</b><p>En ligne en quelques jours, avec onboarding guidé et support dédié.</p></div></li>
+              <li><span class="features__icon">✓</span><div><b>Sécurité et RGPD</b><p>Données protégées, chiffrement et conformité légale.</p></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section class="section" id="como-funciona">
+      <div class="container">
+        <header class="section__head">
+          <span class="eyebrow">Comment ça marche</span>
+          <h2 class="section__title">Du premier contact à la mise en ligne en 3 étapes</h2>
+        </header>
+        <div class="steps">
+          <div class="step">
+            <span class="step__num">01</span>
+            <h3>Parlez-nous</h3>
+            <p>Nous comprenons votre opération, vos canaux et les goulots de votre service actuel.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">02</span>
+            <h3>Nous configurons tout</h3>
+            <p>Nous connectons les canaux, entraînons l'IA avec votre contexte métier et réglons les flux.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">03</span>
+            <h3>Vous servez mieux</h3>
+            <p>Lancement accompagné, rapports en temps réel et amélioration continue des résultats.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRM embarcado -->
+    <section class="section section--alt crm" id="crm">
+      <div class="container">
+        <header class="section__head">
+          <span class="eyebrow">CRM intégré</span>
+          <h2 class="section__title">Tout votre pipeline dans Mavi</h2>
+          <p class="section__sub">Pas de tableurs, pas de CRM à part. Chaque lead devient une carte, chaque étape une colonne — et Copilot gère le suivi automatiquement.</p>
+        </header>
+
+        <div class="kanban">
+          <div class="kanban__col">
+            <div class="kanban__head"><span class="kanban__dot kanban__dot--blue"></span> Prospection <small>12 leads</small></div>
+            <div class="kanban__card"><b>Maria Oliveira</b><span>Venu du site</span><small>il y a 2 jours · sans réponse</small></div>
+            <div class="kanban__card"><b>João Pereira</b><span>A téléchargé l'e-book</span><small>il y a 5 heures</small></div>
+          </div>
+          <div class="kanban__col">
+            <div class="kanban__head"><span class="kanban__dot kanban__dot--teal"></span> Négociation <small>5 leads</small></div>
+            <div class="kanban__card"><b>Carlos Santos</b><span>A demandé une remise</span><small>répondu il y a 1 heure</small></div>
+            <div class="kanban__card kanban__card--hot"><b>Ana Costa</b><span>Presque conclu</span><small>en attente de proposition</small></div>
+          </div>
+          <div class="kanban__col">
+            <div class="kanban__head"><span class="kanban__dot kanban__dot--green"></span> Clôture <small>3 leads</small></div>
+            <div class="kanban__card"><b>Lucas Almeida</b><span>Contrat envoyé</span><small>signature en attente</small></div>
+            <div class="kanban__card kanban__card--won"><b>R$ 2.400</b><span>Vente conclue 🎉</span><small>aujourd'hui</small></div>
+          </div>
+        </div>
+
+        <div class="crm__cta">
+          <p>Et le suivi de ceux qui ont cessé de répondre ? <b>Copilot le fait pour vous.</b></p>
+          <a href="#copilot" class="btn btn--primary btn--lg">Voir Copilot en action</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Copilot -->
+    <section class="copilot" id="copilot">
+      <div class="container">
+        <div class="copilot__head">
+          <span class="eyebrow">Mavi Copilot · Suivi commercial automatique</span>
+          <h2 class="copilot__title">Votre pipeline ne dort jamais.<br /><span class="grad">Votre commercial, si.</span></h2>
+          <p class="copilot__lead">Tout commercial sait quel lead a refroidi. Le problème n'a jamais été de savoir — c'était de <b>se souvenir</b>, au milieu de quarante autres. Le lead qui a répondu « je vais réfléchir » mardi disparaît pour toujours — non par manque d'intérêt, mais par manque d'une relance que personne n'a eu le temps de faire.</p>
+        </div>
+
+        <div class="copilot__rules">
+          <div class="copilot__rules-head"><span class="copilot__rules-dot"></span> En Négociation — règles Copilot</div>
+          <div class="copilot__rules-body">
+            <p class="copilot__rule"><span class="k">si</span> le lead ne répond pas sous <b>2 heures</b> <span class="arrow">→</span></p>
+            <ul class="copilot__list">
+              <li>envoie une relance écrite par l'IA avec ce qui a déjà été discuté</li>
+              <li>marque la carte comme <b>Froid</b></li>
+              <li>crée une tâche d'appel pour le commercial</li>
+            </ul>
+            <p class="copilot__rule"><span class="k">si</span> reste silencieux pendant <b>3 jours</b> <span class="arrow">→</span></p>
+            <ul class="copilot__list">
+              <li>le renvoie vers <b>Prospection</b> et notifie le manager</li>
+            </ul>
+            <p class="copilot__rules-foot">Puis vous fermez l'écran. <b>Et ça marche.</b></p>
+          </div>
+        </div>
+
+        <div class="copilot__grid">
+          <div class="copilot__card">
+            <span class="copilot__icon">⏱️</span>
+            <h3>Chaque colonne à son rythme</h3>
+            <p>La prospection peut attendre deux jours. La négociation ne peut pas attendre deux heures. La clôture n'attend rien. Dans Copilot, chaque étape du pipeline a sa propre horloge — car l'urgence d'un lead à un pas de la signature n'est pas celle d'un lead qui vient d'arriver.</p>
+          </div>
+          <div class="copilot__card">
+            <span class="copilot__icon">✍️</span>
+            <h3>L'IA écrit ce que vous écririez</h3>
+            <p>Ce n'est pas un modèle avec le nom changé. Copilot lit la conversation et écrit la relance en citant ce qui restait en suspens — le délai promis à confirmer, la question ouverte, la remise demandée. Le lead reçoit un message qui n'a de sens que pour lui. Parce que c'est le cas.</p>
+          </div>
+          <div class="copilot__card">
+            <span class="copilot__icon">📉</span>
+            <h3>Perte avec diagnostic</h3>
+            <p>Quand l'affaire refroidit pour de bon, l'IA vous dit pourquoi : prix, timing, concurrent, fantôme. Directement dans votre rapport de pertes — sans dépendre de quelqu'un remplissant un formulaire.</p>
+          </div>
+          <div class="copilot__card">
+            <span class="copilot__icon">🛡️</span>
+            <h3>Une automatisation que vous pouvez activer sans crainte</h3>
+            <p>Elle démarre en mode répétition : tourne, décide et montre ce qu'elle aurait fait — sans rien envoyer. Et une fois lancée elle garde le frein à main : pas de message à l'aube, pas de message les jours fériés, respecte le fuseau de votre ville et s'arrête dès que le lead répond.</p>
+          </div>
+        </div>
+
+        <div class="copilot__close">
+          <div class="copilot__close-text">
+            <p class="copilot__tagline">Votre équipe s'occupe de qui parle.<br /><b>Copilot s'occupe de qui a cessé de répondre.</b></p>
+            <div class="copilot__metrics">
+              <div><b>Leads sauvés</b><small>combien Copilot a ramenés</small></div>
+              <div><b>Heures rendues</b><small>temps rendu à votre équipe</small></div>
+              <div><b>Des règles qui vendent</b><small>ce qui produit des résultats, ce qui ne fait que du bruit</small></div>
+            </div>
+          </div>
+          <a href="#contato" class="btn btn--lg copilot__cta">Je veux Copilot dans mon opération</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Segmentos -->
+    <section class="section section--alt" id="segmentos">
+      <div class="container">
+        <header class="section__head">
+          <span class="eyebrow">Secteurs</span>
+          <h2 class="section__title">Fait pour votre secteur</h2>
+          <p class="section__sub">Flux prêts et bonnes pratiques pour accélérer les résultats dans votre domaine.</p>
+        </header>
+        <div class="segments">
+          <a href="#contato" class="segment"><span>🏥</span><b>Cliniques et hôpitaux</b><small>Un service qui prend soin des patients, avec agenda et rappels.</small></a>
+          <a href="#contato" class="segment"><span>🏦</span><b>Banques et fintechs</b><small>Sécurité, conformité et réponses rapides pour le client financier.</small></a>
+          <a href="#contato" class="segment"><span>🛒</span><b>E-commerce et retail</b><small>Convertissez plus avec un service au bon moment de l'achat.</small></a>
+          <a href="#contato" class="segment"><span>🎓</span><b>Éducation</b><small>Inscriptions, questions et relation étudiante à l'échelle.</small></a>
+          <a href="#contato" class="segment"><span>🏠</span><b>Immobilier</b><small>Qualifiez les leads et prenez les visites automatiquement.</small></a>
+          <a href="#contato" class="segment"><span>🚚</span><b>Logistique</b><small>Statut de livraison et support opérationnel sans files.</small></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section">
+      <div class="container">
+        <header class="section__head">
+          <span class="eyebrow">Témoignages</span>
+          <h2 class="section__title">Ceux qui l'utilisent, le recommandent</h2>
+          <p class="section__sub">Note moyenne <b>4,9/5</b> · <b>+2 000 entreprises</b> servis · <b>+15 millions</b> de conversations par mois.</p>
+        </header>
+        <div class="quotes">
+          <figure class="quote">
+            <div class="quote__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>« Nous avons réduit le temps de réponse d'heures à secondes. L'IA de Mavi résout 70 % des demandes toute seule et a libéré l'équipe pour l'essentiel. <b>Résultat : +32 % de ventes ce trimestre.</b>”</blockquote>
+            <figcaption><span class="quote__avatar">A</span><div><b>Ana Souza</b><small>Responsable CX · Retail</small></div></figcaption>
+          </figure>
+          <figure class="quote">
+            <div class="quote__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>« Nous avons centralisé WhatsApp, téléphone et e-mail dans un seul panneau. La vue complète du client a changé notre façon de vendre. <b>Résultat : conversion doublée en 60 jours.</b>”</blockquote>
+            <figcaption><span class="quote__avatar">R</span><div><b>Rafael Lima</b><small>Directeur commercial · Fintech</small></div></figcaption>
+          </figure>
+          <figure class="quote">
+            <div class="quote__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>« Déploiement rapide et support qui suit vraiment. En quelques semaines on a déjà vu la différence dans le service. <b>Résultat : le NPS a monté de 18 points.</b>”</blockquote>
+            <figcaption><span class="quote__avatar">C</span><div><b>Carla Mendes</b><small>Responsable service · Santé</small></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container container--narrow">
+        <header class="section__head">
+          <span class="eyebrow">Questions</span>
+          <h2 class="section__title">Questions fréquentes</h2>
+        </header>
+        <section class="faq">
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Combien de temps pour déployer ?<span class="faq__plus">+</span></button>
+            <div class="faq__a"><p>La plupart des clients sont en ligne en quelques jours. Le délai exact dépend du nombre de canaux et du niveau de personnalisation des flux.</p></section>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">L'IA remplace-t-elle le service humain ?<span class="faq__plus">+</span></button>
+            <div class="faq__a"><p>Non. L'IA résout les demandes répétitives et passe à un humain quand nécessaire, toujours avec le contexte complet de la conversation.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Puis-je utiliser mon numéro actuel ?<span class="faq__plus">+</span></button>
+            <div class="faq__a"><p>Oui. Nous intégrons le numéro que vous utilisez déjà ou en fournissons un nouveau, selon vos besoins.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Utilisez-vous l'API officielle WhatsApp ?<span class="faq__plus">+</span></button>
+            <div class="faq__a"><p>Oui. Nous travaillons exclusivement avec l'API officielle WhatsApp (Meta), qui garantit conformité, stabilité et sécurité — pas de solutions non officielles qui mettent votre numéro en risque de blocage.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Y a-t-il un engagement ou un long contrat ?<span class="faq__plus">+</span></button>
+            <div class="faq__a"><p>Nous n'exigeons pas d'engagement. Vous vous inscrivez en toute flexibilité et montez les modules au rythme de votre croissance.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Combien ça coûte ? L'investissement vaut-il le coup ?<span class="faq__plus">+</span></button>
+            <div class="faq__a"><p>Le prix dépend des modules et du volume de service. En pratique, la plupart des clients récupèrent l'investissement dès les premiers mois — le suivi automatique de Copilot à lui seul sauve déjà des leads qui se perdaient.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Les données de mes clients sont-elles sûres ?<span class="faq__plus">+</span></button>
+            <div class="faq__a"><p>Oui. Nous travaillons avec chiffrement, contrôle d'accès et conformité totale RGPD/LGPD.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Confiança / autoridade -->
+    <section class="trust">
+      <div class="container">
+        <div class="trust__row">
+          <div class="trust__item"><span class="trust__ic">🔒</span><span><b>RGPD</b><small>conformité totale</small></span></div>
+          <div class="trust__item"><span class="trust__ic">🛡️</span><span><b>Sécurité</b><small>chiffrement des données</small></span></div>
+          <div class="trust__item"><span class="trust__ic">⏱️</span><span><b>SLA 99 %</b><small>disponibilité</small></span></div>
+          <div class="trust__item"><span class="trust__ic">🤝</span><span><b>Sans engagement</b><small>résiliable à tout moment</small></span></div>
+          <div class="trust__item"><span class="trust__ic">🚀</span><span><b>En ligne en quelques jours</b><small>déploiement rapide</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="cta">
+      <div class="container cta__inner">
+        <div>
+          <h2>Découvrez où votre opération perd des ventes — gratuitement</h2>
+          <p>Obtenez un <b>diagnostic gratuit</b> de votre service client. Sans engagement · en ligne en quelques jours · démo sans conditions.</p>
+        </div>
+        <div class="cta__actions">
+          <a href="#contato" class="btn btn--light btn--lg">Je veux mon diagnostic gratuit</a>
+          <a href="https://wa.me/5598996157203" target="_blank" rel="noopener" class="btn btn--outline-light btn--lg">Écrivez-nous sur WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="contact">
+          <div class="contact__info">
+            <span class="eyebrow">Contact</span>
+            <h2 class="section__title">On discute ?</h2>
+            <p class="section__sub">Remplissez le formulaire et notre équipe répond sous 1 jour ouvré. Ou contactez-nous directement sur les canaux ci-dessous.</p>
+            <ul class="contact__list">
+              <li><span>✉️</span><div><small>E-mail</small><a href="mailto:contato@algoritmovivo.com.br">contato@algoritmovivo.com.br</a></div></li>
+              <li><span>📱</span><div><small>WhatsApp</small><a href="https://wa.me/5598996157203" target="_blank" rel="noopener">(98) 99615-7203</a></div></li>
+              <li><span>📍</span><div><small>Adresse</small><span>Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421, Brésil, Brésil</span></div></li>
+            </ul>
+            <p class="contact__map-caption" style="font-size:.85rem;color:var(--muted,#64748b);margin:18px 0 8px">Atendimento com IA e omnichannel no WhatsApp — produto da Algoritmo Vivo, de São Luís - MA para o mundo.</p>
+            <iframe class="contact__map" src="https://www.google.com/maps?cid=241503756108641541&amp;output=embed" width="100%" height="240" style="border:0;border-radius:14px" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização do Mavix no Google Maps" allowfullscreen></iframe>
+          </div>
+          <form class="contact__form" id="contact-form" action="https://formspree.io/f/xzedrkrq" method="POST">
+            <input type="hidden" name="_subject" value="Novo lead do site — Mavi" />
+            <div class="field hp-field" aria-hidden="true">
+              <label for="website">Site</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="nome">Nom</label>
+              <input id="nome" name="nome" type="text" placeholder="Seu nome" required />
+            </div>
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" placeholder="voce@empresa.com" required />
+            </div>
+            <div class="field">
+              <label for="empresa">Entreprise</label>
+              <input id="empresa" name="empresa" type="text" placeholder="Nome da empresa" />
+            </div>
+            <div class="field">
+              <label for="segmento">Secteur</label>
+              <select id="segmento" name="segmento">
+                <option value="">Choisir…</option>
+                <option>Cliniques et hôpitaux</option>
+                <option>Banques et fintechs</option>
+                <option>E-commerce et retail</option>
+                <option>Éducation</option>
+                <option>Immobilier</option>
+                <option>Logistique</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="mensagem">Message</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte o que você precisa…"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg btn--full">Envoyer le message</button>
+            <p class="form__note" id="form-note" hidden>Message envoyé ! Nous vous répondons bientôt. ✅</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="../assets/img/logo.png" alt="Logo da Mavi" class="footer__logo" width="44" height="44" loading="lazy" decoding="async" />
+        <p>Plateforme de service client omnicanal avec IA pour les entreprises qui veulent vendre plus et mieux servir.</p>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Solutions</strong>
+        <a href="#solucoes">Agent IA</a>
+        <a href="#crm">CRM intégré</a>
+        <a href="#solucoes">WhatsApp + ChatBot (API officielle)</a>
+        <a href="#solucoes">Plateforme Omnicanal</a>
+        <a href="#solucoes">VoIP numéro vert</a>
+        <a href="../solucoes/voicebot.html">Voicebot</a>
+        <a href="../solucoes/telefonia-voip.html">Téléphonie VoIP</a>
+        <a href="../solucoes/integracao-erp.html">Intégration ERP</a>
+        <a href="../solucoes/sistemas-clinicas.html">Systèmes pour cliniques</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Entreprise</strong>
+        <a href="#quem-somos">Qui sommes-nous</a>
+        <a href="#segmentos">Secteurs</a>
+        <a href="#como-funciona">Comment ça marche</a>
+        <a href="/blog/">Blog</a>
+        <a href="#faq">Questions</a>
+        <a href="../termos-uso.html">Conditions d'utilisation</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Outils</strong>
+        <a href="../ferramentas/gerador-de-link-whatsapp/">Générateur de lien WhatsApp</a>
+        <a href="../ferramentas/gerador-de-qr-code-whatsapp/">Générateur de QR code</a>
+        <a href="../ferramentas/gerador-de-mensagem-de-cobranca/">Message de relance</a>
+        <a href="../ferramentas/mensagens-prontas-whatsapp/">Messages prêts</a>
+        <a href="../ferramentas/gerador-de-mensagem-de-confirmacao/">Confirmation de rendez-vous</a>
+        <a href="../ferramentas/calculadora-de-inadimplencia/">Calculateur d'impayés</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Contact</strong>
+        <a href="mailto:contato@algoritmovivo.com.br">contato@algoritmovivo.com.br</a>
+        <a href="https://wa.me/5598996157203" target="_blank" rel="noopener">(98) 99615-7203</a>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="https://www.instagram.com/mavixtecnologia/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4 1.3-.1 1.7-.1 4.9-.1zm0 2c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.4a6.4 6.4 0 1 1 0 12.8 6.4 6.4 0 0 1 0-12.8zm0 2.2a4.2 4.2 0 1 0 0 8.4 4.2 4.2 0 0 0 0-8.4zm6.7-3a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg></a>
+          <a href="#" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.1 2.4 4.1 5.4v6.2zM5.3 7.4a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm1.8 13H3.6V9h3.5v11.4z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <div class="container footer__bar-inner">
+        <span>© 2026 Mavi · CNPJ 58.647.562/0001-01 · Tous droits réservés.</span>
+        <span class="footer__nap">Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421, Brésil · (98) 99615-7203</span>
+          <span class="footer__lang"><a href="/" hreflang="pt-BR">🇧🇷 Português</a> · <a href="/en/" hreflang="en">🇺🇸 English</a> · <a href="/es/" hreflang="es">🇪🇸 Español</a> · <a href="/it/" hreflang="it">🇮🇹 Italiano</a> · <a href="/pt/" hreflang="pt-PT">🇵🇹 Português</a> · <b>🇫🇷 Français</b></span>
+          <span>Fait avec 💚 par <a href="https://algoritmovivo.com.br" target="_blank" rel="noopener">Algoritmo Vivo</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5598996157203" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp" title="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.1.2-.1.3-.3.5-.2.2-.4.4-.5.5-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.2.5.3.6.4.1.2.1.8-.1 1.4z"/></svg>
+  </a>
+
+  <!-- Aviso de cookies (LGPD) -->
+  <div class="cookie-banner" id="cookie-banner" hidden>
+    <div class="cookie-banner__inner">
+      <p>🍪 Nous utilisons des cookies pour mesurer les visites et améliorer le site, conformément au RGPD. Voir notre <a href="../privacidade.html">Politique de confidentialité</a>.</p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--ghost" id="cookie-reject">Refuser</button>
+        <button class="btn btn--primary" id="cookie-accept">Accepter</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rastreamento (carrega somente após consentimento) -->
+  <script>
+    // Configure seus IDs de rastreamento
+    window.MAVI_TRACKING = { gtmId: '', ga4Id: 'G-R67S4S8V2M' };
+  </script>
+  <script src="../assets/js/tracking.min.js?v=20261222" defer></script>
+  <script src="../assets/js/cookies.min.js?v=20261222" defer></script>
+  <script src="../assets/js/main.min.js?v=20261221" defer></script>
+</body>
+</html>

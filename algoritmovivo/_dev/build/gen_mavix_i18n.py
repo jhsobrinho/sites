@@ -12,6 +12,7 @@ LOCALES = {
   "es": {"lang":"es","og":"es_ES","flag":"🇪🇸","name":"Español"},
   "it": {"lang":"it","og":"it_IT","flag":"🇮🇹","name":"Italiano"},
   "pt": {"lang":"pt-PT","og":"pt_PT","flag":"🇵🇹","name":"Português"},
+  "fr": {"lang":"fr","og":"fr_FR","flag":"🇫🇷","name":"Français"},
 }
 BR = {"lang":"pt-BR","flag":"🇧🇷","name":"Português"}
 
@@ -49,6 +50,27 @@ def apply_t(html, tdict, loc):
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from i18n_dict import HOME_T, POST_T, META_T, BLOGIDX_T
+from _fr_map import FR as FRMAP
+
+def _inject_fr():
+    missing = []
+    def walk(d):
+        for k, v in d.items():
+            if isinstance(v, dict):
+                if "en" in v:
+                    if "fr" not in v:
+                        if v["en"] in FRMAP:
+                            v["fr"] = FRMAP[v["en"]]
+                        else:
+                            missing.append(v["en"])
+                else:
+                    walk(v)
+    for d in (HOME_T, POST_T, META_T, BLOGIDX_T):
+        walk(d)
+    if missing:
+        raise SystemExit("FR faltando p/ %d strings: %r" % (len(missing), missing[:5]))
+
+_inject_fr()
 
 SLUGS = {s: t["slug"] for s, t in POST_T.items()}
 
@@ -124,6 +146,7 @@ def build_post(slug, loc):
                'og:description" content="' + META_T[slug]["desc"][loc] + '"', h, count=1)
     h = re.sub(r'og:title" content="[^"]*"',
                'og:title" content="' + t["title"][loc] + '"', h, count=1)
+    h = re.sub(r'<title>[^<]*</title>', '<title>' + t["title"][loc] + ' | Mavi</title>', h, count=1)
     # urls internas primeiro (canonical, og:url, JSON-LD)
     h = h.replace('%s/blog/%s.html' % (SITE, slug), '%s/%s/blog/%s.html' % (SITE, loc, lslug))
     # canonical + hreflang (pt-BR/x-default apontam pro post PT)
@@ -173,7 +196,8 @@ def build_blog_index(loc):
     h = h.replace('href="../', 'href="../../').replace('src="../', 'src="../../')
     h = h.replace('href="../../index.html"', 'href="/%s/"' % loc)
     DATEMETA = {"en":"December 22, 2026 · 6 min read","es":"22 de diciembre de 2026 · 6 min de lectura",
-                "it":"22 dicembre 2026 · 6 min di lettura","pt":"22 de dezembro de 2026 · 6 min de leitura"}
+                "it":"22 dicembre 2026 · 6 min di lettura","pt":"22 de dezembro de 2026 · 6 min de leitura",
+                "fr":"22 décembre 2026 · 6 min de lecture"}
     for s2, m in SLUGS.items():
         t = POST_T[s2]
         newcard = ('<a class="post-card" href="%s.html">\n'

@@ -276,4 +276,27 @@ SEG = {
    ('📉','Churn por atendimento lento','Assinante que fica sem resposta liga pro concorrente no dia seguinte. Resposta imediata + OS já aberta segura a base.'),
   ],
  ),
+ "turismo": dict(
+  nome="Terra Viva Turismo", biz="sua agência de turismo",
+  h1='<span class="grad">Quantos passeios</span> você perdeu hoje?',
+  title="Quantos passeios você perdeu hoje? — IA no WhatsApp da agência | Algoritmo Vivo",
+  desc="IA que responde pedidos de passeio, monta roteiro e agenda transfer no WhatsApp 24h — receptivo, city tour, pacote. API oficial, no ar em dias.",
+  sub="Turista que pergunta passeio e fica no vácuo fecha com o receptivo da esquina ou com o app. Nossa IA responde na hora, monta o roteiro e agenda sozinha — <strong>24h por dia, no seu número, com a API oficial</strong>.",
+  wa="Quero%20ver%20a%20automa%C3%A7%C3%A3o%20funcionando%20na%20minha%20ag%C3%AAncia%20de%20turismo",
+  wa_offer="Quero%20a%20condi%C3%A7%C3%A3o%20piloto%20para%20minha%20ag%C3%AAncia%20de%20turismo",
+  demo_foot="→ passeio agendado e guia escalado automaticamente",
+  msgs=[
+   ('in','22:15','Boa noite! Terra Viva Turismo 🌴 Quer conhecer passeios, montar roteiro ou agendar transfer? Diga a data e quantas pessoas!'),
+   ('out','22:16','Chego sábado 10h no aeroporto, somos 4. Tem city tour?'),
+   ('in','22:16','Temos! ✅ City tour sábado 14h — R$ 95/pessoa, busca no hotel incluída. E o transfer aeroporto→hotel sai por R$ 120. Fecha os dois?'),
+   ('out','22:17','Fecho! Como pago?'),
+   ('in','22:17','Fechado! ✅ Envio o link de pagamento aqui ou paga ao guia no dia. Confirmo o transfer sexta à noite com placa e motorista. Boa viagem!'),
+   ('sys',None,'City tour + transfer agendados → guia escalado → turista confirmado'),
+  ],
+  pains=[
+   ('⏱️','Turista pergunta de noite e compra de manhã','Quem planeja viagem decide à noite. Sem resposta, fecha com o receptivo que respondeu primeiro — ou com o app.'),
+   ('🌙','Orçamento de roteiro trava o atendente','Datas, pessoas, passeios, hotel — a IA coleta tudo, monta a proposta e o atendente só fecha.'),
+   ('📉','Transfer e passeio sem confirmação','Turista no balcão errado, no horário errado. A IA confirma véspera, local e horário automaticamente.'),
+  ],
+ ),
 }

@@ -20,9 +20,11 @@ NAMES_ES = {
  "taxi": "Taxis y apps", "vestuario": "Moda", "construcao": "Construcción",
  "farmacias": "Farmacias", "revendas": "Concesionarios", "academias": "Gimnasios",
  "educacao": "Educación", "imobiliarias": "Inmobiliarias", "provedores": "Proveedores",
+ "turismo": "Turismo",
 }
 ORDER = ["clinicas","advocacia","contabilidade","taxi","vestuario","construcao",
-         "farmacias","revendas","academias","educacao","imobiliarias","provedores"]
+         "farmacias","revendas","academias","educacao","imobiliarias","provedores",
+         "turismo"]
 
 # wa links genericos da mae (ainda em PT) -> ES
 WA_MAE = [

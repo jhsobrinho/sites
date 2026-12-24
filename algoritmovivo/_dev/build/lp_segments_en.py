@@ -277,4 +277,27 @@ SEG_EN = {
    ('📉','Support and sales in the same channel','A customer with a down connection mixes with new sales. The AI separates support from sales automatically.'),
   ],
  ),
+ "turismo": dict(
+  nome="Terra Viva Tours", biz="your tour agency",
+  h1='<span class="grad">How many tours</span> did you lose today?',
+  title="How many tours did you lose today? — AI on your agency's WhatsApp | Mavi",
+  desc="AI that answers tour inquiries, builds itineraries and books transfers on WhatsApp 24/7 — reception, city tour, packages. Official API, live in days.",
+  sub="A tourist who asks about a tour and hears nothing books with the agency next door or the app. Our AI replies instantly, builds the itinerary and schedules on its own — <strong>24/7, on your number, with the official API</strong>.",
+  wa="I%20want%20to%20see%20the%20automation%20working%20in%20my%20tour%20agency",
+  wa_offer="I%20want%20the%20pilot%20offer%20for%20my%20tour%20agency",
+  demo_foot="→ tour booked and guide assigned automatically",
+  msgs=[
+   ('in','22:15','Good evening! Terra Viva Tours 🌴 Want to see tours, build an itinerary or book a transfer? Tell me the date and how many people!'),
+   ('out','22:16','Landing Saturday 10am, we\'re 4. Do you have a city tour?'),
+   ('in','22:16','We do! ✅ City tour Saturday 2pm — $19/person, hotel pickup included. Airport→hotel transfer is $24. Book both?'),
+   ('out','22:17','Deal! How do I pay?'),
+   ('in','22:17','Done! ✅ I\'ll send the payment link here or pay the guide on tour day. I\'ll confirm the transfer Friday night with sign and driver. Have a great trip!'),
+   ('sys',None,'City tour + transfer booked → guide assigned → tourist confirmed'),
+  ],
+  pains=[
+   ('⏱️','Tourists ask at night and buy in the morning','Travel planners decide at night. No reply, and they book with whoever answered first — or with the app.'),
+   ('🌙','Itinerary quotes stall the agent','Dates, people, tours, hotel — the AI collects it all, builds the proposal and the agent just closes.'),
+   ('📉','Transfers and tours unconfirmed','Tourist at the wrong counter, at the wrong time. The AI confirms eve, place and time automatically.'),
+  ],
+ ),
 }

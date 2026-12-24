@@ -277,4 +277,27 @@ SEG_IT = {
    ('📉','Assistenza e vendita nello stesso canale','Il cliente con internet giù si mescola con la richiesta nuova. L\'IA separa assistenza da vendita automaticamente.'),
   ],
  ),
+ "turismo": dict(
+  nome="Terra Viva Turismo", biz="la tua agenzia di viaggi",
+  h1='<span class="grad">Quanti tour</span> hai perso oggi?',
+  title="Quanti tour hai perso oggi? — IA sul WhatsApp dell\'agenzia | Mavi",
+  desc="IA che risponde alle richieste di tour, costruisce itinerari e fissa i transfer su WhatsApp 24/7 — ricezione, city tour, pacchetti. API ufficiale, online in giorni.",
+  sub="Il turista che chiede un tour e resta nel vuoto prenota con l'agenzia accanto o con l'app. La nostra IA risponde subito, costruisce l'itinerario e fissa da sola — <strong>24/7, sul tuo numero, con l'API ufficiale</strong>.",
+  wa="Voglio%20vedere%20l%27automazione%20funzionare%20nella%20mia%20agenzia%20di%20viaggi",
+  wa_offer="Voglio%20la%20condizione%20pilota%20per%20la%20mia%20agenzia%20di%20viaggi",
+  demo_foot="→ tour fissato e guida assegnata automaticamente",
+  msgs=[
+   ('in','22:15','Buonasera! Terra Viva Turismo 🌴 Vuoi vedere i tour, costruire un itinerario o fissare un transfer? Dimmi la data e quante persone!'),
+   ('out','22:16','Atterro sabato alle 10, siamo in 4. Avete un city tour?'),
+   ('in','22:16','Ce l\'abbiamo! ✅ City tour sabato 14 — €19/persona, con pick-up in hotel incluso. E il transfer aeroporto→hotel costa €24. Chiudo entrambi?'),
+   ('out','22:17','Chiudo! Come pago?'),
+   ('in','22:17','Fatto! ✅ Ti mando il link di pagamento qui o paghi alla guida il giorno del tour. Confermo il transfer venerdì sera con cartello e autista. Buon viaggio!'),
+   ('sys',None,'City tour + transfer fissati → guida assegnata → turista confermato'),
+  ],
+  pains=[
+   ('⏱️','Il turista chiede di notte e compra al mattino','Chi pianifica il viaggio decide di notte. Senza risposta, prenota con chi ha risposto prima — o con l\'app.'),
+   ('🌙','Il preventivo dell\'itinerario blocca l\'operatore','Date, persone, tour, hotel — l\'IA raccoglie tutto, costruisce la proposta e l\'operatore solo chiude.'),
+   ('📉','Transfer e tour senza conferma','Turista al banco sbagliato, all\'ora sbagliata. L\'IA conferma vigilia, luogo e orario automaticamente.'),
+  ],
+ ),
 }

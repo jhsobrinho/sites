@@ -12,7 +12,8 @@ PUB = os.path.join(HERE, "..", "..", "public")
 DOM = "mavix-ai.com.br"
 
 ORDER = ["clinicas","advocacia","contabilidade","taxi","vestuario","construcao",
-         "farmacias","revendas","academias","educacao","imobiliarias","provedores"]
+         "farmacias","revendas","academias","educacao","imobiliarias","provedores",
+         "turismo"]
 
 CFG = {
  "en": dict(
@@ -20,7 +21,8 @@ CFG = {
    names={"clinicas":"Clinics","advocacia":"Law firms","contabilidade":"Accounting",
           "taxi":"Taxi &amp; rides","vestuario":"Fashion","construcao":"Construction",
           "farmacias":"Pharmacies","revendas":"Car dealers","academias":"Gyms",
-          "educacao":"Education","imobiliarias":"Real estate","provedores":"ISPs"},
+          "educacao":"Education","imobiliarias":"Real estate","provedores":"ISPs",
+          "turismo":"Tourism &amp; travel"},
    sect_aria="Industries served", sect_label="Industries",
    badge_old="AI customer service on WhatsApp", badge_new="AI on WhatsApp for ",
    ld_name="How many customers did you lose today?",
@@ -40,7 +42,8 @@ CFG = {
    names={"clinicas":"Cliniche","advocacia":"Studi legali","contabilidade":"Contabilità",
           "taxi":"Taxi e NCC","vestuario":"Moda","construcao":"Costruzioni",
           "farmacias":"Farmacie","revendas":"Concessionarie","academias":"Palestre",
-          "educacao":"Istruzione","imobiliarias":"Immobiliari","provedores":"Provider"},
+          "educacao":"Istruzione","imobiliarias":"Immobiliari","provedores":"Provider",
+          "turismo":"Turismo"},
    sect_aria="Settori", sect_label="Settori",
    badge_old="Assistenza con IA su WhatsApp", badge_new="IA su WhatsApp per ",
    ld_name="Quanti clienti hai perso oggi?",
@@ -60,7 +63,8 @@ CFG = {
    names={"clinicas":"Clínicas","advocacia":"Advocacia","contabilidade":"Contabilidade",
           "taxi":"Táxis e TVDE","vestuario":"Vestuário","construcao":"Construção",
           "farmacias":"Farmácias","revendas":"Stands","academias":"Ginásios",
-          "educacao":"Educação","imobiliarias":"Imobiliárias","provedores":"Operadores"},
+          "educacao":"Educação","imobiliarias":"Imobiliárias","provedores":"Operadores",
+          "turismo":"Turismo"},
    sect_aria="Setores", sect_label="Setores",
    badge_old="Atendimento com IA no WhatsApp", badge_new="IA no WhatsApp para ",
    ld_name="Quantos clientes perdeu hoje?",
@@ -74,6 +78,27 @@ CFG = {
    ],
    diag_pre="Quero um diagnóstico gratuito ",
    biz_map=("a sua ", "da minha "),
+ ),
+ "fr": dict(
+   seg_mod="lp_segments_fr", seg_attr="SEG_FR",
+   names={"clinicas":"Cliniques","advocacia":"Cabinets d\u2019avocats","contabilidade":"Comptabilit\u00e9",
+          "taxi":"Taxis &amp; VTC","vestuario":"Mode","construcao":"Construction",
+          "farmacias":"Pharmacies","revendas":"Concessions auto","academias":"Salles de sport",
+          "educacao":"\u00c9ducation","imobiliarias":"Immobilier","provedores":"FAI",
+          "turismo":"Tourisme"},
+   sect_aria="Secteurs servis", sect_label="Secteurs ",
+   badge_old="Service client IA sur WhatsApp", badge_new="IA sur WhatsApp pour ",
+   ld_name="Combien de clients avez-vous perdu aujourd\u2019hui ?",
+   demo_nome="Clinique Sant\u00e9+",
+   demo_foot="\u2192 changement enregistr\u00e9 et accueil pr\u00e9venu automatiquement",
+   wa=[
+    ('text=Je%20veux%20voir%20l%27automatisation%20WhatsApp%20fonctionner%20dans%20mon%20entreprise', 'wa'),
+    ('text=Je%20veux%20la%20voir%20fonctionner', 'wa2'),
+    ('text=Je%20veux%20conna%C3%AEtre%20l%27offre%20pilote%20d%27impl%C3%A9mentation', 'wa_offer'),
+    ('text=Je%20veux%20un%20diagnostic%20gratuit%20de%20mon%20service%20client', 'diag'),
+   ],
+   diag_pre="Je veux un diagnostic gratuit pour ",
+   biz_map=("votre ", "votre "),
  ),
 }
 

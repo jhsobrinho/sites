@@ -8,9 +8,10 @@ HERE = os.path.dirname(__file__)
 PUB = os.path.join(HERE, "..", "..", "public")
 DOM = "https://mavix-ai.com.br"
 
-DIRS = [("", "pt-BR"), ("en", "en"), ("es", "es"), ("it", "it"), ("pt", "pt-PT")]
+DIRS = [("", "pt-BR"), ("en", "en"), ("es", "es"), ("it", "it"), ("pt", "pt-PT"), ("fr", "fr")]
 SLUGS = ["clinicas","advocacia","contabilidade","taxi","vestuario","construcao",
-         "farmacias","revendas","academias","educacao","imobiliarias","provedores"]
+         "farmacias","revendas","academias","educacao","imobiliarias","provedores",
+         "turismo"]
 
 
 def url_for(lang_dir, slug):

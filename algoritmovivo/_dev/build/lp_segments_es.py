@@ -277,4 +277,27 @@ SEG_ES = {
    ('📉','Soporte y venta en el mismo canal','El cliente con internet caída mezcla con solicitud nueva. La IA separa soporte de venta automáticamente.'),
   ],
  ),
+ "turismo": dict(
+  nome="Terra Viva Turismo", biz="tu agencia de turismo",
+  h1='<span class="grad">¿Cuántos tours</span> perdiste hoy?',
+  title="¿Cuántos tours perdiste hoy? — IA en WhatsApp de la agencia | Mavi",
+  desc="IA que responde pedidos de tours, arma itinerarios y agenda traslados en WhatsApp 24h — receptivo, city tour, paquete. API oficial, en el aire en días.",
+  sub="Turista que pregunta un tour y queda en el vacío cierra con el receptivo de la esquina o con la app. Nuestra IA responde en el momento, arma el itinerario y agenda sola — <strong>24h al día, en tu número, con la API oficial</strong>.",
+  wa="Quiero%20ver%20la%20automatizaci%C3%B3n%20funcionando%20en%20mi%20agencia%20de%20turismo",
+  wa_offer="Quiero%20la%20condici%C3%B3n%20piloto%20para%20mi%20agencia%20de%20turismo",
+  demo_foot="→ tour agendado y guía asignado automáticamente",
+  msgs=[
+   ('in','22:15','¡Buenas noches! Terra Viva Turismo 🌴 ¿Quieres conocer tours, armar itinerario o agendar traslado? Dime la fecha y cuántas personas!'),
+   ('out','22:16','Llego sábado 10h al aeropuerto, somos 4. ¿Tienen city tour?'),
+   ('in','22:16','¡Tenemos! ✅ City tour sábado 14h — $95/persona, con recogida en el hotel incluida. Y el traslado aeropuerto→hotel sale por $120. ¿Cierro los dos?'),
+   ('out','22:17','¡Cierro! ¿Cómo pago?'),
+   ('in','22:17','¡Cerrado! ✅ Te envío el link de pago aquí o pagas al guía el día del tour. Confirmo el traslado el viernes en la noche con placa y conductor. ¡Buen viaje!'),
+   ('sys',None,'City tour + traslado agendados → guía asignado → turista confirmado'),
+  ],
+  pains=[
+   ('⏱️','El turista pregunta de noche y compra de mañana','Quien planifica viaje decide de noche. Sin respuesta, cierra con el receptivo que respondió primero — o con la app.'),
+   ('🌙','El presupuesto de itinerario traba al atendente','Fechas, personas, tours, hotel — la IA recolecta todo, arma la propuesta y el atendente solo cierra.'),
+   ('📉','Traslado y tour sin confirmación','Turista en el mostrador equivocado, en el horario equivocado. La IA confirma víspera, lugar y horario automáticamente.'),
+  ],
+ ),
 }
