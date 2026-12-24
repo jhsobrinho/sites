@@ -164,8 +164,8 @@ SEG_IT = {
  ),
  "farmacias": dict(
   nome="Farmacia Benessere", biz="la tua farmacia",
-  h1='<span class="grad">Quante vendite</span> hai perso oggi?',
-  title="Quante vendite hai perso oggi? — IA sul WhatsApp della farmacia | Mavi",
+  h1='<span class="grad">Quante ricette</span> hai perso oggi?',
+  title="Quante ricette hai perso oggi? — IA sul WhatsApp della farmacia | Mavi",
   desc="IA che riceve ordini, conferma disponibilità e organizza consegna o ritiro su WhatsApp 24/7 — API ufficiale, online in giorni.",
   sub="Il cliente che manda la ricetta e resta senza risposta compra in un'altra farmacia. La nostra IA conferma disponibilità, organizza la consegna e risponde da sola — <strong>24/7, API ufficiale</strong>.",
   wa="Voglio%20vedere%20l%27automazione%20funzionare%20nella%20mia%20farmacia",
@@ -187,8 +187,8 @@ SEG_IT = {
  ),
  "academias": dict(
   nome="Studio Fit", biz="la tua palestra",
-  h1='<span class="grad">Quante iscrizioni</span> hai perso oggi?',
-  title="Quante iscrizioni hai perso oggi? — IA sul WhatsApp della palestra | Mavi",
+  h1='<span class="grad">Quanti abbonamenti</span> hai perso oggi?',
+  title="Quanti abbonamenti hai perso oggi? — IA sul WhatsApp della palestra | Mavi",
   desc="IA che risponde agli interessati, informa i piani e fissa la lezione di prova su WhatsApp 24/7 — API ufficiale, online in giorni.",
   sub="L'interessato che chiede il piano e resta senza risposta si iscrive in un'altra palestra. La nostra IA informa i prezzi, fissa la prova e risponde da sola — <strong>24/7, API ufficiale</strong>.",
   wa="Voglio%20vedere%20l%27automazione%20funzionare%20nella%20mia%20palestra",
@@ -280,7 +280,7 @@ SEG_IT = {
  "turismo": dict(
   nome="Terra Viva Turismo", biz="la tua agenzia di viaggi",
   h1='<span class="grad">Quanti tour</span> hai perso oggi?',
-  title="Quanti tour hai perso oggi? — IA sul WhatsApp dell\'agenzia | Mavi",
+  title="Quanti tour hai perso oggi? | Mavi",
   desc="IA che risponde alle richieste di tour, costruisce itinerari e fissa i transfer su WhatsApp 24/7 — ricezione, city tour, pacchetti. API ufficiale, online in giorni.",
   sub="Il turista che chiede un tour e resta nel vuoto prenota con l'agenzia accanto o con l'app. La nostra IA risponde subito, costruisce l'itinerario e fissa da sola — <strong>24/7, sul tuo numero, con l'API ufficiale</strong>.",
   wa="Voglio%20vedere%20l%27automazione%20funzionare%20nella%20mia%20agenzia%20di%20viaggi",

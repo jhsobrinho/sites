@@ -129,6 +129,9 @@ def build_home(loc):
     h = _links_home(h)
     h = _switch(h, loc, 1)
     h = _t(h, [HOME_T], loc)
+    if 'lp/whatsapp/"' not in h:
+        h = h.replace('<span class="footer__nap">',
+                      '<a href="lp/whatsapp/" class="footer__link-lp">Landing WhatsApp →</a>\n          <span class="footer__nap">', 1)
     h = re.sub(r'(assets/(?:css|js)/[a-z.-]+\.(?:min\.)?(?:css|js))(?!\?v=)', r'\1?v=20261222', h)
     d = os.path.join(MV, loc)
     os.makedirs(d, exist_ok=True)
@@ -245,11 +248,13 @@ def build_es_lp():
 def patch_br_home():
     f = os.path.join(MV, "index.html")
     h = open(f, encoding="utf-8").read()
-    if 'hreflang="en"' in h:
-        return
-    h = h.replace('<link rel="canonical" href="%s/" />' % SITE,
-                  '<link rel="canonical" href="%s/" />\n  %s' % (SITE, hreflang_block()), 1)
-    h = _switch(h, "", 0)
+    if 'hreflang="en"' not in h:
+        h = h.replace('<link rel="canonical" href="%s/" />' % SITE,
+                      '<link rel="canonical" href="%s/" />\n  %s' % (SITE, hreflang_block()), 1)
+        h = _switch(h, "", 0)
+    if 'lp/whatsapp/"' not in h:
+        h = h.replace('<span class="footer__nap">',
+                      '<a href="lp/whatsapp/" class="footer__link-lp">Landing WhatsApp →</a>\n          <span class="footer__nap">', 1)
     open(f, "w", encoding="utf-8").write(h)
 
 NEW_URLS = []

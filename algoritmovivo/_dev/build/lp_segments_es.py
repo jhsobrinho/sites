@@ -164,8 +164,8 @@ SEG_ES = {
  ),
  "farmacias": dict(
   nome="Farmacia Bem-Estar", biz="tu farmacia",
-  h1='<span class="grad">¿Cuántas ventas</span> perdiste hoy?',
-  title="¿Cuántas ventas perdiste hoy? — IA en WhatsApp de la farmacia | Mavi",
+  h1='<span class="grad">¿Cuántas recetas</span> perdiste hoy?',
+  title="¿Cuántas recetas perdiste hoy? — IA en WhatsApp de la farmacia | Mavi",
   desc="IA que recibe pedidos, confirma disponibilidad y organiza entrega o retiro en WhatsApp 24h — API oficial, en el aire en días.",
   sub="Cliente que envía receta y queda sin respuesta compra en otra farmacia. Nuestra IA confirma disponibilidad, organiza entrega y responde sola — <strong>24h al día, API oficial</strong>.",
   wa="Quiero%20ver%20la%20automatizaci%C3%B3n%20funcionando%20en%20mi%20farmacia",
@@ -280,7 +280,7 @@ SEG_ES = {
  "turismo": dict(
   nome="Terra Viva Turismo", biz="tu agencia de turismo",
   h1='<span class="grad">¿Cuántos tours</span> perdiste hoy?',
-  title="¿Cuántos tours perdiste hoy? — IA en WhatsApp de la agencia | Mavi",
+  title="¿Cuántos tours perdiste hoy? | Mavi",
   desc="IA que responde pedidos de tours, arma itinerarios y agenda traslados en WhatsApp 24h — receptivo, city tour, paquete. API oficial, en el aire en días.",
   sub="Turista que pregunta un tour y queda en el vacío cierra con el receptivo de la esquina o con la app. Nuestra IA responde en el momento, arma el itinerario y agenda sola — <strong>24h al día, en tu número, con la API oficial</strong>.",
   wa="Quiero%20ver%20la%20automatizaci%C3%B3n%20funcionando%20en%20mi%20agencia%20de%20turismo",

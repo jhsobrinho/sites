@@ -164,8 +164,8 @@ SEG_EN = {
  ),
  "farmacias": dict(
   nome="Bem-Estar Pharmacy", biz="your pharmacy",
-  h1='<span class="grad">How many sales</span> did you lose today?',
-  title="How many sales did you lose today? — AI on your pharmacy's WhatsApp | Mavi",
+  h1='<span class="grad">How many prescriptions</span> did you lose today?',
+  title="How many prescriptions did you lose today? — AI on your pharmacy's WhatsApp | Mavi",
   desc="AI that takes orders, confirms availability and organizes delivery or pickup on WhatsApp 24/7 — official API, live in days.",
   sub="A customer who sends a prescription and hears nothing buys elsewhere. Our AI confirms availability, organizes delivery and answers on its own — <strong>24/7, official API</strong>.",
   wa="I%20want%20to%20see%20the%20automation%20working%20in%20my%20pharmacy",
@@ -280,7 +280,7 @@ SEG_EN = {
  "turismo": dict(
   nome="Terra Viva Tours", biz="your tour agency",
   h1='<span class="grad">How many tours</span> did you lose today?',
-  title="How many tours did you lose today? — AI on your agency's WhatsApp | Mavi",
+  title="How many tours did you lose today? | Mavi",
   desc="AI that answers tour inquiries, builds itineraries and books transfers on WhatsApp 24/7 — reception, city tour, packages. Official API, live in days.",
   sub="A tourist who asks about a tour and hears nothing books with the agency next door or the app. Our AI replies instantly, builds the itinerary and schedules on its own — <strong>24/7, on your number, with the official API</strong>.",
   wa="I%20want%20to%20see%20the%20automation%20working%20in%20my%20tour%20agency",

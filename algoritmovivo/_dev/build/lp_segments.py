@@ -140,8 +140,8 @@ SEG = {
  ),
  "revendas": dict(
   nome="Revenda Auto Sul", biz="sua revenda",
-  h1='<span class="grad">Quantos clientes</span> você perdeu hoje?',
-  title="Quantos clientes você perdeu hoje? — IA no WhatsApp da revenda | Algoritmo Vivo",
+  h1='<span class="grad">Quantas vendas de carros</span> você perdeu hoje?',
+  title="Quantas vendas de carros você perdeu hoje? — IA no WhatsApp da revenda | Algoritmo Vivo",
   desc="Cliente da OLX esfria em 5 minutos: a IA responde em segundos, qualifica e agenda o test drive no WhatsApp da sua revenda 24h — API oficial.",
   sub="O comprador manda mensagem pra 5 lojas e fecha com quem responde primeiro. Nossa IA responde em segundos, qualifica o cliente e agenda a visita sozinha — <strong>24h por dia, API oficial</strong>.",
   wa="Quero%20ver%20a%20automa%C3%A7%C3%A3o%20funcionando%20na%20minha%20revenda",
@@ -163,8 +163,8 @@ SEG = {
  ),
  "farmacias": dict(
   nome="Farmácia Farma+", biz="sua farmácia",
-  h1='<span class="grad">Quantos clientes</span> você perdeu hoje?',
-  title="Quantos clientes você perdeu hoje? — IA no WhatsApp da farmácia | Algoritmo Vivo",
+  h1='<span class="grad">Quantas receitas</span> você perdeu hoje?',
+  title="Quantas receitas você perdeu hoje? — IA no WhatsApp da farmácia | Algoritmo Vivo",
   desc="IA que informa disponibilidade, tira dúvidas e agenda delivery no WhatsApp 24h — API oficial, no ar em dias.",
   sub='Cliente que pergunta "tem o remédio?" precisa de resposta rápida — é saúde e é urgência. Nossa IA consulta disponibilidade e agenda o delivery sozinha — <strong>24h, API oficial</strong>.',
   wa="Quero%20ver%20a%20automa%C3%A7%C3%A3o%20funcionando%20na%20minha%20farm%C3%A1cia",
@@ -209,8 +209,8 @@ SEG = {
  ),
  "imobiliarias": dict(
   nome="Imobiliária Horizonte", biz="sua imobiliária",
-  h1='<span class="grad">Quantos clientes</span> você perdeu hoje?',
-  title="Quantos clientes você perdeu hoje? — IA no WhatsApp da imobiliária | Algoritmo Vivo",
+  h1='<span class="grad">Quantas visitas</span> você perdeu hoje?',
+  title="Quantas visitas você perdeu hoje? — IA no WhatsApp da imobiliária | Algoritmo Vivo",
   desc="IA que qualifica interesse, responde sobre imóveis e agenda visitas no WhatsApp 24h — corretor recebe o cliente pronto. API oficial.",
   sub="Interessado em imóvel manda mensagem pra várias imobiliárias — fecha com quem responde primeiro. Nossa IA qualifica e agenda a visita sozinha — <strong>24h por dia, API oficial</strong>.",
   wa="Quero%20ver%20a%20automa%C3%A7%C3%A3o%20funcionando%20na%20minha%20imobili%C3%A1ria",
@@ -279,7 +279,7 @@ SEG = {
  "turismo": dict(
   nome="Terra Viva Turismo", biz="sua agência de turismo",
   h1='<span class="grad">Quantos passeios</span> você perdeu hoje?',
-  title="Quantos passeios você perdeu hoje? — IA no WhatsApp da agência | Algoritmo Vivo",
+  title="Quantos passeios você perdeu hoje? | Algoritmo Vivo",
   desc="IA que responde pedidos de passeio, monta roteiro e agenda transfer no WhatsApp 24h — receptivo, city tour, pacote. API oficial, no ar em dias.",
   sub="Turista que pergunta passeio e fica no vácuo fecha com o receptivo da esquina ou com o app. Nossa IA responde na hora, monta o roteiro e agenda sozinha — <strong>24h por dia, no seu número, com a API oficial</strong>.",
   wa="Quero%20ver%20a%20automa%C3%A7%C3%A3o%20funcionando%20na%20minha%20ag%C3%AAncia%20de%20turismo",

@@ -164,8 +164,8 @@ SEG_FR = {
  ),
  "farmacias": dict(
   nome="Pharmacie Bien-Être", biz="votre pharmacie",
-  h1='<span class="grad">Combien de ventes</span> avez-vous perdu aujourd\'hui ?',
-  title="Combien de ventes avez-vous perdu aujourd\'hui ? — IA sur WhatsApp | Mavi",
+  h1='<span class="grad">Combien d\'ordonnances</span> avez-vous perdu aujourd\'hui ?',
+  title="Combien d\'ordonnances avez-vous perdu aujourd\'hui ? — IA sur WhatsApp | Mavi",
   desc="IA qui prend les commandes, confirme la disponibilité et organise livraison ou retrait sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.",
   sub="Un client qui envoie son ordonnance et reste sans réponse achète ailleurs. Notre IA confirme la disponibilité, organise la livraison et répond toute seule — <strong>24h/24, API officielle</strong>.",
   wa="Je%20veux%20voir%20l%27automatisation%20fonctionner%20dans%20ma%20pharmacie",
@@ -187,8 +187,8 @@ SEG_FR = {
  ),
  "academias": dict(
   nome="Studio Fit", biz="votre salle de sport",
-  h1='<span class="grad">Combien d\'inscriptions</span> avez-vous perdu aujourd\'hui ?',
-  title="Combien d\'inscriptions avez-vous perdu aujourd\'hui ? — IA sur WhatsApp | Mavi",
+  h1='<span class="grad">Combien d\'abonnements</span> avez-vous perdu aujourd\'hui ?',
+  title="Combien d\'abonnements avez-vous perdu aujourd\'hui ? — IA sur WhatsApp | Mavi",
   desc="IA qui répond aux intéressés, donne les tarifs et prend le cours d\'essai sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.",
   sub="Un intéressé qui demande le tarif et reste sans réponse s\'inscrit dans une autre salle. Notre IA donne les prix, prend le cours d\'essai et répond toute seule — <strong>24h/24, API officielle</strong>.",
   wa="Je%20veux%20voir%20l%27automatisation%20fonctionner%20dans%20ma%20salle%20de%20sport",
@@ -280,8 +280,8 @@ SEG_FR = {
  "turismo": dict(
   nome="Terra Viva Tourisme", biz="votre agence de voyages",
   h1='<span class="grad">Combien d\'excursions</span> avez-vous perdu aujourd\'hui ?',
-  title="Combien d\'excursions avez-vous perdu aujourd\'hui ? — IA sur WhatsApp | Mavi",
-  desc="IA qui répond aux demandes d\'excursions, monte l\'itinéraire et prend les transferts sur WhatsApp 24h/24 — réceptif, city tour, forfait. API officielle, en ligne en quelques jours.",
+  title="Combien d\'excursions perdues aujourd\'hui ? | Mavi",
+  desc="IA qui répond aux excursions, monte l\'itinéraire et prend les transferts sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.",
   sub="Un touriste qui demande une excursion et reste sans réponse réserve avec l\'agence d\'à côté ou avec l\'app. Notre IA répond sur-le-champ, monte l\'itinéraire et prend rendez-vous toute seule — <strong>24h/24, sur votre numéro, avec l\'API officielle</strong>.",
   wa="Je%20veux%20voir%20l%27automatisation%20fonctionner%20dans%20mon%20agence%20de%20voyages",
   wa_offer="Je%20veux%20l%27offre%20pilote%20pour%20mon%20agence%20de%20voyages",
