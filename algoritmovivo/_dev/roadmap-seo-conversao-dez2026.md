@@ -111,6 +111,9 @@ Fonte de verdade: `_dev/pautas-seo.md` (formato pauta). Resumo:
 
 ### Fila operacional pendente
 - [x] noticias.voipsimples.com.br: GSC proprio criado (conta perito.holanda@gmail.com, verificacao por arquivo google9970b310d110259d.html) + sitemap.xml submetido → Processado, 16 paginas encontradas
+- [x] noticias.voipsimples.com.br: leva 2 de posts (11 novos, 22 total) — ponte pro ICP: CRM, chatbot, multicanal, automacao WhatsApp, metricas atendimento, VoIP, PABX, IA pequenos negocios, API WhatsApp, ferramentas IA, nichos microsaas. 3 links contextuais pros nossos sites (mavix x2, algo x1) — dentro da regra ~1/3 posts do PRD
+- [x] voipsimples: monetizacao preparada — ads.txt placeholder, slots AdSense comentados no template, privacidade com clausula de ads (aplicar AdSense na conta perito.holanda ~post 25-30)
+- [x] seo-suite onboarding nos 3 sites: workspaces seo-ops/ (perfil + audit + plano 90d aprovados)
 - [ ] noticias.voipsimples.com.br: GA4 property separada (criar)
 - [ ] noticias.voipsimples.com.br: comecar linkagem contextual p/ nossos sites a partir do ~post 15 (regra §4 do PRD)
 - [ ] Indexing API resubmit: 12 URLs novas (8 posts 23/dez + 4 taticos 24/dez) — quota renovada

@@ -4,6 +4,8 @@ import os, sys, io, json, datetime
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 sys.path.insert(0, r'F:\projetos_novos\sites')
 from _voipdata import POSTS
+from _voipdata2 import POSTS2
+POSTS = POSTS + POSTS2
 
 ROOT = r'F:\projetos_novos\sites\voipsimples\public'
 DOM = 'noticias.voipsimples.com.br'
@@ -131,6 +133,7 @@ def head(title_tag, desc, canonical, extra_ld='', og_title=None, og_desc=None):
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="/assets/css/estilo.css">
   <link rel="alternate" type="application/rss+xml" title="{BRAND}" href="/feed.xml">
+  <!-- ADSENSE: quando aprovado (conta separada perito.holanda), inserir aqui o script adsbygoogle.js com o pub-id -->
   {'<script type="application/ld+json">'+extra_ld+'</script>' if extra_ld else ''}
 </head>'''
 
@@ -194,6 +197,7 @@ def article_page(p):
       <h2>Perguntas frequentes</h2>
 {faq_html(p['faq'])}
     </section>
+    <!-- AD-SLOT: espaco reservado pra anuncio pos-conteudo (inserir bloco adsbygoogle quando ativo) -->
   </article>
   <aside class="leia">
     <h3>Leia também</h3>
@@ -278,7 +282,8 @@ simple_page('contato','Contato','Fale com a equipe do VoipSimples Blog.', '''   
         <p>Respondemos em dias úteis. Pra propostas de guest post, mande o tema e um resumo — avaliamos conteúdo que agregue ao leitor, não peça publicitária.</p>''')
 
 simple_page('privacidade','Política de Privacidade','Como o VoipSimples Blog trata dados dos leitores.', '''        <p>O {0} coleta o mínimo necessário pra funcionar: dados de navegação anonimizados (analytics) e o e-mail que você envia voluntariamente ao nos contatar.</p>
-        <p>Não vendemos dados, não compartilhamos com terceiros pra marketing e não usamos rastreadores de publicidade de terceiros.</p>
+        <p>Não vendemos dados e não compartilhamos com terceiros pra marketing.</p>
+        <p><strong>Publicidade</strong>: este site pode exibir anúncios de terceiros (ex.: Google AdSense). Quando ativos, esses serviços usam cookies pra personalizar anúncios — um aviso de consentimento aparece no site nesse caso. Você pode desativar anúncios personalizados nas configurações de anúncios do Google.</p>
         <p>Pelo LGPD, você pode pedir acesso, correção ou exclusão dos seus dados a qualquer momento pelo e-mail <a href="mailto:contato@voipsimples.com.br">contato@voipsimples.com.br</a>.</p>'''.format(BRAND))
 
 simple_page('termos','Termos de Uso','Termos de uso do VoipSimples Blog.', '''        <p>O conteúdo do {0} é informativo e editorial — não constitui aconselhamento jurídico, contábil ou técnico específico. Decisões de negócio devem considerar seu contexto.</p>
@@ -304,6 +309,14 @@ Allow: /
 Sitemap: https://noticias.voipsimples.com.br/sitemap.xml
 ''')
 print('robots')
+
+# ads.txt placeholder — preencher com o pub-id quando o AdSense for aprovado
+open(os.path.join(ROOT,'ads.txt'),'w',encoding='utf-8').write('''# ads.txt — VoipSimples Blog
+# Aguardando aprovacao do Google AdSense.
+# Quando aprovado, substituir por:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+''')
+print('ads.txt')
 
 urls = [f'https://{DOM}/'] + [f'https://{DOM}/artigos/{p["slug"]}.html' for p in POSTS] + \
        [f'https://{DOM}/{pg}.html' for pg in ['sobre','contato','privacidade','termos']]

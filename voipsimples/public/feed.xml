@@ -5,7 +5,7 @@
   <link>https://noticias.voipsimples.com.br/</link>
   <description>SaaS e microSaaS em português — fundamentos, métricas e ferramentas de software para pequenos negócios.</description>
   <language>pt-br</language>
-  <lastBuildDate>Thu, 24 Dec 2026 09:15:46 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 10:45:20 GMT</lastBuildDate>
   <atom:link href="https://noticias.voipsimples.com.br/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>O que é SaaS e por que ele dominou o software</title>
@@ -94,6 +94,94 @@
     <description>API é como os sistemas conversam entre si — a base invisível de toda automação moderna, do Pix à IA de atendimento. O conceito sem jargão.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>O que é CRM e quando a planilha para de dar conta</title>
+    <link>https://noticias.voipsimples.com.br/artigos/o-que-e-crm.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/o-que-e-crm.html</guid>
+    <description>CRM é o sistema que guarda quem é seu cliente e o que já aconteceu com ele. O sinal de que você precisa de um: a planilha começou a mentir.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>O que é chatbot: do menu de opções à IA que conversa de verdade</title>
+    <link>https://noticias.voipsimples.com.br/artigos/o-que-e-chatbot.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/o-que-e-chatbot.html</guid>
+    <description>Chatbot é o programa que conversa com seu cliente no seu lugar. Mas o &quot;digite 1&quot; do passado e a IA atual são produtos diferentes com o mesmo nome.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>Atendimento multicanal: WhatsApp, Instagram e telefone sem perder o fio</title>
+    <link>https://noticias.voipsimples.com.br/artigos/atendimento-multicanal.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/atendimento-multicanal.html</guid>
+    <description>O cliente te procura onde está — não onde você prefere. Multicanal é estar nos canais; omnichannel é os canais conversarem entre si.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>Automação de WhatsApp para empresas: o que dá pra automatizar hoje</title>
+    <link>https://noticias.voipsimples.com.br/artigos/automacao-whatsapp-empresas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/automacao-whatsapp-empresas.html</guid>
+    <description>Do &quot;oi, em que posso ajudar&quot; ao follow-up de orçamento: o que a automação de WhatsApp já resolve numa empresa real — e onde o humano continua.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>Métricas de atendimento: SLA, tempo de resposta, CSAT e NPS</title>
+    <link>https://noticias.voipsimples.com.br/artigos/metricas-de-atendimento.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/metricas-de-atendimento.html</guid>
+    <description>Atendimento sem métrica é impressão: &quot;parece que estamos demorando&quot;. Com quatro números você sabe exatamente onde a operação está quebrando.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Métricas</category>
+  </item>
+  <item>
+    <title>O que é VoIP: a telefonia que virou software</title>
+    <link>https://noticias.voipsimples.com.br/artigos/o-que-e-voip.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/o-que-e-voip.html</guid>
+    <description>VoIP é telefone pela internet: a ligação vira dado, o PABX vira software, e a conta de telefone vira uma fração do que era.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>PABX na nuvem vs PABX tradicional: quando migrar faz sentido</title>
+    <link>https://noticias.voipsimples.com.br/artigos/pabx-nuvem-vs-tradicional.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/pabx-nuvem-vs-tradicional.html</guid>
+    <description>O PABX físico fez seu tempo: caixa na parede, técnico pra tudo, capacidade travada. A versão em nuvem transformou a telefonia em SaaS.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Modelos</category>
+  </item>
+  <item>
+    <title>IA para pequenos negócios: onde ela ajuda de verdade (e onde é hype)</title>
+    <link>https://noticias.voipsimples.com.br/artigos/ia-para-pequenos-negocios.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ia-para-pequenos-negocios.html</guid>
+    <description>Separando a IA que paga conta — atendimento, texto, dados — da IA que é slides bonito: o mapa honesto pro pequeno negócio.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Estratégia</category>
+  </item>
+  <item>
+    <title>API do WhatsApp Business: o que muda quando você sai do aplicativo</title>
+    <link>https://noticias.voipsimples.com.br/artigos/whatsapp-business-api.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/whatsapp-business-api.html</guid>
+    <description>O app resolve até uma pessoa e um celular. A API é a porta oficial da Meta pra empresa: vários atendentes, automação de verdade e integração.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>Ferramentas de atendimento com IA: o que avaliar antes de escolher</title>
+    <link>https://noticias.voipsimples.com.br/artigos/ferramentas-atendimento-ia.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ferramentas-atendimento-ia.html</guid>
+    <description>O mercado tem dezenas de plataformas prometendo IA no atendimento. O checklist pra comparar sem cair no marketing de cada uma.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Estratégia</category>
+  </item>
+  <item>
+    <title>Como achar um nicho para microSaaS: o processo de validação</title>
+    <link>https://noticias.voipsimples.com.br/artigos/nichos-para-microsaas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/nichos-para-microsaas.html</guid>
+    <description>Ideia de microSaaS não nasce na inspiração — nasce na validação: dor real, nicho grande o suficiente, alguém pagando antes de existir produto.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Estratégia</category>
   </item>
 </channel>
 </rss>
