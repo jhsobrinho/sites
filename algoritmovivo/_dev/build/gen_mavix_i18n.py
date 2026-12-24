@@ -35,10 +35,10 @@ def lang_switcher(active, prefix=""):
     return nav_s, foot_s
 
 def hreflang_block(loc_prefix=""):
-    out = ['<link rel="alternate" hreflang="pt-BR" href="%s/" />' % SITE]
+    out = ['<link rel="alternate" hreflang="pt-BR" href="%s/%s" />' % (SITE, loc_prefix)]
     for loc, v in LOCALES.items():
         out.append('<link rel="alternate" hreflang="%s" href="%s/%s/%s" />' % (v["lang"], SITE, loc, loc_prefix))
-    out.append('<link rel="alternate" hreflang="x-default" href="%s/" />' % SITE)
+    out.append('<link rel="alternate" hreflang="x-default" href="%s/%s" />' % (SITE, loc_prefix))
     return "\n  ".join(out)
 
 def apply_t(html, tdict, loc):
@@ -145,6 +145,10 @@ def build_post(slug, loc):
     t = POST_T[slug]
     lslug = t["slug"][loc]
     h = open(os.path.join(MV, "blog", slug + ".html"), encoding="utf-8").read()
+    # fonte pode ja estar patcheada (switcher/hreflang do patch_br_blog) -> limpa
+    h = re.sub(r'\s*<link rel="alternate" hreflang="[^"]+" href="[^"]*" />', '', h)
+    h = re.sub(r'\s*<span class="nav__lang">.*?</span>', '', h)
+    h = re.sub(r'\s*<span class="footer__lang">.*?</span>', '', h)
     h = h.replace('<html lang="pt-BR"', '<html lang="' + L["lang"] + '"')
     h = re.sub(r'name="description" content="[^"]*"',
                'name="description" content="' + META_T[slug]["desc"][loc] + '"', h, count=1)
@@ -196,13 +200,17 @@ from i18n_dict import LP_T
 def build_blog_index(loc):
     L = LOCALES[loc]
     h = open(os.path.join(MV, "blog", "index.html"), encoding="utf-8").read()
+    # fonte pode ja estar patcheada (switcher/hreflang do patch_br_blog) -> limpa
+    h = re.sub(r'\s*<link rel="alternate" hreflang="[^"]+" href="[^"]*" />', '', h)
+    h = re.sub(r'\s*<span class="nav__lang">.*?</span>', '', h)
+    h = re.sub(r'\s*<span class="footer__lang">.*?</span>', '', h)
     h = h.replace('<html lang="pt-BR"', '<html lang="' + L["lang"] + '"')
     h = re.sub(r'<title>[^<]*</title>', '<title>' + BLOGIDX_T["title"][loc] + '</title>', h, count=1)
     h = re.sub(r'name="description" content="[^"]*"',
                'name="description" content="' + BLOGIDX_T["desc"][loc] + '"', h, count=1)
     h = h.replace('<link rel="canonical" href="%s/blog/" />' % SITE,
-                  '<link rel="canonical" href="%s/%s/blog/" />\n  <link rel="alternate" hreflang="%s" href="%s/%s/blog/" />'
-                  % (SITE, loc, L["lang"], SITE, loc), 1)
+                  '<link rel="canonical" href="%s/%s/blog/" />\n  %s'
+                  % (SITE, loc, hreflang_block("blog/")), 1)
     h = h.replace('og:url" content="%s/blog/"' % SITE, 'og:url" content="%s/%s/blog/"' % (SITE, loc))
     h = h.replace('og:locale" content="pt_BR"', 'og:locale" content="' + L["og"] + '"')
     # remove cards de posts sem versao local (mantem so os 3 gap posts)
@@ -267,14 +275,54 @@ def build_es_lp():
 def patch_br_home():
     f = os.path.join(MV, "index.html")
     h = open(f, encoding="utf-8").read()
-    if 'hreflang="en"' not in h:
-        h = h.replace('<link rel="canonical" href="%s/" />' % SITE,
-                      '<link rel="canonical" href="%s/" />\n  %s' % (SITE, hreflang_block()), 1)
-        h = _switch(h, "", 0)
+    # idempotente: remove blocos antigos e reemite com os locales atuais (incl. fr)
+    h = re.sub(r'\s*<link rel="alternate" hreflang="[^"]+" href="[^"]*" />', '', h)
+    h = re.sub(r'\s*<span class="nav__lang">.*?</span>', '', h)
+    h = re.sub(r'\s*<span class="footer__lang">.*?</span>', '', h)
+    h = h.replace('<link rel="canonical" href="%s/" />' % SITE,
+                  '<link rel="canonical" href="%s/" />\n  %s' % (SITE, hreflang_block()), 1)
+    h = _switch(h, "", 0)
     if 'lp/whatsapp/"' not in h:
         h = h.replace('<span class="footer__nap">',
                       '<a href="lp/whatsapp/" class="footer__link-lp">Landing WhatsApp →</a>\n          <span class="footer__nap">', 1)
     open(f, "w", encoding="utf-8").write(h)
+
+def patch_br_blog():
+    """Blog pt-BR: switcher em tudo; hreflang completo onde ha versao i18n."""
+    bd = os.path.join(MV, "blog")
+    # index
+    f = os.path.join(bd, "index.html")
+    h = open(f, encoding="utf-8").read()
+    h = re.sub(r'\s*<link rel="alternate" hreflang="[^"]+" href="[^"]*" />', '', h)
+    h = re.sub(r'\s*<span class="nav__lang">.*?</span>', '', h)
+    h = re.sub(r'\s*<span class="footer__lang">.*?</span>', '', h)
+    h = h.replace('<link rel="canonical" href="%s/blog/" />' % SITE,
+                  '<link rel="canonical" href="%s/blog/" />\n  %s'
+                  % (SITE, hreflang_block("blog/")), 1)
+    h = _switch(h, "", 1)
+    open(f, "w", encoding="utf-8").write(h)
+    # posts
+    for fn in os.listdir(bd):
+        if not fn.endswith(".html") or fn == "index.html":
+            continue
+        slug = fn[:-5]
+        p = os.path.join(bd, fn)
+        h = open(p, encoding="utf-8").read()
+        h = re.sub(r'\s*<link rel="alternate" hreflang="[^"]+" href="[^"]*" />', '', h)
+        h = re.sub(r'\s*<span class="nav__lang">.*?</span>', '', h)
+        h = re.sub(r'\s*<span class="footer__lang">.*?</span>', '', h)
+        if slug in POST_T:
+            block = ['<link rel="alternate" hreflang="pt-BR" href="%s/blog/%s.html" />' % (SITE, slug)]
+            for loc in LOCALES:
+                v = LOCALES[loc]
+                block.append('<link rel="alternate" hreflang="%s" href="%s/%s/blog/%s.html" />'
+                             % (v["lang"], SITE, loc, POST_T[slug]["slug"][loc]))
+            block.append('<link rel="alternate" hreflang="x-default" href="%s/blog/%s.html" />' % (SITE, slug))
+            h = h.replace('<link rel="canonical" href="%s/blog/%s.html" />' % (SITE, slug),
+                          '<link rel="canonical" href="%s/blog/%s.html" />\n  %s'
+                          % (SITE, slug, "\n  ".join(block)), 1)
+        h = _switch(h, "", 2)
+        open(p, "w", encoding="utf-8").write(h)
 
 NEW_URLS = []
 if __name__ == "__main__":
@@ -289,4 +337,5 @@ if __name__ == "__main__":
     build_es_lp()
     NEW_URLS.append("/es/lp/whatsapp/")
     patch_br_home()
+    patch_br_blog()
     print("geradas:", len(NEW_URLS) + 1, "(+home BR patcheada)")
