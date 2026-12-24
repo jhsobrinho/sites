@@ -1,0 +1,6 @@
+﻿mavix: 2 posts de tendencia adaptados do voipsimples
+
+- ia-portugues-do-cliente: fala do Lula sobre IA em pt-BR popular — angulo B2B,
+  registro de linguagem decide conversao no atendimento
+- reforma-tributaria-servicos-atendimento: adiamento pra 1/mar/2027 —
+  angulo servicos (clinicas, saloes), redutores e software virando credito

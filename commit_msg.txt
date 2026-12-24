@@ -1,8 +1,0 @@
-﻿voipsimples: drip diario, i18n EN/ES, Remark42 e share buttons
-
-- _voipdata5: 15 posts pro drip de 1/dia via cron no servidor (publish_count.txt)
-- _voiptrend: posts de tendencia publicados fora do gate (ECA Digital, reforma tributaria)
-- _voip_i18n: versoes EN/ES dos 2 posts de tendencia + institucionais; hreflang + seletor de idioma
-- _voip_build: merge data4+5+trend, gate por publish_count, ROOT via VOIP_PUBLIC, twitter cards, share buttons e embed Remark42
-- compose: servico remark42 em /comments (StripPrefix + router Traefik)
-- drip.sh: +1 post/dia + IndexNow do slug novo (cron 12:00 UTC)
