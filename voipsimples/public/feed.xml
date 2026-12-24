@@ -2,95 +2,95 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>VoipSimples Blog</title>
-  <link>https://blog.voipsimples.com.br/</link>
+  <link>https://noticias.voipsimples.com.br/</link>
   <description>SaaS e microSaaS em português — fundamentos, métricas e ferramentas de software para pequenos negócios.</description>
   <language>pt-br</language>
-  <lastBuildDate>Thu, 24 Dec 2026 08:43:13 GMT</lastBuildDate>
-  <atom:link href="https://blog.voipsimples.com.br/feed.xml" rel="self" type="application/rss+xml"/>
+  <lastBuildDate>Thu, 24 Dec 2026 09:15:46 GMT</lastBuildDate>
+  <atom:link href="https://noticias.voipsimples.com.br/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>O que é SaaS e por que ele dominou o software</title>
-    <link>https://blog.voipsimples.com.br/artigos/o-que-e-saas.html</link>
-    <guid isPermaLink="true">https://blog.voipsimples.com.br/artigos/o-que-e-saas.html</guid>
+    <link>https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html</guid>
     <description>SaaS (Software as a Service) é software por assinatura, acessado no navegador — o modelo que praticamente aposentou o CD de instalação.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
     <title>O que é microSaaS: a empresa de software de uma pessoa só</title>
-    <link>https://blog.voipsimples.com.br/artigos/o-que-e-microsaas.html</link>
-    <guid isPermaLink="true">https://blog.voipsimples.com.br/artigos/o-que-e-microsaas.html</guid>
+    <link>https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html</guid>
     <description>microSaaS é um SaaS pequeno e focado: resolve um problema só, pra um público só — e por isso viabiliza negócio de software com 1-2 pessoas.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
     <title>microSaaS vs SaaS: quando o pequeno ganha do gigante</title>
-    <link>https://blog.voipsimples.com.br/artigos/microsaas-vs-saas.html</link>
-    <guid isPermaLink="true">https://blog.voipsimples.com.br/artigos/microsaas-vs-saas.html</guid>
+    <link>https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html</guid>
     <description>A comparação entre SaaS amplo e microSaaS de nicho: onde cada modelo vence — e por que o pequeno focado às vezes é a escolha certa.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
     <title>Assinatura mensal vs licença perpétua: quando cada modelo compensa</title>
-    <link>https://blog.voipsimples.com.br/artigos/assinatura-vs-licenca.html</link>
-    <guid isPermaLink="true">https://blog.voipsimples.com.br/artigos/assinatura-vs-licenca.html</guid>
+    <link>https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html</guid>
     <description>Assinatura SaaS ou licença vitalícia? A conta honesta dos dois lados — e os cenários onde cada modelo de cobrança faz mais sentido.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Modelos</category>
   </item>
   <item>
     <title>MRR, churn e LTV: os 3 números que todo SaaS acompanha</title>
-    <link>https://blog.voipsimples.com.br/artigos/metricas-saas.html</link>
-    <guid isPermaLink="true">https://blog.voipsimples.com.br/artigos/metricas-saas.html</guid>
+    <link>https://noticias.voipsimples.com.br/artigos/metricas-saas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/metricas-saas.html</guid>
     <description>As três métricas fundamentais de qualquer SaaS: receita recorrente mensal, taxa de cancelamento e valor do cliente — e como elas conversam entre si.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Métricas</category>
   </item>
   <item>
     <title>Como escolher um SaaS sem cair em furada: o checklist de 10 pontos</title>
-    <link>https://blog.voipsimples.com.br/artigos/como-escolher-saas.html</link>
-    <guid isPermaLink="true">https://blog.voipsimples.com.br/artigos/como-escolher-saas.html</guid>
+    <link>https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html</guid>
     <description>Os 10 pontos que separam um bom SaaS de uma furada: exportação de dados, suporte real, preço escondido e o que testar no trial antes de pagar.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
     <title>Ideias de microSaaS que funcionam no Brasil: o mapa dos nichos órfãos</title>
-    <link>https://blog.voipsimples.com.br/artigos/ideias-microsaas-brasil.html</link>
-    <guid isPermaLink="true">https://blog.voipsimples.com.br/artigos/ideias-microsaas-brasil.html</guid>
+    <link>https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html</guid>
     <description>Os nichos brasileiros ignorados pelos grandes SaaS: onde existe demanda real, pouca concorrência e oportunidade de microSaaS — e como avaliar uma ideia.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Estratégia</category>
   </item>
   <item>
     <title>SaaS ou desenvolver software próprio: quando cada um vale a pena</title>
-    <link>https://blog.voipsimples.com.br/artigos/saas-vs-software-proprio.html</link>
-    <guid isPermaLink="true">https://blog.voipsimples.com.br/artigos/saas-vs-software-proprio.html</guid>
+    <link>https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html</guid>
     <description>A decisão honesta entre comprar SaaS pronto e construir software próprio: custo real, controle, velocidade e o erro clássico da &quot;solução interna&quot;.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
     <title>A stack de SaaS de uma pequena empresa: o essencial sem exagero</title>
-    <link>https://blog.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html</link>
-    <guid isPermaLink="true">https://blog.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html</guid>
+    <link>https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html</guid>
     <description>As 5 categorias de SaaS que uma pequena empresa realmente precisa — gestão, comunicação, vendas, documentos e financeiro — sem comprar ferramenta a mais.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
     <title>Segurança e LGPD: onde ficam seus dados dentro de um SaaS</title>
-    <link>https://blog.voipsimples.com.br/artigos/seguranca-saas-lgpd.html</link>
-    <guid isPermaLink="true">https://blog.voipsimples.com.br/artigos/seguranca-saas-lgpd.html</guid>
+    <link>https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html</guid>
     <description>Seus dados dentro de um SaaS: o que a LGPD exige do fornecedor, o que verificar antes de assinar e o que ainda é sua responsabilidade como empresa.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
     <title>O que é API e por que a integração entre sistemas mudou tudo</title>
-    <link>https://blog.voipsimples.com.br/artigos/api-e-integracao.html</link>
-    <guid isPermaLink="true">https://blog.voipsimples.com.br/artigos/api-e-integracao.html</guid>
+    <link>https://noticias.voipsimples.com.br/artigos/api-e-integracao.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/api-e-integracao.html</guid>
     <description>API é como os sistemas conversam entre si — a base invisível de toda automação moderna, do Pix à IA de atendimento. O conceito sem jargão.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Fundamentos</category>

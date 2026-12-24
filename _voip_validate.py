@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 import re, json, sys, io, os
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 ROOT = r'F:\projetos_novos\sites\voipsimples\public'
@@ -22,7 +22,7 @@ for rel in files:
         path = href.lstrip('/')
         if not os.path.exists(os.path.join(ROOT, path)) and not os.path.exists(os.path.join(ROOT,'artigos',path)):
             errs.append(f'broken:{href}')
-    if 'https://blog.voipsimples.com.br' not in s: errs.append('canonical?')
+    if 'https://noticias.voipsimples.com.br' not in s: errs.append('canonical?')
     tags = [t.lower() for t in re.findall(r'<([a-zA-Z0-9]+)[\s>]', s)]
     sem = sum(1 for t in tags if t in SEM)
     ratio = sem/(len(tags)-sem) if len(tags)-sem else 9

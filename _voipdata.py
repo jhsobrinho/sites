@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 # Conteudo do blog satelite VoipSimples — nicho: sistemas SaaS e microSaaS
 # Regra de linkagem (PRD): ZERO links para algoritmovivo/mavix nos posts seed,
 # exceto UMA citacao contextual as ferramentas gratis no post 'stack-saas-pequena-empresa'

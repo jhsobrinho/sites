@@ -1,4 +1,4 @@
-# PRD — Blog satélite (terceiro domínio)
+﻿# PRD — Blog satélite (terceiro domínio)
 
 **Objetivo:** publicação editorial independente, em domínio próprio, que cite naturalmente
 `algoritmovivo.com.br` e `mavix-ai.com.br` — gerando backlinks contextuais, diversidade de
@@ -32,7 +32,7 @@ tratado como publicação real.
 
 | # | Decisão | Definido |
 |---|---|---|
-| 1.1 | **Domínio** | `blog.voipsimples.com.br` — subdomínio do VoipSimples (marca própria já existente). DNS já está no Cloudflare (proxy ativo → IP público é o da CF, não o do servidor). Referring domain pros backlinks = `voipsimples.com.br` ✅ |
+| 1.1 | **Domínio** | `noticias.voipsimples.com.br` — subdomínio do VoipSimples (marca própria já existente). DNS já está no Cloudflare (proxy ativo → IP público é o da CF, não o do servidor). Referring domain pros backlinks = `voipsimples.com.br` ✅ |
 | 1.2 | **Nicho editorial** | **Sistemas SaaS e microSaaS** — cobre ferramentas, modelos de negócio, atendimento, automação. Mavix *é* um SaaS → citações como "exemplo de microSaaS de atendimento" são naturalíssimas. |
 | 1.3 | **Identidade** | Marca editorial "VoipSimples Blog" — página Sobre/Contato/Privacidade/Termos próprios. |
 | 1.4 | **Stack** | HTML estático no monorepo (`voipsimples/public`), mesmo padrão docker+nginx+Traefik, mas **template HTML/CSS 100% diferente** dos outros 2 sites (classes, layout, tipografia, paleta próprios). |

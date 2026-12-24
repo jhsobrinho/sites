@@ -13,4 +13,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://blog.voipsimples.com.br/sitemap.xml
+Sitemap: https://noticias.voipsimples.com.br/sitemap.xml

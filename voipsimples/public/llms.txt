@@ -8,7 +8,7 @@
 - Guias de escolha e segurança de SaaS pra empresas
 
 ## URLs
-- Home: https://blog.voipsimples.com.br/
-- Artigos: https://blog.voipsimples.com.br/artigos/
-- Feed RSS: https://blog.voipsimples.com.br/feed.xml
-- Sitemap: https://blog.voipsimples.com.br/sitemap.xml
+- Home: https://noticias.voipsimples.com.br/
+- Artigos: https://noticias.voipsimples.com.br/artigos/
+- Feed RSS: https://noticias.voipsimples.com.br/feed.xml
+- Sitemap: https://noticias.voipsimples.com.br/sitemap.xml

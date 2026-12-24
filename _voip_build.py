@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 # Build do blog satelite VoipSimples — template 100% proprio (anti-footprint)
 import os, sys, io, json, datetime
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
@@ -6,7 +6,7 @@ sys.path.insert(0, r'F:\projetos_novos\sites')
 from _voipdata import POSTS
 
 ROOT = r'F:\projetos_novos\sites\voipsimples\public'
-DOM = 'blog.voipsimples.com.br'
+DOM = 'noticias.voipsimples.com.br'
 BRAND = 'VoipSimples Blog'
 KEY = 'b3f8a2c7d91e4f6a5b0c8d2e1f3a7b94'  # IndexNow key propria
 DATE = datetime.date.today().isoformat()
@@ -301,7 +301,7 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://blog.voipsimples.com.br/sitemap.xml
+Sitemap: https://noticias.voipsimples.com.br/sitemap.xml
 ''')
 print('robots')
 
