@@ -6,6 +6,7 @@ Repositório: https://github.com/jhsobrinho/sites (branch `main`)
 
 - `algoritmovivo/` — site algoritmovivo.com.br (static, nginx) → deploy `/opt/stacks/algoritmovivo`
 - `mavix/` — site mavix-ai.com.br → deploy `/opt/stacks/mavix`
+  - VPS: `root@94.72.125.233` (chave `~/.ssh/devin_server`). **NÃO usar 89.117.74.235** — IP antigo que deixou de rotear (aceita TCP e dá `connection reset` no handshake SSH). Deploy: `tar -czf` local → `scp` → `ssh "cd /opt/stacks/mavix/public && tar -xzf"` (extrair DENTRO de `public/`, é o docroot do container nginx)
 - `mavi/` — página institucional
 - `leads/` — leads-api (Python stdlib + SQLite) → container `leads-api` em `/opt/stacks/leads`
 
