@@ -239,9 +239,10 @@ def build_post(slug, loc):
     h = h.replace('"inLanguage": "pt-BR"', '"inLanguage": "%s"' % L["lang"])
     h = _switch(h, loc, 2)
     h = _t(h, [HOME_T, t], loc)
-    # JSON-LD: description + breadcrumb do post
-    h = re.sub(r'("description": ")[^"]*(")',
-               lambda mm: mm.group(1) + META_T[slug]["desc"][loc] + mm.group(2), h)
+    # JSON-LD: description + breadcrumb do post (value pode ter \" escapado)
+    desc_esc = META_T[slug]["desc"][loc].replace('"', '\\"')
+    h = re.sub(r'("description": ")(?:[^"\\]|\\.)*(")',
+               lambda mm: mm.group(1) + desc_esc + mm.group(2), h)
     h = re.sub(r'("position":\s*3[^}]*?"name":\s*")[^"]*(")',
                lambda mm: mm.group(1) + t["title"][loc] + mm.group(2), h)
     d = os.path.join(MV, loc, "blog")
