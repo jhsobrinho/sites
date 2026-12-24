@@ -127,6 +127,9 @@ def build_home(loc):
     h = open(os.path.join(MV, "index.html"), encoding="utf-8").read()
     h = _head_home(h, loc, L)
     h = _links_home(h)
+    # navegacao fica no idioma: /blog/ e ../blog/ -> /<loc>/blog/
+    h = h.replace('href="/blog/"', 'href="/%s/blog/"' % loc)
+    h = h.replace('href="../blog/"', 'href="/%s/blog/"' % loc)
     h = _switch(h, loc, 1)
     h = _t(h, [HOME_T], loc)
     if 'lp/whatsapp/"' not in h:
