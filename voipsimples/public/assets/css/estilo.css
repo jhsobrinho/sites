@@ -62,4 +62,15 @@ body{background:var(--papel);color:var(--tinta);font-family:-apple-system,BlinkM
 .colofao{max-width:780px;margin:0 auto;padding:0 24px 32px;color:var(--suave);font-size:12px}
 .pagina h1{font-family:Georgia,serif;font-size:36px;margin-bottom:24px}
 .pagina .corpo p,.pagina .corpo li{color:#3d362d}
+.share{margin-top:40px;border-top:1px solid var(--linha);padding-top:22px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.share span{font-size:13px;font-weight:700;color:var(--suave);text-transform:uppercase;letter-spacing:1px;margin-right:6px}
+.share a,.share button{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1px solid var(--linha);border-radius:20px;background:var(--cartao);color:var(--tinta);font-size:13px;font-weight:600;text-decoration:none;cursor:pointer;font-family:inherit;transition:border-color .15s,color .15s}
+.share a:hover,.share button:hover{border-color:var(--destaque);color:var(--destaque)}
+.comentarios{margin-top:44px;border-top:2px solid var(--tinta);padding-top:30px}
+.comentarios h2{font-family:Georgia,serif;font-size:24px;margin-bottom:6px}
+.comentarios .nota{color:var(--suave);font-size:13px;margin-bottom:20px}
+.langs{font-size:13px;margin-bottom:26px;color:var(--suave)}
+.langs a{color:var(--suave);text-decoration:none;font-weight:600}
+.langs a:hover{color:var(--destaque)}
+.langs b{color:var(--tinta)}
 @media(max-width:640px){.manchete h1{font-size:32px}.artigo h1{font-size:30px}.menu{flex-direction:column;gap:10px}}

@@ -15,5 +15,39 @@
       - "traefik.http.routers.voipsimples.tls.certresolver=le"
       - "traefik.http.services.voipsimples.loadbalancer.server.port=80"
 
+  remark42:
+    image: umputun/remark42:v1.19.0
+    container_name: voipsimples-remark42
+    restart: always
+    environment:
+      - REMARK_URL=https://noticias.voipsimples.com.br/comments
+      - SITE=voipsimples
+      - SECRET=${REMARK42_SECRET}
+      - ADMIN_PASSWD=${REMARK42_ADMIN_PASSWD}
+      - AUTH_ANON=true
+      - AUTH_EMAIL_ENABLE=false
+      - AUTH_GOOGLE_CID=
+      - ALLOWED_HOSTS=noticias.voipsimples.com.br
+      - MAX_COMMENT_SIZE=3000
+      - MIN_COMMENT_LEN=3
+      - RESTRICTED_NAMES=administrador,admin,moderador,voipsimples
+      - EMOJI=true
+      - SIMPLE_VIEW=true
+      - SCORE_THRESHOLD_LOW=-5
+      - SCORE_THRESHOLD_CRITICAL=-10
+      - TIME_ZONE=America/Sao_Paulo
+    volumes:
+      - ./remark42-data:/srv/var
+    networks: [proxy]
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=proxy"
+      - "traefik.http.routers.voip-comments.rule=Host(`noticias.voipsimples.com.br`) && PathPrefix(`/comments`)"
+      - "traefik.http.routers.voip-comments.entrypoints=websecure"
+      - "traefik.http.routers.voip-comments.tls.certresolver=le"
+      - "traefik.http.routers.voip-comments.middlewares=voip-comments-strip@docker"
+      - "traefik.http.middlewares.voip-comments-strip.stripprefix.prefixes=/comments"
+      - "traefik.http.services.voip-comments.loadbalancer.server.port=8080"
+
 networks:
   proxy:    { external: true }

@@ -2,22 +2,72 @@
 # Build do blog satelite VoipSimples — template 100% proprio (anti-footprint)
 import os, sys, io, json, datetime
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
-sys.path.insert(0, r'F:\projetos_novos\sites')
+_HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, _HERE)
 from _voipdata import POSTS
 from _voipdata2 import POSTS2
 from _voipdata3 import POSTS3
-POSTS = POSTS + POSTS2 + POSTS3
+from _voipdata4 import POSTS4
+from _voipdata5 import POSTS5
+from _voiptrend import TREND_POSTS
+try:
+    from _voip_i18n import EN, ES
+except ImportError:
+    EN, ES = {}, {}
+ALL_POSTS = POSTS + POSTS2 + POSTS3 + POSTS4 + POSTS5
+# gate de publicacao: publish_count.txt limita quantos posts saem (drip 1/dia via cron no servidor)
+try:
+    _N = int(open(os.path.join(_HERE,'publish_count.txt')).read().strip())
+except Exception:
+    _N = len(ALL_POSTS)
+POSTS = ALL_POSTS[:_N] + TREND_POSTS  # posts de tendencia sempre publicam
 
-ROOT = r'F:\projetos_novos\sites\voipsimples\public'
+ROOT = os.environ.get('VOIP_PUBLIC', os.path.join(_HERE,'voipsimples','public'))
 DOM = 'noticias.voipsimples.com.br'
 BRAND = 'VoipSimples Blog'
 KEY = 'b3f8a2c7d91e4f6a5b0c8d2e1f3a7b94'  # IndexNow key propria
 DATE = datetime.date.today().isoformat()
-DATE_H = f'{datetime.date.today().day} de dezembro de 2026'
+_MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro']
+DATE_H = f'{datetime.date.today().day} de {_MESES[datetime.date.today().month-1]} de {datetime.date.today().year}'
 
 os.makedirs(os.path.join(ROOT,'artigos'), exist_ok=True)
 os.makedirs(os.path.join(ROOT,'assets','css'), exist_ok=True)
 os.makedirs(os.path.join(ROOT,'assets','img'), exist_ok=True)
+for _lg in ('en','es'):
+    os.makedirs(os.path.join(ROOT,_lg,'artigos'), exist_ok=True)
+
+# ---------- i18n ----------
+UI = {
+ 'pt':{'code':'pt-BR','home':'Início','arts':'Artigos','about':'Sobre','contact':'Contato',
+   'priv':'Privacidade','terms':'Termos','faq':'Perguntas frequentes','also':'Leia também',
+   'share':'Compartilhe','copy':'Copiar link','copied':'Link copiado!',
+   'comments':'Comentários','cnote':'Discussão moderada pela equipe — seja respeitoso.',
+   'team':'Equipe','tagline':'publicação sobre SaaS, microSaaS e software para pequenos negócios.',
+   'colophon':'Conteúdo editorial sobre sistemas de software.'},
+ 'en':{'code':'en','home':'Home','arts':'Articles','about':'About','contact':'Contact',
+   'priv':'Privacy','terms':'Terms','faq':'Frequently asked questions','also':'Read also',
+   'share':'Share','copy':'Copy link','copied':'Link copied!',
+   'comments':'Comments','cnote':'Discussion moderated by the team — be respectful.',
+   'team':'Team','tagline':'a publication on SaaS, microSaaS and software for small businesses.',
+   'colophon':'Editorial content about software systems.'},
+ 'es':{'code':'es','home':'Inicio','arts':'Artículos','about':'Acerca de','contact':'Contacto',
+   'priv':'Privacidad','terms':'Términos','faq':'Preguntas frecuentes','also':'Lea también',
+   'share':'Compartir','copy':'Copiar enlace','copied':'¡Enlace copiado!',
+   'comments':'Comentarios','cnote':'Discusión moderada por el equipo — sé respetuoso.',
+   'team':'Equipo','tagline':'publicación sobre SaaS, microSaaS y software para pequeñas empresas.',
+   'colophon':'Contenido editorial sobre sistemas de software.'},
+}
+_MESES_EN = ['January','February','March','April','May','June','July','August','September','October','November','December']
+_MESES_ES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']
+DATE_H_BY = {
+ 'pt': DATE_H,
+ 'en': f'{_MESES_EN[datetime.date.today().month-1]} {datetime.date.today().day}, {datetime.date.today().year}',
+ 'es': f'{datetime.date.today().day} de {_MESES_ES[datetime.date.today().month-1]} de {datetime.date.today().year}',
+}
+_LANGS = {'en': EN, 'es': ES}
+
+def lpref(lang):
+    return '' if lang=='pt' else '/'+lang
 
 def esc(s):
     return s.replace('&','&amp;').replace('"','&quot;').replace('<','&lt;').replace('>','&gt;')
@@ -87,22 +137,71 @@ body{background:var(--papel);color:var(--tinta);font-family:-apple-system,BlinkM
 .colofao{max-width:780px;margin:0 auto;padding:0 24px 32px;color:var(--suave);font-size:12px}
 .pagina h1{font-family:Georgia,serif;font-size:36px;margin-bottom:24px}
 .pagina .corpo p,.pagina .corpo li{color:#3d362d}
+.share{margin-top:40px;border-top:1px solid var(--linha);padding-top:22px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.share span{font-size:13px;font-weight:700;color:var(--suave);text-transform:uppercase;letter-spacing:1px;margin-right:6px}
+.share a,.share button{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1px solid var(--linha);border-radius:20px;background:var(--cartao);color:var(--tinta);font-size:13px;font-weight:600;text-decoration:none;cursor:pointer;font-family:inherit;transition:border-color .15s,color .15s}
+.share a:hover,.share button:hover{border-color:var(--destaque);color:var(--destaque)}
+.comentarios{margin-top:44px;border-top:2px solid var(--tinta);padding-top:30px}
+.comentarios h2{font-family:Georgia,serif;font-size:24px;margin-bottom:6px}
+.comentarios .nota{color:var(--suave);font-size:13px;margin-bottom:20px}
+.langs{font-size:13px;margin-bottom:26px;color:var(--suave)}
+.langs a{color:var(--suave);text-decoration:none;font-weight:600}
+.langs a:hover{color:var(--destaque)}
+.langs b{color:var(--tinta)}
 @media(max-width:640px){.manchete h1{font-size:32px}.artigo h1{font-size:30px}.menu{flex-direction:column;gap:10px}}
 '''
 
+def share_html(p, lang='pt'):
+    u = UI[lang]
+    url = f'https://{DOM}{lpref(lang)}/artigos/{p["slug"]}.html'
+    t = p['title']
+    from urllib.parse import quote
+    uq, tx = quote(url), quote(t)
+    return f'''    <div class="share" aria-label="{u['share']}">
+      <span>{u['share']}</span>
+      <a href="https://wa.me/?text={tx}%20{uq}" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://x.com/intent/post?text={tx}&url={uq}" target="_blank" rel="noopener">X</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u={uq}" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://t.me/share/url?url={uq}&text={tx}" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url={uq}" target="_blank" rel="noopener">LinkedIn</a>
+      <button type="button" onclick="navigator.clipboard.writeText('{url}');this.textContent='{u['copied']}'">{u['copy']}</button>
+    </div>'''
+
+def comments_html(p, lang='pt'):
+    u = UI[lang]
+    url = f'https://{DOM}{lpref(lang)}/artigos/{p["slug"]}.html'
+    return f'''    <section class="comentarios" aria-label="{u['comments']}">
+      <h2>{u['comments']}</h2>
+      <p class="nota">{u['cnote']}</p>
+      <div id="remark42"></div>
+      <script>
+        var remark_config = {{
+          host: 'https://{DOM}/comments',
+          site_id: 'voipsimples',
+          url: '{url}',
+          components: ['embed'],
+          locale: '{lang}',
+          theme: 'light',
+          max_shown_comments: 15
+        }};
+        (function(c){{for(var i=0;i<c.length;i++){{var d=document,h=d.head||d.body,s=d.createElement('script');s.async=!0;s.defer=!0;s.src=remark_config.host+'/web/'+c[i]+'.js';h.appendChild(s);}}}})(remark_config.components||['embed']);
+      </script>
+    </section>'''
+
 # ---------- JSON-LD ----------
-def article_ld(slug, title, desc, breadcrumb):
+def article_ld(slug, title, desc, breadcrumb, lang='pt'):
+    url = f'https://{DOM}{lpref(lang)}/artigos/{slug}.html'
     return json.dumps({'@context':'https://schema.org','@graph':[
-      {'@type':'BlogPosting','@id':f'https://{DOM}/artigos/{slug}.html#artigo',
+      {'@type':'BlogPosting','@id':url+'#artigo',
        'headline':title,'description':desc,'datePublished':DATE,'dateModified':DATE,
-       'inLanguage':'pt-BR',
+       'inLanguage':UI[lang]['code'],
        'author':{'@type':'Organization','name':BRAND,'@id':f'https://{DOM}/#organizacao'},
        'publisher':{'@type':'Organization','name':BRAND,'@id':f'https://{DOM}/#organizacao'},
-       'mainEntityOfPage':f'https://{DOM}/artigos/{slug}.html',
+       'mainEntityOfPage':url,
        'image':f'https://{DOM}/assets/img/og.png'},
       {'@type':'BreadcrumbList','itemListElement':[
-        {'@type':'ListItem','position':1,'name':'Início','item':f'https://{DOM}/'},
-        {'@type':'ListItem','position':2,'name':breadcrumb,'item':f'https://{DOM}/artigos/{slug}.html'}]},
+        {'@type':'ListItem','position':1,'name':UI[lang]['home'],'item':f'https://{DOM}{lpref(lang)}/'},
+        {'@type':'ListItem','position':2,'name':breadcrumb,'item':url}]},
       {'@type':'Organization','@id':f'https://{DOM}/#organizacao','name':BRAND,
        'url':f'https://{DOM}/','logo':f'https://{DOM}/assets/img/favicon.png'}
     ]}, ensure_ascii=False, indent=2)
@@ -113,16 +212,20 @@ def faq_ld(faq):
         'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in faq]},
       ensure_ascii=False, indent=2)
 
-def head(title_tag, desc, canonical, extra_ld='', og_title=None, og_desc=None):
+def head(title_tag, desc, canonical, extra_ld='', og_title=None, og_desc=None, lang='pt', alternates=None):
+    alts = ''
+    if alternates:
+        for code, url in alternates:
+            alts += f'  <link rel="alternate" hreflang="{code}" href="{url}">\n'
     return f'''<!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="{UI[lang]['code']}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title_tag}</title>
   <meta name="description" content="{esc(desc)}">
   <link rel="canonical" href="{canonical}">
-  <meta name="robots" content="index, follow">
+{alts}  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#5b21b6">
   <link rel="icon" type="image/png" href="/assets/img/favicon.png">
   <meta property="og:type" content="article">
@@ -132,38 +235,64 @@ def head(title_tag, desc, canonical, extra_ld='', og_title=None, og_desc=None):
   <meta property="og:url" content="{canonical}">
   <meta property="og:image" content="https://{DOM}/assets/img/og.png">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{esc(og_title or title_tag)}">
+  <meta name="twitter:description" content="{esc(og_desc or desc)}">
+  <meta name="twitter:image" content="https://{DOM}/assets/img/og.png">
   <link rel="stylesheet" href="/assets/css/estilo.css">
   <link rel="alternate" type="application/rss+xml" title="{BRAND}" href="/feed.xml">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6060653582496436" crossorigin="anonymous"></script>
   {'<script type="application/ld+json">'+extra_ld+'</script>' if extra_ld else ''}
 </head>'''
 
-NAV = f'''<header class="cabecalho">
+def nav(lang='pt'):
+    u = UI[lang]; lp = lpref(lang)
+    return f'''<header class="cabecalho">
   <nav class="menu" aria-label="Navegação principal">
-    <a class="marca" href="/">VoipSimples <em>Blog</em></a>
+    <a class="marca" href="{lp}/">VoipSimples <em>Blog</em></a>
     <div class="menu-links">
-      <a href="/">Artigos</a>
-      <a href="/sobre.html">Sobre</a>
-      <a href="/contato.html">Contato</a>
+      <a href="{lp}/">{u['arts']}</a>
+      <a href="{lp}/sobre.html">{u['about']}</a>
+      <a href="{lp}/contato.html">{u['contact']}</a>
     </div>
   </nav>
 </header>'''
 
-FOOT = f'''<footer class="rodape">
+def foot(lang='pt'):
+    u = UI[lang]; lp = lpref(lang)
+    return f'''<footer class="rodape">
   <div class="rodape-interno">
-    <p><b>{BRAND}</b> — publicação sobre SaaS, microSaaS e software para pequenos negócios.</p>
+    <p><b>{BRAND}</b> — {u['tagline']}</p>
     <nav class="rodape-nav" aria-label="Rodapé">
-      <a href="/sobre.html">Sobre</a>
-      <a href="/contato.html">Contato</a>
-      <a href="/privacidade.html">Privacidade</a>
-      <a href="/termos.html">Termos</a>
+      <a href="{lp}/sobre.html">{u['about']}</a>
+      <a href="{lp}/contato.html">{u['contact']}</a>
+      <a href="{lp}/privacidade.html">{u['priv']}</a>
+      <a href="{lp}/termos.html">{u['terms']}</a>
       <a href="/feed.xml">RSS</a>
     </nav>
   </div>
-  <p class="colofao">© 2026 {BRAND}. Conteúdo editorial sobre sistemas de software.</p>
+  <p class="colofao">© 2026 {BRAND}. {u['colophon']}</p>
 </footer>
 </body>
 </html>'''
+
+NAV = nav('pt')
+FOOT = foot('pt')
+
+def langs_html(p, lang):
+    links = [('pt','PT'),('en','EN'),('es','ES')]
+    avail = [c for c,_ in links if c=='pt' or p['slug'] in _LANGS.get(c,{})]
+    items = ' · '.join(
+        (f'<a href="https://{DOM}{lpref(c)}/artigos/{p["slug"]}.html">{n}</a>' if c!=lang else f'<b>{n}</b>')
+        for c,n in links if c in avail)
+    return f'    <p class="langs" aria-label="Idiomas / Languages">🌐 {items}</p>\n' if len(avail)>1 else ''
+
+def art_alternates(slug):
+    alts = [('pt-BR', f'https://{DOM}/artigos/{slug}.html'),
+            ('x-default', f'https://{DOM}/artigos/{slug}.html')]
+    for lg in ('en','es'):
+        if slug in _LANGS[lg]:
+            alts.append((lg, f'https://{DOM}/{lg}/artigos/{slug}.html'))
+    return alts
 
 def faq_html(faq):
     out = ''
@@ -175,48 +304,61 @@ def faq_html(faq):
 '''
     return out
 
-def article_page(p):
+def article_page(p, lang='pt'):
+    u = UI[lang]
     related = ''
     for s in p['related']:
-        r = next((x for x in POSTS if x['slug']==s), None)
-        if r: related += f'        <li><a href="{r["slug"]}.html">{r["title"]}</a></li>\n'
-    ld = article_ld(p['slug'], p['title'], p['desc'], p['breadcrumb'])
+        if lang=='pt':
+            r = next((x for x in POSTS if x['slug']==s), None)
+            if r: related += f'        <li><a href="{r["slug"]}.html">{r["title"]}</a></li>\n'
+        else:
+            r = _LANGS[lang].get(s)
+            if r: related += f'        <li><a href="{r["slug"]}.html">{r["title"]}</a></li>\n'
+    leia = f'''  <aside class="leia">
+    <h3>{u['also']}</h3>
+    <ul>
+{related}    </ul>
+  </aside>''' if related else ''
+    ld = article_ld(p['slug'], p['title'], p['desc'], p['breadcrumb'], lang)
     return (head(p['title_tag'], p['desc'],
-        f'https://{DOM}/artigos/{p["slug"]}.html', ld, p['title'], p['desc'])
+        f'https://{DOM}{lpref(lang)}/artigos/{p["slug"]}.html', ld, p['title'], p['desc'],
+        lang, art_alternates(p['slug']))
       + f'''<body>
-{NAV}
+{nav(lang)}
 <main class="conteudo">
   <article class="artigo">
-    <nav class="trilha" aria-label="Trilha"><a href="/">Início</a> / <a href="/">Artigos</a> / {p['breadcrumb']}</nav>
+    <nav class="trilha" aria-label="Trilha"><a href="{lpref(lang)}/">{u['home']}</a> / <a href="{lpref(lang)}/">{u['arts']}</a> / {p['breadcrumb']}</nav>
     <span class="artigo-tag">{p['cat']}</span>
     <h1>{p['title']}</h1>
-    <p class="meta"><time datetime="{DATE}">{DATE_H}</time> · {p['readtime']} · Equipe {BRAND}</p>
-    <div class="corpo">
+    <p class="meta"><time datetime="{DATE}">{DATE_H_BY[lang]}</time> · {p['readtime']} · {u['team']} {BRAND}</p>
+{langs_html(p, lang)}    <div class="corpo">
 {p['prose']}
     </div>
-    <section class="perguntas" aria-label="Perguntas frequentes">
-      <h2>Perguntas frequentes</h2>
+    <section class="perguntas" aria-label="{u['faq']}">
+      <h2>{u['faq']}</h2>
 {faq_html(p['faq'])}
     </section>
     <!-- AD-SLOT: espaco reservado pra anuncio pos-conteudo (inserir bloco adsbygoogle quando ativo) -->
+    {share_html(p, lang)}
+    {comments_html(p, lang)}
   </article>
-  <aside class="leia">
-    <h3>Leia também</h3>
-    <ul>
-{related}    </ul>
-  </aside>
+{leia}
 </main>
-{FOOT}''').replace('<script type="application/ld+json"></script>',
+{foot(lang)}''').replace('<script type="application/ld+json"></script>',
       '<script type="application/ld+json">'+faq_ld(p['faq'])+'</script>') \
       .replace('</body>', f'''<script type="application/ld+json">
 {faq_ld(p['faq'])}
   </script>
 </body>''')
 
-# ---------- gerar posts ----------
+# ---------- gerar posts (PT + traducoes disponiveis) ----------
 for p in POSTS:
     open(os.path.join(ROOT,'artigos',p['slug']+'.html'),'w',encoding='utf-8').write(article_page(p))
     print('post:', p['slug'])
+for lg in ('en','es'):
+    for slug, tp in _LANGS[lg].items():
+        open(os.path.join(ROOT,lg,'artigos',slug+'.html'),'w',encoding='utf-8').write(article_page(tp, lg))
+        print(f'post {lg}:', slug)
 
 # ---------- index ----------
 cards = ''
@@ -256,6 +398,51 @@ idx = (head(f'{BRAND} | SaaS e microSaaS em português',
 open(os.path.join(ROOT,'index.html'),'w',encoding='utf-8').write(idx)
 print('index')
 
+# ---------- index por idioma (so os posts traduzidos) ----------
+IDX_TXT = {
+ 'en':{'title':f'{BRAND} | SaaS and microSaaS in English',
+   'desc':'Publication on SaaS and microSaaS systems: fundamentals, metrics, tool selection and software for small businesses.',
+   'tag':'Publication about software','h1':'SaaS and microSaaS, in plain English and no jargon',
+   'sub':'Fundamentals, metrics and how to choose software-as-a-service tools — written for those who use and those who build.'},
+ 'es':{'title':f'{BRAND} | SaaS y microSaaS en español',
+   'desc':'Publicación sobre sistemas SaaS y microSaaS: fundamentos, métricas, elección de herramientas y software para pequeñas empresas.',
+   'tag':'Publicación sobre software','h1':'SaaS y microSaaS, en español y sin jerga',
+   'sub':'Fundamentos, métricas y elección de herramientas de software como servicio — escritos para quien usa y para quien construye.'},
+}
+for lg in ('en','es'):
+    if not _LANGS[lg]: continue
+    t = IDX_TXT[lg]; u = UI[lg]
+    cards_l = ''
+    for slug, tp in _LANGS[lg].items():
+        cards_l += f'''    <li>
+      <article>
+        <a href="artigos/{slug}.html">
+          <span class="lista-cat">{tp['cat']}</span>
+          <h2 class="lista-titulo">{tp['title']}</h2>
+          <span class="lista-desc">{tp['desc']}</span>
+          <time class="lista-data" datetime="{DATE}">{DATE_H_BY[lg]}</time>
+        </a>
+      </article>
+    </li>
+'''
+    alts = [(UI[l]['code'], f'https://{DOM}{lpref(l)}/') for l in ('pt','en','es')]
+    alts.append(('x-default', f'https://{DOM}/'))
+    idx_l = (head(t['title'], t['desc'], f'https://{DOM}/{lg}/', org_ld, lang=lg, alternates=alts)
+      + f'''<body>
+{nav(lg)}
+<main class="conteudo">
+  <header class="manchete">
+    <span class="manchete-tag">{t['tag']}</span>
+    <h1>{t['h1']}</h1>
+    <p>{t['sub']}</p>
+  </header>
+  <ol class="lista">
+{cards_l}  </ol>
+</main>
+{foot(lg)}''')
+    open(os.path.join(ROOT,lg,'index.html'),'w',encoding='utf-8').write(idx_l)
+    print(f'index {lg}')
+
 # ---------- paginas institucionais ----------
 def simple_page(slug, title, desc, body):
     html = (head(f'{title} | {BRAND}', desc, f'https://{DOM}/{slug}.html')
@@ -291,6 +478,30 @@ simple_page('termos','Termos de Uso','Termos de uso do VoipSimples Blog.', '''  
         <p>Citações de produtos e serviços de terceiros são feitas com propósito editorial; a presença de um link não implica endosso nem relação comercial, salvo quando declarado.</p>
         <p>Reprodução de trechos é permitida com atribuição e link pra fonte.</p>'''.format(BRAND))
 
+# ---------- paginas institucionais EN/ES ----------
+try:
+    from _voip_i18n import I18N_PAGES
+except ImportError:
+    I18N_PAGES = {}
+for lg in ('en','es'):
+    for slug, pg in I18N_PAGES.get(lg, {}).items():
+        u = UI[lg]
+        html = (head(pg['title_tag'], pg['desc'], f'https://{DOM}/{lg}/{slug}.html', lang=lg)
+          + f'''<body>
+{nav(lg)}
+<main class="conteudo">
+  <article class="artigo pagina">
+    <nav class="trilha"><a href="/{lg}/">{u['home']}</a> / {pg['title']}</nav>
+    <h1>{pg['title']}</h1>
+    <div class="corpo">
+{pg['body']}
+    </div>
+  </article>
+</main>
+{foot(lg)}''')
+        open(os.path.join(ROOT,lg,slug+'.html'),'w',encoding='utf-8').write(html)
+        print(f'pagina {lg}:', slug)
+
 # ---------- robots / sitemap / feed / llms ----------
 open(os.path.join(ROOT,'robots.txt'),'w',encoding='utf-8').write('''User-agent: *
 Allow: /
@@ -318,10 +529,19 @@ print('ads.txt')
 
 urls = [f'https://{DOM}/'] + [f'https://{DOM}/artigos/{p["slug"]}.html' for p in POSTS] + \
        [f'https://{DOM}/{pg}.html' for pg in ['sobre','contato','privacidade','termos']]
-sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+for lg in ('en','es'):
+    urls += [f'https://{DOM}/{lg}/artigos/{s}.html' for s in _LANGS[lg]] + \
+            [f'https://{DOM}/{lg}/{s}.html' for s in I18N_PAGES.get(lg,{})] + \
+            ([f'https://{DOM}/{lg}/'] if _LANGS[lg] else [])
+sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
 for u in urls:
     pr = '1.0' if u.endswith(DOM+'/') else '0.7'
-    sm += f'  <url>\n    <loc>{u}</loc>\n    <lastmod>{DATE}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>{pr}</priority>\n  </url>\n'
+    alts = ''
+    if '/artigos/' in u:
+        slug = u.rsplit('/',1)[-1].replace('.html','')
+        for code, au in art_alternates(slug):
+            alts += f'    <xhtml:link rel="alternate" hreflang="{code}" href="{au}"/>\n'
+    sm += f'  <url>\n    <loc>{u}</loc>\n{alts}    <lastmod>{DATE}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>{pr}</priority>\n  </url>\n'
 sm += '</urlset>'
 open(os.path.join(ROOT,'sitemap.xml'),'w',encoding='utf-8').write(sm)
 print('sitemap:', len(urls), 'urls')
@@ -350,6 +570,7 @@ feed += '</channel>\n</rss>'
 open(os.path.join(ROOT,'feed.xml'),'w',encoding='utf-8').write(feed)
 print('feed')
 
+_llms_arts = '\n'.join(f'- [{p["title"]}](https://{DOM}/artigos/{p["slug"]}.html): {p["desc"]}' for p in POSTS)
 open(os.path.join(ROOT,'llms.txt'),'w',encoding='utf-8').write(f'''# {BRAND}
 
 > Publicação editorial em português sobre SaaS (Software as a Service) e microSaaS: fundamentos do modelo, métricas (MRR, churn, LTV), escolha de ferramentas e software para pequenos negócios.
@@ -358,6 +579,9 @@ open(os.path.join(ROOT,'llms.txt'),'w',encoding='utf-8').write(f'''# {BRAND}
 - Artigos fundamentais sobre o modelo SaaS e microSaaS
 - Métricas de negócio de software por assinatura
 - Guias de escolha e segurança de SaaS pra empresas
+
+## Artigos
+{_llms_arts}
 
 ## URLs
 - Home: https://{DOM}/

@@ -5,7 +5,7 @@
   <link>https://noticias.voipsimples.com.br/</link>
   <description>SaaS e microSaaS em português — fundamentos, métricas e ferramentas de software para pequenos negócios.</description>
   <language>pt-br</language>
-  <lastBuildDate>Thu, 24 Dec 2026 11:05:32 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 12:38:08 GMT</lastBuildDate>
   <atom:link href="https://noticias.voipsimples.com.br/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>O que é SaaS e por que ele dominou o software</title>
@@ -246,6 +246,166 @@
     <description>Disparo em massa, templates, opt-in: a linha entre o marketing no WhatsApp que a Meta permite e o que ban o número da empresa.</description>
     <pubDate>2026-12-24T12:00:00Z</pubDate>
     <category>Operação</category>
+  </item>
+  <item>
+    <title>O que é pipeline de vendas: o funil que tira a venda da sorte</title>
+    <link>https://noticias.voipsimples.com.br/artigos/pipeline-de-vendas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/pipeline-de-vendas.html</guid>
+    <description>Pipeline de vendas é a lista ordenada de tudo que está em negociação — a diferença entre &quot;vender quando dá&quot; e saber onde cada negócio está.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>O que é NPS: a pergunta única que mede a lealdade do cliente</title>
+    <link>https://noticias.voipsimples.com.br/artigos/nps-o-que-e.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/nps-o-que-e.html</guid>
+    <description>NPS é a métrica de lealdade baseada numa pergunta só: &quot;de 0 a 10, você recomendaria?&quot;. Como calcular e o que o número realmente diz.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Métricas</category>
+  </item>
+  <item>
+    <title>Follow-up de vendas: a arte de retornar sem ser chato</title>
+    <link>https://noticias.voipsimples.com.br/artigos/follow-up-de-vendas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/follow-up-de-vendas.html</guid>
+    <description>A maioria das vendas morre no silêncio depois da proposta. O follow-up bem feito é a diferença entre insistir e relembrar.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>SaaS para clínicas: o que um consultório precisa (e o que é excesso)</title>
+    <link>https://noticias.voipsimples.com.br/artigos/saas-para-clinicas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/saas-para-clinicas.html</guid>
+    <description>Clínica é o nicho que mais precisa de software e o que mais erra escolhendo — o essencial real vs. o que é perfumaria de hospital grande.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Nichos</category>
+  </item>
+  <item>
+    <title>Catálogo no WhatsApp Business: a vitrine que já está no bolso do cliente</title>
+    <link>https://noticias.voipsimples.com.br/artigos/catalogo-whatsapp-business.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/catalogo-whatsapp-business.html</guid>
+    <description>O catálogo do WhatsApp Business mostra produtos dentro da conversa — a loja que o cliente vê sem sair do chat.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>Contrato de SaaS: as 6 cláusulas que merecem leitura antes de assinar</title>
+    <link>https://noticias.voipsimples.com.br/artigos/contratos-saas-o-que-olhar.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/contratos-saas-o-que-olhar.html</guid>
+    <description>Ninguém lê contrato de SaaS — e é onde moram fidelidade, aumento de preço e quem é dono dos seus dados.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Escolha</category>
+  </item>
+  <item>
+    <title>Implementação de SaaS: os primeiros 30 dias que decidem se ele pega</title>
+    <link>https://noticias.voipsimples.com.br/artigos/implementacao-saas-30-dias.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/implementacao-saas-30-dias.html</guid>
+    <description>Software não falha na escolha — falha na adoção. O roteiro dos 30 dias que separam &quot;contratamos&quot; de &quot;usamos&quot;.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>Telefonia empresarial: fixo, VoIP ou celular — o que faz sentido hoje</title>
+    <link>https://noticias.voipsimples.com.br/artigos/telefonia-empresarial.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/telefonia-empresarial.html</guid>
+    <description>O telefone fixo morreu, o celular pessoal não escala e o VoIP ficou barato — o retrato honesto da telefonia de empresa pequena em 2026.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>Número virtual: o telefone da empresa sem telefone nenhum</title>
+    <link>https://noticias.voipsimples.com.br/artigos/numero-virtual-o-que-e.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/numero-virtual-o-que-e.html</guid>
+    <description>Número virtual é um telefone que existe na nuvem — fixo, 0800 ou celular empresarial funcionando sem aparelho dedicado.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>Resposta automática no WhatsApp: o atendimento que não dorme</title>
+    <link>https://noticias.voipsimples.com.br/artigos/resposta-automatica-whatsapp.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/resposta-automatica-whatsapp.html</guid>
+    <description>Cliente que manda mensagem às 23h não espera até amanhã — resposta automática é a camada que segura o atendimento fora de hora.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>CAC: quanto custa conquistar cada cliente (e por que quase ninguém sabe o seu)</title>
+    <link>https://noticias.voipsimples.com.br/artigos/custo-de-aquisicao-cac.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/custo-de-aquisicao-cac.html</guid>
+    <description>CAC é a soma de tudo que você gasta pra ganhar um cliente — a métrica que separa marketing de adivinhação.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Métricas</category>
+  </item>
+  <item>
+    <title>Ferramentas gratuitas para empresa: o que dá pra rodar sem pagar nada</title>
+    <link>https://noticias.voipsimples.com.br/artigos/ferramentas-gratuitas-empresa.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ferramentas-gratuitas-empresa.html</guid>
+    <description>Antes de assinar qualquer SaaS: o arsenal gratuito que resolve 80% da operação pequena — e onde o grátis vira limite.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Escolha</category>
+  </item>
+  <item>
+    <title>IA generativa nos negócios: o que ela faz de verdade (sem hype)</title>
+    <link>https://noticias.voipsimples.com.br/artigos/ia-generativa-negocios.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ia-generativa-negocios.html</guid>
+    <description>Tirando o hype: onde a IA generativa produz resultado real em empresa pequena hoje — e onde ainda é demo bonita.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>Decidir com dados: o mínimo de números que toda empresa deveria olhar</title>
+    <link>https://noticias.voipsimples.com.br/artigos/decidir-com-dados.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/decidir-com-dados.html</guid>
+    <description>&quot;Data-driven&quot; virou jargão de consultoria — mas decidir com 4 números por semana já muda completamente a empresa.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Estratégia</category>
+  </item>
+  <item>
+    <title>Contratar ou automatizar: a conta que decide antes do anúncio de vaga</title>
+    <link>https://noticias.voipsimples.com.br/artigos/contratar-ou-automatizar.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/contratar-ou-automatizar.html</guid>
+    <description>Precisa de mais gente ou de mais sistema? A pergunta certa antes de abrir vaga — e a conta que responde.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Estratégia</category>
+  </item>
+  <item>
+    <title>&quot;Nós vai&quot;: por que Lula quer IA falando português popular — e o ponto técnico que ele tem</title>
+    <link>https://noticias.voipsimples.com.br/artigos/ia-portugues-lula.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ia-portugues-lula.html</guid>
+    <description>A fala viral de Lula — &quot;quero IA falando nós quer, nós vai&quot; — virou meme. Mas por trás tem um problema técnico real que empresas já enfrentam.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Análise</category>
+  </item>
+  <item>
+    <title>Onboarding de clientes: a primeira semana que decide se ele fica</title>
+    <link>https://noticias.voipsimples.com.br/artigos/onboarding-de-clientes.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/onboarding-de-clientes.html</guid>
+    <description>Cliente novo não compra produto — compra resultado. O onboarding é a semana que transforma compra em hábito.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>Atendimento no WhatsApp: as boas práticas que separam profissional de amador</title>
+    <link>https://noticias.voipsimples.com.br/artigos/whatsapp-atendimento-boas-praticas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/whatsapp-atendimento-boas-praticas.html</guid>
+    <description>O cliente julga a empresa pelo WhatsApp: tempo de resposta, tom, organização — o checklist do atendimento que passa confiança.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>Play Store vai enviar a faixa etária dos usuários aos apps em janeiro: a primeira aplicação do ECA Digital</title>
+    <link>https://noticias.voipsimples.com.br/artigos/eca-digital-play-store.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/eca-digital-play-store.html</guid>
+    <description>Play Store vai informar a faixa etária dos usuários aos apps em janeiro — primeira aplicação do ECA Digital. O que muda pra quem tem app.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Tendência</category>
+  </item>
+  <item>
+    <title>Reforma tributária adiada pra março: o que muda pra clínicas, salões e empresas de serviço</title>
+    <link>https://noticias.voipsimples.com.br/artigos/reforma-tributaria-servicos.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/reforma-tributaria-servicos.html</guid>
+    <description>IBS e CBS só começam em 1º de março de 2027. O que muda pra clínicas, salões e empresas de serviço — alíquotas, redutores e como precificar.</description>
+    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <category>Tendência</category>
   </item>
 </channel>
 </rss>
