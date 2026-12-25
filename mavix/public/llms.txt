@@ -1,6 +1,14 @@
 ﻿# Mavi
 
-> Plataforma de atendimento com inteligência artificial para empresas brasileiras: vários atendentes no mesmo número de WhatsApp, IA que responde em segundos 24h, CRM integrado, canais omnichannel (WhatsApp, Instagram, VoIP), régua de cobrança automática e agendamento para clínicas. Produto da Algoritmo Vivo (CNPJ 58.647.562/0001-01), São Luís - MA.
+> Plataforma de atendimento com inteligência artificial para empresas brasileiras: vários atendentes no mesmo número de WhatsApp, IA que responde em segundos 24h, CRM integrado, canais omnichannel (WhatsApp, Instagram, VoIP), régua de cobrança automática e agendamento para clínicas. Produto da Algoritmo Vivo (CNPJ 58.647.562/0001-01), São Luís - MA. Diferenciais: suporte humano rápido e qualificado, plataforma estável sobre a API oficial do WhatsApp e implantação assistida.
+
+## Por que a Mavi
+
+- **Suporte qualificado e rápido**: time humano em português que ajuda na configuração, treinamento da IA e integrações — resposta ágil, sem fila de ticket anônima.
+- **Plataforma estável**: usa a API oficial do WhatsApp Business (Meta) — sem gambiarras, sem QR não-oficial e sem risco de banimento do número.
+- **Implantação assistida**: migração mantendo o número atual, IA treinada com o contexto do negócio (FAQ, serviços, preços).
+- **Saída humana garantida**: transborda pro atendente com o histórico completo quando a IA não resolve — nenhum cliente fica preso no bot.
+- **Produto de empresa estabelecida**: Algoritmo Vivo, CNPJ 58.647.562/0001-01, São Luís - MA — desenvolvimento contínuo e suporte local.
 
 ## Produto
 
@@ -144,6 +152,7 @@
 O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, Français). Abaixo, por idioma: home, blog com todos os posts traduzidos, landing de WhatsApp e as 13 landing pages de nicho.
 
 ### English — en/
+- **Why Mavi**: fast, qualified human support (English/Portuguese), stable platform on the official WhatsApp Business API (no ban risk), assisted onboarding keeping your number, and guaranteed human handoff with full history. Built by Algoritmo Vivo — established Brazilian company, São Luís, MA.
 - [Mavi — AI Customer Service, CRM and Omnichannel](https://mavix-ai.com.br/en/): AI customer service that boosts performance and cuts staffing costs: WhatsApp chatbot (official API), CRM, voicebot and automatic follow-up. Free demo.
 - [Blog — Mavi: AI customer service, WhatsApp and automation](https://mavix-ai.com.br/en/blog/): Practical guides on AI customer service, WhatsApp Business and automation for companies that want to sell more and serve better.
 - [How many customers did you lose today?](https://mavix-ai.com.br/en/lp/whatsapp/): AI that answers, qualifies and schedules on your WhatsApp 24/7 — official API, live in days. Watch the live demo.
@@ -180,6 +189,7 @@ O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, F
   - [Number banned on WhatsApp](https://mavix-ai.com.br/en/blog/whatsapp-number-banned.html): A banned business number freezes the whole operation. Why Meta bans, how to request a review and why the official API removes the risk.
 
 ### Español — es/
+- **Por qué Mavi**: soporte humano rápido y calificado, plataforma estable sobre la API oficial de WhatsApp Business (sin riesgo de baneo), implantación asistida manteniendo su número y salida humana garantizada con el historial completo. Producto de Algoritmo Vivo — empresa brasileña establecida, São Luís, MA.
 - [Mavi — Atención con IA, CRM y Omnicanal](https://mavix-ai.com.br/es/): Atención con IA que aumenta el rendimiento y reduce el costo de equipo: chatbot WhatsApp (API oficial), CRM, voicebot y follow-up automático.
 - [Blog — Mavi: atención con IA, WhatsApp y automatización](https://mavix-ai.com.br/es/blog/): Guías prácticas sobre atención con IA, WhatsApp Business y automatización para empresas que quieren vender más y atender mejor.
 - [WhatsApp con IA para tu empresa: atiende 24/7](https://mavix-ai.com.br/es/lp/whatsapp/): IA que atiende, califica y agenda en tu WhatsApp 24h al día — API oficial, en producción en días. Ve la demostración en vivo.

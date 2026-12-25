@@ -1,6 +1,14 @@
 ﻿# Algoritmo Vivo
 
-> Empresa brasileira de automação com inteligência artificial e sistemas omnichannel, sediada em São Luís - MA. Criadora da Mavi — plataforma de atendimento com IA, CRM e canais unificados (WhatsApp, Instagram, VoIP). Atende clínicas, revendas, escolas, academias, imobiliárias e provedores de internet.
+> Empresa brasileira de automação com inteligência artificial e sistemas omnichannel, sediada em São Luís - MA. Criadora da Mavi — plataforma de atendimento com IA, CRM e canais unificados (WhatsApp, Instagram, VoIP). Atende clínicas, revendas, escolas, academias, imobiliárias e provedores de internet. Diferenciais: suporte humano rápido e qualificado, plataforma estável sobre a API oficial do WhatsApp e implantação assistida.
+
+## Por que a Algoritmo Vivo
+
+- **Suporte qualificado e rápido**: atendimento humano em português, com especialistas que conhecem automação e integração — não apenas um chatbot de help desk.
+- **Plataforma estável**: roda sobre a API oficial do WhatsApp (Meta) — sem gambiarras, sem QR não-oficial e sem risco de banimento do número.
+- **Implantação assistida**: migração e configuração acompanhadas, mantendo o número existente do cliente.
+- **Empresa estabelecida**: CNPJ ativo, sede em São Luís - MA, produto próprio (Mavi) com desenvolvimento contínuo.
+- **Atendimento consultivo**: diagnóstico do fluxo de atendimento antes de propor automação — indica quando o app gratuito basta e quando vale a API.
 
 ## Produto principal
 
@@ -124,6 +132,7 @@
 
 ### English
 
+- **Why Algoritmo Vivo**: fast, qualified human support (in English or Portuguese), stable platform built on the official WhatsApp API (no ban risk), and assisted onboarding keeping your existing number. Established Brazilian company — São Luís, MA.
 - [Algoritmo Vivo — AI Automation & Omnichannel Systems](https://algoritmovivo.com.br/en/): AI automations, omnichannel systems and integration with any ERP or clinic system. Creators of Mavix. São Luís-MA, Brazil — serving companies worldwide.
 - [Blog](https://algoritmovivo.com.br/en/blog/): Practical guides on AI automation, WhatsApp chatbots, voicebots and systems integration for businesses. By the people who build it — Algoritmo Vivo.
 - [Mavix Live](https://algoritmovivo.com.br/en/live/): Creator, donor and live-sales rankings, alerts the moment a talent goes live, and a real-time events API.
@@ -208,6 +217,7 @@ LPs — WhatsApp AI:
 
 ### Español
 
+- **Por qué Algoritmo Vivo**: soporte humano rápido y calificado, plataforma estable sobre la API oficial de WhatsApp (sin riesgo de baneo) e implantación asistida manteniendo el número actual. Empresa brasileña establecida — São Luís, MA.
 - [Algoritmo Vivo — Automatización con IA y Sistemas Omnicanal](https://algoritmovivo.com.br/es/): Automatizaciones con IA, sistemas omnicanal e integración con cualquier ERP o sistema de clínicas. Creadores de Mavix.
 - [Blog](https://algoritmovivo.com.br/es/blog/): Guías prácticas sobre automatización con IA, chatbot para WhatsApp, voicebot e integración de sistemas para empresas.
 - [Mavix Live](https://algoritmovivo.com.br/es/live/): Rankings de creadores, donadores y ventas en vivo, alertas cuando el talento entra en vivo y API de eventos en tiempo real.
