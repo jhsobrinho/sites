@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IA para tiendas de mascotas | Algoritmo Vivo</title>
+  <meta name="description" content="Agendamiento de baño, recordatorio de vacuna y paquete, alimento acabando — la IA mantiene la tienda de mascotas vendiendo mientras cuidas…" />
+  <link rel="canonical" href="https://algoritmovivo.com.br/es/blog/ia-para-tiendas-de-mascotas.html" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0ea9de" />
+  <link rel="icon" type="image/png" sizes="48x48" href="../../assets/img/favicon-48.png" /><link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Algoritmo Vivo" />
+  <meta property="og:title" content="IA para tiendas de mascotas" />
+  <meta property="og:description" content="Agendamiento de baño, recordatorio de vacuna y paquete, alimento acabando — la IA mantiene la tienda de mascotas vendiendo mientras cuidas…" />
+  <meta property="og:url" content="https://algoritmovivo.com.br/es/blog/ia-para-tiendas-de-mascotas.html" />
+  <meta property="og:image" content="https://algoritmovivo.com.br/assets/img/og/blog-ia-para-petshops.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="IA para tiendas de mascotas" />
+  <meta name="twitter:description" content="Agendamiento de baño, recordatorio de vacuna y paquete, alimento acabando — la IA mantiene la tienda de mascotas vendiendo mientras cuidas…" />
+  <meta name="twitter:image" content="https://algoritmovivo.com.br/assets/img/og/blog-ia-para-petshops.png" />
+  <link rel="preload" href="../../assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link href="../../assets/css/fonts.css" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Blog Algoritmo Vivo" href="https://algoritmovivo.com.br/blog/feed.xml" />
+  <link rel="stylesheet" href="../../assets/css/style.min.css?v=20261220" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://algoritmovivo.com.br/es/blog/ia-para-tiendas-de-mascotas.html#article",
+        "headline": "IA para tiendas de mascotas",
+        "description": "Agendamiento de baño, recordatorio de vacuna y paquete, alimento acabando — la IA mantiene la tienda de mascotas vendiendo mientras cuidas…",
+        "datePublished": "2026-12-19",
+        "dateModified": "2026-12-19",
+        "inLanguage": "es",
+        "author": { "@id": "https://algoritmovivo.com.br/#organization" },
+        "publisher": { "@id": "https://algoritmovivo.com.br/#organization" },
+        "mainEntityOfPage": "https://algoritmovivo.com.br/es/blog/ia-para-tiendas-de-mascotas.html",
+        "image": "https://algoritmovivo.com.br/assets/img/og/blog-ia-para-petshops.png"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://algoritmovivo.com.br/es/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://algoritmovivo.com.br/es/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "IA para tiendas de mascotas", "item": "https://algoritmovivo.com.br/es/blog/ia-para-tiendas-de-mascotas.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/ia-para-petshops.html" />
+  <link rel="alternate" hreflang="en" href="https://algoritmovivo.com.br/en/blog/ai-for-pet-shops.html" />
+  <link rel="alternate" hreflang="es" href="https://algoritmovivo.com.br/es/blog/ia-para-tiendas-de-mascotas.html" />
+  <link rel="alternate" hreflang="it" href="https://algoritmovivo.com.br/it/blog/ia-per-pet-shop.html" />
+  <link rel="alternate" hreflang="pt-PT" href="https://algoritmovivo.com.br/pt/blog/ia-para-petshops.html" />
+  <link rel="alternate" hreflang="fr" href="https://algoritmovivo.com.br/fr/blog/ia-pour-animaleries.html" />
+  <link rel="alternate" hreflang="x-default" href="https://algoritmovivo.com.br/blog/ia-para-petshops.html" />
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="../../" class="brand" aria-label="Algoritmo Vivo — inicio" title="Algoritmo Vivo — inicio">
+        <img src="../../assets/img/logo.png" alt="Logo de Algoritmo Vivo" class="brand__logo" width="44" height="44" />
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="../../#solucoes" class="nav__link">Soluciones</a></li>
+          <li><a href="/es/blog/" class="nav__link">Blog</a></li>
+          <li><a href="../../#faq" class="nav__link">Dudas</a></li>
+          <li><a href="../../#contato" class="nav__link">Contacto</a></li>
+        </ul>
+        <a href="../../#contato" class="btn btn--primary nav__cta">Hable con nosotros</a> <span class="nav__lang"><a href="/" hreflang="pt-BR" title="Portugués" aria-label="Portugués">🇧🇷</a><a href="/en/blog/ai-for-pet-shops.html" hreflang="en" title="English" aria-label="English">🇺🇸</a><b title="Español">🇪🇸</b><a href="/it/blog/ia-per-pet-shop.html" hreflang="it" title="Italiano" aria-label="Italiano">🇮🇹</a><a href="/pt/blog/ia-para-petshops.html" hreflang="pt-PT" title="Portugués (PT)" aria-label="Portugués (PT)">🇵🇹</a><a href="/fr/blog/ia-pour-animaleries.html" hreflang="fr" title="Français" aria-label="Français">🇫🇷</a></span>
+      </nav>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container page-head__inner">
+        <nav class="breadcrumb" aria-label="Miga de pan">
+          <a href="../../">Inicio</a>
+          <span class="sep">/</span>
+          <a href="./">Blog</a>
+          <span class="sep">/</span>
+          <span class="current">IA para tiendas de mascotas</span>
+        </nav>
+        <h1>IA para tiendas de mascotas: baño, peluquería y venta recurrente en automático</h1>
+        <div class="article-meta">
+          <time datetime="2026-12-19">19 de diciembre de 2026</time>
+          <span>5 min de lectura</span>
+        </div>
+      </div>
+    </section>
+
+    <article class="container article-body">
+      <p>La tienda de mascotas tiene dos negocios en uno: servicio (baño, peluquería, veterinario) y retail (alimento, accesorios). La IA atiende los dos lados — agenda servicio y recuerda recompra, sin que nadie pare a tipear.</p>
+
+      <h2>Qué hace la IA por la tienda de mascotas</h2>
+      <ul>
+        <li><b>Agenda de baño y peluquería:</b> horarios ofrecidos y confirmados directo en la conversación de WhatsApp.</li>
+        <li><b>Recordatorios de ciclo:</b> vacuna, desparasitante, retoque de peluquería — aviso automático en la fecha correcta.</li>
+        <li><b>Recompra de alimento:</b> "el alimento de Thor debe estar acabando" — la IA recuerda antes de que el cliente recuerde.</li>
+        <li><b>Taxi dog:</b> recogida y entrega agendadas en la conversación.</li>
+        <li><b>Dudas respondidas:</b> precio por tamaño, paquetes, horario de funcionamiento — sin sacar a nadie del baño.</li>
+      </ul>
+
+      <h2>Por qué la mascota recurrente vale más</h2>
+      <p>La mascota que vuelve todo mes a bañarse es ingreso previsible. La IA transforma esa recurrencia en flujo automático: recuerda, agenda, confirma — y el cliente ni necesita pensar. Quien desaparece de la agenda recibe follow-up antes de volverse ex-cliente.</p>
+      <p>Armamos el flujo en <a href="../../solucoes/whatsapp-chatbot.html">API oficial de WhatsApp</a>. <a href="../../#contato">Ver la IA en tu tienda de mascotas →</a></p>
+      <aside style="margin-top:36px; padding:18px 20px; border-left:3px solid var(--teal); background:var(--paper-soft); border-radius:12px;">
+        <p style="margin:0; font-size:14px; color:var(--muted);"><b style="color:var(--ink)">Sobre Algoritmo Vivo</b> — empresa especializada en automatizaciones con IA y sistemas omnicanal, creadora de la plataforma Mavix. De São Luís - MA, Brasil, para el mundo. Deje de perder clientes.</p>
+      </aside>
+      <h2>Preguntas frecuentes</h2>
+      <section class="faq">
+      <details class="faq__item">
+        <summary>¿Qué automatiza la IA en una tienda de mascotas?</summary>
+        <p>Agendamiento de baño y peluquería, recordatorio de retorno de la mascota, aviso de vacuna próxima, pedido de alimento recurrente y respuesta a precio y horario — la agenda se llena sin que el equipo pare a atender teléfono.</p>
+      </details>
+      <details class="faq__item">
+        <summary>¿La IA le recuerda al cliente volver?</summary>
+        <p>Recuerda — baño cada X semanas, antipulgas mensual, alimento que está acabando. La recompra sale en el timing correcto, en el canal que el dueño abre, con un toque para agendar.</p>
+      </details>
+      <details class="faq__item">
+        <summary>¿Funciona para tienda de mascotas con agenda en cuaderno?</summary>
+        <p>Funciona — y es el salto mayor: la agenda se vuelve digital en la implantación, el cliente agenda solo en los horarios libres y la confirmación automática acaba con el '¿será que viene?'</p>
+      </details>
+      <details class="faq__item">
+        <summary>¿El cliente necesita descargar aplicación?</summary>
+        <p>No — todo sucede en el WhatsApp que ya usa. Agendar, confirmar, reprogramar y comprar alimento quedan a un mensaje de distancia.</p>
+      </details>
+      </section>
+    </article>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <aside class="servico-cta">
+          <p>Mascota recurrente, <b>agenda rodando sola</b>.</p>
+          <a href="../../lp/whatsapp/" class="btn btn--primary btn--lg">Automatizar mi tienda de mascotas</a>
+        </aside>
+                        <nav class="related">
+          <a class="related__link" href="ia-para-estetica-y-salones.html"><b>Estética y salones</b><small>Ciclo de retorno igual</small></a>
+          <a class="related__link" href="ia-reduccion-costos-personal.html"><b>Reducción de costos</b><small>Recepción sin costo extra</small></a>
+          <a class="related__link" href="crm-integrado-embudo-ventas.html"><b>CRM integrado</b><small>Follow-up que no olvida</small></a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="../../assets/img/logo.png" alt="Logo de Algoritmo Vivo" class="footer__logo" width="44" height="44" loading="lazy" decoding="async" />
+        <p>Empresa especializada en automatizaciones con IA y sistemas omnicanal. Creadora de la plataforma Mavix.</p>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Soluciones</strong>
+        <a href="../../solucoes/whatsapp-chatbot.html">Chatbot de WhatsApp</a>
+        <a href="../../solucoes/agentes-de-ia.html">Agentes de IA</a>
+        <a href="../../solucoes/voicebot.html">Voicebot</a>
+        <a href="../../solucoes/integracao-erp.html">Integración ERP</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Empresa</strong>
+        <a href="/es/blog/">Blog</a>
+        <a href="../../#o-que-fazemos">Qué hacemos</a>
+        <a href="../../#contato">Contacto</a>
+        <a href="../../privacidade.html">Privacidad</a>
+        <a href="../../calculadora.html">Calculadora</a>
+        <a href="../../live/">Mavix Live</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Herramientas</strong>
+        <a href="../../ferramentas/gerador-de-link-whatsapp/">Generador de link WhatsApp</a>
+        <a href="../../ferramentas/gerador-de-qr-code-whatsapp/">Generador de QR code</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-cobranca/">Mensaje de cobranza</a>
+        <a href="../../ferramentas/mensagens-prontas-whatsapp/">Mensajes listos</a>
+        <a href="../../ferramentas/gerador-de-mensagem-de-confirmacao/">Confirmación de cita</a>
+        <a href="../../ferramentas/calculadora-de-inadimplencia/">Calculadora de morosidad</a>
+      </div>
+      <div class="footer__col">
+        <strong class="footer__col-title">Contacto</strong>
+        <a href="mailto:contato@algoritmovivo.com.br">contato@algoritmovivo.com.br</a>
+        <a href="https://wa.me/5598996157203" target="_blank" rel="noopener">+55 (98) 99615-7203</a>
+        <a href="https://www.instagram.com/mavixtecnologia/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <div class="container footer__bar-inner">
+        <span>© 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01</span>
+        <span class="footer__nap">Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
+          <span>Hecho con 💚 en São Luís - MA, Brasil</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5598996157203" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Hablar por WhatsApp" title="Hablar por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.1.2-.1.3-.3.5-.2.2-.4.4-.5.5-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.3.4-.3.7-.2.3.1 1.7.8 2 1 .3.2.5.3.6.4.1.2.1.8-.1 1.4z"/></svg>
+  </a>
+
+  <div class="cookie-banner" id="cookie-banner" hidden>
+    <div class="cookie-banner__inner">
+      <p>🍪 Usamos cookies para medir accesos y mejorar el sitio. Ver nuestra <a href="../../privacidade.html">Política de Privacidad</a>.</p>
+      <div class="cookie-banner__actions">
+        <button class="btn btn--ghost" id="cookie-reject">Rechazar</button>
+        <button class="btn btn--primary" id="cookie-accept">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"4EchFnQuSPkStQP58Qtx2H",debug:false});</script>
+  <script>
+    window.MAVI_TRACKING = { gtmId: '', ga4Id: 'G-3VN01CWXJ0' };
+  </script>
+  <script src="../../assets/js/tracking.min.js?v=20261220" defer></script>
+  <script src="../../assets/js/cookies.min.js?v=20261220" defer></script>
+  <script src="../../assets/js/main.min.js?v=20261221" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué automatiza la IA en una tienda de mascotas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Agendamiento de baño y peluquería, recordatorio de retorno de la mascota, aviso de vacuna próxima, pedido de alimento recurrente y respuesta a precio y horario — la agenda se llena sin que el equipo pare a atender teléfono."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿La IA le recuerda al cliente volver?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Recuerda — baño cada X semanas, antipulgas mensual, alimento que está acabando. La recompra sale en el timing correcto, en el canal que el dueño abre, con un toque para agendar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Funciona para tienda de mascotas con agenda en cuaderno?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Funciona — y es el salto mayor: la agenda se vuelve digital en la implantación, el cliente agenda solo en los horarios libres y la confirmación automática acaba con el '¿será que viene?'"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿El cliente necesita descargar aplicación?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No — todo sucede en el WhatsApp que ya usa. Agendar, confirmar, reprogramar y comprar alimento quedan a un mensaje de distancia."
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>

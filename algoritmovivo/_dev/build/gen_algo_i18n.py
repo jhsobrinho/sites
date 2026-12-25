@@ -23,9 +23,37 @@ from algo_chrome import ACHROME_T, loc_date, loc_readtime
 POST_T, META_T, AHOME_T = {}, {}, {}
 for _f in sorted(glob.glob(os.path.join(HERE, "algo_i18n_p_*.py"))):
     _mod = __import__(os.path.basename(_f)[:-3])
-    POST_T.update(getattr(_mod, "POST_T", {}))
+    for _k, _v in getattr(_mod, "POST_T", {}).items():
+        POST_T.setdefault(_k, {}).update(_v)
     META_T.update(getattr(_mod, "META_T", {}))
     AHOME_T.update(getattr(_mod, "HOME_T", {}))
+
+# excerpts dos cards (blog index + relacionados) = meta description do post PT
+def _noq(d):
+    return {l2: v2.replace('"', "'") for l2, v2 in d.items()}
+META_FLAT = {}
+for _slug, _meta in META_T.items():
+    if "desc" not in _meta:
+        continue
+    try:
+        _h = io.open(os.path.join(MV, "blog", _slug + ".html"), encoding="utf-8").read()
+        _m = re.search(r'name="description" content="([^"]*)"', _h)
+        if _m:
+            _d = _noq(_meta["desc"])
+            META_FLAT[_m.group(1)] = _d
+            META_FLAT[_m.group(1).replace("&quot;", '"').replace("&eacute;", "é")] = _d
+    except OSError:
+        pass
+# excerpt proprio do card no blog/index (pode diferir da meta desc)
+import html as _htmllib
+try:
+    _idx = io.open(os.path.join(MV, "blog", "index.html"), encoding="utf-8").read()
+    for _m2 in re.finditer(r'href="([a-z0-9-]+)\.html"[^>]*>.*?<p>(.*?)</p>', _idx, re.S):
+        _s, _exc = _m2.group(1), _htmllib.unescape(_m2.group(2).strip())
+        if _s in META_T and "desc" in META_T[_s]:
+            META_FLAT[_exc] = _noq(META_T[_s]["desc"])
+except OSError:
+    pass
 
 # slugs dos 3 posts que ja existem traduzidos (feitos a mao)
 SLUGS = {
@@ -128,11 +156,12 @@ def build_post(slug, loc):
     h = io.open(os.path.join(MV, "blog", slug + ".html"), encoding="utf-8").read()
     h = _strip(h)
     h = h.replace('<html lang="pt-BR"', '<html lang="' + L["lang"] + '"')
+    desc_attr = META_T[slug]["desc"][loc].replace('"', "'")
     h = re.sub(r'name="description" content="[^"]*"',
-               'name="description" content="' + META_T[slug]["desc"][loc] + '"', h, count=1)
+               'name="description" content="' + desc_attr + '"', h, count=1)
     for attr in ("og:description", "twitter:description"):
         h = re.sub(attr + r'" content="[^"]*"',
-                   attr + '" content="' + META_T[slug]["desc"][loc] + '"', h, count=1)
+                   attr + '" content="' + desc_attr + '"', h, count=1)
     for attr in ("og:title", "twitter:title"):
         h = re.sub(attr + r'" content="[^"]*"',
                    attr + '" content="' + t["title"][loc] + '"', h, count=1)
@@ -168,7 +197,7 @@ def build_post(slug, loc):
     h = h.replace('"item": "%s/blog/"' % SITE, '"item": "%s/%s/blog/"' % (SITE, loc))
     h = h.replace('"inLanguage": "pt-BR"', '"inLanguage": "%s"' % L["lang"])
     h = _switch(h, loc, lambda l2: post_url(slug, l2))
-    h = _t(h, [ACHROME_T] + [t2 for t2 in POST_T.values()], loc)
+    h = _t(h, [ACHROME_T, META_FLAT] + [t2 for t2 in POST_T.values()], loc)
     # data + leitura localizadas
     if "date" in t:
         h = re.sub(r'>\s*\d+ de \w+ de \d+\s*<', '>' + loc_date(t["date"], loc) + '<', h, count=1)
@@ -209,7 +238,7 @@ def build_blog_index(loc):
             # cards: href="slug-pt.html" -> slug loc
             h = h.replace('href="/%s/blog/"' % loc, 'href="/%s/blog/"' % loc)  # noop safety
     h = _switch(h, loc, lambda l2: "/%s/blog/" % l2)
-    h = _t(h, [ACHROME_T] + [t for t in POST_T.values()], loc)
+    h = _t(h, [ACHROME_T, META_FLAT] + [t2 for t2 in POST_T.values()], loc)
     h = h.replace('"item": "%s/"' % SITE, '"item": "%s/%s/"' % (SITE, loc))
     h = h.replace('"item": "%s/blog/"' % SITE, '"item": "%s/%s/blog/"' % (SITE, loc))
     d = os.path.join(MV, loc, "blog")
@@ -278,7 +307,7 @@ def patch_page(f, target_fn, cluster_path=None):
     h = _switch(h, loc, target_fn)
     if loc != "pt-BR":
         # traduz leftovers de chrome (ferramentas, cards) nas paginas i18n antigas
-        h = _t(h, [ACHROME_T] + [t2 for t2 in POST_T.values()], loc)
+        h = _t(h, [ACHROME_T, META_FLAT] + [t2 for t2 in POST_T.values()], loc)
     if loc == "pt":
         h = pt_pt_fix(h)
     if cluster_path is not None:
@@ -305,9 +334,10 @@ if __name__ == "__main__":
             if loc in t["slug"]:
                 build_post(slug, loc)
                 NEW_URLS.append("/%s/blog/%s.html" % (loc, t["slug"][loc]))
-    # 2) fr blog index + home
-    build_blog_index("fr")
-    NEW_URLS.append("/fr/blog/")
+    # 2) blog index nos 5 idiomas + home fr
+    for loc in ORDER:
+        build_blog_index(loc)
+        NEW_URLS.append("/%s/blog/" % loc)
     build_home("fr")
     NEW_URLS.append("/fr/")
     # 3) patch: switcher+hreflang com fr em TODAS as paginas existentes

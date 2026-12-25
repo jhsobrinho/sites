@@ -254,3 +254,41 @@ def loc_date(pt_date, loc):
 def loc_readtime(pt_rt, loc):
     n = __import__("re").match(r"(\d+)", pt_rt).group(1)
     return DATEMETA[loc]["rt"].format(n=n)
+
+
+# tags dos cards do blog index (categorias)
+ACHROME_T.update({
+ "Academias": {"en":"Gyms","es":"Gimnasios","it":"Palestre","pt":"Ginásios","fr":"Salles de sport"},
+ "Advocacia": {"en":"Law","es":"Abogacía","it":"Avvocatura","pt":"Advocacia","fr":"Avocats"},
+ "Assistência técnica": {"en":"Repair services","es":"Servicio técnico","it":"Assistenza tecnica","pt":"Assistência técnica","fr":"SAV"},
+ "Autopeças": {"en":"Auto parts","es":"Autopartes","it":"Ricambi auto","pt":"Autopeças","fr":"Pièces auto"},
+ "Brasil": {"en":"Brazil","es":"Brasil","it":"Brasile","pt":"Brasil","fr":"Brésil"},
+ "Clínicas": {"en":"Clinics","es":"Clínicas","it":"Cliniche","pt":"Clínicas","fr":"Cliniques"},
+ "Cobrança": {"en":"Collections","es":"Cobranza","it":"Incassi","pt":"Cobrança","fr":"Encaissements"},
+ "Contabilidade": {"en":"Accounting","es":"Contabilidad","it":"Contabilità","pt":"Contabilidade","fr":"Comptabilité"},
+ "Custos": {"en":"Costs","es":"Costos","it":"Costi","pt":"Custos","fr":"Coûts"},
+ "Delivery": {"en":"Delivery","es":"Delivery","it":"Consegna","pt":"Delivery","fr":"Livraison"},
+ "Dentistas": {"en":"Dentists","es":"Dentistas","it":"Dentisti","pt":"Dentistas","fr":"Dentistes"},
+ "Educação": {"en":"Education","es":"Educación","it":"Istruzione","pt":"Educação","fr":"Éducation"},
+ "Estratégia": {"en":"Strategy","es":"Estrategia","it":"Strategia","pt":"Estratégia","fr":"Stratégie"},
+ "Estética": {"en":"Beauty","es":"Estética","it":"Estetica","pt":"Estética","fr":"Esthétique"},
+ "Food &amp; Varejo": {"en":"Food &amp; Retail","es":"Food &amp; Retail","it":"Food &amp; Retail","pt":"Food &amp; Varejo","fr":"Food &amp; Retail"},
+ "Guia": {"en":"Guide","es":"Guía","it":"Guida","pt":"Guia","fr":"Guide"},
+ "Imobiliárias": {"en":"Real estate","es":"Inmobiliarias","it":"Immobiliari","pt":"Imobiliárias","fr":"Immobilier"},
+ "Imobiliário": {"en":"Real estate","es":"Inmobiliario","it":"Immobiliare","pt":"Imobiliário","fr":"Immobilier"},
+ "Integrações": {"en":"Integrations","es":"Integraciones","it":"Integrazioni","pt":"Integrações","fr":"Intégrations"},
+ "Inteligência Artificial": {"en":"Artificial Intelligence","es":"Inteligencia Artificial","it":"Intelligenza Artificiale","pt":"Inteligência Artificial","fr":"Intelligence Artificielle"},
+ "Nichos": {"en":"Niches","es":"Nichos","it":"Niches","pt":"Nichos","fr":"Niches"},
+ "Oficinas": {"en":"Repair shops","es":"Talleres","it":"Officine","pt":"Oficinas","fr":"Garages"},
+ "Omnichannel": {"en":"Omnichannel","es":"Omnicanal","it":"Omnichannel","pt":"Omnichannel","fr":"Omnicanal"},
+ "Operação": {"en":"Operations","es":"Operación","it":"Operazioni","pt":"Operação","fr":"Opérations"},
+ "Petshops": {"en":"Pet shops","es":"Tiendas de mascotas","it":"Pet shop","pt":"Petshops","fr":"Animaleries"},
+ "Preço": {"en":"Pricing","es":"Precio","it":"Prezzo","pt":"Preço","fr":"Prix"},
+ "Produto": {"en":"Product","es":"Producto","it":"Prodotto","pt":"Produto","fr":"Produit"},
+ "Segurança": {"en":"Security","es":"Seguridad","it":"Sicurezza","pt":"Segurança","fr":"Sécurité"},
+ "Seguros": {"en":"Insurance","es":"Seguros","it":"Assicurazioni","pt":"Seguros","fr":"Assurances"},
+ "Telefonia": {"en":"Telephony","es":"Telefonía","it":"Telefonia","pt":"Telefonia","fr":"Téléphonie"},
+ "Vendas": {"en":"Sales","es":"Ventas","it":"Vendite","pt":"Vendas","fr":"Ventes"},
+ "Veterinárias": {"en":"Vet clinics","es":"Veterinarias","it":"Veterinarie","pt":"Veterinárias","fr":"Vétérinaires"},
+ "Veículos": {"en":"Vehicles","es":"Vehículos","it":"Veicoli","pt":"Veículos","fr":"Véhicules"},
+})

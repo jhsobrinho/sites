@@ -1,0 +1,1026 @@
+##### ia-para-academias
+TITLE: IA para academias | Algoritmo Vivo
+DESC: Lead perguntando plano às 22h, aluno sumido há 30 dias, renovação esquecida — a IA trabalha os três e a recepção não sobrecarrega.
+DATE: 19 de dezembro de 2026 | RT: 5 min
+  K: Consegue — a régua de reativação dispara conversa para quem faltou X dias, com gancho certo (novo horário, avaliação gratuita, plano de retorno). Custa quase zero e resgata receita que seria perda.
+  K: Academia perde dinheiro em três pontos: o lead que perguntou plano e não teve resposta, o aluno que sumiu sem cancelar, e a renovação que passou despercebida. A IA trabalha os três automaticamente.
+  K: Tem — e é a diferença: boa parte dos interessados pesquisa academia à noite. Quem responde na hora agenda a visita experimental; quem responde de manhã compete com a academia que já respondeu.
+  K: Captação de lead (resposta instantânea a interessado), resgate de aluno sumido, lembrete de renovação e vencimento, informações de horário e plano, e triagem para o time comercial.
+  K: Reativar um aluno inativo custa muito menos que conquistar um novo. Com a IA fazendo o follow-up sistemático, a academia segura a base e cresce sem dobrar a recepção.
+  K: É o caso ideal: equipe enxuta, recepção que não dá conta de WhatsApp + telefone + balcão, e margem que não permite contratar mais gente para atender lead.
+  K: o lead que pergunta preço às 22h recebe tabela, diferenciais e convite pra aula experimental — na hora.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: horário de feriado, aula extra, manutenção de aparelho — com confirmação de leitura.
+  K: aluno com 15–30 dias sem check-in recebe contato de reativação automático.
+  K: plano vencendo? A IA avisa antes e oferece a renovação na conversa.
+  K: IA para academias: matrícula, renovação e aluno que sumiu
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: A IA consegue recuperar aluno que parou de treinar?
+  K: tour e aula experimental marcados na conversa.
+  K: O lead que chega de madrugada tem resposta?
+  K: Funciona para academia de bairro pequena?
+  K: O que a IA automatiza numa academia?
+  K: IA para academias | Algoritmo Vivo
+  K: Retenção vale mais que matrícula
+  K: Automatizar minha academia
+  K: O que a IA faz na academia
+  K: Ver a IA na sua academia →
+  K: Configuramos os fluxos no
+  K: Agendamento de visita:
+  K: Sem risco de bloqueio
+  K: Renovação lembrada:
+  K: Resgate de inativo:
+  K: menos cancelamento
+  K: Redução de custos
+  K: IA para academias
+  K: Mais matrícula,
+  K: Recepção enxuta
+  K: Captação 24/7:
+  K: Comunicados:
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-assistencias-tecnicas
+TITLE: IA para assistências técnicas | Algoritmo Vivo
+DESC: Assistência técnica com IA: status da ordem de serviço, orçamento aprovado no chat e retorno de garantia — tudo no WhatsApp, sem atendente parado.
+DATE: 23 de dezembro de 2026 | RT: 5 min
+  K: Assistência técnica vive de indicação — e indicação nasce de cliente bem informado. Quando cada etapa vira mensagem automática ("recebemos", "em diagnóstico", "aguardando peça", "pronto pra retirada"), a ansiedade do cliente some e a percepção de profissionalismo dispara. É o atendimento que uma assistência pequena nunca conseguiria manter com humano — e que agora custa menos que um atendente.
+  K: O fluxo clássico: diagnóstico → orçamento → cliente que não responde → aparelho parado ocupando prateleira. Com a IA, o orçamento sai com foto e explicação, o cliente recebe follow-up automático se não responder em 24h, e o "pode fazer" volta documentado. Aparelho liberado na hora, não na semana.
+  K: Resolve a parte automática: envia o orçamento, faz follow-up em 24h e 72h, e registra a aprovação ou recusa. O que antes parava semanas na prateleira hoje destrava em dias — e aparelho parado vira aparelho entregue.
+  K: Sim — conectada ao sistema ou planilha de OS, ela responde o status real de cada aparelho. O técnico só atualiza a etapa; o cliente pergunta e recebe a resposta na hora, a qualquer horário.
+  K: Funciona — o cliente informa o número da OS anterior ou o telefone, a IA puxa o histórico, verifica o prazo de garantia e já direciona o caso certo, sem repetir a triagem inteira.
+  K: Não — uma planilha de ordens de serviço já é base suficiente pra status automático. Se você usa sistema de assistência, a IA integra com ele direto, sem troca de ferramenta.
+  K: . Cada resposta custa minutos de um técnico que deveria estar consertando. A IA responde essa pergunta sozinha — e ainda transforma orçamento e garantia em fluxo automático.
+  K: Celular, notebook, TV, eletrodoméstico — o balcão da assistência técnica vive de uma única pergunta repetida 40 vezes por dia:
+  K: O cliente não quer conversa — quer status. Com a IA ligada às suas ordens de serviço, ele pergunta e recebe na hora:
+  K: Sem "deixa eu perguntar pro técnico", sem espera, sem telefone tocando no meio de uma solda.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: o cliente com defeito recorrente é direcionado à garantia sem nova triagem
+  K: IA para assistências técnicas: "ficou pronto?" respondido sozinho
+  K: "Seu notebook está em teste final, retirada a partir de amanhã."
+  K: o sistema dispara "pode retirar" no momento em que a OS fecha
+  K: o cliente consulta quando quiser, de madrugada inclusive
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: A pergunta que domina o WhatsApp da assistência
+  K: IA para assistências técnicas | Algoritmo Vivo
+  K: Cliente não responde orçamento — a IA resolve?
+  K: A IA consegue consultar a ordem de serviço?
+  K: Preciso de sistema de gestão pra usar?
+  K: com follow-up e registro do aceite
+  K: Funciona pra retorno de garantia?
+  K: Orçamento que não trava a bancada
+  K: Automatizar minha assistência
+  K: Status e orçamento no auto
+  K: Conecta no que você já usa
+  K: Aprovação de orçamento:
+  K: O detalhe que fideliza
+  K: "e aí, ficou pronto?"
+  K: Follow-up em 3 toques
+  K: IA para assistências
+  K: Garantia e retorno:
+  K: respondido sozinho
+  K: O que a IA resolve
+  K: Status de reparo:
+  K: Aviso de pronto:
+  K: "Ficou pronto?"
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: Oficinas
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-autopecas
+TITLE: IA para autopeças | Algoritmo Vivo
+DESC: O cliente de autopeças quer resposta rápida: tem a peça, quanto custa, entrega quando. A IA responde na hora e o balcão não para.
+DATE: 19 de dezembro de 2026 | RT: 5 min
+  K: Quem liga pra autopeças quer três respostas: tem a peça, quanto custa, quanto tempo pra entregar. Se o balcão está cheio e o WhatsApp esperando, o cliente chama o concorrente. A IA responde tudo na hora.
+  K: Responde consultando — a integração lê o estoque real na hora: código, fabricante, preço e disponibilidade. Sem integração, a IA coleta os dados da peça e escala para o vendedor com tudo organizado.
+  K: Perguntando marca, modelo, ano e motor, e cruzando com a aplicação cadastrada. O erro de fitment — devolução mais cara da autopeças — cai quando a confirmação sai do catálogo e não da memória.
+  K: Fecha: preço, forma de pagamento, entrega ou retirada — e dispara o pedido para o vendedor executar. O humano entra em negociação e exceção, não em digitar 'sim, temos' o dia inteiro.
+  K: É o principal ganho: quem pesquisa peça à noite ou domingo recebe resposta imediata e já deixa a venda encaminhada — em vez de ligar segunda para a primeira autopeças que atender.
+  K: A IA filtra o volume repetitivo e o vendedor entra só quando o pedido já está mastigado — peça certa, carro certo, cliente pronto. Integra com o estoque do seu sistema via
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: nome, código, aplicação — a IA responde disponibilidade e preço com base no seu catálogo.
+  K: modelo, ano, motorização levantados antes do vendedor entrar — menos ida e volta.
+  K: confirmação de retirada, troca e garantia organizadas na conversa.
+  K: preço enviado na conversa, peça separada pro cliente retirar.
+  K: encomenda informada com prazo real, sem promessa no escuro.
+  K: Como a IA confirma que a peça serve no carro do cliente?
+  K: IA para autopeças: "tem a peça?" respondido em segundos
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: A IA responde 'tem a peça?' sem consultar o sistema?
+  K: O balcão não para, o WhatsApp não espera
+  K: A IA fecha a venda ou só tira dúvida?
+  K: O que a IA assume no balcão digital
+  K: IA para autopeças | Algoritmo Vivo
+  K: Funciona fora do horário da loja?
+  K: Vamos ligar a IA no seu balcão?
+  K: Mesma velocidade de lead
+  K: Qualificação do pedido:
+  K: Automatizar meu balcão
+  K: Resposta em segundos,
+  K: Orçamento e reserva:
+  K: Consulta de peça:
+  K: Prazo de entrega:
+  K: Estoque conectado
+  K: IA para autopeças
+  K: Canal do cliente
+  K: balcão sem fila
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: integração
+  K: Pós-venda:
+  K: Instagram
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-buffets-e-eventos
+TITLE: IA para buffets e eventos | Algoritmo Vivo
+DESC: IA para buffet e eventos no WhatsApp: verificar data, dar pré-orçamento, apresentar cardápio e fechar visita
+DATE: 23 de dezembro de 2026 | RT: 5 min
+  K: Sim — integrada à agenda do buffet, ela consulta a disponibilidade e responde na hora se a data está livre, já oferecendo as alternativas próximas se estiver ocupada.
+  K: Sim — com o número de convidados e tipo de evento, responde uma faixa de preço baseada nos pacotes cadastrados, e convida o cliente pra fechar na visita ao espaço.
+  K: E pede em 4 buffets ao mesmo tempo no WhatsApp. Quem responde primeiro com informação concreta ganha a visita — e a festa.
+  K: Responder na hora com data + pré-orçamento + convite de visita é a diferença entre fechar e ficar no "vamos pensar".
+  K: Sim — a visita de fechamento é marcada no chat, com data e horário confirmados, eliminando o vai-e-vem de ligação.
+  K: A IA envia os pacotes e cardápios organizados na conversa — o cliente compara as opções sem sair do WhatsApp.
+  K: : nº de convidados + tipo de evento = faixa de preço na hora, com o convite pra fechar na visita.
+  K: : cardápio e opções enviados organizados no chat — o cliente compara sem sair da conversa.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: IA para buffets e eventos: orçamento, data e cardápio sem perder a festa no WhatsApp
+  K: A pessoa que pesquisa buffet decide rápido — geralmente em dias, não semanas.
+  K: : consulta a agenda e diz se a data está livre — antes do cliente desistir.
+  K: Cada hora de espera é uma cotação a mais do concorrente na frente.
+  K: O buffet que "vai verificar e já responde" perde o evento.
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: tem a data? quanto custa? o que tem no cardápio?
+  K: Quem organiza festa quer três respostas rápidas:
+  K: : o passo que fecha vendas, marcado ali mesmo.
+  K: A IA consegue responder se a data está livre?
+  K: Dá pré-orçamento de festa automaticamente?
+  K: IA para buffets e eventos | Algoritmo Vivo
+  K: — conhecer o espaço é o passo que fecha
+  K: "Quanto fica uma festa de 100 pessoas?"
+  K: — a primeira pergunta de todo cliente
+  K: Responda a data antes do concorrente.
+  K: — opções que o cliente quer comparar
+  K: Como o cliente conhece o cardápio?
+  K: As perguntas que não podem esperar
+  K: O evento que não fecha na hora
+  K: — orçamento esperado na hora
+  K: Agenda a visita ao espaço?
+  K: Agendamento — mesmo padrão
+  K: IA para buffets e eventos
+  K: Quero ver no meu buffet
+  K: IA para estética/salões
+  K: Responde a data na hora
+  K: Follow-up do orçamento
+  K: "Tem a data X livre?"
+  K: Apresenta os pacotes
+  K: O que a IA resolve
+  K: Cardápio e pacotes
+  K: A janela é curta
+  K: Dá pré-orçamento
+  K: Agenda a visita
+  K: Agendar visita
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-clinicas-veterinarias
+TITLE: IA para clínicas veterinárias | Algoritmo Vivo
+DESC: Clínica veterinária com IA: agendamento, lembrete de vacina, retorno de pós-consulta e triagem de emergência — tudo pelo WhatsApp.
+DATE: 23 de dezembro de 2026 | RT: 5 min
+  K: Toda clínica tem uma base de pacientes com vacina atrasada — dinheiro parado porque ninguém liga lembrando. A IA vira a secretaria da carteira de vacinação: "A V10 da Luna vence semana que vem, quer agendar?". O mesmo vale pra retorno pós-cirúrgico, reavaliação de medicamento e recorrência de antipulgas — fluxo contínuo que hoje depende da memória do tutor.
+  K: O tutor manda mensagem às 23h: "meu gato não quer comer, é grave?". A recepção só abre às 8h — e até lá, o tutor já ligou pra concorrente ou entrou em pânico. Clínica veterinária vive esse dilema: a urgência do cliente não segue horário comercial, mas a equipe sim. A IA cobre esse buraco — e ainda cuida da rotina que a recepção não dá conta.
+  K: A IA não diagnostica — mas faz o que uma recepção boa faria: coleta os sinais (o que aconteceu, há quanto tempo, espécie, idade), classifica a urgência e orienta o próximo passo. Emergência real recebe instrução imediata ("leve agora, mostrando isso"); o caso de rotina sai agendado. O tutor sai com resposta em vez de ansiedade.
+  K: Faz triagem inicial: coleta sinais, espécie e tempo de evolução, e classifica a urgência — emergência recebe orientação imediata de procurar atendimento, caso de rotina entra na agenda. A IA nunca substitui o veterinário: ela organiza a fila e acelera a resposta.
+  K: O tutor que recebe um "como o Thor está reagindo ao medicamento?" dois dias depois da consulta não troca de clínica nunca mais. Esse cuidado em escala é impossível manualmente — e trivial com IA rodando a régua de acompanhamento.
+  K: A IA se conecta aos principais sistemas veterinários e também funciona com agenda em planilha ou Google Calendar. A integração consulta a agenda real pra oferecer só horário livre — sem conflito e sem retrabalho.
+  K: É uma das automações de maior retorno da clínica: a vacina vencida é receita já conquistada que se perde por esquecimento. O lembrete no WhatsApp tem leitura quase total — e o tutor já agenda na mesma conversa.
+  K: Agenda qualquer serviço com horário: consulta, vacina, banho, tosa, exame. Cada um com sua duração e profissional — e o tutor confirma/remarca sem ligar pra clínica.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: IA para clínicas veterinárias: agenda, vacina e retorno no automático
+  K: consulta, banho, vacina — o tutor escolhe o horário sem telefonar
+  K: Vacina e retorno: a receita que a clínica esquece de cobrar
+  K: vaga cancelada é oferecida à lista de espera em minutos
+  K: D-1 com botão de confirmar/remarcar — no-show despenca
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: IA para clínicas veterinárias | Algoritmo Vivo
+  K: A IA faz triagem de emergência veterinária?
+  K: Lembrete de vacina automático funciona?
+  K: Pós-consulta que gera fidelidade
+  K: A IA agenda banho e tosa também?
+  K: Meu software de clínica integra?
+  K: A dúvida que não pode esperar
+  K: Automatizar minha clínica
+  K: Banho e recompra no auto
+  K: Agendamento na conversa:
+  K: Confirmação automática:
+  K: Encaixe inteligente:
+  K: IA para veterinárias
+  K: Agenda sem buraco
+  K: tutor tranquilo
+  K: Agenda cheia,
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: Petshops
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-condominios
+TITLE: IA para condomínios | Algoritmo Vivo
+DESC: IA para condomínio no WhatsApp: segunda via de boleto, reserva de área comum, registro de reclamação e avisos
+DATE: 23 de dezembro de 2026 | RT: 5 min
+  K: . Reclamação registrada com protocolo vira histórico; aviso disparado vira comprovação de que o morador foi comunicado. O que antes se perdia em conversa de WhatsApp vira registro organizado que o síndico usa na assembleia.
+  K: Cada ocorrência vira um registro com data, morador e classificação — encaminhada pro responsável e com protocolo pro morador acompanhar. Acaba a reclamação perdida em conversa.
+  K: A portaria do condomínio atende visitante, controla entrega, recebe encomenda — e ainda responde morador perguntando boleto, reclamando de barulho e querendo reservar o salão.
+  K: Pra automação (boleto, reserva, aviso em massa) é preciso a API oficial do WhatsApp Business. O WhatsApp comum do zelador não permite essa automação de forma segura.
+  K: Sim — integrada ao sistema de gestão ou recebendo os boletos cadastrados, ela identifica o morador e envia a segunda via automaticamente no WhatsApp.
+  K: Sim — a IA consulta a agenda do espaço, informa as datas livres e regras, e registra a reserva na hora, eliminando o "pergunta na portaria".
+  K: : recebe a ocorrência, classifica e encaminha pro responsável certo — com protocolo, não em conversa solta.
+  K: : morador pede, recebe a segunda via automaticamente — sem a portaria precisar parar o que está fazendo.
+  K: : consulta data disponível e registra a reserva na hora, com as regras do espaço já informadas.
+  K: O síndico e a portaria viraram uma central de atendimento que nunca foi contratada pra isso.
+  K: IA para condomínios e síndicos: boleto, reserva e reclamação sem sobrecarregar a portaria
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: : comunicado oficial do condomínio disparado pra todos os moradores de uma vez.
+  K: A IA consegue mandar a segunda via do boleto do condomínio?
+  K: — churrasqueira, salão, quadra: data livre? como reserva?
+  K: — manutenção da piscina, desligamento de água, assembleia
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: Portaria e síndico livres do atendimento repetitivo.
+  K: Funciona pra reserva de churrasqueira e salão?
+  K: O que mais chega no WhatsApp do condomínio
+  K: — barulho, vaga ocupada, lâmpada queimada
+  K: O síndico precisa de WhatsApp Business?
+  K: IA para condomínios | Algoritmo Vivo
+  K: Mesma lógica do boleto do condomínio
+  K: Como fica o registro de reclamação?
+  K: — o pedido mais repetido de todos
+  K: Avisos pros moradores de uma vez
+  K: Não é só economia de tempo — é
+  K: Quero automatizar o condomínio
+  K: Registro formal de reclamação
+  K: Automação p/ imobiliárias
+  K: Reclamação e ocorrência
+  K: Segunda via do boleto
+  K: Reserva de área comum
+  K: A IA tira esse peso.
+  K: IA para condomínios
+  K: Cobrança automática
+  K: O que a IA resolve
+  K: Segmento vizinho
+  K: rastreabilidade
+  K: Avisos em massa
+  K: Boleto na hora
+  K: O ganho real
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: Avisos
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-corretoras-de-seguros
+TITLE: IA para corretoras de seguros | Algoritmo Vivo
+DESC: Corretora de seguros com IA: coleta dados pra cotação, acompanha proposta, lembra renovação e organiza sinistro — tudo pelo WhatsApp.
+DATE: 23 de dezembro de 2026 | RT: 5 min
+  K: O cliente manda "quanto fica o seguro do meu carro?" e some no meio da coleta de dados. A IA conduz o questionário inteiro no WhatsApp — modelo, ano, cep, perfil de uso, condutor — com paciência infinita e em qualquer horário. O corretor recebe a ficha completa, pronta pra cotar, não 7 mensagens esparsas.
+  K: Bateu o carro às 22h — o primeiro contato molda a relação inteira. A IA abre a ocorrência no WhatsApp: coleta dados básicos, orienta os passos imediatos (boletim, fotos, seguradora), e já agenda o retorno do corretor. O cliente amparado no pior dia vira cliente pra vida — e defensor da corretora.
+  K: Proposta emitida, cliente em silêncio — o caso clássico. A IA executa a cadência (D+1, D+3, D+7) com contexto: "a proposta do seu Onix ficou em R$ 187/mês, ainda posso segurar essa taxa até sexta". Documento pendente? A IA lista o que falta e recebe as fotos. Nada morre por falta de retorno.
+  K: A corretora de seguros vive um paradoxo: o produto é recorrente e a margem é na renovação — mas o dia do corretor é consumido por cotações novas que esfriam, documentos que não chegam e clientes que "vão ver e te aviso". A IA assume a parte operacional: coleta, follow-up e renovação —
+  K: Ela faz a coleta completa: dados do veículo, condutor, perfil e coberturas desejadas — e entrega a ficha pronta pro corretor precificar. Algumas integrações permitem até retornar faixas de preço na conversa; a decisão e o fechamento continuam humanos, como deve ser.
+  K: A coleta roda dentro da política da plataforma e da LGPD: dados usados só pra finalidade declarada, com consentimento registrado. Documentos sensíveis ficam sob o seu controle de acesso — o WhatsApp é o canal, o tratamento segue a sua governança.
+  K: A IA faz o primeiro acolhimento: coleta dados da ocorrência, orienta os passos imediatos, reúne fotos e documentos, e direciona pro corretor/seguradora com tudo organizado. O corretor recebe um dossiê, não um telefonema de pânico.
+  K: É onde a IA mais paga: aviso automático antes do vencimento, coleta de mudanças (carro novo, endereço), e follow-up até a renovação fechar. Cliente renovado por esquecimento evitado vale mais que cliente novo.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: aviso 30 e 15 dias antes do vencimento — o cliente não migra por esquecimento
+  K: troca de carro, inclusão de condutor — coleta no chat e processamento direto
+  K: e o corretor fica pra onde a margem realmente está: fechar e aconselhar
+  K: quem tem auto recebe oferta de residencial/vida no momento certo
+  K: IA para corretoras de seguros: cotação e renovação no automático
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: A IA consegue fazer cotação de seguro sozinha?
+  K: IA para corretoras de seguros | Algoritmo Vivo
+  K: Dados sensíveis pelo WhatsApp são seguros?
+  K: Renovação: a receita que cuida de si mesma
+  K: Follow-up de proposta que ninguém esquece
+  K: Sinistro: o momento que define o cliente
+  K: Funciona pra renovação de apólice?
+  K: renovação no piloto automático
+  K: Automatizar minha corretora
+  K: E abertura de sinistro?
+  K: Endosso simplificado:
+  K: A cotação que esfria
+  K: Roteiro de 3 toques
+  K: Cross-sell natural:
+  K: Régua de renovação:
+  K: IA para corretoras
+  K: Cotação quente,
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-dentistas
+TITLE: IA para dentistas | Algoritmo Vivo
+DESC: O consultório perde dinheiro com falta e retorno esquecido. A IA confirma consulta, remarca desistência e traz o paciente de volta.
+DATE: 19 de dezembro de 2026 | RT: 5 min
+  K: Consultório odontológico tem o pior tipo de prejuízo: o horário vazio que não volta mais. Falta sem aviso, retorno de avaliação esquecido, orçamento que o paciente "vai pensar" — a IA ataca os três.
+  K: Confirmação automática, lista de espera inteligente que preenche desistência, lembrete de retorno semestral, agendamento sem telefone e resposta a 'quanto custa avaliação' fora do expediente.
+  K: Responde informação geral (o que é, quantas sessões, cuidados pré e pós) e passa dúvida clínica ao dentista. O paciente sai da conversa informado e agendado — não enrolado.
+  K: Tem: a desistência dispara a lista de espera em ordem de preferência — quem pode vir naquela hora é chamado primeiro. Cadeira vazia vira atendimento, não prejuízo.
+  K: Confirma na mensagem — um toque. Quem não responde em X horas recebe segundo toque; sem resposta, a recepção assume. Ninguém fica na dúvida se o paciente vem.
+  K: A IA cuida do WhatsApp; a recepção cuida de quem chegou. Menos falta, menos horário vazio, mais retorno fechado — é o mesmo motor que usamos pra
+  K: lembrete antes da consulta com resposta "sim/não" — quem cancela libera o horário a tempo.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: limpeza semestral, manutenção de aparelho, revisão — o paciente é chamado no ciclo certo.
+  K: buraco na agenda oferecido automaticamente pra quem queria antecipar.
+  K: convênio, preço de avaliação, documentos — respondidas na hora.
+  K: quem "ficou de pensar" recebe follow-up e volta pra fechar.
+  K: IA para dentistas: confirmação, retorno e agenda sem buraco
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: Consulta desmarcada de última hora tem solução?
+  K: A recepção fica pra quem está na clínica
+  K: O paciente confirma consulta sem ligar?
+  K: Como a IA ajuda a agenda de dentista?
+  K: O que a IA resolve na clínica odonto
+  K: IA para dentistas | Algoritmo Vivo
+  K: A IA responde sobre tratamento?
+  K: derrubar no-show em clínicas
+  K: Vamos proteger a sua agenda?
+  K: Confirmação automática:
+  K: Retorno de tratamento:
+  K: Orçamento acompanhado:
+  K: Proteger minha agenda
+  K: Dúvidas frequentes:
+  K: menos cadeira vazia
+  K: Confirma e remarca
+  K: IA para dentistas
+  K: Lista de espera:
+  K: Menos falta,
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: 🇮🇹
+  K: 🇪🇸
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: .
+  K: ·
+  K: /
+##### ia-para-escolas-de-idiomas
+TITLE: IA para escolas de idiomas | Algoritmo Vivo
+DESC: IA para escola de idiomas no WhatsApp: captar aluno novo, cobrar mensalidade, lembrar rematrícula e reengajar quem sumiu — automatizado.
+DATE: 23 de dezembro de 2026 | RT: 5 min
+  K: Escola de idiomas vive de retenção: o aluno que rematricula todo semestre paga o ano. Mas a maior parte do WhatsApp da secretaria é atendimento repetitivo — preço, horário de turma, segunda via, "tem vaga?" — e a rematrícula e o aluno sumido ficam pra depois.
+  K: . Cada rematrícula que a IA lembra e cada aluno reengajado antes de abandonar é receita preservada — e é exatamente o trabalho que a secretaria não tem tempo de fazer manualmente.
+  K: No fim do período/semestre, o sistema identifica os alunos ativos e envia o convite de rematrícula com prazo — reengajando quem normalmente não voltaria por simples esquecimento.
+  K: A IA detecta o padrão (faltas seguidas, sem resposta) e dispara mensagem de reengajamento antes da evasão — ou alerta a coordenação pra contato humano quando necessário.
+  K: Sim — responde preço, turmas e horários na hora, qualifica o interesse e agenda a aula experimental, sem o lead esperar retorno da secretaria.
+  K: Sim — dispara lembrete antes do vencimento, envia segunda via do boleto/pix e faz o follow-up do aluno em atraso.
+  K: : responde preço, turmas e horários, e já agenda a aula experimental — sem o lead esfriar esperando retorno.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: : no fim do período, o sistema convida o aluno pra rematricular — antes dele esquecer.
+  K: : lembrete antes do vencimento, segunda via automática, follow-up do atrasado.
+  K: IA para escolas de idiomas: matrícula, mensalidade e o aluno que não abandona
+  K: : quem faltou 2 semanas recebe mensagem de retorno antes de virar evasão.
+  K: Menos evasão, mais rematrícula — sem sobrecarregar a secretaria.
+  K: — o aluno que simplesmente não volta porque ninguém lembrou
+  K: A IA assume o repetitivo pra secretaria cuidar da retenção.
+  K: retomar um aluno custa muito menos que captar um novo
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: — o aluno que abandona aos poucos e ninguém reengaja
+  K: Consegue cobrar a mensalidade automaticamente?
+  K: IA para escolas de idiomas | Algoritmo Vivo
+  K: — cobrança manual, segunda via, negociação
+  K: Como funciona a rematrícula automática?
+  K: "Quanto custa? Tem turma de noite?"
+  K: A IA capta aluno novo no WhatsApp?
+  K: E o aluno que está abandonando?
+  K: — captação respondida um a um
+  K: Segmento educação mais amplo
+  K: Mesma lógica da mensalidade
+  K: O dinheiro está na retenção
+  K: IA para escolas de idiomas
+  K: Capta o lead novo na hora
+  K: Quero ver na minha escola
+  K: O que ocupa a secretaria
+  K: Automação p/ escolas
+  K: Cobra a mensalidade
+  K: Cobrança automática
+  K: A conta é simples:
+  K: O que a IA resolve
+  K: Puxa a rematrícula
+  K: O aluno que sumiu
+  K: Reengaja o sumido
+  K: Faltou, sumiu
+  K: 🇮🇹 Italiano
+  K: Rematrícula
+  K: 🇫🇷 Français
+  K: Mensalidade
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-estetica-e-saloes
+TITLE: IA para estética e salões | Algoritmo Vivo
+DESC: Cliente querendo horário enquanto você está no atendimento. A IA responde, agenda, confirma e lembra — o salão vende sem parar.
+DATE: 19 de dezembro de 2026 | RT: 5 min
+  K: Agendamento direto pelo WhatsApp, lembrete automático de retorno (quem fez corte há 40 dias), confirmação que corta falta, e resposta instantânea a 'tem horário hoje?' — inclusive de madrugada.
+  K: Salão e clínica de estética vivem um paradoxo: quem está atendendo não pode parar pra responder WhatsApp — e quem não responde perde o cliente pra quem respondeu. A IA quebra esse ciclo.
+  K: Funciona melhor ainda: a pessoa que atende é a mesma que executa — cada interrupção no WhatsApp rouba cliente da cadeira. A IA segura o digital enquanto o trabalho acontece.
+  K: Sugere no momento certo: quem agenda escova recebe oferta de hidratação; quem confirma retorno de sobrancelha recebe lembrete de design. Cross-sell natural, não empurrão.
+  K: Resolve a parte evitável: o lembrete em D-1 com botão de confirmar/remarcar transforma esquecimento em remarcação. O horário liberado cedo ainda entra outro cliente.
+  K: cliente de procedimento periódico (manicure, retoque, botox) recebe contato na janela certa pra remarcar.
+  K: "quanto custa progressiva?", "tem horário sábado?" — respondido em segundos, mesmo com a cadeira cheia.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: Cliente fiel voltando no ciclo certo, sem a equipe lembrar manualmente.
+  K: IA para estética e salões: agenda cheia sem ficar respondendo WhatsApp
+  K: horários livres oferecidos e confirmados sem ir e vir de mensagem.
+  K: desistência? A IA oferece o horário pra quem estava esperando.
+  K: Profissional focada no cliente da cadeira, não no celular;
+  K: lembrete no dia anterior derruba falta e horário ocioso.
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: Agenda mais cheia — menos buraco entre atendimentos;
+  K: Confirmação automática resolve a falta de cliente?
+  K: Funciona para salão pequeno, de uma pessoa só?
+  K: Como a IA enche a agenda de salão e estética?
+  K: IA para estética e salões | Algoritmo Vivo
+  K: treinado nos seus serviços e preços.
+  K: O resultado que aparece no caixa
+  K: A IA sugere serviço adicional?
+  K: Lista de espera inteligente:
+  K: O que a IA assume no salão
+  K: IA para estética e salões
+  K: Vamos encher sua agenda?
+  K: Recepção sem custo extra
+  K: Agendamento na conversa:
+  K: Confirmação automática:
+  K: API oficial do WhatsApp
+  K: Mesma lógica de agenda
+  K: Automatizar meu salão
+  K: celular no silencioso
+  K: Retorno programado:
+  K: Resposta imediata:
+  K: Redução de custos
+  K: Agenda cheia,
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: , com o
+  K: Tudo na
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-farmacias
+TITLE: IA para farmácias | Algoritmo Vivo
+DESC: IA para farmácia no WhatsApp: responder sobre remédio, orçamento de receita, recompra de uso contínuo e delivery — sem tirar ninguém do balcão.
+DATE: 23 de dezembro de 2026 | RT: 5 min
+  K: A partir do histórico de compra, o sistema calcula o ciclo do medicamento de uso contínuo (ex.: caixa para 30 dias) e dispara mensagem automática no WhatsApp quando o remédio está próximo de acabar — aumentando recompra sem esforço do balcão.
+  K: Não — a IA atende a parte operacional: preço, disponibilidade, recebimento da foto da receita, status do delivery e lembretes de recompra. Indicação farmacêutica, dose e interpretação de receita seguem exclusivamente com o farmacêutico.
+  K: Pra automação de verdade (resposta automática, lembretes, histórico) é preciso a API oficial do WhatsApp Business — o app gratuito não permite esse nível de automação e ainda corre risco de bloqueio se usado com ferramentas piratas.
+  K: Automatize primeiro as duas perguntas que mais chegam (preço/disponibilidade + delivery). Depois ative a recompra programada — é onde está o dinheiro parado: cliente fiel que a farmácia simplesmente esquece de lembrar.
+  K: Depende do volume e das integrações (catálogo, delivery, CRM), mas geralmente sai por uma fração do custo de um atendente dedicado — e atende 24h, inclusive no horário de pico do balcão.
+  K: : quem compra remédio de uso contínuo recebe mensagem automática no ciclo certo ("seu Omeprazol deve estar acabando — já separo?").
+  K: — tem esse remédio? quanto custa? precisa de receita? entrega? E pergunta no WhatsApp, quase sempre enquanto o balcão está cheio.
+  K: Tudo isso é repetitivo — e exatamente por isso é o tipo de demanda que uma IA resolve na hora, sem encostar no balcão.
+  K: . Qualquer decisão farmacêutica continua sendo do farmacêutico; a IA só tira o gargalo operacional.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: Quem responde primeiro, vende — e quem demora, perde pro concorrente da esquina.
+  K: IA para farmácias: atender receita, recompra e delivery sem segurar o balcão
+  K: — cliente de remédio contínuo que a farmácia nunca lembra de comprar de novo
+  K: , identifica os itens e já organiza o orçamento pro balcão só confirmar.
+  K: Observação importante: a IA orquestra o atendimento e a informação —
+  K: sozinha — pedido saiu, tempo estimado, sem o cliente precisar ligar.
+  K: na hora, a partir do catálogo — o cliente decide ali, não espera.
+  K: A farmácia tem uma particularidade que nenhum outro varejo tem:
+  K: — consulta de preço e disponibilidade, dezenas por dia
+  K: — foto da receita no WhatsApp, cliente esperando valor
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: não recomenda medicamento nem interpreta receita
+  K: Quanto custa automatizar o WhatsApp da farmácia?
+  K: Sua farmácia vendendo enquanto o balcão atende.
+  K: — status do pedido, horário, forma de pagamento
+  K: Funciona com WhatsApp comum ou precisa da API?
+  K: Nicho vizinho: agenda e pós-atendimento
+  K: A IA pode indicar remédio pro cliente?
+  K: Como funciona o lembrete de recompra?
+  K: O que consome o WhatsApp da farmácia
+  K: o cliente pergunta antes de comprar
+  K: IA para farmácias | Algoritmo Vivo
+  K: Roteiro de follow-up que funciona
+  K: Responde preço e disponibilidade
+  K: Quero automatizar o WhatsApp
+  K: O que a IA faz na prática
+  K: Recebe a foto da receita
+  K: "Tem X? Quanto custa?"
+  K: IA para veterinárias
+  K: Orçamento de receita
+  K: Atualiza o delivery
+  K: Lembra a recompra
+  K: IA para farmácias
+  K: Por onde começar
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: Recompra
+  K: Delivery
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-lanchonetes-pizzarias
+TITLE: IA para lanchonetes e pizzarias | Algoritmo Vivo
+DESC: Pedido chega no WhatsApp, a IA tira dúvida do cardápio, recebe o pedido e avisa a cozinha. Menos telefone tocando, mais pedido saindo.
+DATE: 19 de dezembro de 2026 | RT: 5 min
+  K: Pedido completo no WhatsApp (item, adicional, endereço, pagamento), cardápio sempre atualizado, status de entrega e resposta a 'está aberto?' — sem app próprio e sem comissão de marketplace.
+  K: Sexta à noite: telefone tocando, WhatsApp acumulando, cliente perguntando "quanto é a pizza grande?" pela décima vez. A IA atende tudo isso ao mesmo tempo — e o pedido cai direto na cozinha.
+  K: Dá para reduzir a dependência: o canal próprio no WhatsApp vende sem taxa de 20-27% do marketplace. O iFood continua atraindo cliente novo; o WhatsApp retém — e lucra.
+  K: Resumido e padronizado: itens, adicionais, endereço, troco, tempo estimado — direto no painel ou impresso. Zero erro de 'anotei errado no caderno'.
+  K: Sugere — borda recheada, bebida, sobremesa do dia — no momento em que o cliente está decidindo. O ticket médio sobe sem ninguém empurrar nada.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: itens, endereço, pagamento e troco coletados pela IA e enviados à cozinha — o fluxo do
+  K: "recebido", "em preparo", "saiu pra entrega" — o cliente acompanha sem perguntar.
+  K: IA para lanchonetes e pizzarias: pedido, cardápio e entrega no automático
+  K: preços, tamanhos, ingredientes, promoção do dia — sem ninguém digitar.
+  K: Pedido médio sobe — a IA sugere adicional, borda, bebida toda vez;
+  K: cliente frequente refaz o pedido de sempre com uma mensagem.
+  K: Cliente que esperava 20min por resposta agora fecha em 2.
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: Erro de pedido cai — nada anotado errado às pressas;
+  K: IA para lanchonetes e pizzarias | Algoritmo Vivo
+  K: O que a IA automatiza em lanchonete e pizzaria?
+  K: Atendente liberado pro balcão e pra produção;
+  K: 50 conversas simultâneas, nenhuma esperando.
+  K: , sem app novo pro cliente baixar.
+  K: Vamos ligar a IA no seu delivery?
+  K: A IA sugere item extra no pedido?
+  K: Dá para tirar o pedido do iFood?
+  K: Como o pedido chega na cozinha?
+  K: IA para lanchonetes e pizzarias
+  K: O que a IA assume no delivery
+  K: Horário de pico sem gargalo:
+  K: Pedido fechado na conversa:
+  K: Pedido fechado em minutos,
+  K: Pedido direto na produção
+  K: Números que o dono sente
+  K: Automatizar meu delivery
+  K: API oficial do WhatsApp
+  K: Cardápio que responde:
+  K: cardápio digital + PDV
+  K: cozinha sem telefone
+  K: Status automático:
+  K: Repetir pedido:
+  K: Cardápio + PDV
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: Tudo na
+  K: 🇮🇹
+  K: 🇪🇸
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: .
+  K: ·
+  K: /
+##### ia-para-moveis-planejados
+TITLE: IA para móveis planejados | Algoritmo Vivo
+DESC: IA para marcenaria e móveis planejados no WhatsApp: receber foto/medida, qualificar o projeto, dar pré-orçamento e agendar visita
+DATE: 23 de dezembro de 2026 | RT: 5 min
+  K: Sim — recebendo foto e medidas, a IA coleta as informações restantes e, com a tabela de preço parametrizada, responde uma faixa de valor na hora. O orçamento fechado segue pro projetista após a medição.
+  K: Pedir móvel planejado hoje começa no WhatsApp: o cliente manda foto do ambiente, medida aproximada, referência do Pinterest — e espera um "quanto custa mais ou menos?".
+  K: — e o cliente pede orçamento em 3 lugares. Ganha quem responde primeiro com algo concreto: nem que seja um "fica entre X e Y — agenda a medição pra eu fechar o valor?".
+  K: Sim — se o cliente não respondeu, o sistema faz a cadência (ex.: D+1, D+3, D+7) perguntando sobre o orçamento, sem depender de ninguém lembrar.
+  K: Pelo próprio WhatsApp — a IA recebe a imagem, registra no projeto e já pergunta o que falta (medidas, material, prazo).
+  K: : com tabela parametrizada, responde uma faixa de preço na hora — o cliente não espera dias pra saber se cabe no bolso.
+  K: Sim — a IA oferece as datas disponíveis e marca a visita no chat, confirmando com o cliente e registrando na agenda.
+  K: Na maioria das marcenarias, esse pedido morre na fila: quem faz o orçamento é a mesma pessoa que projeta e produz.
+  K: : o orçamento enviado e não respondido ganha cadência automática — o projeto não morre por esquecimento.
+  K: e já coleta o que falta (ambiente, material, prazo) — o projeto chega qualificado pro projetista.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: IA para móveis planejados: o orçamento por foto que não morre no WhatsApp
+  K: : visita técnica marcada no chat, com dia/hora confirmados.
+  K: — metragem, material, prazo, cidade perguntados um a um
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: Orçamento respondido na hora, projeto que não morre.
+  K: O follow-up do orçamento enviado é automático?
+  K: — o projeto que ficou parado e ninguém cobrou
+  K: — medição no local marcada em conversa solta
+  K: — foto + medida esperando orçamento por dias
+  K: IA para móveis planejados | Algoritmo Vivo
+  K: A IA consegue dar pré-orçamento pela foto?
+  K: Como o cliente manda a foto do ambiente?
+  K: Agenda a visita técnica de medição?
+  K: Orçamento e status — mesmo padrão
+  K: O funil que trava a marcenaria
+  K: Quero ver na minha marcenaria
+  K: IA para móveis planejados
+  K: ticket alto e ciclo longo
+  K: "Quanto fica um assim?"
+  K: O projeto planejado tem
+  K: A IA segura esse funil.
+  K: O roteiro de follow-up
+  K: Follow-up do orçamento
+  K: Qualificação repetida
+  K: Recebe foto e medida
+  K: O que a IA resolve
+  K: Dá pré-orçamento
+  K: IA para oficinas
+  K: Agenda a medição
+  K: Faz o follow-up
+  K: Agendar visita
+  K: O diferencial
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-oficinas-mecanicas
+TITLE: IA para oficinas mecânicas | Algoritmo Vivo
+DESC: Oficina mecânica com IA: o cliente recebe status do serviço, aprova orçamento e agenda revisão pelo WhatsApp — sem parar a equipe.
+DATE: 23 de dezembro de 2026 | RT: 5 min
+  K: O carro sai da oficina e o relacionamento morre — até a próxima quebra. Com a IA, a base vira receita recorrente: lembrete de revisão aos 5.000 km, aviso de pneu gasto, retorno de quem fez orçamento e não fechou. Cliente que esqueceria de você recebe o lembrete certo no momento certo — e volta pra sua oficina, não pro concorrente do Google.
+  K: Toda oficina conhece a sinfonia: o telefone toca, o cliente pergunta "e aí, o carro ficou pronto?", o mecânico larga o motor pra responder. Multiplica por 15 carros no pátio e o dia vira uma alternância entre chave de roda e telefone. A IA assume essa camada de atendimento —
+  K: A peça avariada apareceu no meio do serviço? A oficina envia foto + orçamento complementar pelo WhatsApp, o cliente vê, pergunta, e aprova com um "pode fazer" — com registro de tudo. Acabou o "liguei três vezes e não consegui autorização, o carro ficou parado o dia inteiro".
+  K: Sabe, se conectada à sua OS — seja sistema de gestão, planilha ou CRM. O atendente ou mecânico marca a etapa (recebido, diagnóstico, esperando peça, montagem, pronto) e a IA responde o cliente com essa informação, sem intervenção.
+  K: Manda — por quilometragem estimada ou tempo desde o último serviço. O cliente recebe "já são 6 meses da sua última revisão" no WhatsApp e agenda na hora. É a receita recorrente que hoje depende de alguém lembrar de ligar.
+  K: Pode — e deve, porque fica registrado. A oficina envia o orçamento com foto da peça, a IA tira dúvidas básicas, e o aceite do cliente fica documentado na conversa, protegendo os dois lados.
+  K: Funciona — a base mínima é uma planilha de ordens de serviço. Conforme a operação cresce, a IA integra com sistemas de oficina que você já use, sem trocar nada.
+  K: Status de serviço é a consulta mais repetida da oficina. Com a IA ligada à sua planilha ou sistema, o cliente pergunta no WhatsApp e recebe na hora:
+  K: A resposta vem do status real da OS — o mecânico só atualiza a etapa, a informação flui sozinha.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: "Seu Onix está na etapa de montagem, previsão de entrega hoje às 17h."
+  K: IA para oficinas mecânicas: orçamento e status sem tocar no telefone
+  K: revisão, alinhamento, diagnóstico — horário marcado na conversa
+  K: avisa quando chega a hora da próxima revisão ou troca de óleo
+  K: consulta o andamento e responde o cliente sem incomodar o box
+  K: envia cotação, responde dúvidas comuns, registra o aceite
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: sem trocar seu sistema, sem app novo pro cliente
+  K: O cliente pode aprovar orçamento pelo WhatsApp?
+  K: "Ficou pronto?" — a pergunta que consome o dia
+  K: A IA sabe o status de cada carro na oficina?
+  K: IA para oficinas mecânicas | Algoritmo Vivo
+  K: E lembrete de revisão, a IA manda sozinha?
+  K: Funciona pra oficina pequena, sem sistema?
+  K: Orçamento aprovado dentro da conversa
+  K: O cliente que a oficina sempre perde
+  K: Lead respondido em segundos
+  K: O que a IA faz na prática
+  K: Automatizar minha oficina
+  K: Status de reparo no auto
+  K: Sem trocar seu sistema
+  K: Orçamento e aprovação:
+  K: Revisão programada:
+  K: IA para oficinas
+  K: telefone livre
+  K: Balcão cheio,
+  K: Status de OS:
+  K: Assistências
+  K: Agendamento:
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-oticas
+TITLE: IA para óticas | Algoritmo Vivo
+DESC: IA para ótica no WhatsApp: orçamento de armação e lente, aviso de &quot;seus óculos chegaram&quot;, retorno anual de exame e agendamento — automatizado.
+DATE: 23 de dezembro de 2026 | RT: 5 min
+  K: A IA recebe a foto da receita, extrai os dados (grau, tipo) e monta o orçamento base — ou já responde na hora quando a tabela de lentes está parametrizada. Casos especiais seguem pro balconista.
+  K: Quem compra óculos não compra na hora — experimenta, orça, pensa e volta. E no meio do caminho pergunta no WhatsApp: quanto fica a lente? a armação chegou? meus óculos estão prontos?
+  K: Principalmente pra pequena: nela, o mesmo balconista atende loja e WhatsApp. A IA assume o orçamento repetitivo e o aviso de chegada — e a recompra anual que nunca acontecia.
+  K: : cliente que precisa de exame anual e de óculos novos é receita quase garantida — mas a maioria das óticas simplesmente nunca entra em contato de novo.
+  K: Sim — a partir da data da última consulta/exame, o sistema dispara o lembrete no ciclo certo (ex.: 11 meses depois), reengajando o cliente sem esforço.
+  K: Quando o laboratório entrega, o status muda e o sistema dispara o aviso automático no WhatsApp do cliente — sem ligação manual, com registro do aviso.
+  K: : quem fez exame há um ano recebe o lembrete de revisão automaticamente — a receita da ótica que ela não lembra de cobrar.
+  K: : recebe a foto da receita, identifica o tipo de lente e organiza o orçamento — o cliente não fica esperando.
+  K: : o laboratório entregou? o sistema avisa o cliente "seus óculos estão prontos" sem ninguém ligar um a um.
+  K: A ótica que responde na hora fecha; a que demora perde o cliente pro concorrente do mesmo shopping.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: IA para óticas: orçamento, status da lente e retorno sem perder cliente no WhatsApp
+  K: : horário de ajuste e acompanhamento marcado no chat, sem ligação.
+  K: — foto da receita + "quanto fica?", repetido o dia todo
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: A IA consegue orçar a lente pela foto da receita?
+  K: — retorno anual de exame que a ótica nunca lembra
+  K: Como aviso o cliente que os óculos chegaram?
+  K: Não deixe a receita do retorno anual parada.
+  K: — status do laboratório cobrado pelo cliente
+  K: — ajuste, troca, consulta de acompanhamento
+  K: O lembrete de exame anual é automático?
+  K: As demandas que travam o atendimento
+  K: IA para óticas | Algoritmo Vivo
+  K: Vale a pena pra ótica pequena?
+  K: receita recorrente parada
+  K: Quero ver na minha ótica
+  K: "Meus óculos chegaram?"
+  K: O que a IA automatiza
+  K: Orçamento assistido
+  K: Retorno programado
+  K: Recuperar pedido
+  K: Aviso de chegada
+  K: O ponto alto é a
+  K: IA para óticas
+  K: 🇮🇹 Italiano
+  K: Agendamento
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: Lembretes
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-petshops
+TITLE: IA para petshops | Algoritmo Vivo
+DESC: Agendamento de banho, lembrete de vacina e pacote, ração acabando — a IA mantém o pet shop vendendo enquanto você cuida do pet.
+DATE: 19 de dezembro de 2026 | RT: 5 min
+  K: Pet que volta todo mês pra banho é receita previsível. A IA transforma essa recorrência em fluxo automático: lembra, agenda, confirma — e o cliente nem precisa pensar. Quem some da agenda recebe follow-up antes de virar ex-cliente.
+  K: Agendamento de banho e tosa, lembrete de retorno do pet, aviso de vacina próxima, pedido de ração recorrente e resposta a preço e horário — a agenda enche sem a equipe parar para atender telefone.
+  K: Pet shop tem dois negócios num só: serviço (banho, tosa, veterinário) e varejo (ração, acessórios). A IA atende os dois lados — agenda serviço e lembra recompra, sem ninguém parar pra digitar.
+  K: Funciona — e é o salto maior: a agenda vira digital na implantação, cliente agenda sozinho nos horários livres e a confirmação automática acaba com o 'será que ele vem?'
+  K: Lembra — banho a cada X semanas, antipulgas mensal, ração que está acabando. A recompra sai no timing certo, no canal que o dono abre, com um toque para agendar.
+  K: Não — tudo acontece no WhatsApp que ele já usa. Agendar, confirmar, remarcar e comprar ração ficam a uma mensagem de distância.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: preço por porte, pacotes, horário de funcionamento — sem tirar ninguém do banho.
+  K: "a ração do Thor deve estar acabando" — a IA lembra antes do cliente lembrar.
+  K: vacina, vermífugo, retoque de tosa — aviso automático na data certa.
+  K: horários oferecidos e confirmados direto na conversa do WhatsApp.
+  K: IA para petshops: banho, tosa e venda recorrente no automático
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: Funciona para petshop com agenda no caderno?
+  K: coleta e entrega agendadas na conversa.
+  K: O cliente precisa baixar aplicativo?
+  K: Por que o pet recorrente vale mais
+  K: O que a IA automatiza num petshop?
+  K: IA para petshops | Algoritmo Vivo
+  K: A IA lembra o cliente de voltar?
+  K: O que a IA faz pelo pet shop
+  K: Ver a IA no seu pet shop →
+  K: Automatizar meu pet shop
+  K: Recepção sem custo extra
+  K: Agenda de banho e tosa:
+  K: API oficial do WhatsApp
+  K: agenda rodando sozinha
+  K: Ciclo de retorno igual
+  K: Dúvidas respondidas:
+  K: Lembretes de ciclo:
+  K: Montamos o fluxo na
+  K: Recompra de ração:
+  K: Redução de custos
+  K: Estética e salões
+  K: IA para petshops
+  K: Pet recorrente,
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: Táxi dog:
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-revendas-de-veiculos
+TITLE: IA para revendas de veículos | Algoritmo Vivo
+DESC: Quem responde primeiro leva o test drive. A IA qualifica, agenda visita e faz follow-up em todo lead de anúncio — em segundos.
+DATE: 19 de dezembro de 2026 | RT: 5 min
+  K: Em vez de gastar o dia respondendo "tem entrada?", o vendedor recebe o lead já qualificado, com interesse mapeado e visita agendada. O funil anda sozinho e o time vende em vez de digitar.
+  K: Lead de veículo esfria em minutos. A pessoa viu o anúncio, mandou mensagem pra três lojas — e fecha com quem responde primeiro e melhor. A IA garante que a sua loja seja sempre essa.
+  K: Responde — o anúncio de origem identifica o veículo, e a resposta já vai com ficha, fotos extras e proposta de próximo passo (test drive, avaliação de troca, simulação).
+  K: Porque o mesmo interessado disparou mensagem para cinco revendas. A primeira que responde ganha a visita — as outras recebem 'já fechei negócio' ou silêncio.
+  K: Qualifica: carro de interesse, forma de pagamento, tem troca, urgência e até cidade — o vendedor recebe lead quente e documentado, não um 'vi o anúncio'.
+  K: Chega — todos os canais deságuam na mesma fila inteligente, com etiqueta de origem. A equipe vê o funil inteiro, não conversa espalhada em quatro apps.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: tem veículo na troca? Entrada? Financiamento? A IA levanta antes do vendedor falar.
+  K: IA para revendas de veículos: responder o lead do anúncio antes do concorrente
+  K: lead que não apareceu ou ficou "pensando" recebe contato na janela certa — o
+  K: ficha do veículo, fotos, preço, condições — na hora, mesmo domingo à noite.
+  K: Por que o lead do anúncio de veículo precisa de resposta imediata?
+  K: Lead de OLX, Webmotors e Instagram chega no mesmo lugar?
+  K: horários oferecidos na conversa e confirmados sozinhos.
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: A IA responde com os dados do carro anunciado?
+  K: IA para revendas de veículos | Algoritmo Vivo
+  K: Ver a IA trabalhando com o seu estoque →
+  K: A IA qualifica o lead para o vendedor?
+  K: Implementamos o fluxo completo na
+  K: — o estoque inteiro respondendo.
+  K: O vendedor só pega lead quente
+  K: Agenda de visita e test drive:
+  K: O que a IA faz com cada lead
+  K: IA para revendas de veículos
+  K: Estoque respondendo sozinho
+  K: catálogo digital pra lojas
+  K: Follow-up que não esquece:
+  K: organiza tudo em kanban.
+  K: Qualificação automática:
+  K: API oficial do WhatsApp
+  K: Mesma lógica de visita
+  K: Acelerar minhas vendas
+  K: Estoque como vitrine:
+  K: Resposta em segundos:
+  K: Todo lead respondido,
+  K: Catálogo de veículos
+  K: antes do concorrente
+  K: a mesma lógica do
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Instagram
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
+##### ia-para-transportadoras
+TITLE: IA para transportadoras | Algoritmo Vivo
+DESC: IA para transportadora no WhatsApp: rastreio automático, status de coleta e entrega, documentação e comunicação com motorista
+DATE: 23 de dezembro de 2026 | RT: 5 min
+  K: Sim — a IA consulta o TMS/ERP ou a fonte de rastreio e responde o status atual da carga automaticamente no WhatsApp. Sem integração, também funciona com atualização de status cadastrada pela própria operação.
+  K: O efeito é duplo: o cliente para de ligar (é informado antes de perguntar) e o time de atendimento volta a focar em exceção — atraso, avaria, negociação — em vez de repetir "saiu pra entrega" 40 vezes.
+  K: O primeiro passo é sempre o status automático — é 70% da demanda e o alívio mais imediato. Depois vêm os avisos proativos (que cortam a pergunta antes dela existir) e a cotação pré-qualificada.
+  K: Ela coleta as informações da cotação (origem, destino, tipo e peso da carga) e entrega a demanda qualificada pro comercial — ou responde direto quando a tabela de frete for parametrizável.
+  K: Funciona — e é onde mais faz diferença. Na operação pequena, a mesma pessoa atende telefone, WhatsApp e motorista; automatizar o status libera horas por dia sem contratar ninguém.
+  K: Sim — em cada mudança de status (coletado, em trânsito, saiu pra entrega, entregue) o sistema dispara a notificação pro cliente no WhatsApp antes que ele precise perguntar.
+  K: O cliente da transportadora quer uma coisa só: saber onde está a carga. E pergunta ligando, mandando WhatsApp, cobrando — várias vezes ao dia.
+  K: : cliente manda o número da carga/nota e recebe a posição atual automaticamente — sem esperar atendente.
+  K: Na maioria das transportadoras, uma pessoa passa o dia inteiro repetindo status de entrega.
+  K: : coletou, saiu pra entrega, entregou — o cliente é notificado antes de precisar perguntar.
+  K: Av. Um, Qd. 29, Nº 21 — Residencial Pinheiros, São Luís - MA, 65064-421 · (98) 99615-7203
+  K: : coleta origem, destino, tipo de carga e passa pro comercial já com os dados prontos.
+  K: : comprovante de entrega e notas reenviados na hora, sem "deixa eu verificar".
+  K: IA para transportadoras: o fim do "onde tá minha carga?" no telefone
+  K: — nota, CTe, comprovante de entrega que o cliente pede de novo
+  K: A IA integra com o sistema de rastreio da transportadora?
+  K: O cliente consegue receber avisos automáticos do pedido?
+  K: © 2026 Algoritmo Vivo Ltda · CNPJ 58.647.562/0001-01
+  K: Cliente informado sem atendente repetindo status.
+  K: Esse é exatamente o trabalho que uma IA elimina.
+  K: — preço de frete respondido um a um no WhatsApp
+  K: — status de rastreio, de longe a maior demanda
+  K: A IA consegue responder cotação de frete?
+  K: IA para transportadoras | Algoritmo Vivo
+  K: As 4 conversas que ocupam a operação
+  K: Funciona pra transportadora pequena?
+  K: WhatsApp + telefone + site juntos
+  K: "Já coletou? Quando entrega?"
+  K: Quero ver na minha operação
+  K: O que a IA resolve sozinha
+  K: — previsão e agendamento
+  K: IA para transportadoras
+  K: Pré-qualifica a cotação
+  K: Atendimento omnichannel
+  K: Responde status na hora
+  K: "Onde tá minha carga?"
+  K: Avisa proativamente
+  K: Envia documentos
+  K: Onde começa
+  K: 🇮🇹 Italiano
+  K: 🇫🇷 Français
+  K: 🇺🇸 English
+  K: 🇪🇸 Español
+  K: Documentos
+  K: Instagram
+  K: Cotação
+  K: 🇮🇹
+  K: 🇵🇹
+  K: 🇺🇸
+  K: 🇧🇷
+  K: 🇫🇷
+  K: 🇪🇸
+  K: .
+  K: ·
+  K: /
