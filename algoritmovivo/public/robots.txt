@@ -2,9 +2,11 @@
 
 # Buscadores tradicionais
 User-agent: *
+Allow: /
+
+# Bloqueia administrativo/API
 Disallow: /admin.html
 Disallow: /api/
-Allow: /
 
 # Crawlers de IA — bem-vindos (citações e respostas)
 User-agent: GPTBot
@@ -23,6 +25,9 @@ User-agent: Claude-User
 Allow: /
 
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
 Allow: /
 
 User-agent: Google-Extended

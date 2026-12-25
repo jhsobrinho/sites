@@ -4,8 +4,19 @@
 <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://algoritmovivo.com.br/en/"/>
 <xhtml:link rel="alternate" hreflang="es" href="https://algoritmovivo.com.br/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://algoritmovivo.com.br/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://algoritmovivo.com.br/pt/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://algoritmovivo.com.br/fr/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://algoritmovivo.com.br/"/>
 </url>
 <url><loc>https://algoritmovivo.com.br/blog/</loc><lastmod>2025-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://algoritmovivo.com.br/en/blog/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://algoritmovivo.com.br/es/blog/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://algoritmovivo.com.br/it/blog/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://algoritmovivo.com.br/pt/blog/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://algoritmovivo.com.br/fr/blog/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://algoritmovivo.com.br/blog/"/>
 </url>
 <url><loc>https://algoritmovivo.com.br/blog/agente-de-ia-atendimento.html</loc><lastmod>2026-12-19</lastmod>
 <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/agente-de-ia-atendimento.html"/>
@@ -1258,6 +1269,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://algoritmovivo.com.br/it/"/>
 <xhtml:link rel="alternate" hreflang="pt-PT" href="https://algoritmovivo.com.br/pt/"/>
 <xhtml:link rel="alternate" hreflang="fr" href="https://algoritmovivo.com.br/fr/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://algoritmovivo.com.br/"/>
 </url>
 <url><loc>https://algoritmovivo.com.br/es/blog/</loc><lastmod>2025-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/"/>
@@ -1959,6 +1971,13 @@
 <url><loc>https://algoritmovivo.com.br/ferramentas/mensagens-prontas-whatsapp/</loc><lastmod>2025-12-24</lastmod>
 </url>
 <url><loc>https://algoritmovivo.com.br/fr/</loc><lastmod>2025-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://algoritmovivo.com.br/en/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://algoritmovivo.com.br/es/"/>
+<xhtml:link rel="alternate" hreflang="it" href="https://algoritmovivo.com.br/it/"/>
+<xhtml:link rel="alternate" hreflang="pt-PT" href="https://algoritmovivo.com.br/pt/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://algoritmovivo.com.br/fr/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://algoritmovivo.com.br/"/>
 </url>
 <url><loc>https://algoritmovivo.com.br/fr/blog/</loc><lastmod>2025-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/"/>
@@ -2642,6 +2661,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://algoritmovivo.com.br/it/"/>
 <xhtml:link rel="alternate" hreflang="pt-PT" href="https://algoritmovivo.com.br/pt/"/>
 <xhtml:link rel="alternate" hreflang="fr" href="https://algoritmovivo.com.br/fr/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://algoritmovivo.com.br/"/>
 </url>
 <url><loc>https://algoritmovivo.com.br/it/blog/</loc><lastmod>2025-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/"/>
@@ -3459,6 +3479,7 @@
 <xhtml:link rel="alternate" hreflang="it" href="https://algoritmovivo.com.br/it/"/>
 <xhtml:link rel="alternate" hreflang="pt-PT" href="https://algoritmovivo.com.br/pt/"/>
 <xhtml:link rel="alternate" hreflang="fr" href="https://algoritmovivo.com.br/fr/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://algoritmovivo.com.br/"/>
 </url>
 <url><loc>https://algoritmovivo.com.br/pt/blog/</loc><lastmod>2025-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="pt-BR" href="https://algoritmovivo.com.br/blog/"/>
