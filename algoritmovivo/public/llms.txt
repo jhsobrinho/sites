@@ -112,6 +112,7 @@
 - [Quantos atendimentos no balcão você perdeu?](https://algoritmovivo.com.br/lp/whatsapp/farmacias/): IA que informa disponibilidade, tira dúvidas e agenda delivery no WhatsApp 24h — API oficial, no ar em dias.
 - [Quantas visitas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/imobiliarias/): IA que qualifica interesse, responde sobre imóveis e agenda visitas no WhatsApp 24h — corretor recebe o cliente pronto. API oficial.
 - [Quantos assinantes você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/provedores/): IA que recebe chamados de queda, abre OS no IXCSoft/Hubsoft, agenda instalação e vende upgrade no WhatsApp 24h — API oficial.
+- [Quantos passeios você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/turismo/): IA que responde pedidos de passeio, monta roteiro e agenda transfer no WhatsApp 24h — receptivo, city tour, pacote. API oficial, no ar em dias.
 - [Quantas propostas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/revendas/): Cliente da OLX esfria em 5 minutos: a IA responde em segundos, qualifica e agenda o test drive no WhatsApp da sua revenda 24h — API oficial.
 - [Quantas corridas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/taxi/): IA que recebe, agenda e despacha corridas no WhatsApp 24h — aeroporto, agendada, corrida na hora. API oficial, no ar em dias.
 - [Quantas vendas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/vestuario/): IA que responde preço, tamanho e disponibilidade e reserva a peça no WhatsApp 24h — API oficial, no ar em dias.
