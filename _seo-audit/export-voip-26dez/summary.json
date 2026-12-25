@@ -1,0 +1,66 @@
+{
+ "denominator_note": "coverage 分母=本次已审计页数(SF Coverage 口径简化:非全站页数;拒审([SKIP])页剔除)",
+ "audited": 70,
+ "rules": [
+  {
+   "slug": "content-thin",
+   "area": "content",
+   "severity": "WARN",
+   "affected": 14,
+   "coverage": 0.2,
+   "coverage_pct": "20%",
+   "file": "content-thin.txt",
+   "example_message": "词数 122 <200(soft-thin)"
+  },
+  {
+   "slug": "description-too-short",
+   "area": "description",
+   "severity": "WARN",
+   "affected": 12,
+   "coverage": 0.1714,
+   "coverage_pct": "17.1%",
+   "file": "description-too-short.txt",
+   "example_message": "49 chars 低于下限 77(本套件口径)"
+  },
+  {
+   "slug": "schema-jsonld-missing",
+   "area": "schema",
+   "severity": "WARN",
+   "affected": 12,
+   "coverage": 0.1714,
+   "coverage_pct": "17.1%",
+   "file": "schema-jsonld-missing.txt",
+   "example_message": "无 JSON-LD"
+  },
+  {
+   "slug": "title-too-long",
+   "area": "title",
+   "severity": "WARN",
+   "affected": 2,
+   "coverage": 0.0286,
+   "coverage_pct": "2.9%",
+   "file": "title-too-long.txt",
+   "example_message": "61 chars 超上限 60()"
+  },
+  {
+   "slug": "description-too-long",
+   "area": "description",
+   "severity": "WARN",
+   "affected": 1,
+   "coverage": 0.0143,
+   "coverage_pct": "1.4%",
+   "file": "description-too-long.txt",
+   "example_message": "157 chars 超上限 155"
+  },
+  {
+   "slug": "headings-h2-few",
+   "area": "headings",
+   "severity": "INFO",
+   "affected": 12,
+   "coverage": 0.1714,
+   "coverage_pct": "17.1%",
+   "file": "headings-h2-few.txt",
+   "example_message": "H2 仅 0 个(<2)——AI 分块依赖标题层级(H1==1 且 H2>=2)"
+  }
+ ]
+}

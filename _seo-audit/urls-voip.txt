@@ -45,6 +45,9 @@ https://noticias.voipsimples.com.br/artigos/ia-generativa-negocios.html
 https://noticias.voipsimples.com.br/artigos/decidir-com-dados.html
 https://noticias.voipsimples.com.br/artigos/contratar-ou-automatizar.html
 https://noticias.voipsimples.com.br/artigos/ia-portugues-lula.html
+https://noticias.voipsimples.com.br/artigos/onboarding-de-clientes.html
+https://noticias.voipsimples.com.br/artigos/whatsapp-atendimento-boas-praticas.html
+https://noticias.voipsimples.com.br/artigos/relatorios-de-atendimento.html
 https://noticias.voipsimples.com.br/artigos/eca-digital-play-store.html
 https://noticias.voipsimples.com.br/artigos/reforma-tributaria-servicos.html
 https://noticias.voipsimples.com.br/sobre.html
@@ -65,5 +68,3 @@ https://noticias.voipsimples.com.br/es/contato.html
 https://noticias.voipsimples.com.br/es/privacidade.html
 https://noticias.voipsimples.com.br/es/termos.html
 https://noticias.voipsimples.com.br/es/
-https://www.voipsimples.com.br/
-https://noticias.voipsimples.com.br/feed.xml
