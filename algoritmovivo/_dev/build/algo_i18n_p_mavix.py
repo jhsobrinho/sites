@@ -103,8 +103,8 @@ POST_T = {
 
 META_T = {
 "mavix-como-funciona": {
- "desc": {"en":"Inside Mavix: omnichannel, AI agent, built-in CRM and automatic follow-up.",
+ "desc": {"en":"Inside Mavix: omnichannel inbox, AI agent, built-in CRM and automatic follow-up — how the pieces work together.",
   "es":"Por dentro de Mavix: omnichannel, agente de IA, CRM integrado y follow-up automático.",
-  "it":"Dentro Mavix: omnichannel, agente IA, CRM integrato e follow-up automatico.",
+  "it":"Dentro Mavix: omnichannel, agente IA, CRM integrato e follow-up automatico — come funzionano insieme.",
   "pt":"Por dentro do Mavix: omnichannel, agente de IA, CRM embarcado e follow-up automático.",
   "fr":"Dans les coulisses de Mavix : omnichannel, agent IA, CRM intégré et relance automatique."}}}

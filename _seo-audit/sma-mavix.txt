@@ -1,0 +1,55 @@
+﻿==============================================================
+sitemap_audit | 入口: https://mavix-ai.com.br/sitemap.xml
+sitemap 类型: urlset | 累计抓取 197316 字节 | loc 总数: 256 (去重后)
+
+---- lastmod 三判定 ----
+Coverage     : 0.984  (有 lastmod 条目占比, 期望 1.0)
+Freshness    : 最新 lastmod 2026-12-24T00:00:00 距今 1 天 (<=30 天, OK)
+Truthfulness : 最大单日簇 2026-12-24 占 50.4% (未触发伪造特征)
+
+[范围] 逐条检查 256/256 个 loc(全量;默认 ≤500 条全查、超过抽 500 条,--check-limit 可调);实际抓到 256 个,robots 屏蔽 0 个(参数重复与 lastmod 统计按全部 256 个)
+
+---- 六坏桶 ----
+
+[桶1 非 200 / 抓取失败] 命中 0
+
+[桶2 3xx 重定向] 命中 0
+
+[桶3 noindex 页] 命中 0
+
+[桶4 canonical 指向他址] 命中 0
+
+[桶5 robots.txt 屏蔽 (Googlebot)] 命中 0
+
+[桶6 参数重复 URL (同 path 不同 query)] 命中 0
+
+---- hreflang 全站互指 (数据源: sitemap xhtml:link; 有注解的 loc 188/256) ----
+
+[hreflang 语言码非法] 命中 0
+
+[hreflang 非完整 URL] 命中 0
+
+[hreflang 缺自引用] 命中 0
+
+[hreflang 互指缺失] 命中 104
+   - https://mavix-ai.com.br/es/lp/whatsapp/clinicas/ -> https://mavix-ai.com.br/en/lp/whatsapp/: 后者没有指回前者(只有这一对被 Google 忽略)
+   - https://mavix-ai.com.br/es/lp/whatsapp/clinicas/ -> https://mavix-ai.com.br/fr/lp/whatsapp/: 后者没有指回前者(只有这一对被 Google 忽略)
+   - https://mavix-ai.com.br/es/lp/whatsapp/clinicas/ -> https://mavix-ai.com.br/it/lp/whatsapp/: 后者没有指回前者(只有这一对被 Google 忽略)
+   - https://mavix-ai.com.br/es/lp/whatsapp/clinicas/ -> https://mavix-ai.com.br/pt/lp/whatsapp/: 后者没有指回前者(只有这一对被 Google 忽略)
+   - https://mavix-ai.com.br/es/lp/whatsapp/advocacia/ -> https://mavix-ai.com.br/en/lp/whatsapp/: 后者没有指回前者(只有这一对被 Google 忽略)
+   - https://mavix-ai.com.br/es/lp/whatsapp/advocacia/ -> https://mavix-ai.com.br/fr/lp/whatsapp/: 后者没有指回前者(只有这一对被 Google 忽略)
+   - https://mavix-ai.com.br/es/lp/whatsapp/advocacia/ -> https://mavix-ai.com.br/it/lp/whatsapp/: 后者没有指回前者(只有这一对被 Google 忽略)
+   - https://mavix-ai.com.br/es/lp/whatsapp/advocacia/ -> https://mavix-ai.com.br/pt/lp/whatsapp/: 后者没有指回前者(只有这一对被 Google 忽略)
+   - https://mavix-ai.com.br/es/lp/whatsapp/contabilidade/ -> https://mavix-ai.com.br/en/lp/whatsapp/: 后者没有指回前者(只有这一对被 Google 忽略)
+   - https://mavix-ai.com.br/es/lp/whatsapp/contabilidade/ -> https://mavix-ai.com.br/fr/lp/whatsapp/: 后者没有指回前者(只有这一对被 Google 忽略)
+   ... 共 104 条, 仅示前 10
+
+[hreflang 同码多址] 命中 0
+
+[hreflang 目标不在 sitemap] 命中 1 (提示, 不计入退出码)
+   - https://mavix-ai.com.br/  (被 https://mavix-ai.com.br/en/ 引用;在 sitemap 里但没有注解)
+
+[hreflang 缺 x-default] 命中 0 (提示, 不计入退出码)
+
+
+==== 结论: 坏桶命中 0 条, must-include 缺失 0 个, hreflang 硬问题 104 条 => FAIL (退出码 1) ====

@@ -69,7 +69,8 @@ SLUGS = {
                                  "it": "chatbot-whatsapp-senza-codice", "pt": "chatbot-whatsapp-sem-codigo",
                                  "fr": "chatbot-whatsapp-sans-code"},
 }
-SLUGS.update({s: t["slug"] for s, t in POST_T.items()})
+for _s, _t in POST_T.items():
+    SLUGS.setdefault(_s, {}).update(_t["slug"])
 # slug valido por locale (posts sem versao do idioma nao entram)
 ALL_SLUGS = {s: m for s, m in SLUGS.items()}
 

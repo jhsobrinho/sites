@@ -3,6 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mavix-ai.com.br/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/"/>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -831,14 +838,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/clinicas/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/clinicas/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/clinicas/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/clinicas/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/clinicas/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/clinicas/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/clinicas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/clinicas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/clinicas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/clinicas/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -846,14 +851,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/advocacia/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/advocacia/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/advocacia/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/advocacia/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/advocacia/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/advocacia/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/advocacia/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/advocacia/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/advocacia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/advocacia/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -861,14 +864,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/contabilidade/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/contabilidade/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/contabilidade/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/contabilidade/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/contabilidade/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/contabilidade/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/contabilidade/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/contabilidade/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/contabilidade/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/contabilidade/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -876,14 +877,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/taxi/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/taxi/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/taxi/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/taxi/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/taxi/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/taxi/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/taxi/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/taxi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/taxi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/taxi/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -891,14 +890,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/vestuario/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/vestuario/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/vestuario/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/vestuario/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/vestuario/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/vestuario/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/vestuario/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/vestuario/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/vestuario/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/vestuario/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -906,14 +903,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/construcao/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/construcao/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/construcao/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/construcao/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/construcao/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/construcao/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/construcao/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/construcao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/construcao/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/construcao/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -921,14 +916,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/farmacias/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/farmacias/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/farmacias/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/farmacias/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/farmacias/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/farmacias/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/farmacias/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/farmacias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/farmacias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/farmacias/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -936,14 +929,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/revendas/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/revendas/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/revendas/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/revendas/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/revendas/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/revendas/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/revendas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/revendas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/revendas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/revendas/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -951,14 +942,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/academias/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/academias/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/academias/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/academias/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/academias/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/academias/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/academias/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/academias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/academias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/academias/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -966,14 +955,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/educacao/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/educacao/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/educacao/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/educacao/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/educacao/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/educacao/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/educacao/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/educacao/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/educacao/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/educacao/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -981,14 +968,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/imobiliarias/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/imobiliarias/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/imobiliarias/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/imobiliarias/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/imobiliarias/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/imobiliarias/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/imobiliarias/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/imobiliarias/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/imobiliarias/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/imobiliarias/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -996,14 +981,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/provedores/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/provedores/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/provedores/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/provedores/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/provedores/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/provedores/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/provedores/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/provedores/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/provedores/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/provedores/"/>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -2017,14 +2000,12 @@
   </url>
   <url>
     <loc>https://mavix-ai.com.br/es/lp/whatsapp/turismo/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/turismo/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/turismo/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mavix-ai.com.br/lp/whatsapp/turismo/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mavix-ai.com.br/en/lp/whatsapp/turismo/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mavix-ai.com.br/es/lp/whatsapp/turismo/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mavix-ai.com.br/it/lp/whatsapp/turismo/"/>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://mavix-ai.com.br/pt/lp/whatsapp/turismo/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mavix-ai.com.br/fr/lp/whatsapp/turismo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mavix-ai.com.br/lp/whatsapp/turismo/"/>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>

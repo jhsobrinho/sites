@@ -1,0 +1,46 @@
+{
+ "denominator_note": "coverage 分母=本次已审计页数(SF Coverage 口径简化:非全站页数;拒审([SKIP])页剔除)",
+ "audited": 401,
+ "rules": [
+  {
+   "slug": "description-too-long",
+   "area": "description",
+   "severity": "WARN",
+   "affected": 34,
+   "coverage": 0.0848,
+   "coverage_pct": "8.5%",
+   "file": "description-too-long.txt",
+   "example_message": "156 chars 超上限 155"
+  },
+  {
+   "slug": "title-too-long",
+   "area": "title",
+   "severity": "WARN",
+   "affected": 8,
+   "coverage": 0.02,
+   "coverage_pct": "2%",
+   "file": "title-too-long.txt",
+   "example_message": "61 chars 超上限 60()"
+  },
+  {
+   "slug": "description-too-short",
+   "area": "description",
+   "severity": "WARN",
+   "affected": 4,
+   "coverage": 0.01,
+   "coverage_pct": "1%",
+   "file": "description-too-short.txt",
+   "example_message": "67 chars 低于下限 77(本套件口径)"
+  },
+  {
+   "slug": "semantic-html-low",
+   "area": "semantic-html",
+   "severity": "INFO",
+   "affected": 3,
+   "coverage": 0.0075,
+   "coverage_pct": "0.7%",
+   "file": "semantic-html-low.txt",
+   "example_message": "语义 HTML 比值 9.9% <10%(阈值自定,官方未公开)"
+  }
+ ]
+}
