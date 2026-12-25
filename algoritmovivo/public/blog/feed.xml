@@ -1,270 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Blog Algoritmo Vivo — Automação, IA e Atendimento</title>
-    <link>https://algoritmovivo.com.br/blog/</link>
-    <description>Artigos sobre automação com IA, WhatsApp na API oficial, omnichannel e integração de sistemas.</description>
-    <language>pt-br</language>
-    <lastBuildDate>Tue, 23 Dec 2026 11:00:00 -0300</lastBuildDate>
-    <atom:link href="https://algoritmovivo.com.br/blog/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Golpe no WhatsApp: o falso "atualize o app" que infecta o celular</title>
-      <link>https://algoritmovivo.com.br/blog/golpe-atualizacao-falsa-whatsapp.html</link>
-      <guid>https://algoritmovivo.com.br/blog/golpe-atualizacao-falsa-whatsapp.html</guid>
-      <pubDate>Tue, 23 Dec 2026 11:00:00 -0300</pubDate>
-      <description>A mensagem de "versão incompatível" instala malware que rouba senhas e se propaga.</description>
-    </item>
-    <item>
-      <title>Vender peças no WhatsApp: da foto da peça à entrega</title>
-      <link>https://algoritmovivo.com.br/blog/vender-pecas-no-whatsapp-com-ia.html</link>
-      <guid>https://algoritmovivo.com.br/blog/vender-pecas-no-whatsapp-com-ia.html</guid>
-      <pubDate>Tue, 23 Dec 2026 10:00:00 -0300</pubDate>
-      <description>Cliente manda foto da peça e a IA identifica no catálogo, confirma o veículo certo e resolve a entrega.</description>
-    </item>
-    <item>
-      <title>Cobrança automática para contadores: honorários em dia, sem desgaste</title>
-      <link>https://algoritmovivo.com.br/blog/cobranca-automatica-para-contadores.html</link>
-      <guid>https://algoritmovivo.com.br/blog/cobranca-automatica-para-contadores.html</guid>
-      <pubDate>Tue, 23 Dec 2026 10:00:00 -0300</pubDate>
-      <description>A IA avisa o vencimento, envia o boleto no WhatsApp e cobra no tom certo — e a régua ainda vira serviço pros seus clientes.</description>
-    </item>
-    <item>
-      <title>Automação de marketing imobiliário: do anúncio à visita</title>
-      <link>https://algoritmovivo.com.br/blog/automacao-de-marketing-imobiliario.html</link>
-      <guid>https://algoritmovivo.com.br/blog/automacao-de-marketing-imobiliario.html</guid>
-      <pubDate>Tue, 23 Dec 2026 10:00:00 -0300</pubDate>
-      <description>Resposta imediata ao lead do portal, nutrição por perfil de busca, reativação da base fria e visita agendada sozinha.</description>
-    </item>
-    <item>
-      <title>Vários atendentes no mesmo WhatsApp: como ter um número só</title>
-      <link>https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html</link>
-      <guid>https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html</guid>
-      <pubDate>Sun, 21 Dec 2026 10:00:00 -0300</pubDate>
-      <description>Um número só atendido por toda a equipe — fila, histórico e supervisão de verdade na API oficial.</description>
-    </item>
-    <item>
-      <title>Disparo em massa no WhatsApp sem risco de banimento</title>
-      <link>https://algoritmovivo.com.br/blog/disparo-em-massa-whatsapp.html</link>
-      <guid>https://algoritmovivo.com.br/blog/disparo-em-massa-whatsapp.html</guid>
-      <pubDate>Sun, 21 Dec 2026 10:00:00 -0300</pubDate>
-      <description>Templates aprovados, opt-in e API oficial — e o que fazer quando a base responder de uma vez.</description>
-    </item>
-    <item>
-      <title>Chatbot para WhatsApp sem programar: o que dá pra fazer hoje</title>
-      <link>https://algoritmovivo.com.br/blog/chatbot-whatsapp-sem-codigo.html</link>
-      <guid>https://algoritmovivo.com.br/blog/chatbot-whatsapp-sem-codigo.html</guid>
-      <pubDate>Sun, 21 Dec 2026 10:00:00 -0300</pubDate>
-      <description>Construtores no-code, onde eles param e o salto da IA que conversa de verdade.</description>
-    </item>
-
-    <item>
-<title>Lead da OLX morre em 5 minutos: como sua revenda responde primeiro</title>
-<link>https://algoritmovivo.com.br/blog/atender-leads-olx-revendas.html</link>
-<guid>https://algoritmovivo.com.br/blog/atender-leads-olx-revendas.html</guid>
-<pubDate>Sat, 20 Dec 2026 14:00:00 -0300</pubDate>
-<description>O comprador manda mensagem pra 5 lojas na OLX e fecha com quem responde primeiro. A IA atende em segundos, qualifica e agenda visita.</description>
-</item>
-<item>
-<title>Omnichannel na prática: WhatsApp, Instagram, OLX e LinkedIn em uma caixa só</title>
-<link>https://algoritmovivo.com.br/blog/omnichannel-na-pratica.html</link>
-<guid>https://algoritmovivo.com.br/blog/omnichannel-na-pratica.html</guid>
-<pubDate>Sat, 20 Dec 2026 14:00:00 -0300</pubDate>
-<description>Cliente chama no WhatsApp, manda direct no Instagram, pergunta na OLX — o que muda quando todos os canais caem numa única caixa com IA.</description>
-</item><item>
-      <title>IA para estética e salões: agenda cheia sem ficar respondendo WhatsApp</title>
-      <link>https://algoritmovivo.com.br/blog/ia-para-estetica-e-saloes.html</link>
-      <guid>https://algoritmovivo.com.br/blog/ia-para-estetica-e-saloes.html</guid>
-      <pubDate>Sat, 20 Dec 2026 13:00:00 -0300</pubDate>
-      <description>A IA responde, agenda, confirma e lembra retorno — o salão vende sem parar.</description>
-    </item>
-    <item>
-      <title>IA para petshops: banho, tosa e venda recorrente no automático</title>
-      <link>https://algoritmovivo.com.br/blog/ia-para-petshops.html</link>
-      <guid>https://algoritmovivo.com.br/blog/ia-para-petshops.html</guid>
-      <pubDate>Sat, 20 Dec 2026 13:00:00 -0300</pubDate>
-      <description>Agendamento de banho, lembrete de vacina e ração acabando — a IA mantém o pet shop vendendo.</description>
-    </item>
-    <item>
-      <title>IA para dentistas: confirmação, retorno e agenda sem buraco</title>
-      <link>https://algoritmovivo.com.br/blog/ia-para-dentistas.html</link>
-      <guid>https://algoritmovivo.com.br/blog/ia-para-dentistas.html</guid>
-      <pubDate>Sat, 20 Dec 2026 13:00:00 -0300</pubDate>
-      <description>A IA confirma consulta, remarca desistência e traz o paciente de volta.</description>
-    </item>
-    <item>
-      <title>IA para academias: matrícula, renovação e aluno que sumiu</title>
-      <link>https://algoritmovivo.com.br/blog/ia-para-academias.html</link>
-      <guid>https://algoritmovivo.com.br/blog/ia-para-academias.html</guid>
-      <pubDate>Sat, 20 Dec 2026 13:00:00 -0300</pubDate>
-      <description>Lead das 22h respondido, aluno inativo reativado, renovação lembrada.</description>
-    </item>
-    <item>
-      <title>IA para autopeças: "tem a peça?" respondido em segundos</title>
-      <link>https://algoritmovivo.com.br/blog/ia-para-autopecas.html</link>
-      <guid>https://algoritmovivo.com.br/blog/ia-para-autopecas.html</guid>
-      <pubDate>Sat, 20 Dec 2026 13:00:00 -0300</pubDate>
-      <description>Tem a peça, quanto custa, entrega quando — respondido na hora e o balcão não para.</description>
-    </item>
-    <item>
-      <title>IA para clínicas: a performance de atendimento que sua equipe não alcança sozinha</title>
-      <link>https://algoritmovivo.com.br/blog/ia-para-clinicas.html</link>
-      <guid>https://algoritmovivo.com.br/blog/ia-para-clinicas.html</guid>
-      <pubDate>Sat, 20 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Tempo de resposta em segundos, agenda cheia e menos no-show: as métricas que a IA melhora na clínica.</description>
-    </item>
-    <item>
-      <title>IA na contabilidade: o assistente que cobra documento e responde cliente sozinho</title>
-      <link>https://algoritmovivo.com.br/blog/ia-na-contabilidade.html</link>
-      <guid>https://algoritmovivo.com.br/blog/ia-na-contabilidade.html</guid>
-      <pubDate>Sat, 20 Dec 2026 12:00:00 -0300</pubDate>
-      <description>A IA cobra, responde dúvidas e lembra prazos — o contador volta a ser contador.</description>
-    </item>
-    <item>
-      <title>IA para revendas de veículos: responder o lead do anúncio antes do concorrente</title>
-      <link>https://algoritmovivo.com.br/blog/ia-para-revendas-de-veiculos.html</link>
-      <guid>https://algoritmovivo.com.br/blog/ia-para-revendas-de-veiculos.html</guid>
-      <pubDate>Sat, 20 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Quem responde primeiro leva o test drive — a IA qualifica e agenda visita em segundos.</description>
-    </item>
-    <item>
-      <title>IA para lanchonetes e pizzarias: pedido, cardápio e entrega no automático</title>
-      <link>https://algoritmovivo.com.br/blog/ia-para-lanchonetes-pizzarias.html</link>
-      <guid>https://algoritmovivo.com.br/blog/ia-para-lanchonetes-pizzarias.html</guid>
-      <pubDate>Sat, 20 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Pedido chega no WhatsApp, a IA tira dúvida, recebe o pedido e avisa a cozinha.</description>
-    </item>
-    <item>
-      <title>Como a IA reduz o custo com atendimento sem demitir ninguém</title>
-      <link>https://algoritmovivo.com.br/blog/ia-reducao-custos-funcionarios.html</link>
-      <guid>https://algoritmovivo.com.br/blog/ia-reducao-custos-funcionarios.html</guid>
-      <pubDate>Sat, 20 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Salário, encargo, treinamento, turnover — a IA absorve o volume repetitivo por custo fixo.</description>
-    </item>
-    <item>
-      <title>Fim da escala 6x1 no Brasil: como se preparar sem explodir o custo com pessoal</title>
-      <link>https://algoritmovivo.com.br/blog/escala-6x1-custos-pessoal.html</link>
-      <guid>https://algoritmovivo.com.br/blog/escala-6x1-custos-pessoal.html</guid>
-      <pubDate>Sat, 20 Dec 2026 12:00:00 -0300</pubDate>
-      <description>A discussão avança no Congresso e já pressiona folha e escalas — a IA absorve demanda sem contratar mais.</description>
-    </item>
-    <item>
-      <title>Automação para escritórios de advocacia: triagem e agendamento no automático</title>
-      <link>https://algoritmovivo.com.br/blog/automacao-para-advocacia.html</link>
-      <guid>https://algoritmovivo.com.br/blog/automacao-para-advocacia.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>IA tria casos e marca reuniões sem sobrecarregar a secretaria.</description>
-    </item>
-    <item>
-      <title>Automação para escolas: matrículas, pais e secretaria no automático</title>
-      <link>https://algoritmovivo.com.br/blog/automacao-para-escolas.html</link>
-      <guid>https://algoritmovivo.com.br/blog/automacao-para-escolas.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Dúvidas respondidas na hora, matrícula que não esfria e rematrícula lembrada.</description>
-    </item>
-    <item>
-      <title>Automação para contabilidades: cobrar documentos e prazos no automático</title>
-      <link>https://algoritmovivo.com.br/blog/automacao-para-contabilidade.html</link>
-      <guid>https://algoritmovivo.com.br/blog/automacao-para-contabilidade.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Lembretes automáticos liberam o contador da cobrança manual de fechamento.</description>
-    </item>
-    <item>
-      <title>Como contratar automação de atendimento sem cair em furada</title>
-      <link>https://algoritmovivo.com.br/blog/contratar-automacao-sem-cair-em-furada.html</link>
-      <guid>https://algoritmovivo.com.br/blog/contratar-automacao-sem-cair-em-furada.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>API pirata, setup escondido, plataforma abandonada — o checklist antes de assinar.</description>
-    </item>
-    <item>
-      <title>Quanto custa automatizar o WhatsApp da empresa?</title>
-      <link>https://algoritmovivo.com.br/blog/quanto-custa-automatizar-whatsapp.html</link>
-      <guid>https://algoritmovivo.com.br/blog/quanto-custa-automatizar-whatsapp.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>API oficial, chatbot, IA e integrações — o que entra no preço e como comparar propostas sem cilada.</description>
-    </item>
-    <item>
-      <title>Mavix: como funciona a plataforma de atendimento com IA</title>
-      <link>https://algoritmovivo.com.br/blog/mavix-como-funciona.html</link>
-      <guid>https://algoritmovivo.com.br/blog/mavix-como-funciona.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Omnichannel, agente de IA, CRM embarcado e follow-up automático — por dentro das 4 peças do Mavix.</description>
-    </item>
-    <item>
-      <title>Automação para imobiliárias: qualificar e agendar no automático</title>
-      <link>https://algoritmovivo.com.br/blog/automacao-para-imobiliarias.html</link>
-      <guid>https://algoritmovivo.com.br/blog/automacao-para-imobiliarias.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>IA qualifica, agenda visita e faz follow-up — o corretor só atende quem está pronto pra comprar.</description>
-    </item>
-    <item>
-      <title>CRM embarcado: o funil de vendas dentro do atendimento</title>
-      <link>https://algoritmovivo.com.br/blog/crm-embarcado-funil-vendas.html</link>
-      <guid>https://algoritmovivo.com.br/blog/crm-embarcado-funil-vendas.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Cada conversa já nasce um card. Kanban por etapas, histórico completo e follow-up automático.</description>
-    </item>
-    <item>
-      <title>PDV e cardápio digital: pedidos direto no WhatsApp</title>
-      <link>https://algoritmovivo.com.br/blog/pdv-cardapio-digital.html</link>
-      <guid>https://algoritmovivo.com.br/blog/pdv-cardapio-digital.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O cliente monta o pedido no celular, o sistema fecha a conta e o WhatsApp confirma.</description>
-    </item>
-    <item>
-      <title>Catálogo digital para lojas de veículos</title>
-      <link>https://algoritmovivo.com.br/blog/cardapio-digital-lojas-veiculos.html</link>
-      <guid>https://algoritmovivo.com.br/blog/cardapio-digital-lojas-veiculos.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>O cliente filtra, favorita e chama no WhatsApp já identificando o carro — cada veículo vira lead qualificado.</description>
-    </item>
-    <item>
-      <title>O que é omnichannel e por que sua empresa precisa</title>
-      <link>https://algoritmovivo.com.br/blog/o-que-e-omnichannel.html</link>
-      <guid>https://algoritmovivo.com.br/blog/o-que-e-omnichannel.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Omnichannel não é ter vários canais — é integrá-los. A diferença na prática.</description>
-    </item>
-    <item>
-      <title>Como escolher chatbot para WhatsApp sem cair em cilada</title>
-      <link>https://algoritmovivo.com.br/blog/como-escolher-chatbot-whatsapp.html</link>
-      <guid>https://algoritmovivo.com.br/blog/como-escolher-chatbot-whatsapp.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Checklist: API oficial, multi-atendente, IA de verdade, integrações e sinais de alerta.</description>
-    </item>
-    <item>
-      <title>Voicebot vs. URA tradicional: qual a diferença</title>
-      <link>https://algoritmovivo.com.br/blog/voicebot-vs-ura.html</link>
-      <guid>https://algoritmovivo.com.br/blog/voicebot-vs-ura.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>"Disque 1" virou passado. O voicebot entende fala natural e resolve durante a ligação.</description>
-    </item>
-    <item>
-      <title>Integração com ERP sem trocar de sistema: como funciona</title>
-      <link>https://algoritmovivo.com.br/blog/integracao-erp-sem-trocar-sistema.html</link>
-      <guid>https://algoritmovivo.com.br/blog/integracao-erp-sem-trocar-sistema.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Os três caminhos técnicos: API, banco de dados e automação de interface.</description>
-    </item>
-    <item>
-      <title>Como clínicas reduzem faltas com confirmação automática</title>
-      <link>https://algoritmovivo.com.br/blog/reduzir-faltas-clinicas.html</link>
-      <guid>https://algoritmovivo.com.br/blog/reduzir-faltas-clinicas.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Confirmação por WhatsApp e remarcação automática mantêm a agenda cheia.</description>
-    </item>
-    <item>
-      <title>Agente de IA no atendimento: o que é (e o que não é)</title>
-      <link>https://algoritmovivo.com.br/blog/agente-de-ia-atendimento.html</link>
-      <guid>https://algoritmovivo.com.br/blog/agente-de-ia-atendimento.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>IA resolve o repetitivo e passa o contexto pro humano quando precisa.</description>
-    </item>
-    <item>
-      <title>Chatbot WhatsApp: por que a API oficial importa</title>
-      <link>https://algoritmovivo.com.br/blog/chatbot-whatsapp-api-oficial.html</link>
-      <guid>https://algoritmovivo.com.br/blog/chatbot-whatsapp-api-oficial.html</guid>
-      <pubDate>Fri, 19 Dec 2026 12:00:00 -0300</pubDate>
-      <description>Soluções piratas derrubam seu número. Só a API oficial é garantida pela Meta.</description>
-    </item>
-  </channel>
-</rss>
+<rss version="2.0"><channel>
+<title>Algoritmo Vivo — Blog</title><link>https://algoritmovivo.com.br/blog/</link>
+<description>Guias de automação com IA e WhatsApp — Algoritmo Vivo</description>
+<language>pt-BR</language><lastBuildDate>Fri, 25 Dec 2026 14:42:11 +0000</lastBuildDate>
+<item><title>WhatsApp Flows | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/whatsapp-flows.html</link><guid>https://algoritmovivo.com.br/blog/whatsapp-flows.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>WhatsApp Flows é o formulário nativo do WhatsApp: agendar, orçar, cadastrar sem o cliente sair da conversa — e sem o abandono do link externo.</description></item>
+<item><title>WhatsApp clonado | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/whatsapp-comercial-clonado.html</link><guid>https://algoritmovivo.com.br/blog/whatsapp-comercial-clonado.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Clonagem de WhatsApp comercial expõe clientes, orçamentos e a reputação da empresa. Como clonam, como prevenir e o que fazer se acontecer.</description></item>
+<item><title>Voicebot vs. URA tradicional | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/voicebot-vs-ura.html</link><guid>https://algoritmovivo.com.br/blog/voicebot-vs-ura.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Disque 1 para vendas virou coisa do passado. Entenda a diferença entre URA tradicional e voicebot com IA — e por que o cliente percebe na hora.</description></item>
+<item><title>Vender peças no WhatsApp | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/vender-pecas-no-whatsapp-com-ia.html</link><guid>https://algoritmovivo.com.br/blog/vender-pecas-no-whatsapp-com-ia.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Cliente manda foto da peça no WhatsApp e a IA identifica no catálogo, confirma o veículo certo, passa preço e resolve a entrega.</description></item>
+<item><title>Vários atendentes no mesmo WhatsApp | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html</link><guid>https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Um número de WhatsApp atendido por toda a equipe: o que o app permite, onde ele falha e como ter fila, histórico e supervisão de verdade.</description></item>
+<item><title>Templates Meta | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/templates-meta-whatsapp.html</link><guid>https://algoritmovivo.com.br/blog/templates-meta-whatsapp.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Templates de mensagem do WhatsApp Business: o que a Meta aprova, o que rejeita e a estrutura que passa de primeira — pra disparo e automação.</description></item>
+<item><title>Selo verde no WhatsApp | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/selo-verde-whatsapp.html</link><guid>https://algoritmovivo.com.br/blog/selo-verde-whatsapp.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>O selo verde do WhatsApp (check de conta verificada) não é pra todo mundo: requisitos reais, diferença pra conta comum e o caminho pra solicitar.</description></item>
+<item><title>Como clínicas reduzem faltas | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/reduzir-faltas-clinicas.html</link><guid>https://algoritmovivo.com.br/blog/reduzir-faltas-clinicas.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>No-show é o maior vazamento de receita de uma clínica. Veja como confirmação por WhatsApp e remarcação automática mantêm a agenda cheia.</description></item>
+<item><title>Recuperar pedido abandonado | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/recuperar-pedido-abandonado-whatsapp.html</link><guid>https://algoritmovivo.com.br/blog/recuperar-pedido-abandonado-whatsapp.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Cliente montou o pedido e sumiu? Recuperar carrinho abandonado por WhatsApp converte mais que e-mail — veja o roteiro em 3 mensagens.</description></item>
+<item><title>Quanto custa automatizar o WhatsApp | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/quanto-custa-automatizar-whatsapp.html</link><guid>https://algoritmovivo.com.br/blog/quanto-custa-automatizar-whatsapp.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>API oficial, chatbot, IA, integrações — entenda o que entra no preço de automatizar o WhatsApp e como comparar propostas sem cair em cilada.</description></item>
+<item><title>PDV e cardápio digital | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/pdv-cardapio-digital.html</link><guid>https://algoritmovivo.com.br/blog/pdv-cardapio-digital.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Cardápio digital + PDV integrado: o cliente monta o pedido no celular, o sistema fecha a conta e o WhatsApp confirma. Veja como funciona.</description></item>
+<item><title>Omnichannel na prática | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/omnichannel-na-pratica.html</link><guid>https://algoritmovivo.com.br/blog/omnichannel-na-pratica.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Cliente chama no WhatsApp, manda direct no Instagram, pergunta na OLX — e a equipe se perde.</description></item>
+<item><title>O que é omnichannel e por que sua empresa | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/o-que-e-omnichannel.html</link><guid>https://algoritmovivo.com.br/blog/o-que-e-omnichannel.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Omnichannel não é ter vários canais — é integrá-los. Entenda a diferença na prática e o que muda quando WhatsApp, telefone e redes conversam entre si.</description></item>
+<item><title>Número banido no WhatsApp | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/numero-banido-whatsapp.html</link><guid>https://algoritmovivo.com.br/blog/numero-banido-whatsapp.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Número comercial banido no WhatsApp trava a operação inteira. Entenda por que banem, como recuperar a conta e o que previne de verdade.</description></item>
+<item><title>Mavix | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/mavix-como-funciona.html</link><guid>https://algoritmovivo.com.br/blog/mavix-como-funciona.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Por dentro do Mavix: omnichannel, agente de IA, CRM embarcado e follow-up automático.</description></item>
+<item><title>Integração com ERP sem trocar de sistema | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/integracao-erp-sem-trocar-sistema.html</link><guid>https://algoritmovivo.com.br/blog/integracao-erp-sem-trocar-sistema.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Você não precisa trocar de ERP para automatizar. Entenda como integramos qualquer sistema — por API, banco de dados ou automação de interface.</description></item>
+<item><title>Blog | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/index.html</link><guid>https://algoritmovivo.com.br/blog/index.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Guias práticos sobre automação com IA, chatbot para WhatsApp, voicebot e integração de sistemas para empresas. Por quem faz — a Algoritmo Vivo.</description></item>
+<item><title>Como a IA reduz o custo com atendimento | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-reducao-custos-funcionarios.html</link><guid>https://algoritmovivo.com.br/blog/ia-reducao-custos-funcionarios.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Salário, encargo, treinamento, turnover: o custo real de atender. A IA absorve o volume repetitivo e deixa a equipe no que só gente faz.</description></item>
+<item><title>IA para transportadoras | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-transportadoras.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-transportadoras.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>IA para transportadora no WhatsApp: rastreio automático, status de coleta e entrega, documentação e comunicação com motorista</description></item>
+<item><title>IA para revendas de veículos | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-revendas-de-veiculos.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-revendas-de-veiculos.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Quem responde primeiro leva o test drive. A IA qualifica, agenda visita e faz follow-up em todo lead de anúncio — em segundos.</description></item>
+<item><title>IA para petshops | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-petshops.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-petshops.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Agendamento de banho, lembrete de vacina e pacote, ração acabando — a IA mantém o pet shop vendendo enquanto você cuida do pet.</description></item>
+<item><title>IA para óticas | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-oticas.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-oticas.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>IA para ótica no WhatsApp: orçamento de armação e lente, aviso de &amp;quot;seus óculos chegaram&amp;quot;, retorno anual de exame e agendamento — automatizado.</description></item>
+<item><title>IA para oficinas mecânicas | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-oficinas-mecanicas.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-oficinas-mecanicas.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Oficina mecânica com IA: o cliente recebe status do serviço, aprova orçamento e agenda revisão pelo WhatsApp — sem parar a equipe.</description></item>
+<item><title>IA para móveis planejados | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-moveis-planejados.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-moveis-planejados.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>IA para marcenaria e móveis planejados no WhatsApp: receber foto/medida, qualificar o projeto, dar pré-orçamento e agendar visita</description></item>
+<item><title>IA para lanchonetes e pizzarias | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-lanchonetes-pizzarias.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-lanchonetes-pizzarias.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Pedido chega no WhatsApp, a IA tira dúvida do cardápio, recebe o pedido e avisa a cozinha. Menos telefone tocando, mais pedido saindo.</description></item>
+<item><title>IA para farmácias | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-farmacias.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-farmacias.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>IA para farmácia no WhatsApp: responder sobre remédio, orçamento de receita, recompra de uso contínuo e delivery — sem tirar ninguém do balcão.</description></item>
+<item><title>IA para estética e salões | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-estetica-e-saloes.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-estetica-e-saloes.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Cliente querendo horário enquanto você está no atendimento. A IA responde, agenda, confirma e lembra — o salão vende sem parar.</description></item>
+<item><title>IA para escolas de idiomas | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-escolas-de-idiomas.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-escolas-de-idiomas.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>IA para escola de idiomas no WhatsApp: captar aluno novo, cobrar mensalidade, lembrar rematrícula e reengajar quem sumiu — automatizado.</description></item>
+<item><title>IA para dentistas | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-dentistas.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-dentistas.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>O consultório perde dinheiro com falta e retorno esquecido. A IA confirma consulta, remarca desistência e traz o paciente de volta.</description></item>
+<item><title>IA para corretoras de seguros | Algoritmo Vivo</title><link>https://algoritmovivo.com.br/blog/ia-para-corretoras-de-seguros.html</link><guid>https://algoritmovivo.com.br/blog/ia-para-corretoras-de-seguros.html</guid><pubDate>Wed, 01 Jan 2025 00:00:00 -0000</pubDate><description>Corretora de seguros com IA: coleta dados pra cotação, acompanha proposta, lembra renovação e organiza sinistro — tudo pelo WhatsApp.</description></item>
+</channel></rss>
