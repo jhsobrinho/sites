@@ -399,3 +399,4 @@ https://algoritmovivo.com.br/es/blog/ia-para-repuestos.html
 https://algoritmovivo.com.br/it/blog/ia-per-autoricambi.html
 https://algoritmovivo.com.br/pt/blog/ia-para-autopecas.html
 https://algoritmovivo.com.br/fr/blog/ia-pour-magasins-de-pieces-auto.html
+https://algoritmovivo.com.br/en/live/

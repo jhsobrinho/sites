@@ -1,0 +1,16 @@
+{
+ "denominator_note": "coverage 分母=本次已审计页数(SF Coverage 口径简化:非全站页数;拒审([SKIP])页剔除)",
+ "audited": 402,
+ "rules": [
+  {
+   "slug": "semantic-html-low",
+   "area": "semantic-html",
+   "severity": "INFO",
+   "affected": 5,
+   "coverage": 0.0124,
+   "coverage_pct": "1.2%",
+   "file": "semantic-html-low.txt",
+   "example_message": "语义 HTML 比值 9.9% <10%(阈值自定,官方未公开)"
+  }
+ ]
+}
