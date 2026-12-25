@@ -5,24 +5,24 @@
 ## Produto principal
 
 - [Mavi — central de atendimento com IA](https://algoritmovivo.com.br/lp/whatsapp/): vários atendentes no mesmo número de WhatsApp, IA que responde em segundos 24h, CRM integrado, régua de cobrança automática, agendamento para clínicas.
-- [Mavi (site do produto)](https://mavix-ai.com.br/)
+- [Mavi (site do produto)](https://mavix-ai.com.br/): site do produto — central de atendimento WhatsApp com IA, CRM e omnichannel.
 
 ## Soluções
 
-- [Chatbot WhatsApp (API oficial)](https://algoritmovivo.com.br/solucoes/whatsapp-chatbot.html)
-- [Agentes de IA](https://algoritmovivo.com.br/solucoes/agentes-de-ia.html)
-- [Voicebot](https://algoritmovivo.com.br/solucoes/voicebot.html)
-- [Telefonia VoIP / PABX](https://algoritmovivo.com.br/solucoes/telefonia-voip.html)
-- [Integração com ERP e sistemas de clínicas](https://algoritmovivo.com.br/solucoes/integracao-erp.html)
+- [Chatbot WhatsApp (API oficial)](https://algoritmovivo.com.br/solucoes/whatsapp-chatbot.html): Chatbot para WhatsApp na API oficial da Meta: atendimento automatizado 24/7, multi-atendente e sem risco de bloqueio do número.
+- [Agentes de IA](https://algoritmovivo.com.br/solucoes/agentes-de-ia.html): Agentes de IA treinados com o contexto do seu negócio: atendimento, qualificação de leads e automação de processos 24/7.
+- [Voicebot](https://algoritmovivo.com.br/solucoes/voicebot.html): Voicebot com IA e voz humanizada: atende, qualifica e agenda por telefone 24/7. Reduza filas e custos do seu call center.
+- [Telefonia VoIP / PABX](https://algoritmovivo.com.br/solucoes/telefonia-voip.html): Telefonia VoIP em nuvem: número 0800, PABX virtual e discador automático integrados ao seu atendimento. Sem hardware, sem fidelidade.
+- [Integração com ERP e sistemas de clínicas](https://algoritmovivo.com.br/solucoes/integracao-erp.html): Integração com qualquer ERP: automatizamos pedidos, estoque, financeiro e notas fiscais entre seus sistemas, sem retrabalho manual.
 
 ## Ferramentas grátis
 
-- [Gerador de link pra WhatsApp](https://algoritmovivo.com.br/ferramentas/gerador-de-link-whatsapp/)
-- [Gerador de QR code pra WhatsApp](https://algoritmovivo.com.br/ferramentas/gerador-de-qr-code-whatsapp/)
-- [Gerador de mensagem de cobrança](https://algoritmovivo.com.br/ferramentas/gerador-de-mensagem-de-cobranca/)
-- [Mensagens prontas pra WhatsApp Business](https://algoritmovivo.com.br/ferramentas/mensagens-prontas-whatsapp/)
-- [Gerador de confirmação de consulta](https://algoritmovivo.com.br/ferramentas/gerador-de-mensagem-de-confirmacao/)
-- [Calculadora de inadimplência](https://algoritmovivo.com.br/ferramentas/calculadora-de-inadimplencia/)
+- [Gerador de link pra WhatsApp](https://algoritmovivo.com.br/ferramentas/gerador-de-link-whatsapp/): Crie grátis o link direto do seu WhatsApp (wa.me) com mensagem pronta + QR code para imprimir. Funciona na bio do Instagram, Google, anúncios e cartões.
+- [Gerador de QR code pra WhatsApp](https://algoritmovivo.com.br/ferramentas/gerador-de-qr-code-whatsapp/): Crie grátis o QR code do seu WhatsApp: cliente aponta a câmera e a conversa abre com mensagem pronta.
+- [Gerador de mensagem de cobrança](https://algoritmovivo.com.br/ferramentas/gerador-de-mensagem-de-cobranca/): Gere grátis mensagens de cobrança pra WhatsApp: lembrete antes do vencimento, dia do vencimento e avisos de atraso em 3 tons. Copie, personalize e envie.
+- [Mensagens prontas pra WhatsApp Business](https://algoritmovivo.com.br/ferramentas/mensagens-prontas-whatsapp/): Biblioteca grátis de mensagens prontas pra WhatsApp: boas-vindas, ausência, follow-up de orçamento, confirmação, cobrança e pesquisa.
+- [Gerador de confirmação de consulta](https://algoritmovivo.com.br/ferramentas/gerador-de-mensagem-de-confirmacao/): Gere grátis mensagens de confirmação de consulta, lembrete, remarcação e retorno pra WhatsApp. Modelos prontos pra clínicas e consultórios — copie e envie.
+- [Calculadora de inadimplência](https://algoritmovivo.com.br/ferramentas/calculadora-de-inadimplencia/): Calcule grátis quanto a inadimplência custa pro seu negócio: valor em atraso por mês e por ano, custo da cobrança manual e o que a régua automática…
 
 ## Conteúdo
 
@@ -30,403 +30,424 @@
 
 ### Guias e fundamentos
 
-- [O que é um agente de IA no atendimento](https://algoritmovivo.com.br/blog/agente-de-ia-atendimento.html)
-- [Chatbot no WhatsApp: por que a API oficial faz diferença](https://algoritmovivo.com.br/blog/chatbot-whatsapp-api-oficial.html)
-- [Chatbot para WhatsApp sem programar](https://algoritmovivo.com.br/blog/chatbot-whatsapp-sem-codigo.html)
-- [Como escolher chatbot para WhatsApp sem cair em cilada](https://algoritmovivo.com.br/blog/como-escolher-chatbot-whatsapp.html)
-- [Como contratar automação sem cair em furada](https://algoritmovivo.com.br/blog/contratar-automacao-sem-cair-em-furada.html)
-- [Quanto custa automatizar o WhatsApp](https://algoritmovivo.com.br/blog/quanto-custa-automatizar-whatsapp.html)
-- [Vários atendentes no mesmo WhatsApp](https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html)
-- [Disparo em massa sem risco de banimento](https://algoritmovivo.com.br/blog/disparo-em-massa-whatsapp.html)
-- [O que é omnichannel](https://algoritmovivo.com.br/blog/o-que-e-omnichannel.html) e [na prática](https://algoritmovivo.com.br/blog/omnichannel-na-pratica.html)
-- [Voicebot vs. URA tradicional](https://algoritmovivo.com.br/blog/voicebot-vs-ura.html)
-- [Integração com ERP sem trocar de sistema](https://algoritmovivo.com.br/blog/integracao-erp-sem-trocar-sistema.html)
-- [CRM embarcado: funil dentro do atendimento](https://algoritmovivo.com.br/blog/crm-embarcado-funil-vendas.html)
-- [Como funciona a plataforma Mavi](https://algoritmovivo.com.br/blog/mavix-como-funciona.html)
-- [Golpe da falsa atualização de WhatsApp — como identificar e se proteger](https://algoritmovivo.com.br/blog/golpe-atualizacao-falsa-whatsapp.html)
+- [O que é um agente de IA no atendimento](https://algoritmovivo.com.br/blog/agente-de-ia-atendimento.html): Agente de IA não é chatbot de menu. Veja como uma IA treinada com o contexto da sua empresa atende, qualifica e resolve demandas de verdade.
+- [Chatbot no WhatsApp: por que a API oficial faz diferença](https://algoritmovivo.com.br/blog/chatbot-whatsapp-api-oficial.html): Soluções não oficiais de WhatsApp colocam seu número em risco de banimento. Entenda o que muda na API oficial da Meta e por que isso importa.
+- [Chatbot para WhatsApp sem programar](https://algoritmovivo.com.br/blog/chatbot-whatsapp-sem-codigo.html): Criar chatbot no WhatsApp sem código: o que os construtores no-code entregam, onde eles param e como ter um robô que conversa de verdade.
+- [Como escolher chatbot para WhatsApp sem cair em cilada](https://algoritmovivo.com.br/blog/como-escolher-chatbot-whatsapp.html): Checklist para escolher chatbot de WhatsApp: API oficial, multi-atendente, integrações e os sinais de alerta que indicam solução pirata.
+- [Como contratar automação sem cair em furada](https://algoritmovivo.com.br/blog/contratar-automacao-sem-cair-em-furada.html): API pirata que bane seu número, setup escondido, plataforma abandonada — o checklist pra avaliar fornecedor de automação antes de assinar.
+- [Quanto custa automatizar o WhatsApp](https://algoritmovivo.com.br/blog/quanto-custa-automatizar-whatsapp.html): API oficial, chatbot, IA, integrações — entenda o que entra no preço de automatizar o WhatsApp e como comparar propostas sem cair em cilada.
+- [Vários atendentes no mesmo WhatsApp](https://algoritmovivo.com.br/blog/varios-atendentes-whatsapp.html): Um número de WhatsApp atendido por toda a equipe: o que o app permite, onde ele falha e como ter fila, histórico e supervisão de verdade.
+- [Disparo em massa sem risco de banimento](https://algoritmovivo.com.br/blog/disparo-em-massa-whatsapp.html): Como fazer envio em massa pelo WhatsApp do jeito oficial: templates aprovados, opt-in e API da Meta — e o que fazer quando a base responder.
+- [O que é omnichannel e por que sua empresa](https://algoritmovivo.com.br/blog/o-que-e-omnichannel.html): Omnichannel não é ter vários canais — é integrá-los. Entenda a diferença na prática e o que muda quando WhatsApp, telefone e redes conversam entre si.
+- [Omnichannel na prática](https://algoritmovivo.com.br/blog/omnichannel-na-pratica.html): Cliente chama no WhatsApp, manda direct no Instagram, pergunta na OLX — e a equipe se perde.
+- [Voicebot vs. URA tradicional](https://algoritmovivo.com.br/blog/voicebot-vs-ura.html): Disque 1 para vendas virou coisa do passado. Entenda a diferença entre URA tradicional e voicebot com IA — e por que o cliente percebe na hora.
+- [Integração com ERP sem trocar de sistema](https://algoritmovivo.com.br/blog/integracao-erp-sem-trocar-sistema.html): Você não precisa trocar de ERP para automatizar. Entenda como integramos qualquer sistema — por API, banco de dados ou automação de interface.
+- [CRM embarcado: funil dentro do atendimento](https://algoritmovivo.com.br/blog/crm-embarcado-funil-vendas.html): Por que manter CRM separado se cada conversa já é um lead? Kanban por etapas, histórico no card e follow-up automático com o CRM embarcado.
+- [Como funciona a plataforma Mavi](https://algoritmovivo.com.br/blog/mavix-como-funciona.html): Por dentro do Mavix: omnichannel, agente de IA, CRM embarcado e follow-up automático.
+- [Golpe da falsa atualização de WhatsApp — como identificar e se proteger](https://algoritmovivo.com.br/blog/golpe-atualizacao-falsa-whatsapp.html): A falsa mensagem de "atualize seu WhatsApp" é golpe: instala app malicioso que rouba senhas e se propaga.
 
 ### IA por segmento
 
-- [Clínicas](https://algoritmovivo.com.br/blog/ia-para-clinicas.html) · [Dentistas](https://algoritmovivo.com.br/blog/ia-para-dentistas.html) · [Reduzir faltas em consulta](https://algoritmovivo.com.br/blog/reduzir-faltas-clinicas.html)
-- [Revendas de veículos](https://algoritmovivo.com.br/blog/ia-para-revendas-de-veiculos.html) · [Leads da OLX](https://algoritmovivo.com.br/blog/atender-leads-olx-revendas.html) · [Catálogo digital para lojas de veículos](https://algoritmovivo.com.br/blog/cardapio-digital-lojas-veiculos.html)
-- [Autopeças](https://algoritmovivo.com.br/blog/ia-para-autopecas.html) · [Vender peças no WhatsApp com IA (foto→peça→venda)](https://algoritmovivo.com.br/blog/vender-pecas-no-whatsapp-com-ia.html)
-- [Imobiliárias](https://algoritmovivo.com.br/blog/automacao-para-imobiliarias.html) · [Automação de marketing imobiliário](https://algoritmovivo.com.br/blog/automacao-de-marketing-imobiliario.html)
-- [Contabilidade](https://algoritmovivo.com.br/blog/ia-na-contabilidade.html) · [Cobrança automática para contadores](https://algoritmovivo.com.br/blog/cobranca-automatica-para-contadores.html) · [Automação para contabilidades](https://algoritmovivo.com.br/blog/automacao-para-contabilidade.html)
-- [Escolas](https://algoritmovivo.com.br/blog/automacao-para-escolas.html) · [Academias](https://algoritmovivo.com.br/blog/ia-para-academias.html) · [Petshops](https://algoritmovivo.com.br/blog/ia-para-petshops.html) · [Estética e salões](https://algoritmovivo.com.br/blog/ia-para-estetica-e-saloes.html) · [Lanchonetes e pizzarias](https://algoritmovivo.com.br/blog/ia-para-lanchonetes-pizzarias.html) · [Advocacia](https://algoritmovivo.com.br/blog/automacao-para-advocacia.html)
+- [IA para clínicas](https://algoritmovivo.com.br/blog/ia-para-clinicas.html): Tempo de resposta em segundos, agenda cheia e menos no-show: as métricas de atendimento que a IA melhora na sua clínica — e como medir.
+- [IA para dentistas](https://algoritmovivo.com.br/blog/ia-para-dentistas.html): O consultório perde dinheiro com falta e retorno esquecido. A IA confirma consulta, remarca desistência e traz o paciente de volta.
+- [Como clínicas reduzem faltas](https://algoritmovivo.com.br/blog/reduzir-faltas-clinicas.html): No-show é o maior vazamento de receita de uma clínica. Veja como confirmação por WhatsApp e remarcação automática mantêm a agenda cheia.
+- [IA para revendas de veículos](https://algoritmovivo.com.br/blog/ia-para-revendas-de-veiculos.html): Quem responde primeiro leva o test drive. A IA qualifica, agenda visita e faz follow-up em todo lead de anúncio — em segundos.
+- [Lead da OLX morre em 5 minutos](https://algoritmovivo.com.br/blog/atender-leads-olx-revendas.html): O comprador manda mensagem pra 5 lojas na OLX e fecha com quem responde primeiro.
+- [Catálogo digital para lojas de veículos](https://algoritmovivo.com.br/blog/cardapio-digital-lojas-veiculos.html): Estoque de veículos como catálogo digital: o cliente filtra, favorita e chama no WhatsApp — cada carro vira um lead qualificado no CRM.
+- [IA para autopeças](https://algoritmovivo.com.br/blog/ia-para-autopecas.html): O cliente de autopeças quer resposta rápida: tem a peça, quanto custa, entrega quando. A IA responde na hora e o balcão não para.
+- [Vender peças no WhatsApp](https://algoritmovivo.com.br/blog/vender-pecas-no-whatsapp-com-ia.html): Cliente manda foto da peça no WhatsApp e a IA identifica no catálogo, confirma o veículo certo, passa preço e resolve a entrega.
+- [Automação para imobiliárias](https://algoritmovivo.com.br/blog/automacao-para-imobiliarias.html): Lead de portal chega curioso e some. Veja como imobiliárias usam WhatsApp + IA para qualificar, agendar visita e fazer follow-up sem corretor perder tempo.
+- [Automação de marketing imobiliário](https://algoritmovivo.com.br/blog/automacao-de-marketing-imobiliario.html): Resposta imediata, nutrição por perfil de busca, reativação de lead frio e visita agendada: o funil imobiliário completo rodando com IA, sem corretor…
+- [IA na contabilidade](https://algoritmovivo.com.br/blog/ia-na-contabilidade.html): O fechamento trava porque o cliente não mandou o documento. A IA cobra, responde dúvidas e lembra prazos — o contador volta a ser contador.
+- [Cobrança automática para contadores](https://algoritmovivo.com.br/blog/cobranca-automatica-para-contadores.html): Escritório de contabilidade com honorários atrasados? A IA avisa o vencimento, envia o boleto no WhatsApp e cobra no tom certo — e você acompanha tudo…
+- [Automação para contabilidades](https://algoritmovivo.com.br/blog/automacao-para-contabilidade.html): Fechamento do mês trava porque o cliente não manda documento. Veja como lembretes automáticos e IA liberam o contador da cobrança manual.
+- [Automação para escolas](https://algoritmovivo.com.br/blog/automacao-para-escolas.html): Dúvida de pai repetida, matrícula que esfria, rematrícula esquecida — a IA responde, nutre e cobra no WhatsApp da escola.
+- [IA para academias](https://algoritmovivo.com.br/blog/ia-para-academias.html): Lead perguntando plano às 22h, aluno sumido há 30 dias, renovação esquecida — a IA trabalha os três e a recepção não sobrecarrega.
+- [IA para petshops](https://algoritmovivo.com.br/blog/ia-para-petshops.html): Agendamento de banho, lembrete de vacina e pacote, ração acabando — a IA mantém o pet shop vendendo enquanto você cuida do pet.
+- [IA para estética e salões](https://algoritmovivo.com.br/blog/ia-para-estetica-e-saloes.html): Cliente querendo horário enquanto você está no atendimento. A IA responde, agenda, confirma e lembra — o salão vende sem parar.
+- [IA para lanchonetes e pizzarias](https://algoritmovivo.com.br/blog/ia-para-lanchonetes-pizzarias.html): Pedido chega no WhatsApp, a IA tira dúvida do cardápio, recebe o pedido e avisa a cozinha. Menos telefone tocando, mais pedido saindo.
+- [Automação para escritórios de advocacia](https://algoritmovivo.com.br/blog/automacao-para-advocacia.html): Cliente chama no WhatsApp querendo consulta e ninguém responde na hora — a IA atende, qualifica e agenda enquanto você trabalha no caso.
 
 ### Operação e custos
 
-- [Fim da escala 6x1: como se preparar](https://algoritmovivo.com.br/blog/escala-6x1-custos-pessoal.html)
-- [Como a IA reduz custo de atendimento sem demitir](https://algoritmovivo.com.br/blog/ia-reducao-custos-funcionarios.html)
-- [PDV e cardápio digital no WhatsApp](https://algoritmovivo.com.br/blog/pdv-cardapio-digital.html)
+- [Fim da escala 6x1: como se preparar](https://algoritmovivo.com.br/blog/escala-6x1-custos-pessoal.html): A discussão do fim da escala 6x1 avança no Congresso e já pressiona folha e escalas. Veja como a IA absorve demanda de atendimento sem contratar mais.
+- [Como a IA reduz custo de atendimento sem demitir](https://algoritmovivo.com.br/blog/ia-reducao-custos-funcionarios.html): Salário, encargo, treinamento, turnover: o custo real de atender. A IA absorve o volume repetitivo e deixa a equipe no que só gente faz.
+- [PDV e cardápio digital no WhatsApp](https://algoritmovivo.com.br/blog/pdv-cardapio-digital.html): Cardápio digital + PDV integrado: o cliente monta o pedido no celular, o sistema fecha a conta e o WhatsApp confirma. Veja como funciona.
 
 
 ### Demais páginas (pt-BR)
 
-- [API oficial vs Baileys](https://algoritmovivo.com.br/blog/api-oficial-vs-baileys.html)
-- [Atendimento omnichannel](https://algoritmovivo.com.br/blog/atendimento-omnichannel.html)
-- [Cliente não responde no WhatsApp](https://algoritmovivo.com.br/blog/cliente-nao-responde-whatsapp.html)
-- [Follow-up de orçamento](https://algoritmovivo.com.br/blog/follow-up-de-orcamento-automatico.html)
-- [Golpe do Pix falso](https://algoritmovivo.com.br/blog/golpe-pix-falso-comprovante.html)
-- [Golpe do QR code falso](https://algoritmovivo.com.br/blog/golpe-qr-code-falso.html)
-- [IA para assistências técnicas](https://algoritmovivo.com.br/blog/ia-para-assistencias-tecnicas.html)
-- [IA para buffets e eventos](https://algoritmovivo.com.br/blog/ia-para-buffets-e-eventos.html)
-- [IA para clínicas veterinárias](https://algoritmovivo.com.br/blog/ia-para-clinicas-veterinarias.html)
-- [IA para condomínios](https://algoritmovivo.com.br/blog/ia-para-condominios.html)
-- [IA para corretoras de seguros](https://algoritmovivo.com.br/blog/ia-para-corretoras-de-seguros.html)
-- [IA para escolas de idiomas](https://algoritmovivo.com.br/blog/ia-para-escolas-de-idiomas.html)
-- [IA para farmácias](https://algoritmovivo.com.br/blog/ia-para-farmacias.html)
-- [IA para móveis planejados](https://algoritmovivo.com.br/blog/ia-para-moveis-planejados.html)
-- [IA para oficinas mecânicas](https://algoritmovivo.com.br/blog/ia-para-oficinas-mecanicas.html)
-- [IA para óticas](https://algoritmovivo.com.br/blog/ia-para-oticas.html)
-- [IA para transportadoras](https://algoritmovivo.com.br/blog/ia-para-transportadoras.html)
-- [Número banido no WhatsApp](https://algoritmovivo.com.br/blog/numero-banido-whatsapp.html)
-- [Recuperar pedido abandonado](https://algoritmovivo.com.br/blog/recuperar-pedido-abandonado-whatsapp.html)
-- [Selo verde no WhatsApp](https://algoritmovivo.com.br/blog/selo-verde-whatsapp.html)
-- [Templates Meta](https://algoritmovivo.com.br/blog/templates-meta-whatsapp.html)
-- [WhatsApp clonado](https://algoritmovivo.com.br/blog/whatsapp-comercial-clonado.html)
-- [WhatsApp Flows](https://algoritmovivo.com.br/blog/whatsapp-flows.html)
-- [Calculadora](https://algoritmovivo.com.br/calculadora.html)
-- [Algoritmo Vivo — Automação com IA e Sistemas Omnichannel](https://algoritmovivo.com.br/)
-- [Mavix Live](https://algoritmovivo.com.br/live/)
-- [Quantos alunos você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/academias/)
-- [Quantos casos você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/advocacia/)
-- [Quantos pacientes você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/clinicas/)
-- [Quantos orçamentos você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/construcao/)
-- [Cliente cobrando retorno?](https://algoritmovivo.com.br/lp/whatsapp/contabilidade/)
-- [Quantas matrículas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/educacao/)
-- [Quantos atendimentos no balcão você perdeu?](https://algoritmovivo.com.br/lp/whatsapp/farmacias/)
-- [Quantas visitas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/imobiliarias/)
-- [Quantos assinantes você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/provedores/)
-- [Quantas propostas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/revendas/)
-- [Quantas corridas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/taxi/)
-- [Quantas vendas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/vestuario/)
-- [Política de Privacidade](https://algoritmovivo.com.br/privacidade.html)
-- [Automação e Integração para Clínicas](https://algoritmovivo.com.br/solucoes/sistemas-clinicas.html)
+- [API oficial vs Baileys](https://algoritmovivo.com.br/blog/api-oficial-vs-baileys.html): Baileys e automações "piratas" de WhatsApp funcionam até serem banidas — entenda o risco real e a alternativa oficial.
+- [Atendimento omnichannel](https://algoritmovivo.com.br/blog/atendimento-omnichannel.html): Atendimento omnichannel não é estar em vários canais — é conectá-los. O conceito, a diferença pro multicanal e os passos pra integrar WhatsApp, Instagram…
+- [Cliente não responde no WhatsApp](https://algoritmovivo.com.br/blog/cliente-nao-responde-whatsapp.html): Cliente sumiu depois do primeiro contato? O roteiro de follow-up por WhatsApp em 3 toques — com as mensagens prontas e o momento certo de cada uma.
+- [Follow-up de orçamento](https://algoritmovivo.com.br/blog/follow-up-de-orcamento-automatico.html): Orçamento enviado e silêncio? A cadência D+1, D+3 e D+7 que reativa proposta parada — e como automatizar o follow-up sem virar spam.
+- [Golpe do Pix falso](https://algoritmovivo.com.br/blog/golpe-pix-falso-comprovante.html): Comprovante de Pix falsificado engana vendedores todos os dias. Os sinais do comprovante falso, como conferir de verdade e o que fazer se caiu.
+- [Golpe do QR code falso](https://algoritmovivo.com.br/blog/golpe-qr-code-falso.html): QR code falso está em todo lugar: maquininha, estacionamento, "suporte" e até WhatsApp Web.
+- [IA para assistências técnicas](https://algoritmovivo.com.br/blog/ia-para-assistencias-tecnicas.html): Assistência técnica com IA: status da ordem de serviço, orçamento aprovado no chat e retorno de garantia — tudo no WhatsApp, sem atendente parado.
+- [IA para buffets e eventos](https://algoritmovivo.com.br/blog/ia-para-buffets-e-eventos.html): IA para buffet e eventos no WhatsApp: verificar data, dar pré-orçamento, apresentar cardápio e fechar visita
+- [IA para clínicas veterinárias](https://algoritmovivo.com.br/blog/ia-para-clinicas-veterinarias.html): Clínica veterinária com IA: agendamento, lembrete de vacina, retorno de pós-consulta e triagem de emergência — tudo pelo WhatsApp.
+- [IA para condomínios](https://algoritmovivo.com.br/blog/ia-para-condominios.html): IA para condomínio no WhatsApp: segunda via de boleto, reserva de área comum, registro de reclamação e avisos
+- [IA para corretoras de seguros](https://algoritmovivo.com.br/blog/ia-para-corretoras-de-seguros.html): Corretora de seguros com IA: coleta dados pra cotação, acompanha proposta, lembra renovação e organiza sinistro — tudo pelo WhatsApp.
+- [IA para escolas de idiomas](https://algoritmovivo.com.br/blog/ia-para-escolas-de-idiomas.html): IA para escola de idiomas no WhatsApp: captar aluno novo, cobrar mensalidade, lembrar rematrícula e reengajar quem sumiu — automatizado.
+- [IA para farmácias](https://algoritmovivo.com.br/blog/ia-para-farmacias.html): IA para farmácia no WhatsApp: responder sobre remédio, orçamento de receita, recompra de uso contínuo e delivery — sem tirar ninguém do balcão.
+- [IA para móveis planejados](https://algoritmovivo.com.br/blog/ia-para-moveis-planejados.html): IA para marcenaria e móveis planejados no WhatsApp: receber foto/medida, qualificar o projeto, dar pré-orçamento e agendar visita
+- [IA para oficinas mecânicas](https://algoritmovivo.com.br/blog/ia-para-oficinas-mecanicas.html): Oficina mecânica com IA: o cliente recebe status do serviço, aprova orçamento e agenda revisão pelo WhatsApp — sem parar a equipe.
+- [IA para óticas](https://algoritmovivo.com.br/blog/ia-para-oticas.html): IA para ótica no WhatsApp: orçamento de armação e lente, aviso de "seus óculos chegaram", retorno anual de exame e agendamento — automatizado.
+- [IA para transportadoras](https://algoritmovivo.com.br/blog/ia-para-transportadoras.html): IA para transportadora no WhatsApp: rastreio automático, status de coleta e entrega, documentação e comunicação com motorista
+- [Número banido no WhatsApp](https://algoritmovivo.com.br/blog/numero-banido-whatsapp.html): Número comercial banido no WhatsApp trava a operação inteira. Entenda por que banem, como recuperar a conta e o que previne de verdade.
+- [Recuperar pedido abandonado](https://algoritmovivo.com.br/blog/recuperar-pedido-abandonado-whatsapp.html): Cliente montou o pedido e sumiu? Recuperar carrinho abandonado por WhatsApp converte mais que e-mail — veja o roteiro em 3 mensagens.
+- [Selo verde no WhatsApp](https://algoritmovivo.com.br/blog/selo-verde-whatsapp.html): O selo verde do WhatsApp (check de conta verificada) não é pra todo mundo: requisitos reais, diferença pra conta comum e o caminho pra solicitar.
+- [Templates Meta](https://algoritmovivo.com.br/blog/templates-meta-whatsapp.html): Templates de mensagem do WhatsApp Business: o que a Meta aprova, o que rejeita e a estrutura que passa de primeira — pra disparo e automação.
+- [WhatsApp clonado](https://algoritmovivo.com.br/blog/whatsapp-comercial-clonado.html): Clonagem de WhatsApp comercial expõe clientes, orçamentos e a reputação da empresa. Como clonam, como prevenir e o que fazer se acontecer.
+- [WhatsApp Flows](https://algoritmovivo.com.br/blog/whatsapp-flows.html): WhatsApp Flows é o formulário nativo do WhatsApp: agendar, orçar, cadastrar sem o cliente sair da conversa — e sem o abandono do link externo.
+- [Calculadora](https://algoritmovivo.com.br/calculadora.html): Simule o custo real da sua equipe de atendimento e quanto a IA economiza por mês. Atendentes, encargos e volume resolvido automaticamente — em números.
+- [Algoritmo Vivo — Automação com IA e Sistemas Omnichannel](https://algoritmovivo.com.br/): Automações com IA que aumentam a performance do atendimento e reduzem custos com pessoal. Integração com qualquer ERP ou sistema de clínicas.
+- [Mavix Live](https://algoritmovivo.com.br/live/): Rankings de criadores, doadores e vendas ao vivo, alertas quando o talento entra ao vivo e API de eventos em tempo real.
+- [Quantos alunos você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/academias/): IA que informa planos, agenda aula experimental e recupera aluno inadimplente no WhatsApp 24h — API oficial, no ar em dias.
+- [Quantos casos você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/advocacia/): IA que faz triagem de casos e agenda consultas no WhatsApp do seu escritório 24h — inclusive fora do expediente. API oficial, no ar em dias.
+- [Quantos pacientes você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/clinicas/): IA que confirma, remarca e agenda consultas no WhatsApp da sua clínica 24h — reduz faltas e libera a recepção. API oficial, no ar em dias.
+- [Quantos orçamentos você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/construcao/): IA que cota materiais e agenda entregas no WhatsApp 24h — pedreiro, obra e cliente final respondidos na hora. API oficial.
+- [Cliente cobrando retorno?](https://algoritmovivo.com.br/lp/whatsapp/contabilidade/): IA que responde clientes, organiza pedidos de documentos e agenda calls no WhatsApp do escritório 24h — API oficial, no ar em dias.
+- [Quantas matrículas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/educacao/): IA que responde pais sobre mensalidade, vagas e agenda visitas no WhatsApp 24h — período de matrícula sem fila. API oficial.
+- [Quantos atendimentos no balcão você perdeu?](https://algoritmovivo.com.br/lp/whatsapp/farmacias/): IA que informa disponibilidade, tira dúvidas e agenda delivery no WhatsApp 24h — API oficial, no ar em dias.
+- [Quantas visitas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/imobiliarias/): IA que qualifica interesse, responde sobre imóveis e agenda visitas no WhatsApp 24h — corretor recebe o cliente pronto. API oficial.
+- [Quantos assinantes você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/provedores/): IA que recebe chamados de queda, abre OS no IXCSoft/Hubsoft, agenda instalação e vende upgrade no WhatsApp 24h — API oficial.
+- [Quantas propostas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/revendas/): Cliente da OLX esfria em 5 minutos: a IA responde em segundos, qualifica e agenda o test drive no WhatsApp da sua revenda 24h — API oficial.
+- [Quantas corridas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/taxi/): IA que recebe, agenda e despacha corridas no WhatsApp 24h — aeroporto, agendada, corrida na hora. API oficial, no ar em dias.
+- [Quantas vendas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/vestuario/): IA que responde preço, tamanho e disponibilidade e reserva a peça no WhatsApp 24h — API oficial, no ar em dias.
+- [Política de Privacidade](https://algoritmovivo.com.br/privacidade.html): Política de Privacidade da Algoritmo Vivo: quais dados coletamos, como tratamos, seus direitos como titular e como nos adequamos à LGPD.
+- [Automação e Integração para Clínicas](https://algoritmovivo.com.br/solucoes/sistemas-clinicas.html): Automação para clínicas: agendamento por WhatsApp, confirmação automática, prontuário e integração com qualquer sistema de gestão.
 
 ## International / Internacional
 
 ### English
 
-- [Home](https://algoritmovivo.com.br/en/) · [Blog](https://algoritmovivo.com.br/en/blog/) · [Mavix Live](https://algoritmovivo.com.br/en/live/)
-- [Official API vs Baileys](https://algoritmovivo.com.br/en/blog/official-api-vs-baileys.html)
-- [Banned number](https://algoritmovivo.com.br/en/blog/whatsapp-number-banned.html)
-- [What an AI agent is](https://algoritmovivo.com.br/en/blog/ai-agent-customer-service.html)
-- [Omnichannel customer service](https://algoritmovivo.com.br/en/blog/omnichannel-customer-service.html)
-- [AI for catering and events](https://algoritmovivo.com.br/en/blog/ai-for-catering-and-events.html)
-- [AI for vet clinics](https://algoritmovivo.com.br/en/blog/ai-for-vet-clinics.html)
-- [AI for condominiums](https://algoritmovivo.com.br/en/blog/ai-for-condominiums.html)
-- [AI for insurance brokers](https://algoritmovivo.com.br/en/blog/ai-for-insurance-brokers.html)
-- [AI for dentists](https://algoritmovivo.com.br/en/blog/ai-for-dentists.html)
-- [AI for language schools](https://algoritmovivo.com.br/en/blog/ai-for-language-schools.html)
-- [AI for beauty and salons](https://algoritmovivo.com.br/en/blog/ai-for-beauty-salons.html)
-- [AI for pharmacies](https://algoritmovivo.com.br/en/blog/ai-for-pharmacies.html)
-- [AI for snack bars and pizzerias](https://algoritmovivo.com.br/en/blog/ai-for-snack-bars-and-pizzerias.html)
-- [AI for custom furniture](https://algoritmovivo.com.br/en/blog/ai-for-custom-furniture.html)
-- [AI for auto repair shops](https://algoritmovivo.com.br/en/blog/ai-for-auto-repair-shops.html)
-- [AI for optical stores](https://algoritmovivo.com.br/en/blog/ai-for-optical-stores.html)
-- [AI for pet shops](https://algoritmovivo.com.br/en/blog/ai-for-pet-shops.html)
-- [AI for car dealerships](https://algoritmovivo.com.br/en/blog/ai-for-car-dealerships.html)
-- [AI for carriers](https://algoritmovivo.com.br/en/blog/ai-for-carriers.html)
-- [OLX leads die in 5 minutes](https://algoritmovivo.com.br/en/blog/respond-olx-leads-dealership.html)
-- [Digital catalog for vehicle stores](https://algoritmovivo.com.br/en/blog/digital-catalog-car-dealerships.html)
-- [WhatsApp chatbot on the official API](https://algoritmovivo.com.br/en/blog/whatsapp-chatbot-official-api.html)
-- [Embedded CRM](https://algoritmovivo.com.br/en/blog/embedded-crm-sales-funnel.html)
-- [WhatsApp scam](https://algoritmovivo.com.br/en/blog/fake-whatsapp-update-scam.html)
-- [The fake Pix scam](https://algoritmovivo.com.br/en/blog/fake-pix-receipt-scam.html)
-- [AI in accounting](https://algoritmovivo.com.br/en/blog/ai-in-accounting.html)
-- [ERP integration without switching systems](https://algoritmovivo.com.br/en/blog/erp-integration-without-switching-systems.html)
-- [The WhatsApp green badge](https://algoritmovivo.com.br/en/blog/whatsapp-green-badge.html)
-- [Meta templates](https://algoritmovivo.com.br/en/blog/meta-whatsapp-templates.html)
-- [Cloned WhatsApp](https://algoritmovivo.com.br/en/blog/business-whatsapp-cloned.html)
-- [What omnichannel is and why your company needs it](https://algoritmovivo.com.br/en/blog/what-is-omnichannel.html)
-- [Omnichannel in practice](https://algoritmovivo.com.br/en/blog/omnichannel-in-practice.html)
-- [Real estate marketing automation](https://algoritmovivo.com.br/en/blog/real-estate-marketing-automation.html)
-- [Automation for real estate agencies](https://algoritmovivo.com.br/en/blog/automation-for-real-estate.html)
-- [Automation for law firms](https://algoritmovivo.com.br/en/blog/automation-for-law-firms.html)
-- [Automation for accounting firms](https://algoritmovivo.com.br/en/blog/automation-for-accounting-firms.html)
-- [Automation for schools](https://algoritmovivo.com.br/en/blog/automation-for-schools.html)
-- [Automatic billing for accountants](https://algoritmovivo.com.br/en/blog/automatic-billing-for-accountants.html)
-- [How to choose a WhatsApp chatbot](https://algoritmovivo.com.br/en/blog/how-to-choose-whatsapp-chatbot.html)
-- [How to hire service automation](https://algoritmovivo.com.br/en/blog/hire-automation-without-getting-burned.html)
-- [End of the 6x1 schedule in Brazil](https://algoritmovivo.com.br/en/blog/end-of-6x1-schedule-brazil-costs.html)
-- [The fake QR code scam](https://algoritmovivo.com.br/en/blog/fake-qr-code-scam.html)
-- [Voicebot vs. traditional IVR](https://algoritmovivo.com.br/en/blog/voicebot-vs-traditional-ivr.html)
-- [POS and digital menu](https://algoritmovivo.com.br/en/blog/pos-and-digital-menu.html)
-- [Selling parts on WhatsApp](https://algoritmovivo.com.br/en/blog/selling-parts-on-whatsapp-with-ai.html)
-- [How AI cuts service costs](https://algoritmovivo.com.br/en/blog/ai-reducing-staff-costs.html)
-- [AI for gyms](https://algoritmovivo.com.br/en/blog/ai-for-gyms.html)
-- [AI for repair shops](https://algoritmovivo.com.br/en/blog/ai-for-repair-shops.html)
-- [AI for auto parts stores](https://algoritmovivo.com.br/en/blog/ai-for-auto-parts.html)
-- [Recover abandoned order](https://algoritmovivo.com.br/en/blog/recover-abandoned-order-whatsapp.html)
-- [AI for clinics](https://algoritmovivo.com.br/en/blog/ai-for-clinics.html)
-- [How clinics reduce no-shows](https://algoritmovivo.com.br/en/blog/reduce-clinic-no-shows.html)
-- [WhatsApp Flows](https://algoritmovivo.com.br/en/blog/whatsapp-flows.html)
-- [Quote follow-up](https://algoritmovivo.com.br/en/blog/automatic-quote-follow-up.html)
-- [Mavix: how it works](https://algoritmovivo.com.br/en/blog/mavix-how-it-works.html)
-- [Customer not replying](https://algoritmovivo.com.br/en/blog/customer-not-replying-whatsapp.html)
-- [How much does WhatsApp automation cost](https://algoritmovivo.com.br/en/blog/how-much-whatsapp-automation-costs.html)
+- [Algoritmo Vivo — AI Automation & Omnichannel Systems](https://algoritmovivo.com.br/en/): AI automations, omnichannel systems and integration with any ERP or clinic system. Creators of Mavix. São Luís-MA, Brazil — serving companies worldwide.
+- [Blog](https://algoritmovivo.com.br/en/blog/): Practical guides on AI automation, WhatsApp chatbots, voicebots and systems integration for businesses. By the people who build it — Algoritmo Vivo.
+- [Mavix Live](https://algoritmovivo.com.br/en/live/): Creator, donor and live-sales rankings, alerts the moment a talent goes live, and a real-time events API.
+- [Official API vs Baileys](https://algoritmovivo.com.br/en/blog/official-api-vs-baileys.html): Baileys and 'pirate' WhatsApp automations work until they get banned — see the real risk and what only the official API guarantees.
+- [Banned number](https://algoritmovivo.com.br/en/blog/whatsapp-number-banned.html): A banned business WhatsApp number stalls the whole operation. Understand why they ban, how to recover the account and what truly prevents it.
+- [What an AI agent is](https://algoritmovivo.com.br/en/blog/ai-agent-customer-service.html): An AI agent isn't a menu chatbot. See how AI trained on your company's context serves, qualifies and truly resolves demands.
+- [Omnichannel customer service](https://algoritmovivo.com.br/en/blog/omnichannel-customer-service.html): Omnichannel service isn't being on many channels — it's connecting them. The concept, the difference vs multichannel and the steps to integrate WhatsApp…
+- [AI for catering and events](https://algoritmovivo.com.br/en/blog/ai-for-catering-and-events.html): AI for catering and events on WhatsApp: check the date, give a pre-quote, present the menu and book the visit.
+- [AI for vet clinics](https://algoritmovivo.com.br/en/blog/ai-for-vet-clinics.html): Vet clinic with AI: booking, vaccine reminders, post-visit follow-up and emergency triage — all on WhatsApp.
+- [AI for condominiums](https://algoritmovivo.com.br/en/blog/ai-for-condominiums.html): AI for condominiums on WhatsApp: bill duplicate, common-area booking, complaint logging and announcements.
+- [AI for insurance brokers](https://algoritmovivo.com.br/en/blog/ai-for-insurance-brokers.html): Insurance brokerage with AI: collects quote data, tracks proposals, reminds renewals and organizes claims — all over WhatsApp.
+- [AI for dentists](https://algoritmovivo.com.br/en/blog/ai-for-dentists.html): The dental office loses money to no-shows and forgotten recalls. AI confirms appointments, reschedules cancellations and brings the patient back.
+- [AI for language schools](https://algoritmovivo.com.br/en/blog/ai-for-language-schools.html): AI for language schools on WhatsApp: capture new students, charge tuition, remind re-enrollment and re-engage whoever vanished — automated.
+- [AI for beauty and salons](https://algoritmovivo.com.br/en/blog/ai-for-beauty-salons.html): Client wanting a slot while you're mid-appointment. AI answers, books, confirms and reminds — the salon sells without stopping.
+- [AI for pharmacies](https://algoritmovivo.com.br/en/blog/ai-for-pharmacies.html): AI for pharmacies on WhatsApp: medicine questions, prescription quotes, chronic-med repurchase and delivery — without pulling anyone off the…
+- [AI for snack bars and pizzerias](https://algoritmovivo.com.br/en/blog/ai-for-snack-bars-and-pizzerias.html): Order arrives on WhatsApp, AI clears menu questions, takes the order and notifies the kitchen. Fewer ringing phones, more orders going out.
+- [AI for custom furniture](https://algoritmovivo.com.br/en/blog/ai-for-custom-furniture.html): AI for custom furniture and joinery on WhatsApp: receive photo/measurements, qualify the project, give a pre-quote and book the visit.
+- [AI for auto repair shops](https://algoritmovivo.com.br/en/blog/ai-for-auto-repair-shops.html): Auto repair shop with AI: the customer gets service status, approves the quote and books maintenance on WhatsApp — without stopping the team.
+- [AI for optical stores](https://algoritmovivo.com.br/en/blog/ai-for-optical-stores.html): AI for optical stores on WhatsApp: frame and lens quotes, 'your glasses arrived' notices, annual exam recalls and booking — automated.
+- [AI for pet shops](https://algoritmovivo.com.br/en/blog/ai-for-pet-shops.html): Bath booking, vaccine and package reminders, food running out — AI keeps the pet shop selling while you care for the pet.
+- [AI for car dealerships](https://algoritmovivo.com.br/en/blog/ai-for-car-dealerships.html): Whoever answers first wins the test drive. AI qualifies, books the visit and follows up on every ad lead — in seconds.
+- [AI for carriers](https://algoritmovivo.com.br/en/blog/ai-for-carriers.html): AI for carriers on WhatsApp: automatic tracking, pickup and delivery status, documentation and driver communication.
+- [OLX leads die in 5 minutes](https://algoritmovivo.com.br/en/blog/respond-olx-leads-dealership.html): The buyer messages 5 stores on OLX and closes with whoever answers first. How AI responds in seconds, qualifies and books the visit.
+- [Digital catalog for vehicle stores](https://algoritmovivo.com.br/en/blog/digital-catalog-car-dealerships.html): Vehicle inventory as a digital catalog: the customer filters, favorites and calls on WhatsApp — every car becomes a qualified lead in the CRM.
+- [WhatsApp chatbot on the official API](https://algoritmovivo.com.br/en/blog/whatsapp-chatbot-official-api.html): Unofficial WhatsApp solutions put your number at risk of a ban. Understand what changes on Meta's official API and why it matters.
+- [Embedded CRM](https://algoritmovivo.com.br/en/blog/embedded-crm-sales-funnel.html): Why keep a separate CRM when every conversation is already a lead? Kanban stages, history on the card and automatic follow-up with the embedded…
+- [WhatsApp scam](https://algoritmovivo.com.br/en/blog/fake-whatsapp-update-scam.html): The fake 'update your WhatsApp' message is a scam: it installs a malicious app that steals passwords and self-propagates.
+- [The fake Pix scam](https://algoritmovivo.com.br/en/blog/fake-pix-receipt-scam.html): A forged Pix receipt fools sellers every day. The signs of a fake receipt, how to check properly and what to do if you fell for it.
+- [AI in accounting](https://algoritmovivo.com.br/en/blog/ai-in-accounting.html): The close stalls because the client didn't send the document. AI chases, answers questions and flags deadlines — the accountant goes back…
+- [ERP integration without switching systems](https://algoritmovivo.com.br/en/blog/erp-integration-without-switching-systems.html): You don't need to switch ERPs to automate. Learn how we integrate any system — via API, database or interface automation.
+- [The WhatsApp green badge](https://algoritmovivo.com.br/en/blog/whatsapp-green-badge.html): The WhatsApp green badge (verified account check) isn't for everyone: the real requirements, the difference from a regular account and the path…
+- [Meta templates](https://algoritmovivo.com.br/en/blog/meta-whatsapp-templates.html): WhatsApp Business message templates: what Meta approves, what it rejects and the structure that passes first try — for blasts and automation.
+- [Cloned WhatsApp](https://algoritmovivo.com.br/en/blog/business-whatsapp-cloned.html): A cloned business WhatsApp exposes clients, quotes and the company's reputation. How they clone, how to prevent it and what to do if it happens.
+- [What omnichannel is and why your company needs it](https://algoritmovivo.com.br/en/blog/what-is-omnichannel.html): Omnichannel isn't having many channels — it's integrating them. Understand the practical difference and what changes when WhatsApp, phone and social talk…
+- [Omnichannel in practice](https://algoritmovivo.com.br/en/blog/omnichannel-in-practice.html): Customer calls on WhatsApp, DMs on Instagram, asks on OLX — and the team gets lost.
+- [Real estate marketing automation](https://algoritmovivo.com.br/en/blog/real-estate-marketing-automation.html): Instant reply, nurturing by search profile, cold-lead reactivation and booked visits: the full real estate funnel running on AI, without an agent…
+- [Automation for real estate agencies](https://algoritmovivo.com.br/en/blog/automation-for-real-estate.html): Portal leads arrive curious and vanish. See how agencies use WhatsApp + AI to qualify, book visits and follow up without wasting the agent's time.
+- [Automation for law firms](https://algoritmovivo.com.br/en/blog/automation-for-law-firms.html): A client calls on WhatsApp wanting a consult and nobody answers — the AI serves, triages and books while you work the case.
+- [Automation for accounting firms](https://algoritmovivo.com.br/en/blog/automation-for-accounting-firms.html): Month-end close stalls because clients don't send documents. See how automatic reminders and AI free the accountant from manual chasing.
+- [Automation for schools](https://algoritmovivo.com.br/en/blog/automation-for-schools.html): Repeated parent questions, enrollment going cold, forgotten re-enrollment. See how WhatsApp + AI automation answers, captures and reminds 24/7.
+- [Automatic billing for accountants](https://algoritmovivo.com.br/en/blog/automatic-billing-for-accountants.html): Accounting firm with late fees? The AI flags the due date, sends the invoice on WhatsApp and collects in the right tone — and you track everything…
+- [How to choose a WhatsApp chatbot](https://algoritmovivo.com.br/en/blog/how-to-choose-whatsapp-chatbot.html): Checklist for choosing a WhatsApp chatbot: official API, true multi-agent, integrations and the red flags that signal a pirate solution.
+- [How to hire service automation](https://algoritmovivo.com.br/en/blog/hire-automation-without-getting-burned.html): Pirate API that bans your number, hidden setup costs, abandoned platforms — the checklist for evaluating an automation vendor before signing.
+- [End of the 6x1 schedule in Brazil](https://algoritmovivo.com.br/en/blog/end-of-6x1-schedule-brazil-costs.html): The push to end the 6x1 schedule is moving in Congress and already pressures payroll and rosters. See how AI absorbs service demand without…
+- [The fake QR code scam](https://algoritmovivo.com.br/en/blog/fake-qr-code-scam.html): Fake QR codes are everywhere: card terminals, parking, 'support' and even WhatsApp Web.
+- [Voicebot vs. traditional IVR](https://algoritmovivo.com.br/en/blog/voicebot-vs-traditional-ivr.html): 'Press 1 for sales' is a thing of the past. Understand the difference between traditional IVR and AI voicebot — and why the customer notices…
+- [POS and digital menu](https://algoritmovivo.com.br/en/blog/pos-and-digital-menu.html): Digital menu + integrated POS: the customer builds the order on their phone, the system closes the bill and WhatsApp confirms. See how it…
+- [Selling parts on WhatsApp](https://algoritmovivo.com.br/en/blog/selling-parts-on-whatsapp-with-ai.html): Customer sends a photo of the part on WhatsApp and the AI identifies it in the catalog, confirms the right vehicle, quotes a price and sorts…
+- [How AI cuts service costs](https://algoritmovivo.com.br/en/blog/ai-reducing-staff-costs.html): Salary, charges, training, turnover: the real cost of serving. AI absorbs the repetitive volume and leaves the team on what only humans do.
+- [AI for gyms](https://algoritmovivo.com.br/en/blog/ai-for-gyms.html): Lead asking about a plan at 10pm, a member gone for 30 days, a forgotten renewal — AI works all three and the front desk isn't overloaded.
+- [AI for repair shops](https://algoritmovivo.com.br/en/blog/ai-for-repair-shops.html): Repair shop with AI: service-order status, quote approved in chat and warranty return — all on WhatsApp, no idle agent.
+- [AI for auto parts stores](https://algoritmovivo.com.br/en/blog/ai-for-auto-parts.html): The auto-parts customer wants a fast answer: got the part, how much, when's delivery. AI answers right away and the counter doesn't stop.
+- [Recover abandoned order](https://algoritmovivo.com.br/en/blog/recover-abandoned-order-whatsapp.html): Customer built the order and vanished? Recovering abandoned carts via WhatsApp converts more than e-mail — see the 3-message playbook.
+- [AI for clinics](https://algoritmovivo.com.br/en/blog/ai-for-clinics.html): Response time in seconds, full schedule and fewer no-shows: the service metrics AI improves in your clinic — and how to measure them.
+- [How clinics reduce no-shows](https://algoritmovivo.com.br/en/blog/reduce-clinic-no-shows.html): No-show is a clinic's biggest revenue leak. See how WhatsApp confirmation and automatic rescheduling keep the schedule full.
+- [WhatsApp Flows](https://algoritmovivo.com.br/en/blog/whatsapp-flows.html): WhatsApp Flows is WhatsApp's native form: book, quote, register without the customer leaving the conversation — and without external-link abandonment.
+- [Quote follow-up](https://algoritmovivo.com.br/en/blog/automatic-quote-follow-up.html): Quote sent and silence? The D+1, D+3 and D+7 cadence that reactivates a stalled proposal — and how to automate follow-up without becoming spam.
+- [Mavix: how it works](https://algoritmovivo.com.br/en/blog/mavix-how-it-works.html): Inside Mavix: omnichannel inbox, AI agent, built-in CRM and automatic follow-up — how the pieces work together.
+- [Customer not replying](https://algoritmovivo.com.br/en/blog/customer-not-replying-whatsapp.html): Customer vanished after first contact? The 3-touch WhatsApp follow-up playbook — with ready-made messages and the right timing for each.
+- [How much does WhatsApp automation cost](https://algoritmovivo.com.br/en/blog/how-much-whatsapp-automation-costs.html): Official API, chatbot, AI, integrations — understand what goes into the price of WhatsApp automation and how to compare proposals without falling into…
 
-- [Multiple agents on one WhatsApp number](https://algoritmovivo.com.br/en/blog/multiple-agents-whatsapp.html)
-- [Bulk messaging on WhatsApp without getting](https://algoritmovivo.com.br/en/blog/whatsapp-bulk-messaging.html)
-- [WhatsApp chatbot without coding](https://algoritmovivo.com.br/en/blog/whatsapp-chatbot-no-code.html)
+- [Multiple agents on one WhatsApp number](https://algoritmovivo.com.br/en/blog/multiple-agents-whatsapp.html): One WhatsApp number answered by the entire team: what the app allows, where it falls short, and how Mavix adds a real queue, history and supervision.
+- [Bulk messaging on WhatsApp without getting](https://algoritmovivo.com.br/en/blog/whatsapp-bulk-messaging.html): How to run WhatsApp bulk campaigns the official way: approved templates, opt-in and the Meta API — and what happens when your base replies.
+- [WhatsApp chatbot without coding](https://algoritmovivo.com.br/en/blog/whatsapp-chatbot-no-code.html): Build a WhatsApp chatbot with no code: what no-code builders deliver, where they fall short, and how to get a bot that truly talks.
 
 ### Español
 
-- [Home](https://algoritmovivo.com.br/es/) · [Blog](https://algoritmovivo.com.br/es/blog/) · [Mavix Live](https://algoritmovivo.com.br/es/live/)
-- [API oficial vs Baileys](https://algoritmovivo.com.br/es/blog/api-oficial-vs-baileys.html)
-- [Número baneado](https://algoritmovivo.com.br/es/blog/numero-baneado-whatsapp.html)
-- [Qué es un agente de IA](https://algoritmovivo.com.br/es/blog/agente-ia-atencion-cliente.html)
-- [Atención omnicanal](https://algoritmovivo.com.br/es/blog/atencion-omnicanal.html)
-- [IA para buffets y eventos](https://algoritmovivo.com.br/es/blog/ia-para-buffets-y-eventos.html)
-- [IA para clínicas veterinarias](https://algoritmovivo.com.br/es/blog/ia-para-clinicas-veterinarias.html)
-- [IA para condominios](https://algoritmovivo.com.br/es/blog/ia-para-condominios.html)
-- [IA para corredoras de seguros](https://algoritmovivo.com.br/es/blog/ia-para-corredoras-de-seguros.html)
-- [IA para dentistas](https://algoritmovivo.com.br/es/blog/ia-para-dentistas.html)
-- [IA para escuelas de idiomas](https://algoritmovivo.com.br/es/blog/ia-para-escuelas-de-idiomas.html)
-- [IA para estética y salones](https://algoritmovivo.com.br/es/blog/ia-para-estetica-y-salones.html)
-- [IA para farmacias](https://algoritmovivo.com.br/es/blog/ia-para-farmacias.html)
-- [IA para lanchonetes y pizzerías](https://algoritmovivo.com.br/es/blog/ia-para-lanchonetes-y-pizzerias.html)
-- [IA para muebles a medida](https://algoritmovivo.com.br/es/blog/ia-para-muebles-a-medida.html)
-- [IA para talleres mecánicos](https://algoritmovivo.com.br/es/blog/ia-para-talleres-mecanicos.html)
-- [IA para ópticas](https://algoritmovivo.com.br/es/blog/ia-para-opticas.html)
-- [IA para tiendas de mascotas](https://algoritmovivo.com.br/es/blog/ia-para-tiendas-de-mascotas.html)
-- [IA para revendedoras de vehículos](https://algoritmovivo.com.br/es/blog/ia-para-revendedoras-de-vehiculos.html)
-- [IA para transportadoras](https://algoritmovivo.com.br/es/blog/ia-para-transportadoras.html)
-- [El lead de OLX muere en 5 minutos](https://algoritmovivo.com.br/es/blog/atender-leads-olx-revendedora.html)
-- [Catálogo digital para tiendas de vehículos](https://algoritmovivo.com.br/es/blog/catalogo-digital-tiendas-vehiculos.html)
-- [Chatbot de WhatsApp en la API oficial](https://algoritmovivo.com.br/es/blog/chatbot-whatsapp-api-oficial.html)
-- [CRM integrado](https://algoritmovivo.com.br/es/blog/crm-integrado-embudo-ventas.html)
-- [Estafa en WhatsApp](https://algoritmovivo.com.br/es/blog/estafa-falsa-actualizacion-whatsapp.html)
-- [La estafa del Pix falso](https://algoritmovivo.com.br/es/blog/estafa-pix-falso-comprobante.html)
-- [IA en la contabilidad](https://algoritmovivo.com.br/es/blog/ia-en-la-contabilidad.html)
-- [Integración con ERP sin cambiar de sistema](https://algoritmovivo.com.br/es/blog/integracion-erp-sin-cambiar-sistema.html)
-- [El sello verde de WhatsApp](https://algoritmovivo.com.br/es/blog/sello-verde-whatsapp.html)
-- [Plantillas Meta](https://algoritmovivo.com.br/es/blog/plantillas-meta-whatsapp.html)
-- [WhatsApp clonado](https://algoritmovivo.com.br/es/blog/whatsapp-comercial-clonado.html)
-- [Qué es omnicanal y por qué tu empresa lo necesita](https://algoritmovivo.com.br/es/blog/que-es-omnicanal.html)
-- [Omnicanal en la práctica](https://algoritmovivo.com.br/es/blog/omnicanal-en-la-practica.html)
-- [Automatización de marketing inmobiliario](https://algoritmovivo.com.br/es/blog/automatizacion-marketing-inmobiliario.html)
-- [Automatización para inmobiliarias](https://algoritmovivo.com.br/es/blog/automatizacion-para-inmobiliarias.html)
-- [Automatización para despachos de abogados](https://algoritmovivo.com.br/es/blog/automatizacion-para-abogacia.html)
-- [Automatización para contabilidades](https://algoritmovivo.com.br/es/blog/automatizacion-para-contabilidad.html)
-- [Automatización para escuelas](https://algoritmovivo.com.br/es/blog/automatizacion-para-escuelas.html)
-- [Cobranza automática para contadores](https://algoritmovivo.com.br/es/blog/cobranza-automatica-para-contadores.html)
-- [Cómo elegir un chatbot para WhatsApp](https://algoritmovivo.com.br/es/blog/como-elegir-chatbot-whatsapp.html)
-- [Cómo contratar automatización de atención](https://algoritmovivo.com.br/es/blog/contratar-automatizacion-sin-caer-en-estafa.html)
-- [Fin de la escala 6x1 en Brasil](https://algoritmovivo.com.br/es/blog/fin-escala-6x1-brasil-costos.html)
-- [La estafa del código QR falso](https://algoritmovivo.com.br/es/blog/estafa-codigo-qr-falso.html)
-- [Voicebot vs. URA tradicional](https://algoritmovivo.com.br/es/blog/voicebot-vs-ura-tradicional.html)
-- [PDV y carta digital](https://algoritmovivo.com.br/es/blog/pdv-y-carta-digital.html)
-- [Vender repuestos por WhatsApp](https://algoritmovivo.com.br/es/blog/vender-repuestos-por-whatsapp-con-ia.html)
-- [Cómo la IA reduce el costo de atención](https://algoritmovivo.com.br/es/blog/ia-reduccion-costos-personal.html)
-- [IA para gimnasios](https://algoritmovivo.com.br/es/blog/ia-para-gimnasios.html)
-- [IA para servicios técnicos](https://algoritmovivo.com.br/es/blog/ia-para-servicios-tecnicos.html)
-- [IA para repuesteras](https://algoritmovivo.com.br/es/blog/ia-para-repuestos.html)
-- [Pedido abandonado](https://algoritmovivo.com.br/es/blog/recuperar-pedido-abandonado-whatsapp.html)
-- [IA para clínicas](https://algoritmovivo.com.br/es/blog/ia-para-clinicas.html)
-- [Cómo las clínicas reducen las faltas](https://algoritmovivo.com.br/es/blog/reducir-faltas-clinicas.html)
-- [WhatsApp Flows](https://algoritmovivo.com.br/es/blog/whatsapp-flows.html)
-- [Follow-up de presupuesto](https://algoritmovivo.com.br/es/blog/follow-up-presupuesto-automatico.html)
-- [Mavix: cómo funciona](https://algoritmovivo.com.br/es/blog/mavix-como-funciona.html)
-- [Cliente no responde](https://algoritmovivo.com.br/es/blog/cliente-no-responde-whatsapp.html)
-- [Cuánto cuesta automatizar WhatsApp](https://algoritmovivo.com.br/es/blog/cuanto-cuesta-automatizar-whatsapp.html)
+- [Algoritmo Vivo — Automatización con IA y Sistemas Omnicanal](https://algoritmovivo.com.br/es/): Automatizaciones con IA, sistemas omnicanal e integración con cualquier ERP o sistema de clínicas. Creadores de Mavix.
+- [Blog](https://algoritmovivo.com.br/es/blog/): Guías prácticas sobre automatización con IA, chatbot para WhatsApp, voicebot e integración de sistemas para empresas.
+- [Mavix Live](https://algoritmovivo.com.br/es/live/): Rankings de creadores, donadores y ventas en vivo, alertas cuando el talento entra en vivo y API de eventos en tiempo real.
+- [API oficial vs Baileys](https://algoritmovivo.com.br/es/blog/api-oficial-vs-baileys.html): Baileys y las automatizaciones 'piratas' de WhatsApp funcionan hasta ser baneadas — mira el riesgo real y lo que solo la API oficial garantiza.
+- [Número baneado](https://algoritmovivo.com.br/es/blog/numero-baneado-whatsapp.html): Un número comercial baneado en WhatsApp traba toda la operación. Entiende por qué banean, cómo recuperar la cuenta y qué previene de verdad.
+- [Qué es un agente de IA](https://algoritmovivo.com.br/es/blog/agente-ia-atencion-cliente.html): Un agente de IA no es un chatbot de menú. Mira cómo una IA entrenada con el contexto de tu empresa atiende, califica y resuelve de verdad.
+- [Atención omnicanal](https://algoritmovivo.com.br/es/blog/atencion-omnicanal.html): La atención omnicanal no es estar en varios canales — es conectarlos. El concepto, la diferencia con el multicanal y los pasos para integrar WhatsApp…
+- [IA para buffets y eventos](https://algoritmovivo.com.br/es/blog/ia-para-buffets-y-eventos.html): IA para buffet y eventos en WhatsApp: verificar fecha, dar pre-presupuesto, presentar el menú y cerrar la visita.
+- [IA para clínicas veterinarias](https://algoritmovivo.com.br/es/blog/ia-para-clinicas-veterinarias.html): Clínica veterinaria con IA: agendamiento, recordatorio de vacuna, retorno post-consulta y triaje de emergencia — todo por WhatsApp.
+- [IA para condominios](https://algoritmovivo.com.br/es/blog/ia-para-condominios.html): IA para condominio en WhatsApp: segunda vía del boleto, reserva de área común, registro de reclamos y avisos.
+- [IA para corredoras de seguros](https://algoritmovivo.com.br/es/blog/ia-para-corredoras-de-seguros.html): Corredora de seguros con IA: colecta datos para cotización, acompaña propuesta, recuerda renovación y organiza siniestro — todo por WhatsApp.
+- [IA para dentistas](https://algoritmovivo.com.br/es/blog/ia-para-dentistas.html): El consultorio pierde dinero con falta y retorno olvidado. La IA confirma consulta, reprograma desistencia y trae el paciente de vuelta.
+- [IA para escuelas de idiomas](https://algoritmovivo.com.br/es/blog/ia-para-escuelas-de-idiomas.html): IA para escuela de idiomas en WhatsApp: captar alumno nuevo, cobrar mensualidad, recordar rematrícula y reenganchar a quien desapareció —…
+- [IA para estética y salones](https://algoritmovivo.com.br/es/blog/ia-para-estetica-y-salones.html): Cliente queriendo horario mientras estás atendiendo. La IA responde, agenda, confirma y recuerda — el salón vende sin parar.
+- [IA para farmacias](https://algoritmovivo.com.br/es/blog/ia-para-farmacias.html): IA para farmacia en WhatsApp: responder sobre remedio, presupuesto de receta, recompra de uso continuo y delivery — sin sacar a nadie del…
+- [IA para lanchonetes y pizzerías](https://algoritmovivo.com.br/es/blog/ia-para-lanchonetes-y-pizzerias.html): El pedido llega por WhatsApp, la IA saca dudas del menú, recibe el pedido y avisa a la cocina. Menos teléfono sonando, más pedidos saliendo.
+- [IA para muebles a medida](https://algoritmovivo.com.br/es/blog/ia-para-muebles-a-medida.html): IA para carpintería y muebles a medida en WhatsApp: recibir foto/medida, calificar el proyecto, dar pre-presupuesto y agendar visita.
+- [IA para talleres mecánicos](https://algoritmovivo.com.br/es/blog/ia-para-talleres-mecanicos.html): Taller mecánico con IA: el cliente recibe estado del servicio, aprueba presupuesto y agenda revisión por WhatsApp — sin parar al equipo.
+- [IA para ópticas](https://algoritmovivo.com.br/es/blog/ia-para-opticas.html): IA para óptica en WhatsApp: presupuesto de armazón y lente, aviso de 'tus anteojos llegaron', retorno anual de examen y agendamiento —…
+- [IA para tiendas de mascotas](https://algoritmovivo.com.br/es/blog/ia-para-tiendas-de-mascotas.html): Agendamiento de baño, recordatorio de vacuna y paquete, alimento acabando — la IA mantiene la tienda de mascotas vendiendo mientras cuidas…
+- [IA para revendedoras de vehículos](https://algoritmovivo.com.br/es/blog/ia-para-revendedoras-de-vehiculos.html): Quien responde primero se lleva el test drive. La IA califica, agenda visita y hace follow-up en todo lead de anuncio — en segundos.
+- [IA para transportadoras](https://algoritmovivo.com.br/es/blog/ia-para-transportadoras.html): IA para transportadora en WhatsApp: rastreo automático, estado de recogida y entrega, documentación y comunicación con conductor.
+- [El lead de OLX muere en 5 minutos](https://algoritmovivo.com.br/es/blog/atender-leads-olx-revendedora.html): El comprador manda mensaje a 5 tiendas en OLX y cierra con quien responde primero. Cómo la IA responde en segundos, califica y agenda la visita.
+- [Catálogo digital para tiendas de vehículos](https://algoritmovivo.com.br/es/blog/catalogo-digital-tiendas-vehiculos.html): Stock de vehículos como catálogo digital: el cliente filtra, marca favorito y llama por WhatsApp — cada coche se vuelve un lead calificado en el CRM.
+- [Chatbot de WhatsApp en la API oficial](https://algoritmovivo.com.br/es/blog/chatbot-whatsapp-api-oficial.html): Las soluciones no oficiales de WhatsApp ponen tu número en riesgo de ban. Entiende qué cambia en la API oficial de Meta y por qué importa.
+- [CRM integrado](https://algoritmovivo.com.br/es/blog/crm-integrado-embudo-ventas.html): ¿Por qué mantener un CRM separado si cada conversación ya es un lead? Kanban por etapas, historial en el card y follow-up automático con el CRM…
+- [Estafa en WhatsApp](https://algoritmovivo.com.br/es/blog/estafa-falsa-actualizacion-whatsapp.html): El falso mensaje de 'actualiza tu WhatsApp' es estafa: instala app maliciosa que roba contraseñas y se propaga.
+- [La estafa del Pix falso](https://algoritmovivo.com.br/es/blog/estafa-pix-falso-comprobante.html): Un comprobante de Pix falsificado engaña vendedores todos los días. Las señales del comprobante falso, cómo verificar de verdad y qué hacer si caíste.
+- [IA en la contabilidad](https://algoritmovivo.com.br/es/blog/ia-en-la-contabilidad.html): El cierre se traba porque el cliente no mandó el documento. La IA cobra, responde dudas y recuerda plazos — el contador vuelve a ser contador.
+- [Integración con ERP sin cambiar de sistema](https://algoritmovivo.com.br/es/blog/integracion-erp-sin-cambiar-sistema.html): No necesitas cambiar de ERP para automatizar. Entiende cómo integramos cualquier sistema — por API, base de datos o automatización de interfaz.
+- [El sello verde de WhatsApp](https://algoritmovivo.com.br/es/blog/sello-verde-whatsapp.html): El sello verde de WhatsApp (check de cuenta verificada) no es para todos: requisitos reales, diferencia con la cuenta común y el camino para pedirlo.
+- [Plantillas Meta](https://algoritmovivo.com.br/es/blog/plantillas-meta-whatsapp.html): Plantillas de mensaje de WhatsApp Business: qué aprueba Meta, qué rechaza y la estructura que pasa a la primera — para disparos y automatización.
+- [WhatsApp clonado](https://algoritmovivo.com.br/es/blog/whatsapp-comercial-clonado.html): La clonación de WhatsApp comercial expone clientes, presupuestos y la reputación de la empresa. Cómo clonan, cómo prevenir y qué hacer si pasa.
+- [Qué es omnicanal y por qué tu empresa lo necesita](https://algoritmovivo.com.br/es/blog/que-es-omnicanal.html): Omnicanal no es tener varios canales — es integrarlos. Entiende la diferencia en la práctica y qué cambia cuando WhatsApp, teléfono y redes conversan…
+- [Omnicanal en la práctica](https://algoritmovivo.com.br/es/blog/omnicanal-en-la-practica.html): El cliente llama por WhatsApp, manda direct en Instagram, pregunta en OLX — y el equipo se pierde.
+- [Automatización de marketing inmobiliario](https://algoritmovivo.com.br/es/blog/automatizacion-marketing-inmobiliario.html): Respuesta inmediata, nutrición por perfil de búsqueda, reactivación de lead frío y visita agendada: el embudo inmobiliario completo con IA, sin corredor…
+- [Automatización para inmobiliarias](https://algoritmovivo.com.br/es/blog/automatizacion-para-inmobiliarias.html): Leads de portal llegan curiosos y desaparecen. Mira cómo las inmobiliarias usan WhatsApp + IA para calificar, agendar visitas y hacer follow-up sin que…
+- [Automatización para despachos de abogados](https://algoritmovivo.com.br/es/blog/automatizacion-para-abogacia.html): El cliente llama por WhatsApp queriendo consulta y nadie responde en la hora — la IA atiende, triaje y agenda mientras tú trabajas el caso.
+- [Automatización para contabilidades](https://algoritmovivo.com.br/es/blog/automatizacion-para-contabilidad.html): El cierre del mes se traba porque el cliente no manda documentos. Mira cómo recordatorios automáticos e IA liberan al contador de la cobranza manual.
+- [Automatización para escuelas](https://algoritmovivo.com.br/es/blog/automatizacion-para-escuelas.html): Duda de padre repetida, matrícula que se enfría, rematrícula olvidada. Mira cómo la automatización de WhatsApp + IA responde, capta y recuerda 24/7.
+- [Cobranza automática para contadores](https://algoritmovivo.com.br/es/blog/cobranza-automatica-para-contadores.html): ¿Despacho contable con honorarios atrasados? La IA avisa el vencimiento, envía el boleto por WhatsApp y cobra en el tono correcto — y tú sigues todo…
+- [Cómo elegir un chatbot para WhatsApp](https://algoritmovivo.com.br/es/blog/como-elegir-chatbot-whatsapp.html): Checklist para elegir chatbot de WhatsApp: API oficial, multiagente, integraciones y las señales de alerta que indican solución pirata.
+- [Cómo contratar automatización de atención](https://algoritmovivo.com.br/es/blog/contratar-automatizacion-sin-caer-en-estafa.html): API pirata que banea tu número, setup escondido, plataforma abandonada — el checklist para evaluar proveedor de automatización antes de firmar.
+- [Fin de la escala 6x1 en Brasil](https://algoritmovivo.com.br/es/blog/fin-escala-6x1-brasil-costos.html): La discusión del fin de la escala 6x1 avanza en el Congreso y ya presiona planilla y escalas. Mira cómo la IA absorbe demanda de atención sin…
+- [La estafa del código QR falso](https://algoritmovivo.com.br/es/blog/estafa-codigo-qr-falso.html): El código QR falso está en todas partes: maquinita, estacionamiento, 'soporte' y hasta WhatsApp Web.
+- [Voicebot vs. URA tradicional](https://algoritmovivo.com.br/es/blog/voicebot-vs-ura-tradicional.html): 'Disque 1 para ventas' quedó en el pasado. Entiende la diferencia entre URA tradicional y voicebot con IA — y por qué el cliente lo nota en la hora.
+- [PDV y carta digital](https://algoritmovivo.com.br/es/blog/pdv-y-carta-digital.html): Carta digital + PDV integrado: el cliente arma el pedido en el celular, el sistema cierra la cuenta y WhatsApp confirma. Mira cómo funciona.
+- [Vender repuestos por WhatsApp](https://algoritmovivo.com.br/es/blog/vender-repuestos-por-whatsapp-con-ia.html): El cliente manda foto del repuesto por WhatsApp y la IA lo identifica en el catálogo, confirma el vehículo correcto, pasa precio y resuelve la…
+- [Cómo la IA reduce el costo de atención](https://algoritmovivo.com.br/es/blog/ia-reduccion-costos-personal.html): Sueldo, cargas, entrenamiento, rotación: el costo real de atender. La IA absorbe el volumen repetitivo y deja al equipo en lo que solo gente hace.
+- [IA para gimnasios](https://algoritmovivo.com.br/es/blog/ia-para-gimnasios.html): Lead preguntando plan a las 22h, alumno desaparecido hace 30 días, renovación olvidada — la IA trabaja los tres y la recepción no se sobrecarga.
+- [IA para servicios técnicos](https://algoritmovivo.com.br/es/blog/ia-para-servicios-tecnicos.html): Servicio técnico con IA: estado de la orden de servicio, presupuesto aprobado en el chat y retorno de garantía — todo en WhatsApp, sin atendedor…
+- [IA para repuesteras](https://algoritmovivo.com.br/es/blog/ia-para-repuestos.html): El cliente de repuestos quiere respuesta rápida: tiene la pieza, cuánto cuesta, cuándo entrega. La IA responde en la hora y el mostrador no para.
+- [Pedido abandonado](https://algoritmovivo.com.br/es/blog/recuperar-pedido-abandonado-whatsapp.html): ¿El cliente armó el pedido y desapareció? Recuperar carritos abandonados por WhatsApp convierte más que el e-mail — mira el guion en 3 mensajes.
+- [IA para clínicas](https://algoritmovivo.com.br/es/blog/ia-para-clinicas.html): Tiempo de respuesta en segundos, agenda llena y menos no-show: las métricas de atención que la IA mejora en tu clínica — y cómo medirlas.
+- [Cómo las clínicas reducen las faltas](https://algoritmovivo.com.br/es/blog/reducir-faltas-clinicas.html): El no-show es la mayor fuga de ingresos de una clínica. Mira cómo la confirmación por WhatsApp y la reprogramación automática mantienen la agenda llena.
+- [WhatsApp Flows](https://algoritmovivo.com.br/es/blog/whatsapp-flows.html): WhatsApp Flows es el formulario nativo de WhatsApp: agendar, presupuestar, registrar sin que el cliente salga de la conversación
+- [Follow-up de presupuesto](https://algoritmovivo.com.br/es/blog/follow-up-presupuesto-automatico.html): ¿Presupuesto enviado y silencio? La cadencia D+1, D+3 y D+7 que reactiva propuestas paradas — y cómo automatizar el follow-up sin volverte spam.
+- [Mavix: cómo funciona](https://algoritmovivo.com.br/es/blog/mavix-como-funciona.html): Por dentro de Mavix: omnichannel, agente de IA, CRM integrado y follow-up automático.
+- [Cliente no responde](https://algoritmovivo.com.br/es/blog/cliente-no-responde-whatsapp.html): ¿El cliente desapareció tras el primer contacto? El guion de follow-up por WhatsApp en 3 toques — con los mensajes listos y el momento justo de cada uno.
+- [Cuánto cuesta automatizar WhatsApp](https://algoritmovivo.com.br/es/blog/cuanto-cuesta-automatizar-whatsapp.html): API oficial, chatbot, IA, integraciones — entiende qué entra en el precio de automatizar WhatsApp y cómo comparar propuestas sin caer en trampas.
 
-- [Chatbot para WhatsApp sin programar](https://algoritmovivo.com.br/es/blog/chatbot-whatsapp-sin-codigo.html)
-- [Envíos masivos en WhatsApp sin riesgo](https://algoritmovivo.com.br/es/blog/envios-masivos-whatsapp.html)
-- [Varios agentes en el mismo WhatsApp](https://algoritmovivo.com.br/es/blog/varios-agentes-whatsapp.html)
-- [¿Cuántos clientes perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/)
+- [Chatbot para WhatsApp sin programar](https://algoritmovivo.com.br/es/blog/chatbot-whatsapp-sin-codigo.html): Crear chatbot en WhatsApp sin código: qué entregan los constructores no-code, dónde se quedan cortos y cómo tener un robot que conversa de verdad.
+- [Envíos masivos en WhatsApp sin riesgo](https://algoritmovivo.com.br/es/blog/envios-masivos-whatsapp.html): Cómo hacer envíos masivos por WhatsApp de forma oficial: plantillas aprobadas, opt-in y API de Meta — y qué pasa cuando la base responde.
+- [Varios agentes en el mismo WhatsApp](https://algoritmovivo.com.br/es/blog/varios-agentes-whatsapp.html): Un número de WhatsApp atendido por todo el equipo: qué permite la app, dónde falla y cómo Mavix pone fila, historial y supervisión de verdad.
+- [¿Cuántos clientes perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/): IA que atiende, califica y agenda en tu WhatsApp las 24 horas — API oficial, en el aire en días. Mira la demostración en vivo.
 
 ### Italiano
 
-- [Home](https://algoritmovivo.com.br/it/) · [Blog](https://algoritmovivo.com.br/it/blog/)
-- [API ufficiale vs Baileys](https://algoritmovivo.com.br/it/blog/api-ufficiale-vs-baileys.html)
-- [Numero bannato](https://algoritmovivo.com.br/it/blog/numero-bannato-whatsapp.html)
-- [Cos'è un agente IA](https://algoritmovivo.com.br/it/blog/agente-ia-assistenza-clienti.html)
-- [Assistenza omnichannel](https://algoritmovivo.com.br/it/blog/assistenza-omnichannel.html)
-- [IA per catering ed eventi](https://algoritmovivo.com.br/it/blog/ia-per-catering-ed-eventi.html)
-- [IA per cliniche veterinarie](https://algoritmovivo.com.br/it/blog/ia-per-cliniche-veterinarie.html)
-- [IA per condomini](https://algoritmovivo.com.br/it/blog/ia-per-condomini.html)
-- [IA per broker assicurativi](https://algoritmovivo.com.br/it/blog/ia-per-broker-assicurativi.html)
-- [IA per dentisti](https://algoritmovivo.com.br/it/blog/ia-per-dentisti.html)
-- [IA per scuole di lingue](https://algoritmovivo.com.br/it/blog/ia-per-scuole-di-lingue.html)
-- [IA per estetica e saloni](https://algoritmovivo.com.br/it/blog/ia-per-estetica-e-saloni.html)
-- [IA per farmacie](https://algoritmovivo.com.br/it/blog/ia-per-farmacie.html)
-- [IA per snack bar e pizzerie](https://algoritmovivo.com.br/it/blog/ia-per-snack-bar-e-pizzerie.html)
-- [IA per mobili su misura](https://algoritmovivo.com.br/it/blog/ia-per-mobili-su-misura.html)
-- [IA per officine meccaniche](https://algoritmovivo.com.br/it/blog/ia-per-officine-meccaniche.html)
-- [IA per ottiche](https://algoritmovivo.com.br/it/blog/ia-per-ottiche.html)
-- [IA per pet shop](https://algoritmovivo.com.br/it/blog/ia-per-pet-shop.html)
-- [IA per rivendite di veicoli](https://algoritmovivo.com.br/it/blog/ia-per-rivendite-di-veicoli.html)
-- [IA per autotrasportatori](https://algoritmovivo.com.br/it/blog/ia-per-autotrasportatori.html)
-- [Il lead OLX muore in 5 minuti](https://algoritmovivo.com.br/it/blog/rispondere-lead-olx-rivenditore.html)
-- [Catalogo digitale per concessionarie](https://algoritmovivo.com.br/it/blog/catalogo-digitale-concessionarie.html)
-- [Chatbot WhatsApp sull'API ufficiale](https://algoritmovivo.com.br/it/blog/chatbot-whatsapp-api-ufficiale.html)
-- [CRM integrato](https://algoritmovivo.com.br/it/blog/crm-integrato-funnel-vendite.html)
-- [Truffa su WhatsApp](https://algoritmovivo.com.br/it/blog/truffa-falso-aggiornamento-whatsapp.html)
-- [La truffa del Pix falso](https://algoritmovivo.com.br/it/blog/truffa-pix-falsa-ricevuta.html)
-- [IA nella contabilità](https://algoritmovivo.com.br/it/blog/ia-nella-contabilita.html)
-- [Integrazione con ERP senza cambiare sistema](https://algoritmovivo.com.br/it/blog/integrazione-erp-senza-cambiare-sistema.html)
-- [Il badge verde di WhatsApp](https://algoritmovivo.com.br/it/blog/badge-verde-whatsapp.html)
-- [Template Meta](https://algoritmovivo.com.br/it/blog/template-meta-whatsapp.html)
-- [WhatsApp clonato](https://algoritmovivo.com.br/it/blog/whatsapp-aziendale-clonato.html)
-- [Cos'è l'omnichannel e perché serve alla tua azienda](https://algoritmovivo.com.br/it/blog/cos-e-omnichannel.html)
-- [Omnichannel in pratica](https://algoritmovivo.com.br/it/blog/omnichannel-in-pratica.html)
-- [Automazione di marketing immobiliare](https://algoritmovivo.com.br/it/blog/automazione-marketing-immobiliare.html)
-- [Automazione per agenzie immobiliari](https://algoritmovivo.com.br/it/blog/automazione-per-immobiliari.html)
-- [Automazione per studi legali](https://algoritmovivo.com.br/it/blog/automazione-per-studi-legali.html)
-- [Automazione per studi contabili](https://algoritmovivo.com.br/it/blog/automazione-per-studi-contabili.html)
-- [Automazione per scuole](https://algoritmovivo.com.br/it/blog/automazione-per-scuole.html)
-- [Riscossione automatica per contabili](https://algoritmovivo.com.br/it/blog/riscossione-automatica-per-contabili.html)
-- [Come scegliere un chatbot per WhatsApp](https://algoritmovivo.com.br/it/blog/come-scegliere-chatbot-whatsapp.html)
-- [Come contrarre l'automazione dell'assistenza](https://algoritmovivo.com.br/it/blog/contrarre-automazione-senza-fregature.html)
-- [Fine del turno 6x1 in Brasile](https://algoritmovivo.com.br/it/blog/fine-turno-6x1-brasile-costi.html)
-- [La truffa del QR code falso](https://algoritmovivo.com.br/it/blog/truffa-qr-code-falso.html)
-- [Voicebot vs. IVR tradizionale](https://algoritmovivo.com.br/it/blog/voicebot-vs-ivr-tradizionale.html)
-- [POS e menu digitale](https://algoritmovivo.com.br/it/blog/pos-e-menu-digitale.html)
-- [Vendere ricambi su WhatsApp](https://algoritmovivo.com.br/it/blog/vendere-ricambi-su-whatsapp-con-ia.html)
-- [Come l'IA riduce il costo dell'assistenza](https://algoritmovivo.com.br/it/blog/ia-riduzione-costi-personale.html)
-- [IA per palestre](https://algoritmovivo.com.br/it/blog/ia-per-palestre.html)
-- [IA per assistenze tecniche](https://algoritmovivo.com.br/it/blog/ia-per-assistenze-tecniche.html)
-- [IA per autoricambi](https://algoritmovivo.com.br/it/blog/ia-per-autoricambi.html)
-- [Ordine abbandonato](https://algoritmovivo.com.br/it/blog/recuperare-ordine-abbandonato-whatsapp.html)
-- [IA per cliniche](https://algoritmovivo.com.br/it/blog/ia-per-cliniche.html)
-- [Come le cliniche riducono le assenze](https://algoritmovivo.com.br/it/blog/ridurre-assenze-cliniche.html)
-- [WhatsApp Flows](https://algoritmovivo.com.br/it/blog/whatsapp-flows.html)
-- [Follow-up di preventivo](https://algoritmovivo.com.br/it/blog/follow-up-preventivo-automatico.html)
-- [Mavix: come funziona](https://algoritmovivo.com.br/it/blog/mavix-come-funziona.html)
-- [Cliente non risponde](https://algoritmovivo.com.br/it/blog/cliente-non-risponde-whatsapp.html)
-- [Quanto costa automatizzare WhatsApp](https://algoritmovivo.com.br/it/blog/quanto-costa-automatizzare-whatsapp.html)
+- [Algoritmo Vivo — Automazione con IA e Sistemi Omnichannel](https://algoritmovivo.com.br/it/): Automazioni con IA, sistemi omnichannel e integrazione con qualsiasi ERP o sistema clinico. Creatori di Mavix.
+- [Blog](https://algoritmovivo.com.br/it/blog/): Guide pratiche su automazione con IA, chatbot per WhatsApp, voicebot e integrazione di sistemi per aziende. Da chi le costruisce — Algoritmo Vivo.
+- [API ufficiale vs Baileys](https://algoritmovivo.com.br/it/blog/api-ufficiale-vs-baileys.html): Baileys e le automazioni WhatsApp 'pirata' funzionano finché non vengono bannate — vedi il rischio reale e cosa solo l'API ufficiale garantisce.
+- [Numero bannato](https://algoritmovivo.com.br/it/blog/numero-bannato-whatsapp.html): Un numero aziendale bannato su WhatsApp blocca tutta l'operazione. Capisci perché bannano, come recuperare l'account e cosa previene davvero.
+- [Cos'è un agente IA](https://algoritmovivo.com.br/it/blog/agente-ia-assistenza-clienti.html): Un agente IA non è un chatbot a menu. Vedi come un'IA addestrata sul contesto della tua azienda assiste, qualifica e risolve davvero.
+- [Assistenza omnichannel](https://algoritmovivo.com.br/it/blog/assistenza-omnichannel.html): L'assistenza omnichannel non è essere su tanti canali — è collegarli. Il concetto, la differenza col multicanale e i passi per integrare WhatsApp…
+- [IA per catering ed eventi](https://algoritmovivo.com.br/it/blog/ia-per-catering-ed-eventi.html): IA per catering ed eventi su WhatsApp: verificare la data, dare un pre-preventivo, presentare il menu e fissare la visita.
+- [IA per cliniche veterinarie](https://algoritmovivo.com.br/it/blog/ia-per-cliniche-veterinarie.html): Clinica veterinaria con IA: prenotazione, promemoria vaccini, richiamo post-visita e triage d'emergenza — tutto su WhatsApp.
+- [IA per condomini](https://algoritmovivo.com.br/it/blog/ia-per-condomini.html): IA per condominio su WhatsApp: duplicato bolletta, prenotazione area comune, registro reclami e avvisi.
+- [IA per broker assicurativi](https://algoritmovivo.com.br/it/blog/ia-per-broker-assicurativi.html): Broker assicurativo con IA: raccoglie dati per il preventivo, segue la proposta, ricorda il rinnovo e organizza il sinistro — tutto su WhatsApp.
+- [IA per dentisti](https://algoritmovivo.com.br/it/blog/ia-per-dentisti.html): Lo studio perde soldi con assenze e richiami dimenticati. L'IA conferma la visita, risposta la disdetta e riporta il paziente indietro.
+- [IA per scuole di lingue](https://algoritmovivo.com.br/it/blog/ia-per-scuole-di-lingue.html): IA per scuola di lingue su WhatsApp: catturare alunni nuovi, incassare rette, ricordare reiscrizioni e reingaggiare chi è sparito — automatizzato.
+- [IA per estetica e saloni](https://algoritmovivo.com.br/it/blog/ia-per-estetica-e-saloni.html): Cliente che vuole un orario mentre stai servendo. L'IA risponde, prenota, conferma e ricorda — il salone vende senza fermarsi.
+- [IA per farmacie](https://algoritmovivo.com.br/it/blog/ia-per-farmacie.html): IA per farmacia su WhatsApp: risposte sui farmaci, preventivo ricetta, riacquisto di uso continuo e consegna — senza togliere nessuno dal…
+- [IA per snack bar e pizzerie](https://algoritmovivo.com.br/it/blog/ia-per-snack-bar-e-pizzerie.html): L'ordine arriva su WhatsApp, l'IA toglie i dubbi dal menu, riceve l'ordine e avvisa la cucina. Meno telefono che squilla, più ordini che…
+- [IA per mobili su misura](https://algoritmovivo.com.br/it/blog/ia-per-mobili-su-misura.html): IA per falegnameria e mobili su misura su WhatsApp: ricevere foto/misure, qualificare il progetto, dare un pre-preventivo e fissare la visita.
+- [IA per officine meccaniche](https://algoritmovivo.com.br/it/blog/ia-per-officine-meccaniche.html): Officina meccanica con IA: il cliente riceve lo stato del servizio, approva il preventivo e prenota la revisione su WhatsApp — senza fermare il…
+- [IA per ottiche](https://algoritmovivo.com.br/it/blog/ia-per-ottiche.html): IA per ottica su WhatsApp: preventivo montatura e lenti, avviso 'i tuoi occhiali sono arrivati', richiamo annuale e prenotazione —…
+- [IA per pet shop](https://algoritmovivo.com.br/it/blog/ia-per-pet-shop.html): Prenotazione bagno, promemoria vaccino e pacchetti, cibo che finisce — l'IA tiene il pet shop a vendere mentre curi l'animale.
+- [IA per rivendite di veicoli](https://algoritmovivo.com.br/it/blog/ia-per-rivendite-di-veicoli.html): Chi risponde prima vince il test drive. L'IA qualifica, fissa la visita e fa follow-up su ogni lead dell'annuncio — in secondi.
+- [IA per autotrasportatori](https://algoritmovivo.com.br/it/blog/ia-per-autotrasportatori.html): IA per autotrasportatore su WhatsApp: tracking automatico, stato di ritiro e consegna, documentazione e comunicazione con l'autista.
+- [Il lead OLX muore in 5 minuti](https://algoritmovivo.com.br/it/blog/rispondere-lead-olx-rivenditore.html): Il compratore manda un messaggio a 5 negozi su OLX e chiude con chi risponde per primo. Come l'IA risponde in secondi, qualifica e fissa la visita.
+- [Catalogo digitale per concessionarie](https://algoritmovivo.com.br/it/blog/catalogo-digitale-concessionarie.html): Stock di veicoli come catalogo digitale: il cliente filtra, salva e chiama su WhatsApp — ogni auto diventa un lead qualificato nel CRM.
+- [Chatbot WhatsApp sull'API ufficiale](https://algoritmovivo.com.br/it/blog/chatbot-whatsapp-api-ufficiale.html): Le soluzioni WhatsApp non ufficiali mettono il tuo numero a rischio di ban. Capisci cosa cambia con l'API ufficiale di Meta e perché conta.
+- [CRM integrato](https://algoritmovivo.com.br/it/blog/crm-integrato-funnel-vendite.html): Perché tenere un CRM separato se ogni conversazione è già un lead? Kanban per fasi, storico sulla card e follow-up automatico con il CRM…
+- [Truffa su WhatsApp](https://algoritmovivo.com.br/it/blog/truffa-falso-aggiornamento-whatsapp.html): Il falso messaggio 'aggiorna WhatsApp' è una truffa: installa un'app malevola che ruba password e si propaga.
+- [La truffa del Pix falso](https://algoritmovivo.com.br/it/blog/truffa-pix-falsa-ricevuta.html): Una ricevuta Pix falsificata inganna venditori ogni giorno. I segnali della ricevuta falsa, come verificare davvero e cosa fare se ci sei caduto.
+- [IA nella contabilità](https://algoritmovivo.com.br/it/blog/ia-nella-contabilita.html): La chiusura si blocca perché il cliente non ha mandato il documento. L'IA sollecita, risponde alle domande e ricorda le scadenze
+- [Integrazione con ERP senza cambiare sistema](https://algoritmovivo.com.br/it/blog/integrazione-erp-senza-cambiare-sistema.html): Non devi cambiare ERP per automatizzare. Scopri come integriamo qualsiasi sistema — via API, database o automazione di interfaccia.
+- [Il badge verde di WhatsApp](https://algoritmovivo.com.br/it/blog/badge-verde-whatsapp.html): Il badge verde di WhatsApp (spunta di account verificato) non è per tutti: requisiti reali, differenza con l'account normale e la strada per richiederlo.
+- [Template Meta](https://algoritmovivo.com.br/it/blog/template-meta-whatsapp.html): Template di messaggio WhatsApp Business: cosa approva Meta, cosa rifiuta e la struttura che passa al primo colpo — per invii e automazione.
+- [WhatsApp clonato](https://algoritmovivo.com.br/it/blog/whatsapp-aziendale-clonato.html): La clonazione di WhatsApp aziendale espone clienti, preventivi e la reputazione dell'azienda. Come clonano, come prevenire e cosa fare se succede.
+- [Cos'è l'omnichannel e perché serve alla tua azienda](https://algoritmovivo.com.br/it/blog/cos-e-omnichannel.html): Omnichannel non è avere tanti canali — è integrarli. Capisci la differenza pratica e cosa cambia quando WhatsApp, telefono e social si parlano.
+- [Omnichannel in pratica](https://algoritmovivo.com.br/it/blog/omnichannel-in-pratica.html): Il cliente chiama su WhatsApp, manda direct su Instagram, chiede su OLX — e il team si perde.
+- [Automazione di marketing immobiliare](https://algoritmovivo.com.br/it/blog/automazione-marketing-immobiliare.html): Risposta immediata, nurturing per profilo di ricerca, riattivazione di lead freddi e visita fissata: il funnel immobiliare completo con IA, senza agente…
+- [Automazione per agenzie immobiliari](https://algoritmovivo.com.br/it/blog/automazione-per-immobiliari.html): I lead di portale arrivano curiosi e spariscono. Vedi come le immobiliari usano WhatsApp + IA per qualificare, fissare visite e fare follow-up senza far…
+- [Automazione per studi legali](https://algoritmovivo.com.br/it/blog/automazione-per-studi-legali.html): Il cliente chiama su WhatsApp volendo una consulenza e nessuno risponde — l'IA assiste, fa triage e fissa mentre lavori sul caso.
+- [Automazione per studi contabili](https://algoritmovivo.com.br/it/blog/automazione-per-studi-contabili.html): La chiusura del mese si blocca perché il cliente non manda i documenti. Vedi come promemoria automatici e IA liberano il contabile dai solleciti manuali.
+- [Automazione per scuole](https://algoritmovivo.com.br/it/blog/automazione-per-scuole.html): Domanda di genitore ripetuta, iscrizione che si raffredda, reiscrizione dimenticata.
+- [Riscossione automatica per contabili](https://algoritmovivo.com.br/it/blog/riscossione-automatica-per-contabili.html): Studio contabile con onorari in ritardo? L'IA segnala la scadenza, invia la bolletta su WhatsApp e riscuote nel tono giusto — e tu controlli tutto…
+- [Come scegliere un chatbot per WhatsApp](https://algoritmovivo.com.br/it/blog/come-scegliere-chatbot-whatsapp.html): Checklist per scegliere un chatbot WhatsApp: API ufficiale, multi-agente, integrazioni e i segnali d'allarme che indicano una soluzione pirata.
+- [Come contrarre l'automazione dell'assistenza](https://algoritmovivo.com.br/it/blog/contrarre-automazione-senza-fregature.html): API pirata che banna il numero, setup nascosti, piattaforma abbandonata — la checklist per valutare il fornitore di automazione prima di firmare.
+- [Fine del turno 6x1 in Brasile](https://algoritmovivo.com.br/it/blog/fine-turno-6x1-brasile-costi.html): La discussione sulla fine del turno 6x1 avanza al Congresso e già preme su personale e turni. Vedi come l'IA assorbe la domanda di assistenza senza…
+- [La truffa del QR code falso](https://algoritmovivo.com.br/it/blog/truffa-qr-code-falso.html): Il QR code falso è ovunque: pos, parcheggio, 'supporto' e persino WhatsApp Web.
+- [Voicebot vs. IVR tradizionale](https://algoritmovivo.com.br/it/blog/voicebot-vs-ivr-tradizionale.html): 'Premi 1 per vendite' è roba del passato. Scopri la differenza tra IVR tradizionale e voicebot con IA — e perché il cliente se ne accorge subito.
+- [POS e menu digitale](https://algoritmovivo.com.br/it/blog/pos-e-menu-digitale.html): Menu digitale + POS integrato: il cliente compone l'ordine sul cellulare, il sistema chiude il conto e WhatsApp conferma. Scopri come funziona.
+- [Vendere ricambi su WhatsApp](https://algoritmovivo.com.br/it/blog/vendere-ricambi-su-whatsapp-con-ia.html): Il cliente manda la foto del ricambio su WhatsApp e l'IA lo identifica nel catalogo, conferma il veicolo giusto, passa il prezzo e risolve la…
+- [Come l'IA riduce il costo dell'assistenza](https://algoritmovivo.com.br/it/blog/ia-riduzione-costi-personale.html): Stipendio, oneri, formazione, turnover: il costo reale dell'assistenza. L'IA assorbe il volume ripetitivo e lascia la squadra su ciò che solo…
+- [IA per palestre](https://algoritmovivo.com.br/it/blog/ia-per-palestre.html): Lead che chiede il piano alle 22, iscritto sparito da 30 giorni, rinnovo dimenticato — l'IA lavora su tutti e tre e la reception non si…
+- [IA per assistenze tecniche](https://algoritmovivo.com.br/it/blog/ia-per-assistenze-tecniche.html): Assistenza tecnica con IA: stato dell'ordine di servizio, preventivo approvato in chat e ritorno in garanzia — tutto su WhatsApp, senza…
+- [IA per autoricambi](https://algoritmovivo.com.br/it/blog/ia-per-autoricambi.html): Il cliente dell'autoricambi vuole risposta rapida: hai il pezzo, quanto costa, quando consegna. L'IA risponde subito e il banco non si ferma.
+- [Ordine abbandonato](https://algoritmovivo.com.br/it/blog/recuperare-ordine-abbandonato-whatsapp.html): Il cliente ha montato l'ordine ed è sparito? Recuperare carrelli abbandonati via WhatsApp converte più dell'e-mail — vedi la guida in 3 messaggi.
+- [IA per cliniche](https://algoritmovivo.com.br/it/blog/ia-per-cliniche.html): Tempo di risposta in secondi, agenda piena e meno no-show: le metriche di assistenza che l'IA migliora nella tua clinica — e come misurarle.
+- [Come le cliniche riducono le assenze](https://algoritmovivo.com.br/it/blog/ridurre-assenze-cliniche.html): Il no-show è la maggior perdita di ricavo di una clinica. Guarda come la conferma WhatsApp e la riprogrammazione automatica mantengono l'agenda piena.
+- [WhatsApp Flows](https://algoritmovivo.com.br/it/blog/whatsapp-flows.html): WhatsApp Flows è il modulo nativo di WhatsApp: prenotare, preventivare, registrare senza che il cliente esca dalla conversazione
+- [Follow-up di preventivo](https://algoritmovivo.com.br/it/blog/follow-up-preventivo-automatico.html): Preventivo inviato e silenzio? La cadenza G+1, G+3 e G+7 che riattiva la proposta ferma — e come automatizzare il follow-up senza diventare spam.
+- [Mavix: come funziona](https://algoritmovivo.com.br/it/blog/mavix-come-funziona.html): Dentro Mavix: omnichannel, agente IA, CRM integrato e follow-up automatico — come funzionano insieme.
+- [Cliente non risponde](https://algoritmovivo.com.br/it/blog/cliente-non-risponde-whatsapp.html): Il cliente è sparito dopo il primo contatto? La guida del follow-up su WhatsApp in 3 tocchi — con i messaggi pronti e il momento giusto di ognuno.
+- [Quanto costa automatizzare WhatsApp](https://algoritmovivo.com.br/it/blog/quanto-costa-automatizzare-whatsapp.html): API ufficiale, chatbot, IA, integrazioni — capisci cosa entra nel prezzo dell'automazione WhatsApp e come confrontare proposte senza cadere in trappole.
 
-- [Chatbot WhatsApp senza programmare](https://algoritmovivo.com.br/it/blog/chatbot-whatsapp-senza-codice.html)
-- [Invii di massa su WhatsApp senza rischio](https://algoritmovivo.com.br/it/blog/invii-di-massa-whatsapp.html)
-- [Più operatori sullo stesso numero WhatsApp](https://algoritmovivo.com.br/it/blog/piu-operatori-whatsapp.html)
+- [Chatbot WhatsApp senza programmare](https://algoritmovivo.com.br/it/blog/chatbot-whatsapp-senza-codice.html): Creare un chatbot WhatsApp senza codice: cosa offrono i builder no-code, dove si fermano e come avere un bot che conversa davvero.
+- [Invii di massa su WhatsApp senza rischio](https://algoritmovivo.com.br/it/blog/invii-di-massa-whatsapp.html): Come fare invii multipli su WhatsApp in modo ufficiale: modelli approvati, opt-in e API di Meta — e cosa succede quando la base risponde.
+- [Più operatori sullo stesso numero WhatsApp](https://algoritmovivo.com.br/it/blog/piu-operatori-whatsapp.html): Un numero di WhatsApp gestito da tutto il team: cosa permette l'app, dove cade e come Mavix porta coda, cronologia e supervisione reali.
 
 ### Português (PT)
 
-- [Home](https://algoritmovivo.com.br/pt/) · [Blog](https://algoritmovivo.com.br/pt/blog/)
-- [API oficial vs Baileys](https://algoritmovivo.com.br/pt/blog/api-oficial-vs-baileys.html)
-- [Número banido](https://algoritmovivo.com.br/pt/blog/numero-banido-whatsapp.html)
-- [O que é um agente de IA](https://algoritmovivo.com.br/pt/blog/agente-de-ia-atendimento.html)
-- [Atendimento omnichannel](https://algoritmovivo.com.br/pt/blog/atendimento-omnichannel.html)
-- [IA para buffets e eventos](https://algoritmovivo.com.br/pt/blog/ia-para-buffets-e-eventos.html)
-- [IA para clínicas veterinárias](https://algoritmovivo.com.br/pt/blog/ia-para-clinicas-veterinarias.html)
-- [IA para condomínios](https://algoritmovivo.com.br/pt/blog/ia-para-condominios.html)
-- [IA para corretoras de seguros](https://algoritmovivo.com.br/pt/blog/ia-para-corretoras-de-seguros.html)
-- [IA para dentistas](https://algoritmovivo.com.br/pt/blog/ia-para-dentistas.html)
-- [IA para escolas de idiomas](https://algoritmovivo.com.br/pt/blog/ia-para-escolas-de-idiomas.html)
-- [IA para estética e salões](https://algoritmovivo.com.br/pt/blog/ia-para-estetica-e-saloes.html)
-- [IA para farmácias](https://algoritmovivo.com.br/pt/blog/ia-para-farmacias.html)
-- [IA para lanchonetes e pizzarias](https://algoritmovivo.com.br/pt/blog/ia-para-lanchonetes-e-pizzarias.html)
-- [IA para móveis planejados](https://algoritmovivo.com.br/pt/blog/ia-para-moveis-planejados.html)
-- [IA para oficinas mecânicas](https://algoritmovivo.com.br/pt/blog/ia-para-oficinas-mecanicas.html)
-- [IA para óticas](https://algoritmovivo.com.br/pt/blog/ia-para-oticas.html)
-- [IA para petshops](https://algoritmovivo.com.br/pt/blog/ia-para-petshops.html)
-- [IA para revendas de veículos](https://algoritmovivo.com.br/pt/blog/ia-para-revendas-de-veiculos.html)
-- [IA para transportadoras](https://algoritmovivo.com.br/pt/blog/ia-para-transportadoras.html)
-- [O lead da OLX morre em 5 minutos](https://algoritmovivo.com.br/pt/blog/atender-leads-olx-revendas.html)
-- [Cardápio digital para lojas de veículos](https://algoritmovivo.com.br/pt/blog/cardapio-digital-lojas-veiculos.html)
-- [Chatbot no WhatsApp](https://algoritmovivo.com.br/pt/blog/chatbot-whatsapp-api-oficial.html)
-- [CRM embarcado](https://algoritmovivo.com.br/pt/blog/crm-embarcado-funil-vendas.html)
-- [Golpe no WhatsApp](https://algoritmovivo.com.br/pt/blog/golpe-atualizacao-falsa-whatsapp.html)
-- [O golpe do Pix falso](https://algoritmovivo.com.br/pt/blog/golpe-pix-falso-comprovante.html)
-- [IA na contabilidade](https://algoritmovivo.com.br/pt/blog/ia-na-contabilidade.html)
-- [Integração com ERP sem trocar de sistema](https://algoritmovivo.com.br/pt/blog/integracao-erp-sem-trocar-sistema.html)
-- [O selo verde do WhatsApp](https://algoritmovivo.com.br/pt/blog/selo-verde-whatsapp.html)
-- [Templates Meta](https://algoritmovivo.com.br/pt/blog/templates-meta-whatsapp.html)
-- [WhatsApp clonado](https://algoritmovivo.com.br/pt/blog/whatsapp-comercial-clonado.html)
-- [O que é omnichannel e por que a sua empresa precisa](https://algoritmovivo.com.br/pt/blog/o-que-e-omnichannel.html)
-- [Omnichannel na prática](https://algoritmovivo.com.br/pt/blog/omnichannel-na-pratica.html)
-- [Automação de marketing imobiliário](https://algoritmovivo.com.br/pt/blog/automacao-de-marketing-imobiliario.html)
-- [Automação para imobiliárias](https://algoritmovivo.com.br/pt/blog/automacao-para-imobiliarias.html)
-- [Automação para escritórios de advocacia](https://algoritmovivo.com.br/pt/blog/automacao-para-advocacia.html)
-- [Automação para contabilidades](https://algoritmovivo.com.br/pt/blog/automacao-para-contabilidade.html)
-- [Automação para escolas](https://algoritmovivo.com.br/pt/blog/automacao-para-escolas.html)
-- [Cobrança automática para contadores](https://algoritmovivo.com.br/pt/blog/cobranca-automatica-para-contadores.html)
-- [Como escolher chatbot para WhatsApp](https://algoritmovivo.com.br/pt/blog/como-escolher-chatbot-whatsapp.html)
-- [Como contratar automação de atendimento](https://algoritmovivo.com.br/pt/blog/contratar-automacao-sem-cair-em-furada.html)
-- [Fim da escala 6x1 no Brasil](https://algoritmovivo.com.br/pt/blog/escala-6x1-custos-pessoal.html)
-- [O golpe do QR code falso](https://algoritmovivo.com.br/pt/blog/golpe-qr-code-falso.html)
-- [Voicebot vs. URA tradicional](https://algoritmovivo.com.br/pt/blog/voicebot-vs-ura.html)
-- [PDV e cardápio digital](https://algoritmovivo.com.br/pt/blog/pdv-e-cardapio-digital.html)
-- [Vender peças no WhatsApp](https://algoritmovivo.com.br/pt/blog/vender-pecas-no-whatsapp-com-ia.html)
-- [Como a IA reduz o custo com atendimento](https://algoritmovivo.com.br/pt/blog/ia-reducao-custos-funcionarios.html)
-- [IA para academias](https://algoritmovivo.com.br/pt/blog/ia-para-academias.html)
-- [IA para assistências técnicas](https://algoritmovivo.com.br/pt/blog/ia-para-assistencias-tecnicas.html)
-- [IA para autopeças](https://algoritmovivo.com.br/pt/blog/ia-para-autopecas.html)
-- [Pedido abandonado](https://algoritmovivo.com.br/pt/blog/recuperar-pedido-abandonado-whatsapp.html)
-- [IA para clínicas](https://algoritmovivo.com.br/pt/blog/ia-para-clinicas.html)
-- [Como clínicas reduzem faltas](https://algoritmovivo.com.br/pt/blog/reduzir-faltas-clinicas.html)
-- [WhatsApp Flows](https://algoritmovivo.com.br/pt/blog/whatsapp-flows.html)
-- [Follow-up de orçamento](https://algoritmovivo.com.br/pt/blog/follow-up-orcamento-automatico.html)
-- [Mavix: como funciona](https://algoritmovivo.com.br/pt/blog/mavix-como-funciona.html)
-- [Cliente não responde](https://algoritmovivo.com.br/pt/blog/cliente-nao-responde-whatsapp.html)
-- [Quanto custa automatizar o WhatsApp](https://algoritmovivo.com.br/pt/blog/quanto-custa-automatizar-whatsapp.html)
+- [Algoritmo Vivo — Automatização com IA e Sistemas Omnicanal](https://algoritmovivo.com.br/pt/): Automatizações com IA, sistemas omnicanal e integração com qualquer ERP ou sistema de clínicas. Criadores do Mavix.
+- [Blog](https://algoritmovivo.com.br/pt/blog/): Guias práticos sobre automatização com IA, chatbot para WhatsApp, voicebot e integração de sistemas para empresas. Por quem faz — a Algoritmo Vivo.
+- [API oficial vs Baileys](https://algoritmovivo.com.br/pt/blog/api-oficial-vs-baileys.html): Baileys e automações 'piratas' de WhatsApp funcionam até serem banidas — veja o risco real e o que só a API oficial garante.
+- [Número banido](https://algoritmovivo.com.br/pt/blog/numero-banido-whatsapp.html): Número comercial banido no WhatsApp bloqueia a operação inteira. Saiba por que banem, como recuperar a conta e o que previne de verdade.
+- [O que é um agente de IA](https://algoritmovivo.com.br/pt/blog/agente-de-ia-atendimento.html): Agente de IA não é chatbot de menu. Veja como uma IA treinada com o contexto da sua empresa atende, qualifica e resolve pedidos reais.
+- [Atendimento omnichannel](https://algoritmovivo.com.br/pt/blog/atendimento-omnichannel.html): Atendimento omnichannel não é estar em vários canais — é conectá-los. O conceito, a diferença para o multicanal e os passos para integrar WhatsApp…
+- [IA para buffets e eventos](https://algoritmovivo.com.br/pt/blog/ia-para-buffets-e-eventos.html): IA para buffet e eventos no WhatsApp: verificar data, dar pré-orçamento, apresentar cardápio e marcar a visita.
+- [IA para clínicas veterinárias](https://algoritmovivo.com.br/pt/blog/ia-para-clinicas-veterinarias.html): Clínica veterinária com IA: agendamento, lembrete de vacina, retorno pós-consulta e triagem de emergência — tudo pelo WhatsApp.
+- [IA para condomínios](https://algoritmovivo.com.br/pt/blog/ia-para-condominios.html): IA para condomínio no WhatsApp: segunda via do boleto, reserva de área comum, registo de reclamação e avisos.
+- [IA para corretoras de seguros](https://algoritmovivo.com.br/pt/blog/ia-para-corretoras-de-seguros.html): Corretora de seguros com IA: coleta dados para cotação, acompanha proposta, lembra renovação e organiza sinistro — tudo pelo WhatsApp.
+- [IA para dentistas](https://algoritmovivo.com.br/pt/blog/ia-para-dentistas.html): O consultório perde dinheiro com faltas e retornos esquecidos. A IA confirma a consulta, remarca desistências e traz o paciente de volta.
+- [IA para escolas de idiomas](https://algoritmovivo.com.br/pt/blog/ia-para-escolas-de-idiomas.html): IA para escola de idiomas no WhatsApp: captar aluno novo, cobrar mensalidade, lembrar rematrícula e reengajar quem desapareceu — automatizado.
+- [IA para estética e salões](https://algoritmovivo.com.br/pt/blog/ia-para-estetica-e-saloes.html): Cliente a querer horário enquanto está a atender. A IA responde, agenda, confirma e lembra — o salão vende sem parar.
+- [IA para farmácias](https://algoritmovivo.com.br/pt/blog/ia-para-farmacias.html): IA para farmácia no WhatsApp: responder sobre remédio, orçamento de receita, recompra de uso contínuo e delivery — sem tirar ninguém do…
+- [IA para lanchonetes e pizzarias](https://algoritmovivo.com.br/pt/blog/ia-para-lanchonetes-e-pizzarias.html): O pedido chega no WhatsApp, a IA tira dúvidas do cardápio, recebe o pedido e avisa a cozinha. Menos telefone a tocar, mais pedidos a sair.
+- [IA para móveis planejados](https://algoritmovivo.com.br/pt/blog/ia-para-moveis-planejados.html): IA para marcenaria e móveis planejados no WhatsApp: receber foto/medida, qualificar o projeto, dar pré-orçamento e agendar visita...
+- [IA para oficinas mecânicas](https://algoritmovivo.com.br/pt/blog/ia-para-oficinas-mecanicas.html): Oficina mecânica com IA: o cliente recebe status do serviço, aprova orçamento e agenda revisão pelo WhatsApp — sem parar a equipa.
+- [IA para óticas](https://algoritmovivo.com.br/pt/blog/ia-para-oticas.html): IA para ótica no WhatsApp: orçamento de armação e lente, aviso de 'os seus óculos chegaram', retorno anual de exame e agendamento —…
+- [IA para petshops](https://algoritmovivo.com.br/pt/blog/ia-para-petshops.html): Agendamento de banho, lembrete de vacina e pacote, ração a acabar — a IA mantém o pet shop a vender enquanto cuida do pet.
+- [IA para revendas de veículos](https://algoritmovivo.com.br/pt/blog/ia-para-revendas-de-veiculos.html): Quem responde primeiro fica com o test drive. A IA qualifica, agenda a visita e faz follow-up em todos os leads de anúncio — em segundos.
+- [IA para transportadoras](https://algoritmovivo.com.br/pt/blog/ia-para-transportadoras.html): IA para transportadora no WhatsApp: rastreio automático, status de coleta e entrega, documentação e comunicação com motorista...
+- [O lead da OLX morre em 5 minutos](https://algoritmovivo.com.br/pt/blog/atender-leads-olx-revendas.html): O comprador manda mensagem para 5 lojas na OLX e fecha com quem responde primeiro. Como a IA responde em segundos, qualifica e agenda a visita.
+- [Cardápio digital para lojas de veículos](https://algoritmovivo.com.br/pt/blog/cardapio-digital-lojas-veiculos.html): Stock de veículos como catálogo digital: o cliente filtra, favorita e chama no WhatsApp — cada carro vira um lead qualificado no CRM.
+- [Chatbot no WhatsApp](https://algoritmovivo.com.br/pt/blog/chatbot-whatsapp-api-oficial.html): Soluções não oficiais de WhatsApp colocam o seu número em risco de banimento. Saiba o que muda na API oficial da Meta e por que isso importa.
+- [CRM embarcado](https://algoritmovivo.com.br/pt/blog/crm-embarcado-funil-vendas.html): Para quê manter um CRM separado se cada conversa já é um lead? Kanban por etapas, histórico no card e follow-up automático com o CRM embarcado.
+- [Golpe no WhatsApp](https://algoritmovivo.com.br/pt/blog/golpe-atualizacao-falsa-whatsapp.html): A falsa mensagem de 'atualize o seu WhatsApp' é golpe: instala app maliciosa que rouba senhas e se propaga.
+- [O golpe do Pix falso](https://algoritmovivo.com.br/pt/blog/golpe-pix-falso-comprovante.html): Comprovativo de Pix falsificado engana vendedores todos os dias. Os sinais do comprovativo falso, como conferir de verdade e o que fazer se caiu.
+- [IA na contabilidade](https://algoritmovivo.com.br/pt/blog/ia-na-contabilidade.html): O fecho trava porque o cliente não mandou o documento. A IA cobra, responde dúvidas e lembra prazos — o contador volta a ser contador.
+- [Integração com ERP sem trocar de sistema](https://algoritmovivo.com.br/pt/blog/integracao-erp-sem-trocar-sistema.html): Você não precisa trocar de ERP para automatizar. Entenda como integramos qualquer sistema — por API, base de dados ou automação de interface.
+- [O selo verde do WhatsApp](https://algoritmovivo.com.br/pt/blog/selo-verde-whatsapp.html): O selo verde do WhatsApp (check de conta verificada) não é para todos: requisitos reais, diferença para a conta comum e o caminho para solicitar.
+- [Templates Meta](https://algoritmovivo.com.br/pt/blog/templates-meta-whatsapp.html): Templates de mensagem do WhatsApp Business: o que a Meta aprova, o que rejeita e a estrutura que passa de primeira — para disparo e automação.
+- [WhatsApp clonado](https://algoritmovivo.com.br/pt/blog/whatsapp-comercial-clonado.html): A clonagem de WhatsApp comercial expõe clientes, orçamentos e a reputação da empresa. Como clonam, como prevenir e o que fazer se acontecer.
+- [O que é omnichannel e por que a sua empresa precisa](https://algoritmovivo.com.br/pt/blog/o-que-e-omnichannel.html): Omnicanal não é ter vários canais — é integrá-los. Perceba a diferença na prática e o que muda quando WhatsApp, telefone e redes falam entre si.
+- [Omnichannel na prática](https://algoritmovivo.com.br/pt/blog/omnichannel-na-pratica.html): Cliente chama no WhatsApp, manda direct no Instagram, pergunta na OLX — e a equipa perde-se.
+- [Automação de marketing imobiliário](https://algoritmovivo.com.br/pt/blog/automacao-de-marketing-imobiliario.html): Resposta imediata, nutrição por perfil de busca, reativação de lead frio e visita agendada: o funil imobiliário completo com IA, sem corretor…
+- [Automação para imobiliárias](https://algoritmovivo.com.br/pt/blog/automacao-para-imobiliarias.html): Leads de portal chegam curiosos e desaparecem. Veja como imobiliárias usam WhatsApp + IA para qualificar, agendar visitas e fazer follow-up sem o…
+- [Automação para escritórios de advocacia](https://algoritmovivo.com.br/pt/blog/automacao-para-advocacia.html): Cliente chama no WhatsApp a querer consulta e ninguém responde na hora — a IA atende, faz triagem e agenda enquanto você trabalha no caso.
+- [Automação para contabilidades](https://algoritmovivo.com.br/pt/blog/automacao-para-contabilidade.html): O fecho do mês trava porque o cliente não manda documentos. Veja como lembretes automáticos e IA libertam o contador da cobrança manual.
+- [Automação para escolas](https://algoritmovivo.com.br/pt/blog/automacao-para-escolas.html): Dúvida de pai repetida, matrícula que esfria, rematrícula esquecida. Veja como a automação de WhatsApp + IA responde, capta e lembra 24/7.
+- [Cobrança automática para contadores](https://algoritmovivo.com.br/pt/blog/cobranca-automatica-para-contadores.html): Escritório de contabilidade com honorários atrasados? A IA avisa o vencimento, envia o boleto no WhatsApp e cobra no tom certo
+- [Como escolher chatbot para WhatsApp](https://algoritmovivo.com.br/pt/blog/como-escolher-chatbot-whatsapp.html): Checklist para escolher chatbot de WhatsApp: API oficial, multi-atendente, integrações e os sinais de alerta que denunciam uma solução pirata.
+- [Como contratar automação de atendimento](https://algoritmovivo.com.br/pt/blog/contratar-automacao-sem-cair-em-furada.html): API pirata que bane o seu número, setup escondido, plataforma abandonada — o checklist para avaliar fornecedor de automação antes de assinar.
+- [Fim da escala 6x1 no Brasil](https://algoritmovivo.com.br/pt/blog/escala-6x1-custos-pessoal.html): A discussão do fim da escala 6x1 avança no Congresso e já pressiona folha e escalas. Veja como a IA absorve demanda de atendimento sem contratar…
+- [O golpe do QR code falso](https://algoritmovivo.com.br/pt/blog/golpe-qr-code-falso.html): QR code falso está em todo o lado: maquininha, estacionamento, 'suporte' e até WhatsApp Web.
+- [Voicebot vs. URA tradicional](https://algoritmovivo.com.br/pt/blog/voicebot-vs-ura.html): 'Disque 1 para vendas' ficou no passado. Entenda a diferença entre URA tradicional e voicebot com IA — e por que o cliente percebe na hora.
+- [PDV e cardápio digital](https://algoritmovivo.com.br/pt/blog/pdv-e-cardapio-digital.html): Cardápio digital + PDV integrado: o cliente monta o pedido no telemóvel, o sistema fecha a conta e o WhatsApp confirma. Veja como funciona.
+- [Vender peças no WhatsApp](https://algoritmovivo.com.br/pt/blog/vender-pecas-no-whatsapp-com-ia.html): O cliente manda foto da peça no WhatsApp e a IA identifica no catálogo, confirma o veículo certo, passa preço e resolve a entrega.
+- [Como a IA reduz o custo com atendimento](https://algoritmovivo.com.br/pt/blog/ia-reducao-custos-funcionarios.html): Salário, encargos, formação, turnover: o custo real de atender. A IA absorve o volume repetitivo e deixa a equipa no que só gente faz.
+- [IA para academias](https://algoritmovivo.com.br/pt/blog/ia-para-academias.html): Lead a perguntar plano às 22h, aluno desaparecido há 30 dias, renovação esquecida — a IA trabalha os três e a receção não sobrecarrega.
+- [IA para assistências técnicas](https://algoritmovivo.com.br/pt/blog/ia-para-assistencias-tecnicas.html): Assistência técnica com IA: status da ordem de serviço, orçamento aprovado no chat e retorno de garantia — tudo no WhatsApp, sem atendente…
+- [IA para autopeças](https://algoritmovivo.com.br/pt/blog/ia-para-autopecas.html): O cliente de autopeças quer resposta imediata: se tem a peça, quanto custa, quando entrega. A IA responde na hora e o balcão não para.
+- [Pedido abandonado](https://algoritmovivo.com.br/pt/blog/recuperar-pedido-abandonado-whatsapp.html): Cliente fez o pedido e sumiu? Recuperar o carrinho abandonado por WhatsApp converte mais do que e-mail — veja o guião em 3 mensagens.
+- [IA para clínicas](https://algoritmovivo.com.br/pt/blog/ia-para-clinicas.html): Tempo de resposta em segundos, agenda cheia e menos ausências: as métricas de atendimento que a IA melhora na sua clínica — e como medi-las.
+- [Como clínicas reduzem faltas](https://algoritmovivo.com.br/pt/blog/reduzir-faltas-clinicas.html): No-show é a maior perda de receita de uma clínica. Veja como a confirmação por WhatsApp e a remarcação automática mantêm a agenda cheia.
+- [WhatsApp Flows](https://algoritmovivo.com.br/pt/blog/whatsapp-flows.html): WhatsApp Flows é o formulário nativo do WhatsApp: agendar, orçar, registar sem o cliente sair da conversa — e sem o abandono do link externo.
+- [Follow-up de orçamento](https://algoritmovivo.com.br/pt/blog/follow-up-orcamento-automatico.html): Orçamento enviado e silêncio? A cadência D+1, D+3 e D+7 que reativa propostas paradas — e como automatizar o follow-up sem parecer spam.
+- [Mavix: como funciona](https://algoritmovivo.com.br/pt/blog/mavix-como-funciona.html): Por dentro do Mavix: omnicanal, agente de IA, CRM embarcado e follow-up automático.
+- [Cliente não responde](https://algoritmovivo.com.br/pt/blog/cliente-nao-responde-whatsapp.html): Cliente sumiu depois do primeiro contacto? O roteiro de follow-up por WhatsApp em 3 toques — com as mensagens prontas e o momento certo de cada uma.
+- [Quanto custa automatizar o WhatsApp](https://algoritmovivo.com.br/pt/blog/quanto-custa-automatizar-whatsapp.html): API oficial, chatbot, IA, integrações — saiba o que entra no preço de automatizar o WhatsApp e como comparar propostas sem cair em esquema.
 
-- [Chatbot WhatsApp sem programação](https://algoritmovivo.com.br/pt/blog/chatbot-whatsapp-sem-codigo.html)
-- [Envios em massa no WhatsApp sem risco](https://algoritmovivo.com.br/pt/blog/envios-em-massa-whatsapp.html)
-- [Vários agentes no mesmo número de WhatsApp](https://algoritmovivo.com.br/pt/blog/varios-agentes-whatsapp.html)
+- [Chatbot WhatsApp sem programação](https://algoritmovivo.com.br/pt/blog/chatbot-whatsapp-sem-codigo.html): Criar chatbot no WhatsApp sem código: o que os construtores no-code entregam, onde ficam curtos e como ter um robô que conversa a sério.
+- [Envios em massa no WhatsApp sem risco](https://algoritmovivo.com.br/pt/blog/envios-em-massa-whatsapp.html): Como fazer envios em massa no WhatsApp de forma oficial: modelos aprovados, opt-in e API da Meta — e o que acontece quando a base responde.
+- [Vários agentes no mesmo número de WhatsApp](https://algoritmovivo.com.br/pt/blog/varios-agentes-whatsapp.html): Um número de WhatsApp atendido por toda a equipa: o que a app permite, onde falha e como o Mavix traz fila, histórico e supervisão a sério.
 
 ### Français
 
-- [Home](https://algoritmovivo.com.br/fr/) · [Blog](https://algoritmovivo.com.br/fr/blog/)
-- [Plusieurs agents sur le même WhatsApp](https://algoritmovivo.com.br/fr/blog/plusieurs-agents-whatsapp.html)
-- [Envois en masse](https://algoritmovivo.com.br/fr/blog/envois-en-masse-whatsapp.html)
-- [Chatbot sans code](https://algoritmovivo.com.br/fr/blog/chatbot-whatsapp-sans-code.html)
-- [API officielle vs Baileys](https://algoritmovivo.com.br/fr/blog/api-officielle-vs-baileys.html)
-- [Numéro banni](https://algoritmovivo.com.br/fr/blog/numero-banni-whatsapp.html)
-- [Qu'est-ce qu'un agent IA](https://algoritmovivo.com.br/fr/blog/agent-ia-service-client.html)
-- [Service client omnicanal](https://algoritmovivo.com.br/fr/blog/service-client-omnicanal.html)
-- [IA pour traiteurs et événements](https://algoritmovivo.com.br/fr/blog/ia-pour-traiteurs-et-evenements.html)
-- [IA pour cliniques vétérinaires](https://algoritmovivo.com.br/fr/blog/ia-pour-cliniques-veterinaires.html)
-- [IA pour copropriétés](https://algoritmovivo.com.br/fr/blog/ia-pour-coproprietes.html)
-- [IA pour courtiers d'assurance](https://algoritmovivo.com.br/fr/blog/ia-pour-courtiers-assurance.html)
-- [IA pour dentistes](https://algoritmovivo.com.br/fr/blog/ia-pour-dentistes.html)
-- [IA pour écoles de langues](https://algoritmovivo.com.br/fr/blog/ia-pour-ecoles-de-langues.html)
-- [IA pour esthétique et salons](https://algoritmovivo.com.br/fr/blog/ia-pour-esthetique-et-salons.html)
-- [IA pour pharmacies](https://algoritmovivo.com.br/fr/blog/ia-pour-pharmacies.html)
-- [IA pour snacks et pizzerias](https://algoritmovivo.com.br/fr/blog/ia-pour-snacks-et-pizzerias.html)
-- [IA pour mobilier sur mesure](https://algoritmovivo.com.br/fr/blog/ia-pour-mobilier-sur-mesure.html)
-- [IA pour garages mécaniques](https://algoritmovivo.com.br/fr/blog/ia-pour-garages-mecaniques.html)
-- [IA pour opticiens](https://algoritmovivo.com.br/fr/blog/ia-pour-opticiens.html)
-- [IA pour animaleries](https://algoritmovivo.com.br/fr/blog/ia-pour-animaleries.html)
-- [IA pour concessions automobiles](https://algoritmovivo.com.br/fr/blog/ia-pour-concessions-automobiles.html)
-- [IA pour transporteurs](https://algoritmovivo.com.br/fr/blog/ia-pour-transporteurs.html)
-- [Le lead OLX meurt en 5 minutes](https://algoritmovivo.com.br/fr/blog/repondre-leads-olx-concessionnaire.html)
-- [Catalogue digital pour concessions](https://algoritmovivo.com.br/fr/blog/catalogue-digital-concessionnaires.html)
-- [Chatbot WhatsApp sur l'API officielle](https://algoritmovivo.com.br/fr/blog/chatbot-whatsapp-api-officielle.html)
-- [CRM intégré](https://algoritmovivo.com.br/fr/blog/crm-integre-tunnel-ventes.html)
-- [Arnaque sur WhatsApp](https://algoritmovivo.com.br/fr/blog/arnaque-fausse-maj-whatsapp.html)
-- [L'arnaque au faux Pix](https://algoritmovivo.com.br/fr/blog/arnaque-faux-recu-pix.html)
-- [IA dans la comptabilité](https://algoritmovivo.com.br/fr/blog/ia-dans-la-comptabilite.html)
-- [Intégration ERP sans changer de système](https://algoritmovivo.com.br/fr/blog/integration-erp-sans-changer-systeme.html)
-- [Le badge vert de WhatsApp](https://algoritmovivo.com.br/fr/blog/badge-vert-whatsapp.html)
-- [Templates Meta](https://algoritmovivo.com.br/fr/blog/templates-meta-whatsapp.html)
-- [WhatsApp cloné](https://algoritmovivo.com.br/fr/blog/whatsapp-professionnel-clone.html)
-- [Qu'est-ce que l'omnicanal et pourquoi votre entreprise en a besoin](https://algoritmovivo.com.br/fr/blog/quest-ce-que-l-omnicanal.html)
-- [Omnicanal en pratique](https://algoritmovivo.com.br/fr/blog/omnicanal-en-pratique.html)
-- [Automatisation du marketing immobilier](https://algoritmovivo.com.br/fr/blog/automatisation-marketing-immobilier.html)
-- [Automatisation pour agences immobilières](https://algoritmovivo.com.br/fr/blog/automatisation-pour-agences-immobilieres.html)
-- [Automatisation pour cabinets d'avocats](https://algoritmovivo.com.br/fr/blog/automatisation-pour-cabinets-avocats.html)
-- [Automatisation pour cabinets comptables](https://algoritmovivo.com.br/fr/blog/automatisation-pour-cabinets-comptables.html)
-- [Automatisation pour écoles](https://algoritmovivo.com.br/fr/blog/automatisation-pour-ecoles.html)
-- [Facturation automatique pour comptables](https://algoritmovivo.com.br/fr/blog/facturation-automatique-pour-comptables.html)
-- [Comment choisir un chatbot WhatsApp](https://algoritmovivo.com.br/fr/blog/comment-choisir-chatbot-whatsapp.html)
-- [Comment contracter l'automatisation du service](https://algoritmovivo.com.br/fr/blog/contracter-automatisation-sans-arnaque.html)
-- [Fin de l'horaire 6x1 au Brésil](https://algoritmovivo.com.br/fr/blog/fin-horaire-6x1-bresil-couts.html)
-- [L'arnaque au faux QR code](https://algoritmovivo.com.br/fr/blog/arnaque-faux-qr-code.html)
-- [Voicebot vs. SVI traditionnel](https://algoritmovivo.com.br/fr/blog/voicebot-vs-svi-traditionnel.html)
-- [POS et menu numérique](https://algoritmovivo.com.br/fr/blog/pos-et-menu-numerique.html)
-- [Vendre des pièces sur WhatsApp](https://algoritmovivo.com.br/fr/blog/vendre-des-pieces-sur-whatsapp-avec-ia.html)
-- [Comment l'IA réduit le coût du service](https://algoritmovivo.com.br/fr/blog/ia-reduction-couts-personnel.html)
-- [IA pour salles de sport](https://algoritmovivo.com.br/fr/blog/ia-pour-salles-de-sport.html)
-- [IA pour services de réparation](https://algoritmovivo.com.br/fr/blog/ia-pour-services-de-reparation.html)
-- [IA pour magasins de pièces auto](https://algoritmovivo.com.br/fr/blog/ia-pour-magasins-de-pieces-auto.html)
-- [Commande abandonnée](https://algoritmovivo.com.br/fr/blog/recuperer-commande-abandonnee-whatsapp.html)
-- [IA pour cliniques](https://algoritmovivo.com.br/fr/blog/ia-pour-cliniques.html)
-- [Comment les cliniques réduisent les absences](https://algoritmovivo.com.br/fr/blog/reduire-absences-cliniques.html)
-- [WhatsApp Flows](https://algoritmovivo.com.br/fr/blog/whatsapp-flows.html)
-- [Relance de devis](https://algoritmovivo.com.br/fr/blog/relance-devis-automatique.html)
-- [Mavix : comment ça marche](https://algoritmovivo.com.br/fr/blog/mavix-comment-ca-marche.html)
-- [Client ne répond pas](https://algoritmovivo.com.br/fr/blog/client-ne-repond-pas-whatsapp.html)
-- [Combien coûte l'automatisation de WhatsApp](https://algoritmovivo.com.br/fr/blog/combien-coute-automatiser-whatsapp.html)
+- [Algoritmo Vivo — Automatisation IA et systèmes omnichannel](https://algoritmovivo.com.br/fr/): Des automatisations IA qui augmentent la performance du service client et réduisent les coûts de personnel. Intégration à tout ERP ou système de cliniques.
+- [Blog](https://algoritmovivo.com.br/fr/blog/): Guides pratiques sur l'automatisation par IA, chatbot pour WhatsApp, voicebot et intégration de systèmes pour les entreprises.
+- [Plusieurs agents sur le même WhatsApp](https://algoritmovivo.com.br/fr/blog/plusieurs-agents-whatsapp.html): Un numéro WhatsApp servi par toute l'équipe : ce que l'app permet, où elle échoue et comment avoir file, historique et supervision pour de vrai.
+- [Envois en masse](https://algoritmovivo.com.br/fr/blog/envois-en-masse-whatsapp.html): Comment faire des envois en masse sur WhatsApp de façon officielle : templates approuvés, opt-in et API Meta — et que faire quand la base répond.
+- [Chatbot sans code](https://algoritmovivo.com.br/fr/blog/chatbot-whatsapp-sans-code.html): Créer un chatbot WhatsApp sans code : ce que les constructeurs no-code livrent, où ils s'arrêtent et comment avoir un robot qui converse vraiment.
+- [API officielle vs Baileys](https://algoritmovivo.com.br/fr/blog/api-officielle-vs-baileys.html): Baileys et les automatisations WhatsApp « pirates » marchent jusqu'au bannissement — voyez le vrai risque et ce que seule l'API officielle garantit.
+- [Numéro banni](https://algoritmovivo.com.br/fr/blog/numero-banni-whatsapp.html): Un numéro professionnel banni sur WhatsApp bloque toute l'activité. Comprenez pourquoi ils bannissent, comment récupérer le compte et ce qui prévient…
+- [Qu'est-ce qu'un agent IA](https://algoritmovivo.com.br/fr/blog/agent-ia-service-client.html): Un agent IA n'est pas un chatbot à menu. Voyez comment une IA entraînée sur le contexte de votre entreprise sert, qualifie et résout vraiment.
+- [Service client omnicanal](https://algoritmovivo.com.br/fr/blog/service-client-omnicanal.html): Le service omnicanal n'est pas être sur plusieurs canaux — c'est les connecter.
+- [IA pour traiteurs et événements](https://algoritmovivo.com.br/fr/blog/ia-pour-traiteurs-et-evenements.html): IA pour traiteur et événements sur WhatsApp : vérifier la date, donner un pré-devis, présenter le menu et réserver la visite.
+- [IA pour cliniques vétérinaires](https://algoritmovivo.com.br/fr/blog/ia-pour-cliniques-veterinaires.html): Clinique vétérinaire avec IA : rendez-vous, rappels de vaccin, suivi post-visite et triage d'urgence — tout sur WhatsApp.
+- [IA pour copropriétés](https://algoritmovivo.com.br/fr/blog/ia-pour-coproprietes.html): IA pour copropriété sur WhatsApp : duplicata de facture, réservation d'espace commun, registre des réclamations et annonces.
+- [IA pour courtiers d'assurance](https://algoritmovivo.com.br/fr/blog/ia-pour-courtiers-assurance.html): Courtier d'assurance avec IA : collecte les données de devis, suit les propositions, rappelle les renouvellements et organise les sinistres — tout…
+- [IA pour dentistes](https://algoritmovivo.com.br/fr/blog/ia-pour-dentistes.html): Le cabinet perd de l'argent avec les absences et rappels oubliés. L'IA confirme les rendez-vous, reprogramme les annulations et ramène le patient.
+- [IA pour écoles de langues](https://algoritmovivo.com.br/fr/blog/ia-pour-ecoles-de-langues.html): IA pour école de langues sur WhatsApp : capter de nouveaux élèves, encaisser les mensualités, rappeler les réinscriptions et réengager les absents.
+- [IA pour esthétique et salons](https://algoritmovivo.com.br/fr/blog/ia-pour-esthetique-et-salons.html): Un client qui veut un créneau pendant que vous servez. L'IA répond, réserve, confirme et rappelle — le salon vend sans s'arrêter.
+- [IA pour pharmacies](https://algoritmovivo.com.br/fr/blog/ia-pour-pharmacies.html): IA pour pharmacie sur WhatsApp : questions médicaments, devis d'ordonnance, rachat de traitement continu et livraison — sans retirer personne…
+- [IA pour snacks et pizzerias](https://algoritmovivo.com.br/fr/blog/ia-pour-snacks-et-pizzerias.html): La commande arrive sur WhatsApp, l'IA lève les questions du menu, prend la commande et prévient la cuisine. Moins de téléphone qui sonne, plus…
+- [IA pour mobilier sur mesure](https://algoritmovivo.com.br/fr/blog/ia-pour-mobilier-sur-mesure.html): IA pour menuiserie et mobilier sur mesure sur WhatsApp : recevoir photo/mesures, qualifier le projet, donner un pré-devis et réserver la visite.
+- [IA pour garages mécaniques](https://algoritmovivo.com.br/fr/blog/ia-pour-garages-mecaniques.html): Garage mécanique avec IA : le client reçoit le statut de la réparation, approuve le devis et réserve la révision sur WhatsApp — sans arrêter…
+- [IA pour opticiens](https://algoritmovivo.com.br/fr/blog/ia-pour-opticiens.html): IA pour opticien sur WhatsApp : devis monture et verres, avis « vos lunettes sont arrivées », rappel annuel d'examen et réservation —…
+- [IA pour animaleries](https://algoritmovivo.com.br/fr/blog/ia-pour-animaleries.html): Réservation de bain, rappels vaccin et forfaits, croquettes qui finissent — l'IA fait vendre l'animalerie pendant que vous soignez l'animal.
+- [IA pour concessions automobiles](https://algoritmovivo.com.br/fr/blog/ia-pour-concessions-automobiles.html): Qui répond en premier gagne l'essai. L'IA qualifie, réserve la visite et suit chaque lead d'annonce — en quelques secondes.
+- [IA pour transporteurs](https://algoritmovivo.com.br/fr/blog/ia-pour-transporteurs.html): IA pour transporteur sur WhatsApp : suivi automatique, statut de collecte et livraison, documentation et communication avec le chauffeur.
+- [Le lead OLX meurt en 5 minutes](https://algoritmovivo.com.br/fr/blog/repondre-leads-olx-concessionnaire.html): L'acheteur envoie un message à 5 magasins sur OLX et conclut avec celui qui répond en premier.
+- [Catalogue digital pour concessions](https://algoritmovivo.com.br/fr/blog/catalogue-digital-concessionnaires.html): Le stock de véhicules en catalogue digital : le client filtre, met en favori et appelle sur WhatsApp — chaque voiture devient un lead qualifié dans le CRM.
+- [Chatbot WhatsApp sur l'API officielle](https://algoritmovivo.com.br/fr/blog/chatbot-whatsapp-api-officielle.html): Les solutions WhatsApp non officielles mettent votre numéro en danger de bannissement.
+- [CRM intégré](https://algoritmovivo.com.br/fr/blog/crm-integre-tunnel-ventes.html): Pourquoi garder un CRM séparé quand chaque conversation est déjà un lead ? Kanban par étapes, historique sur la carte et suivi automatique avec le…
+- [Arnaque sur WhatsApp](https://algoritmovivo.com.br/fr/blog/arnaque-fausse-maj-whatsapp.html): Le faux message « mettez à jour WhatsApp » est une arnaque : il installe une app malveillante qui vole les mots de passe et se propage.
+- [L'arnaque au faux Pix](https://algoritmovivo.com.br/fr/blog/arnaque-faux-recu-pix.html): Un reçu Pix falsifié trompe des vendeurs chaque jour. Les signes d'un faux reçu, comment vérifier pour de vrai et que faire si vous êtes tombé.
+- [IA dans la comptabilité](https://algoritmovivo.com.br/fr/blog/ia-dans-la-comptabilite.html): La clôture bloque parce que le client n'a pas envoyé le document. L'IA relance, répond aux questions et rappelle les délais — le comptable redevient…
+- [Intégration ERP sans changer de système](https://algoritmovivo.com.br/fr/blog/integration-erp-sans-changer-systeme.html): Pas besoin de changer d'ERP pour automatiser. Découvrez comment nous intégrons n'importe quel système
+- [Le badge vert de WhatsApp](https://algoritmovivo.com.br/fr/blog/badge-vert-whatsapp.html): Le badge vert WhatsApp (compte vérifié) n'est pas pour tout le monde : les vrais requisits, la différence avec un compte classique et le chemin…
+- [Templates Meta](https://algoritmovivo.com.br/fr/blog/templates-meta-whatsapp.html): Templates de messages WhatsApp Business : ce que Meta approuve, ce qu'elle rejette et la structure qui passe du premier coup
+- [WhatsApp cloné](https://algoritmovivo.com.br/fr/blog/whatsapp-professionnel-clone.html): Un WhatsApp professionnel cloné expose clients, devis et réputation de l'entreprise. Comment ils clonent, comment prévenir et que faire si ça arrive.
+- [Qu'est-ce que l'omnicanal et pourquoi votre entreprise en a besoin](https://algoritmovivo.com.br/fr/blog/quest-ce-que-l-omnicanal.html): Omnicanal, ce n'est pas avoir plusieurs canaux — c'est les intégrer. Comprenez la différence concrète et ce qui change quand WhatsApp, téléphone et…
+- [Omnicanal en pratique](https://algoritmovivo.com.br/fr/blog/omnicanal-en-pratique.html): Le client appelle sur WhatsApp, envoie un DM sur Instagram, demande sur OLX — et l'équipe se perd.
+- [Automatisation du marketing immobilier](https://algoritmovivo.com.br/fr/blog/automatisation-marketing-immobilier.html): Réponse immédiate, nurturing par profil de recherche, réactivation de lead froid et visite planifiée : le tunnel immobilier complet avec IA, sans agent…
+- [Automatisation pour agences immobilières](https://algoritmovivo.com.br/fr/blog/automatisation-pour-agences-immobilieres.html): Les leads de portail arrivent curieux et disparaissent. Voyez comment les agences utilisent WhatsApp + IA pour qualifier, planifier les visites et faire…
+- [Automatisation pour cabinets d'avocats](https://algoritmovivo.com.br/fr/blog/automatisation-pour-cabinets-avocats.html): Un client appelle sur WhatsApp pour une consultation et personne ne répond — l'IA sert, trie et planifie pendant que vous travaillez le dossier.
+- [Automatisation pour cabinets comptables](https://algoritmovivo.com.br/fr/blog/automatisation-pour-cabinets-comptables.html): La clôture du mois bloque parce que le client n'envoie pas les documents. Voyez comment des rappels automatiques et l'IA libèrent le comptable des…
+- [Automatisation pour écoles](https://algoritmovivo.com.br/fr/blog/automatisation-pour-ecoles.html): Question de parent répétée, inscription qui refroidit, réinscription oubliée. Voyez comment l'automatisation WhatsApp + IA répond, capte et rappelle 24/7.
+- [Facturation automatique pour comptables](https://algoritmovivo.com.br/fr/blog/facturation-automatique-pour-comptables.html): Cabinet comptable avec des honoraires en retard ? L'IA signale l'échéance, envoie la facture sur WhatsApp et relance avec le bon ton — et vous suivez tout…
+- [Comment choisir un chatbot WhatsApp](https://algoritmovivo.com.br/fr/blog/comment-choisir-chatbot-whatsapp.html): Checklist pour choisir un chatbot WhatsApp : API officielle, multi-agents, intégrations et les signaux d'alerte qui signalent une solution pirate.
+- [Comment contracter l'automatisation du service](https://algoritmovivo.com.br/fr/blog/contracter-automatisation-sans-arnaque.html): API pirate qui bannit votre numéro, setup caché, plateforme abandonnée — la checklist pour évaluer un fournisseur d'automatisation avant de signer.
+- [Fin de l'horaire 6x1 au Brésil](https://algoritmovivo.com.br/fr/blog/fin-horaire-6x1-bresil-couts.html): La fin de l'horaire 6x1 avance au Congrès et pèse déjà sur la paie et les plannings. Voyez comment l'IA absorbe la demande de service sans…
+- [L'arnaque au faux QR code](https://algoritmovivo.com.br/fr/blog/arnaque-faux-qr-code.html): Le faux QR code est partout : terminal, parking, « support » et même WhatsApp Web.
+- [Voicebot vs. SVI traditionnel](https://algoritmovivo.com.br/fr/blog/voicebot-vs-svi-traditionnel.html): « Tapez 1 pour les ventes », c'est du passé. Comprenez la différence entre SVI traditionnel et voicebot IA — et pourquoi le client le remarque…
+- [POS et menu numérique](https://algoritmovivo.com.br/fr/blog/pos-et-menu-numerique.html): Menu numérique + POS intégré : le client compose sa commande sur son téléphone, le système ferme la note et WhatsApp confirme. Voyez comment…
+- [Vendre des pièces sur WhatsApp](https://algoritmovivo.com.br/fr/blog/vendre-des-pieces-sur-whatsapp-avec-ia.html): Le client envoie la photo de la pièce sur WhatsApp et l'IA l'identifie au catalogue, confirme le bon véhicule, donne le prix et gère la…
+- [Comment l'IA réduit le coût du service](https://algoritmovivo.com.br/fr/blog/ia-reduction-couts-personnel.html): Salaire, charges, formation, turnover : le vrai coût du service. L'IA absorbe le volume répétitif et laisse l'équipe sur ce que seul l'humain…
+- [IA pour salles de sport](https://algoritmovivo.com.br/fr/blog/ia-pour-salles-de-sport.html): Un lead qui demande une formule à 22h, un adhérent disparu depuis 30 jours, un renouvellement oublié — l'IA gère les trois et l'accueil n'est pas…
+- [IA pour services de réparation](https://algoritmovivo.com.br/fr/blog/ia-pour-services-de-reparation.html): Service de réparation avec IA : statut de l'ordre de service, devis approuvé dans le chat et retour de garantie — tout sur WhatsApp, sans…
+- [IA pour magasins de pièces auto](https://algoritmovivo.com.br/fr/blog/ia-pour-magasins-de-pieces-auto.html): Le client de pièces auto veut une réponse rapide : vous l'avez, combien, livré quand. L'IA répond aussitôt et le comptoir ne s'arrête pas.
+- [Commande abandonnée](https://algoritmovivo.com.br/fr/blog/recuperer-commande-abandonnee-whatsapp.html): Le client a monté la commande et disparu ? Récupérer les paniers abandonnés par WhatsApp convertit mieux que l'e-mail — voyez le scénario en 3 messages.
+- [IA pour cliniques](https://algoritmovivo.com.br/fr/blog/ia-pour-cliniques.html): Temps de réponse en secondes, agenda plein et moins de no-shows : les métriques de service que l'IA améliore dans votre clinique — et comment les mesurer.
+- [Comment les cliniques réduisent les absences](https://algoritmovivo.com.br/fr/blog/reduire-absences-cliniques.html): Le no-show est la plus grande fuite de revenus d'une clinique. Voyez comment la confirmation WhatsApp et la replanification automatique gardent l'agenda…
+- [WhatsApp Flows](https://algoritmovivo.com.br/fr/blog/whatsapp-flows.html): WhatsApp Flows est le formulaire natif de WhatsApp : réserver, deviser, s'inscrire sans que le client quitte la conversation
+- [Relance de devis](https://algoritmovivo.com.br/fr/blog/relance-devis-automatique.html): Devis envoyé et silence ? La cadence J+1, J+3 et J+7 qui réactive une proposition en panne — et comment automatiser la relance sans devenir du spam.
+- [Mavix : comment ça marche](https://algoritmovivo.com.br/fr/blog/mavix-comment-ca-marche.html): Dans les coulisses de Mavix : omnichannel, agent IA, CRM intégré et relance automatique.
+- [Client ne répond pas](https://algoritmovivo.com.br/fr/blog/client-ne-repond-pas-whatsapp.html): Le client a disparu après le premier contact ? Le scénario de relance WhatsApp en 3 touches — avec les messages prêts et le bon moment pour chacun.
+- [Combien coûte l'automatisation de WhatsApp](https://algoritmovivo.com.br/fr/blog/combien-coute-automatiser-whatsapp.html): API officielle, chatbot, IA, intégrations — comprenez ce qui entre dans le prix de l'automatisation WhatsApp et comment comparer les offres sans tomber…
