@@ -61,6 +61,49 @@
 - [PDV e cardápio digital no WhatsApp](https://algoritmovivo.com.br/blog/pdv-cardapio-digital.html)
 
 
+### Demais páginas (pt-BR)
+
+- [API oficial vs Baileys](https://algoritmovivo.com.br/blog/api-oficial-vs-baileys.html)
+- [Atendimento omnichannel](https://algoritmovivo.com.br/blog/atendimento-omnichannel.html)
+- [Cliente não responde no WhatsApp](https://algoritmovivo.com.br/blog/cliente-nao-responde-whatsapp.html)
+- [Follow-up de orçamento](https://algoritmovivo.com.br/blog/follow-up-de-orcamento-automatico.html)
+- [Golpe do Pix falso](https://algoritmovivo.com.br/blog/golpe-pix-falso-comprovante.html)
+- [Golpe do QR code falso](https://algoritmovivo.com.br/blog/golpe-qr-code-falso.html)
+- [IA para assistências técnicas](https://algoritmovivo.com.br/blog/ia-para-assistencias-tecnicas.html)
+- [IA para buffets e eventos](https://algoritmovivo.com.br/blog/ia-para-buffets-e-eventos.html)
+- [IA para clínicas veterinárias](https://algoritmovivo.com.br/blog/ia-para-clinicas-veterinarias.html)
+- [IA para condomínios](https://algoritmovivo.com.br/blog/ia-para-condominios.html)
+- [IA para corretoras de seguros](https://algoritmovivo.com.br/blog/ia-para-corretoras-de-seguros.html)
+- [IA para escolas de idiomas](https://algoritmovivo.com.br/blog/ia-para-escolas-de-idiomas.html)
+- [IA para farmácias](https://algoritmovivo.com.br/blog/ia-para-farmacias.html)
+- [IA para móveis planejados](https://algoritmovivo.com.br/blog/ia-para-moveis-planejados.html)
+- [IA para oficinas mecânicas](https://algoritmovivo.com.br/blog/ia-para-oficinas-mecanicas.html)
+- [IA para óticas](https://algoritmovivo.com.br/blog/ia-para-oticas.html)
+- [IA para transportadoras](https://algoritmovivo.com.br/blog/ia-para-transportadoras.html)
+- [Número banido no WhatsApp](https://algoritmovivo.com.br/blog/numero-banido-whatsapp.html)
+- [Recuperar pedido abandonado](https://algoritmovivo.com.br/blog/recuperar-pedido-abandonado-whatsapp.html)
+- [Selo verde no WhatsApp](https://algoritmovivo.com.br/blog/selo-verde-whatsapp.html)
+- [Templates Meta](https://algoritmovivo.com.br/blog/templates-meta-whatsapp.html)
+- [WhatsApp clonado](https://algoritmovivo.com.br/blog/whatsapp-comercial-clonado.html)
+- [WhatsApp Flows](https://algoritmovivo.com.br/blog/whatsapp-flows.html)
+- [Calculadora](https://algoritmovivo.com.br/calculadora.html)
+- [Algoritmo Vivo — Automação com IA e Sistemas Omnichannel](https://algoritmovivo.com.br/)
+- [Mavix Live](https://algoritmovivo.com.br/live/)
+- [Quantos alunos você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/academias/)
+- [Quantos casos você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/advocacia/)
+- [Quantos pacientes você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/clinicas/)
+- [Quantos orçamentos você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/construcao/)
+- [Cliente cobrando retorno?](https://algoritmovivo.com.br/lp/whatsapp/contabilidade/)
+- [Quantas matrículas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/educacao/)
+- [Quantos atendimentos no balcão você perdeu?](https://algoritmovivo.com.br/lp/whatsapp/farmacias/)
+- [Quantas visitas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/imobiliarias/)
+- [Quantos assinantes você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/provedores/)
+- [Quantas propostas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/revendas/)
+- [Quantas corridas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/taxi/)
+- [Quantas vendas você perdeu hoje?](https://algoritmovivo.com.br/lp/whatsapp/vestuario/)
+- [Política de Privacidade](https://algoritmovivo.com.br/privacidade.html)
+- [Automação e Integração para Clínicas](https://algoritmovivo.com.br/solucoes/sistemas-clinicas.html)
+
 ## International / Internacional
 
 ### English
@@ -124,6 +167,10 @@
 - [Customer not replying](https://algoritmovivo.com.br/en/blog/customer-not-replying-whatsapp.html)
 - [How much does WhatsApp automation cost](https://algoritmovivo.com.br/en/blog/how-much-whatsapp-automation-costs.html)
 
+- [Multiple agents on one WhatsApp number](https://algoritmovivo.com.br/en/blog/multiple-agents-whatsapp.html)
+- [Bulk messaging on WhatsApp without getting](https://algoritmovivo.com.br/en/blog/whatsapp-bulk-messaging.html)
+- [WhatsApp chatbot without coding](https://algoritmovivo.com.br/en/blog/whatsapp-chatbot-no-code.html)
+
 ### Español
 
 - [Home](https://algoritmovivo.com.br/es/) · [Blog](https://algoritmovivo.com.br/es/blog/)
@@ -184,6 +231,11 @@
 - [Mavix: cómo funciona](https://algoritmovivo.com.br/es/blog/mavix-como-funciona.html)
 - [Cliente no responde](https://algoritmovivo.com.br/es/blog/cliente-no-responde-whatsapp.html)
 - [Cuánto cuesta automatizar WhatsApp](https://algoritmovivo.com.br/es/blog/cuanto-cuesta-automatizar-whatsapp.html)
+
+- [Chatbot para WhatsApp sin programar](https://algoritmovivo.com.br/es/blog/chatbot-whatsapp-sin-codigo.html)
+- [Envíos masivos en WhatsApp sin riesgo](https://algoritmovivo.com.br/es/blog/envios-masivos-whatsapp.html)
+- [Varios agentes en el mismo WhatsApp](https://algoritmovivo.com.br/es/blog/varios-agentes-whatsapp.html)
+- [¿Cuántos clientes perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/)
 
 ### Italiano
 
@@ -246,6 +298,10 @@
 - [Cliente non risponde](https://algoritmovivo.com.br/it/blog/cliente-non-risponde-whatsapp.html)
 - [Quanto costa automatizzare WhatsApp](https://algoritmovivo.com.br/it/blog/quanto-costa-automatizzare-whatsapp.html)
 
+- [Chatbot WhatsApp senza programmare](https://algoritmovivo.com.br/it/blog/chatbot-whatsapp-senza-codice.html)
+- [Invii di massa su WhatsApp senza rischio](https://algoritmovivo.com.br/it/blog/invii-di-massa-whatsapp.html)
+- [Più operatori sullo stesso numero WhatsApp](https://algoritmovivo.com.br/it/blog/piu-operatori-whatsapp.html)
+
 ### Português (PT)
 
 - [Home](https://algoritmovivo.com.br/pt/) · [Blog](https://algoritmovivo.com.br/pt/blog/)
@@ -306,6 +362,10 @@
 - [Mavix: como funciona](https://algoritmovivo.com.br/pt/blog/mavix-como-funciona.html)
 - [Cliente não responde](https://algoritmovivo.com.br/pt/blog/cliente-nao-responde-whatsapp.html)
 - [Quanto custa automatizar o WhatsApp](https://algoritmovivo.com.br/pt/blog/quanto-custa-automatizar-whatsapp.html)
+
+- [Chatbot WhatsApp sem programação](https://algoritmovivo.com.br/pt/blog/chatbot-whatsapp-sem-codigo.html)
+- [Envios em massa no WhatsApp sem risco](https://algoritmovivo.com.br/pt/blog/envios-em-massa-whatsapp.html)
+- [Vários agentes no mesmo número de WhatsApp](https://algoritmovivo.com.br/pt/blog/varios-agentes-whatsapp.html)
 
 ### Français
 

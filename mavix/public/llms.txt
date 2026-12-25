@@ -91,6 +91,30 @@
 - [Redução de custos com atendimento](https://mavix-ai.com.br/blog/ia-reducao-custos-funcionarios.html)
 - [Cardápio digital + PDV](https://mavix-ai.com.br/blog/pdv-cardapio-digital.html)
 
+### Demais páginas (pt-BR)
+
+- [Calculadora de economia com IA na operacao](https://mavix-ai.com.br/calculadora.html)
+- [Mavi — Atendimento com IA, CRM e Omnichannel](https://mavix-ai.com.br/)
+- [Mavix Live — dados e engajamento no TikTok LIVE](https://mavix-ai.com.br/live/)
+- [Quantos alunos você perdeu hoje?](https://mavix-ai.com.br/lp/whatsapp/academias/)
+- [Quantos casos você perdeu hoje?](https://mavix-ai.com.br/lp/whatsapp/advocacia/)
+- [Quantos pacientes você perdeu hoje?](https://mavix-ai.com.br/lp/whatsapp/clinicas/)
+- [Quantos orçamentos você perdeu hoje? — IA no WhatsApp](https://mavix-ai.com.br/lp/whatsapp/construcao/)
+- [Cliente cobrando retorno?](https://mavix-ai.com.br/lp/whatsapp/contabilidade/)
+- [Quantas matrículas você perdeu hoje?](https://mavix-ai.com.br/lp/whatsapp/educacao/)
+- [Quantas receitas você perdeu hoje?](https://mavix-ai.com.br/lp/whatsapp/farmacias/)
+- [Quantas visitas você perdeu hoje?](https://mavix-ai.com.br/lp/whatsapp/imobiliarias/)
+- [Quantos assinantes você perdeu hoje?](https://mavix-ai.com.br/lp/whatsapp/provedores/)
+- [Quantas vendas de carros você perdeu hoje?](https://mavix-ai.com.br/lp/whatsapp/revendas/)
+- [Quantas corridas você perdeu hoje?](https://mavix-ai.com.br/lp/whatsapp/taxi/)
+- [Quantos passeios você perdeu hoje?](https://mavix-ai.com.br/lp/whatsapp/turismo/)
+- [Quantas vendas você perdeu hoje?](https://mavix-ai.com.br/lp/whatsapp/vestuario/)
+- [Política de Privacidade](https://mavix-ai.com.br/privacidade.html)
+- [CRM embarcado — Funil de vendas na Mavi](https://mavix-ai.com.br/solucoes/crm-embarcado.html)
+- [Plataforma Omnichannel](https://mavix-ai.com.br/solucoes/plataforma-omnichannel.html)
+- [Sistema para clínica: agenda cheia e menos falta](https://mavix-ai.com.br/solucoes/sistemas-clinicas.html)
+- [Termos Gerais de Uso](https://mavix-ai.com.br/termos-uso.html)
+
 ## Internacional
 
 O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, Français). Abaixo, por idioma: home, blog com todos os posts traduzidos, landing de WhatsApp e as 13 landing pages de nicho.
@@ -196,6 +220,7 @@ O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, F
   - [relance-devis-automatique](https://mavix-ai.com.br/fr/blog/relance-devis-automatique.html)
   - [templates-meta-whatsapp](https://mavix-ai.com.br/fr/blog/templates-meta-whatsapp.html)
   - [whatsapp-flows](https://mavix-ai.com.br/fr/blog/whatsapp-flows.html)
+
 ## Empresa
 
 - [Algoritmo Vivo](https://algoritmovivo.com.br/) — empresa criadora
