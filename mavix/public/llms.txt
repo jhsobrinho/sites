@@ -56,6 +56,7 @@
 
 - [API oficial vs Baileys](https://mavix-ai.com.br/blog/api-oficial-vs-baileys.html): Baileys e automações piratas funcionam até a conta ser banida — o risco real da conexão não-oficial vs a API oficial, sem romantismo.
 - [Templates Meta no WhatsApp](https://mavix-ai.com.br/blog/templates-meta-whatsapp.html): Templates do WhatsApp Business: o que a Meta aprova, o que rejeita e a estrutura que passa rápido — pra disparo e automação fora da janela de 24h.
+- [Automação de WhatsApp](https://mavix-ai.com.br/blog/automacao-whatsapp-como-funciona.html): Como a automação de WhatsApp funciona: app Business, API oficial + IA e integrações — e as regras (opt-in, templates, saída humana) que evitam banimento.
 - [WhatsApp Flows](https://mavix-ai.com.br/blog/whatsapp-flows.html): Flows é o formulário nativo do WhatsApp — agendar, orçar e cadastrar sem o cliente sair da conversa, acabando com o abandono do link externo.
 - [Selo verde do WhatsApp](https://mavix-ai.com.br/blog/selo-verde-whatsapp.html): O selo verde do WhatsApp mostra o nome da marca no lugar do número — não é comprado, é concedido pela Meta. Requisitos e o caminho pra pedir.
 - [WhatsApp comercial clonado](https://mavix-ai.com.br/blog/whatsapp-comercial-clonado.html): Clonagem de conta comercial entrega seus clientes ao golpista. Como acontece, como prevenir e a sequência de recuperação.
@@ -174,6 +175,7 @@ O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, F
   - [Bulk messaging on WhatsApp without ban risk](https://mavix-ai.com.br/en/blog/whatsapp-bulk-messaging.html): How to run bulk sends on WhatsApp the official way: approved templates, opt-in and Meta's API — and what to do when the base replies.
   - [WhatsApp chatbot without coding](https://mavix-ai.com.br/en/blog/whatsapp-chatbot-no-code.html): Build a WhatsApp chatbot without code: what no-code builders deliver, where they stop and how to get a bot that really converses.
   - [WhatsApp chatbot via the official API](https://mavix-ai.com.br/en/blog/whatsapp-chatbot-official-api.html): A WhatsApp chatbot is only safe on Meta's official API. Understand the difference vs pirate QR, what the API allows and how to start without losing your…
+  - [WhatsApp automation](https://mavix-ai.com.br/en/blog/whatsapp-automation-how-it-works.html): How WhatsApp automation really works: Business app, official API + AI and integrations — and the rules (opt-in, templates, human handoff) that prevent bans.
   - [WhatsApp Flows](https://mavix-ai.com.br/en/blog/whatsapp-flows.html): Flows is WhatsApp's native form — schedule, quote and register inside the conversation, ending external-link abandonment.
   - [Number banned on WhatsApp](https://mavix-ai.com.br/en/blog/whatsapp-number-banned.html): A banned business number freezes the whole operation. Why Meta bans, how to request a review and why the official API removes the risk.
 
@@ -210,6 +212,7 @@ O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, F
   - [Reforma tributaria para servicios](https://mavix-ai.com.br/es/blog/reforma-tributaria-servicios.html): IBS/CBS empiezan el 1 de marzo de 2027, no en enero. Qué cambia para servicios: reductores de salud, crédito sobre sistemas y la trampa del precio por…
   - [Templates de Meta para WhatsApp](https://mavix-ai.com.br/es/blog/templates-meta-whatsapp.html): Templates de WhatsApp Business: lo que Meta aprueba, lo que rechaza y la estructura que pasa rápido — para envíos fuera de la ventana de 24h.
   - [Varios agentes en el mismo WhatsApp](https://mavix-ai.com.br/es/blog/varios-agentes-whatsapp.html): Un número de WhatsApp atendido por todo el equipo: lo que la app permite, dónde falla y cómo tener cola, historial y supervisión de verdad.
+  - [Automatización de WhatsApp](https://mavix-ai.com.br/es/blog/automatizacion-whatsapp-como-funciona.html): Cómo funciona la automatización de WhatsApp: app Business, API oficial + IA e integraciones — y las reglas (opt-in, plantillas, salida humana) que evitan baneos.
   - [WhatsApp Flows](https://mavix-ai.com.br/es/blog/whatsapp-flows.html): Flows es el formulario nativo de WhatsApp — agendar, presupuestar y registrar dentro de la conversación, sin abandono del link externo.
 
 ### Italiano — it/
