@@ -292,3 +292,12 @@ ACHROME_T.update({
  "Veterinárias": {"en":"Vet clinics","es":"Veterinarias","it":"Veterinarie","pt":"Veterinárias","fr":"Vétérinaires"},
  "Veículos": {"en":"Vehicles","es":"Vehículos","it":"Veicoli","pt":"Veículos","fr":"Véhicules"},
 })
+
+ACHROME_T.update({
+ "Guias práticos sobre automação com IA, chatbot para WhatsApp, voicebot e integração de sistemas para empresas. Por quem faz — a Algoritmo Vivo.": {
+  "en":"Practical guides on AI automation, WhatsApp chatbots, voicebots and systems integration for businesses. By the people who build it — Algoritmo Vivo.",
+  "es":"Guías prácticas sobre automatización con IA, chatbot para WhatsApp, voicebot e integración de sistemas para empresas. Por quienes lo hacen — Algoritmo Vivo.",
+  "it":"Guide pratiche su automazione con IA, chatbot per WhatsApp, voicebot e integrazione di sistemi per aziende. Da chi le costruisce — Algoritmo Vivo.",
+  "pt":"Guias práticos sobre automatização com IA, chatbot para WhatsApp, voicebot e integração de sistemas para empresas. Por quem faz — a Algoritmo Vivo.",
+  "fr":"Guides pratiques sur l'automatisation par IA, chatbot pour WhatsApp, voicebot et intégration de systèmes pour les entreprises. Par ceux qui les créent — Algoritmo Vivo."},
+})

@@ -14,7 +14,7 @@ POST_T = {
    "en": "Proposal sent and the customer went quiet? The D+1/D+3/D+7 cadence Mavi runs on its own — with context, without becoming spam.",
    "es": "¿Propuesta enviada y cliente en silencio? La cadencia D+1/D+3/D+7 que Mavi ejecuta sola — con contexto, sin volverse spam.",
    "it": "Proposta inviata e cliente in silenzio? La cadenza D+1/D+3/D+7 che Mavi esegue da sola — con contesto, senza diventare spam.",
-   "pt": "Proposta enviada e cliente em silêncio? A cadência D+1/D+3/D+7 que a Mavi executa sozinha — com contexto, sem virar spam.",
+   "pt": "Proposta enviada e cliente em silêncio? A cadência D+1/D+3/D+7 que a Mavi executa sozinha — com contexto, sem parecer spam.",
    "fr": "Proposition envoyée et client silencieux ? La cadence J+1/J+3/J+7 que Mavi exécute seule — avec du contexte, sans devenir du spam."},
 
   "Follow-up de orçamento": {

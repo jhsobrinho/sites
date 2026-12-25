@@ -27,6 +27,8 @@ for _f in sorted(glob.glob(os.path.join(HERE, "algo_i18n_p_*.py"))):
         POST_T.setdefault(_k, {}).update(_v)
     META_T.update(getattr(_mod, "META_T", {}))
     AHOME_T.update(getattr(_mod, "HOME_T", {}))
+    for _s, _d in getattr(_mod, "PT_DESC", {}).items():
+        META_T.setdefault(_s, {}).setdefault("desc", {})["pt"] = _d
 
 # excerpts dos cards (blog index + relacionados) = meta description do post PT
 def _noq(d):
@@ -156,7 +158,9 @@ def build_post(slug, loc):
     h = io.open(os.path.join(MV, "blog", slug + ".html"), encoding="utf-8").read()
     h = _strip(h)
     h = h.replace('<html lang="pt-BR"', '<html lang="' + L["lang"] + '"')
-    desc_attr = META_T[slug]["desc"][loc].replace('"', "'")
+    desc_loc = META_T[slug]["desc"][loc]
+    if loc == "pt": desc_loc = pt_pt_fix(desc_loc)
+    desc_attr = desc_loc.replace('"', "'")
     h = re.sub(r'name="description" content="[^"]*"',
                'name="description" content="' + desc_attr + '"', h, count=1)
     for attr in ("og:description", "twitter:description"):
@@ -204,7 +208,7 @@ def build_post(slug, loc):
     if "rt" in t:
         h = re.sub(r'>\s*\d+ min de leitura\s*<', '>' + loc_readtime(t["rt"], loc) + '<', h, count=1)
     # JSON-LD description + breadcrumb + headline (aspas escapadas)
-    desc_esc = META_T[slug]["desc"][loc].replace('"', '\\"')
+    desc_esc = desc_loc.replace('"', '\\"')
     h = re.sub(r'("description": ")(?:[^"\\]|\\.)*(")',
                lambda mm: mm.group(1) + desc_esc + mm.group(2), h)
     h = re.sub(r'("headline": ")(?:[^"\\]|\\.)*(")',
