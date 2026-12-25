@@ -20,13 +20,14 @@ ORDER = ["en", "es", "it", "pt", "fr"]
 from algo_chrome import ACHROME_T, loc_date, loc_readtime
 
 # dicts de posts traduzidos: algo_i18n_p_<slug>.py -> POST_T/META_T
-POST_T, META_T, AHOME_T = {}, {}, {}
+POST_T, META_T, AHOME_T, LIVE_T = {}, {}, {}, {}
 for _f in sorted(glob.glob(os.path.join(HERE, "algo_i18n_p_*.py"))):
     _mod = __import__(os.path.basename(_f)[:-3])
     for _k, _v in getattr(_mod, "POST_T", {}).items():
         POST_T.setdefault(_k, {}).update(_v)
     META_T.update(getattr(_mod, "META_T", {}))
     AHOME_T.update(getattr(_mod, "HOME_T", {}))
+    LIVE_T.update(getattr(_mod, "LIVE_T", {}))
     for _s, _d in getattr(_mod, "PT_DESC", {}).items():
         META_T.setdefault(_s, {}).setdefault("desc", {})["pt"] = _d
 
@@ -299,6 +300,33 @@ def pt_pt_fix(h):
     h = re.sub(r"\b[Tt]reinamento\b", lambda m: "Formação" if m.group(0)[0].isupper() else "formação", h)
     return h
 
+def build_live(loc):
+    """LP /live/ (Mavix Live) -> /en/live/ /es/live/ — cluster: pt-BR + en + es."""
+    L = LOCALES[loc]
+    h = io.open(os.path.join(MV, "live", "index.html"), encoding="utf-8").read()
+    h = _strip(h)
+    h = h.replace('<html lang="pt-BR"', '<html lang="' + L["lang"] + '"')
+    old_can = '<link rel="canonical" href="%s/live/" />' % SITE
+    block = ['<link rel="alternate" hreflang="pt-BR" href="%s/live/" />' % SITE]
+    for l2 in ("en", "es"):
+        block.append('<link rel="alternate" hreflang="%s" href="%s/%s/live/" />'
+                     % (LOCALES[l2]["lang"], SITE, l2))
+    block.append('<link rel="alternate" hreflang="x-default" href="%s/live/" />' % SITE)
+    h = h.replace(old_can, '<link rel="canonical" href="%s/%s/live/" />\n  %s'
+                  % (SITE, loc, "\n  ".join(block)))
+    h = h.replace('og:url" content="%s/live/"' % SITE, 'og:url" content="%s/%s/live/"' % (SITE, loc))
+    h = h.replace('og:locale" content="pt_BR"', 'og:locale" content="' + L["og"] + '"')
+    h = h.replace('href="../', 'href="../../').replace('src="../', 'src="../../')
+    h = h.replace('href="../../index.html"', 'href="/%s/"' % loc)
+    h = h.replace('href="../../blog/"', 'href="/%s/blog/"' % loc)
+    h = h.replace('href="../../privacidade.html"', 'href="/%s/"' % loc)
+    h = _switch(h, loc, lambda l2: "/%s/live/" % l2 if l2 in ("en", "es") else "/%s/" % l2)
+    h = _t(h, [LIVE_T, ACHROME_T, META_FLAT], loc)
+    h = h.replace("lang: 'pt'", "lang: '%s'" % loc)
+    d = os.path.join(MV, loc, "live")
+    os.makedirs(d, exist_ok=True)
+    io.open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(h)
+
 def patch_page(f, target_fn, cluster_path=None):
     """Reemite switcher+hreflang com os 5 idiomas numa pagina existente."""
     h = io.open(f, encoding="utf-8").read()
@@ -320,8 +348,11 @@ def patch_page(f, target_fn, cluster_path=None):
         if callable(cluster_path):
             block = ['<link rel="alternate" hreflang="pt-BR" href="%s" />' % cluster_path("pt-BR")]
             for l2 in ORDER:
+                _u = cluster_path(l2)
+                if _u is None:
+                    continue
                 block.append('<link rel="alternate" hreflang="%s" href="%s" />'
-                             % (LOCALES[l2]["lang"], cluster_path(l2)))
+                             % (LOCALES[l2]["lang"], _u))
             block.append('<link rel="alternate" hreflang="x-default" href="%s" />' % cluster_path("pt-BR"))
         else:
             block = [hreflang_block(cluster_path).replace("\n  ", "\n  ")]
@@ -345,6 +376,9 @@ if __name__ == "__main__":
         NEW_URLS.append("/%s/blog/" % loc)
     build_home("fr")
     NEW_URLS.append("/fr/")
+    for loc in ("en", "es"):
+        build_live(loc)
+        NEW_URLS.append("/%s/live/" % loc)
     # 3) patch: switcher+hreflang com fr em TODAS as paginas existentes
     n = 0
     for f in glob.glob(os.path.join(MV, "**", "*.html"), recursive=True):
@@ -383,7 +417,15 @@ if __name__ == "__main__":
                 n += patch_page(f, lambda l2: "/%s/blog/" % l2, "blog/")
                 break
         else:
-            # demais paginas (solucoes, ferramentas, lp, live): switcher -> homes
+            if rel == "live/index.html" or (parts[0] in ("en", "es") and rel == parts[0] + "/live/index.html"):
+                def _live(l2):
+                    if l2 == "pt-BR": return SITE + "/live/"
+                    if l2 in ("en", "es"): return SITE + "/%s/live/" % l2
+                    return None
+                n += patch_page(f, lambda l2: "/%s/live/" % l2 if l2 in ("en", "es") else "/%s/" % l2,
+                                _live)
+                continue
+            # demais paginas (solucoes, ferramentas, lp): switcher -> homes
             n += patch_page(f, lambda l2: "/%s/" % l2)
     print("geradas:", len(NEW_URLS), "| patcheadas:", n)
     io.open(os.path.join(HERE, "_algo_newurls.txt"), "w", encoding="utf-8").write("\n".join(NEW_URLS))

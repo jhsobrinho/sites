@@ -108,7 +108,7 @@
 
 ### English
 
-- [Home](https://algoritmovivo.com.br/en/) · [Blog](https://algoritmovivo.com.br/en/blog/)
+- [Home](https://algoritmovivo.com.br/en/) · [Blog](https://algoritmovivo.com.br/en/blog/) · [Mavix Live](https://algoritmovivo.com.br/en/live/)
 - [Official API vs Baileys](https://algoritmovivo.com.br/en/blog/official-api-vs-baileys.html)
 - [Banned number](https://algoritmovivo.com.br/en/blog/whatsapp-number-banned.html)
 - [What an AI agent is](https://algoritmovivo.com.br/en/blog/ai-agent-customer-service.html)
@@ -173,7 +173,7 @@
 
 ### Español
 
-- [Home](https://algoritmovivo.com.br/es/) · [Blog](https://algoritmovivo.com.br/es/blog/)
+- [Home](https://algoritmovivo.com.br/es/) · [Blog](https://algoritmovivo.com.br/es/blog/) · [Mavix Live](https://algoritmovivo.com.br/es/live/)
 - [API oficial vs Baileys](https://algoritmovivo.com.br/es/blog/api-oficial-vs-baileys.html)
 - [Número baneado](https://algoritmovivo.com.br/es/blog/numero-baneado-whatsapp.html)
 - [Qué es un agente de IA](https://algoritmovivo.com.br/es/blog/agente-ia-atencion-cliente.html)

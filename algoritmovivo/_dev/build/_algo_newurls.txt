@@ -292,3 +292,5 @@
 /pt/blog/
 /fr/blog/
 /fr/
+/en/live/
+/es/live/
