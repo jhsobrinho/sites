@@ -187,6 +187,22 @@
 - [Bulk messaging on WhatsApp without getting](https://algoritmovivo.com.br/en/blog/whatsapp-bulk-messaging.html): How to run WhatsApp bulk campaigns the official way: approved templates, opt-in and the Meta API — and what happens when your base replies.
 - [WhatsApp chatbot without coding](https://algoritmovivo.com.br/en/blog/whatsapp-chatbot-no-code.html): Build a WhatsApp chatbot with no code: what no-code builders deliver, where they fall short, and how to get a bot that truly talks.
 
+LPs — WhatsApp AI:
+- [How many customers did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/): AI that answers, qualifies and books on your WhatsApp 24/7 — official API, live in days. See it working on your number.
+- [How many patients did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/clinicas/): AI that confirms, reschedules and books appointments on your clinic's WhatsApp 24/7 — cuts no-shows and frees the front desk. Official API, live in days.
+- [How many cases did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/advocacia/): AI that triages cases and books consultations on your law firm's WhatsApp 24/7 — even after hours. Official API, live in days.
+- [How many clients chased you today?](https://algoritmovivo.com.br/en/lp/whatsapp/contabilidade/): AI that answers clients, organizes document requests and books calls on your accounting firm's WhatsApp 24/7 — official API, live in days.
+- [How many rides did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/taxi/): AI that takes, books and dispatches rides on WhatsApp 24/7 — airport, scheduled, right now. Official API, live in days.
+- [How many sales did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/vestuario/): AI that answers price, size and stock questions and reserves the item on WhatsApp 24/7 — official API, live in days.
+- [How many bids did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/construcao/): AI that takes quote requests, qualifies the project and books the site visit on WhatsApp 24/7 — official API, live in days.
+- [How many car sales did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/revendas/): AI that answers vehicle inquiries, checks inventory and books test drives on WhatsApp 24/7 — official API, live in days.
+- [How many prescriptions did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/farmacias/): AI that takes orders, confirms availability and organizes delivery or pickup on WhatsApp 24/7 — official API, live in days.
+- [How many sign-ups did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/academias/): AI that answers prospects, shares plans and books trial classes on WhatsApp 24/7 — official API, live in days.
+- [How many visits did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/imobiliarias/): AI that answers listing leads, qualifies interest and books viewings on WhatsApp 24/7 — official API, live in days.
+- [How many enrollments did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/educacao/): AI that answers parents, shares tuition info and books school visits on WhatsApp 24/7 — official API, live in days.
+- [How many installs did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/provedores/): AI that takes install requests, checks coverage and books the technician on WhatsApp 24/7 — official API, live in days.
+- [How many tours did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/turismo/): AI that answers tour inquiries, builds itineraries and books transfers on WhatsApp 24/7 — reception, city tour, packages. Official API, live in days.
+
 ### Español
 
 - [Algoritmo Vivo — Automatización con IA y Sistemas Omnicanal](https://algoritmovivo.com.br/es/): Automatizaciones con IA, sistemas omnicanal e integración con cualquier ERP o sistema de clínicas. Creadores de Mavix.
@@ -255,6 +271,21 @@
 - [Varios agentes en el mismo WhatsApp](https://algoritmovivo.com.br/es/blog/varios-agentes-whatsapp.html): Un número de WhatsApp atendido por todo el equipo: qué permite la app, dónde falla y cómo Mavix pone fila, historial y supervisión de verdad.
 - [¿Cuántos clientes perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/): IA que atiende, califica y agenda en tu WhatsApp las 24 horas — API oficial, en el aire en días. Mira la demostración en vivo.
 
+LPs — IA no WhatsApp:
+- [¿Cuántos pacientes perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/clinicas/): IA que confirma, reprograma y agenda consultas en el WhatsApp de tu clínica 24h — reduce ausencias y libera la recepción. API oficial, en el aire en días.
+- [¿Cuántos casos perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/advocacia/): IA que hace triaje de casos y agenda consultas en el WhatsApp de tu despacho 24h — incluso fuera del horario. API oficial, en el aire en días.
+- [¿Cuántos clientes cobrando respuesta hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/contabilidade/): IA que responde clientes, organiza pedidos de documentos y agenda llamadas en el WhatsApp del despacho 24h — API oficial, en el aire en días.
+- [¿Cuántas carreras perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/taxi/): IA que recibe, agenda y despacha carreras en WhatsApp 24h — aeropuerto, agendada, carrera al momento. API oficial, en el aire en días.
+- [¿Cuántas ventas perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/vestuario/): IA que responde precio, talla y disponibilidad y reserva la prenda en WhatsApp 24h — API oficial, en el aire en días.
+- [¿Cuántos presupuestos perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/construcao/): IA que recibe pedidos de presupuesto, califica la obra y agenda visita técnica en WhatsApp 24h — API oficial, en el aire en días.
+- [¿Cuántas ventas de autos perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/revendas/): IA que responde interesados en vehículos, informa stock y agenda test drive en WhatsApp 24h — API oficial, en el aire en días.
+- [¿Cuántas recetas perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/farmacias/): IA que recibe pedidos, confirma disponibilidad y organiza entrega o retiro en WhatsApp 24h — API oficial, en el aire en días.
+- [¿Cuántas inscripciones perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/academias/): IA que responde interesados, informa planes y agenda clase de prueba en WhatsApp 24h — API oficial, en el aire en días.
+- [¿Cuántas visitas perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/imobiliarias/): IA que responde leads de portales, califica interés y agenda visitas en WhatsApp 24h — API oficial, en el aire en días.
+- [¿Cuántas matrículas perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/educacao/): IA que responde padres, informa valores y agenda visita a la escuela en WhatsApp 24h — API oficial, en el aire en días.
+- [¿Cuántas instalaciones perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/provedores/): IA que recibe solicitudes de instalación, consulta cobertura y agenda técnico en WhatsApp 24h — API oficial, en el aire en días.
+- [¿Cuántos tours perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/turismo/): IA que responde pedidos de tours, arma itinerarios y agenda traslados en WhatsApp 24h — receptivo, city tour, paquete. API oficial, en el aire en días.
+
 ### Italiano
 
 - [Algoritmo Vivo — Automazione con IA e Sistemi Omnichannel](https://algoritmovivo.com.br/it/): Automazioni con IA, sistemi omnichannel e integrazione con qualsiasi ERP o sistema clinico. Creatori di Mavix.
@@ -320,6 +351,22 @@
 - [Chatbot WhatsApp senza programmare](https://algoritmovivo.com.br/it/blog/chatbot-whatsapp-senza-codice.html): Creare un chatbot WhatsApp senza codice: cosa offrono i builder no-code, dove si fermano e come avere un bot che conversa davvero.
 - [Invii di massa su WhatsApp senza rischio](https://algoritmovivo.com.br/it/blog/invii-di-massa-whatsapp.html): Come fare invii multipli su WhatsApp in modo ufficiale: modelli approvati, opt-in e API di Meta — e cosa succede quando la base risponde.
 - [Più operatori sullo stesso numero WhatsApp](https://algoritmovivo.com.br/it/blog/piu-operatori-whatsapp.html): Un numero di WhatsApp gestito da tutto il team: cosa permette l'app, dove cade e come Mavix porta coda, cronologia e supervisione reali.
+
+LPs — IA no WhatsApp:
+- [Quanti clienti hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/): IA che risponde, qualifica e prenota sul tuo WhatsApp 24 ore su 24 — API ufficiale, online in giorni. Guardala all'opera sul tuo numero.
+- [Quanti pazienti hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/clinicas/): IA che conferma, sposta e fissa visite sul WhatsApp della tua clinica 24/7 — riduce le assenze e libera la reception. API ufficiale, online in giorni.
+- [Quanti casi hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/advocacia/): IA che fa triage dei casi e fissa consulenze sul WhatsApp del tuo studio 24/7 — anche fuori orario. API ufficiale, online in giorni.
+- [Quanti clienti ti hanno sollecitato oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/contabilidade/): IA che risponde ai clienti, organizza le richieste di documenti e fissa chiamate sul WhatsApp dello studio 24/7 — API ufficiale, online in giorni.
+- [Quante corse hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/taxi/): IA che riceve, prenota e smista corse su WhatsApp 24/7 — aeroporto, prenotata, corsa immediata. API ufficiale, online in giorni.
+- [Quante vendite hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/vestuario/): IA che risponde su prezzo, taglia e disponibilità e mette da parte il capo su WhatsApp 24/7 — API ufficiale, online in giorni.
+- [Quanti preventivi hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/construcao/): IA che riceve richieste di preventivo, qualifica il lavoro e fissa il sopralluogo su WhatsApp 24/7 — API ufficiale, online in giorni.
+- [Quante vendite di auto hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/revendas/): IA che risponde agli interessati alle auto, informa lo stock e fissa il test drive su WhatsApp 24/7 — API ufficiale, online in giorni.
+- [Quante ricette hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/farmacias/): IA che riceve ordini, conferma disponibilità e organizza consegna o ritiro su WhatsApp 24/7 — API ufficiale, online in giorni.
+- [Quanti abbonamenti hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/academias/): IA che risponde agli interessati, informa i piani e fissa la lezione di prova su WhatsApp 24/7 — API ufficiale, online in giorni.
+- [Quante visite hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/imobiliarias/): IA che risponde ai lead dei portali, qualifica l'interesse e fissa le visite su WhatsApp 24/7 — API ufficiale, online in giorni.
+- [Quante iscrizioni hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/educacao/): IA che risponde ai genitori, informa le rette e fissa la visita alla scuola su WhatsApp 24/7 — API ufficiale, online in giorni.
+- [Quante installazioni hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/provedores/): IA che riceve richieste di installazione, controlla la copertura e fissa il tecnico su WhatsApp 24/7 — API ufficiale, online in giorni.
+- [Quanti tour hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/turismo/): IA che risponde alle richieste di tour, costruisce itinerari e fissa i transfer su WhatsApp 24/7 — ricezione, city tour, pacchetti.
 
 ### Português (PT)
 
@@ -387,6 +434,22 @@
 - [Envios em massa no WhatsApp sem risco](https://algoritmovivo.com.br/pt/blog/envios-em-massa-whatsapp.html): Como fazer envios em massa no WhatsApp de forma oficial: modelos aprovados, opt-in e API da Meta — e o que acontece quando a base responde.
 - [Vários agentes no mesmo número de WhatsApp](https://algoritmovivo.com.br/pt/blog/varios-agentes-whatsapp.html): Um número de WhatsApp atendido por toda a equipa: o que a app permite, onde falha e como o Mavix traz fila, histórico e supervisão a sério.
 
+LPs — IA no WhatsApp:
+- [Quantos clientes perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/): IA que atende, qualifica e agenda no seu WhatsApp 24 horas por dia — API oficial, no ar em dias. Veja-a a funcionar no seu número.
+- [Quantos pacientes perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/clinicas/): IA que confirma, remarca e agenda consultas no WhatsApp da sua clínica 24h — reduz faltas e liberta a receção. API oficial, online em dias.
+- [Quantos casos perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/advocacia/): IA que faz triagem de casos e agenda consultas no WhatsApp do seu escritório 24h — inclusive fora do expediente. API oficial, online em dias.
+- [Quantos clientes a cobrar retorno hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/contabilidade/): IA que responde a clientes, organiza pedidos de documentos e agenda chamadas no WhatsApp do escritório 24h — API oficial, online em dias.
+- [Quantas corridas perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/taxi/): IA que recebe, agenda e despacha corridas no WhatsApp 24h — aeroporto, agendada, corrida na hora. API oficial, online em dias.
+- [Quantas vendas perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/vestuario/): IA que responde preço, tamanho e disponibilidade e reserva a peça no WhatsApp 24h — API oficial, online em dias.
+- [Quantos orçamentos perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/construcao/): IA que recebe pedidos de orçamento, qualifica a obra e agenda visita técnica no WhatsApp 24h — API oficial, online em dias.
+- [Quantas vendas de carros perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/revendas/): IA que responde a interessados em viaturas, informa stock e agenda test drive no WhatsApp 24h — API oficial, online em dias.
+- [Quantas receitas perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/farmacias/): IA que recebe pedidos, confirma disponibilidade e organiza entrega ou levantamento no WhatsApp 24h — API oficial, online em dias.
+- [Quantas inscrições perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/academias/): IA que responde a interessados, informa planos e agenda aula experimental no WhatsApp 24h — API oficial, online em dias.
+- [Quantas visitas perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/imobiliarias/): IA que responde a leads de portais, qualifica interesse e agenda visitas no WhatsApp 24h — API oficial, online em dias.
+- [Quantas matrículas perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/educacao/): IA que responde a pais, informa mensalidades e agenda visita à escola no WhatsApp 24h — API oficial, online em dias.
+- [Quantas instalações perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/provedores/): IA que recebe pedidos de instalação, consulta cobertura e agenda técnico no WhatsApp 24h — API oficial, online em dias.
+- [Quantos passeios perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/turismo/): IA que responde a pedidos de passeio, monta roteiro e agenda transfer no WhatsApp 24h — receptivo, city tour, pacote. API oficial, online em dias.
+
 ### Français
 
 - [Algoritmo Vivo — Automatisation IA et systèmes omnichannel](https://algoritmovivo.com.br/fr/): Des automatisations IA qui augmentent la performance du service client et réduisent les coûts de personnel. Intégration à tout ERP ou système de cliniques.
@@ -451,3 +514,19 @@
 - [Mavix : comment ça marche](https://algoritmovivo.com.br/fr/blog/mavix-comment-ca-marche.html): Dans les coulisses de Mavix : omnichannel, agent IA, CRM intégré et relance automatique.
 - [Client ne répond pas](https://algoritmovivo.com.br/fr/blog/client-ne-repond-pas-whatsapp.html): Le client a disparu après le premier contact ? Le scénario de relance WhatsApp en 3 touches — avec les messages prêts et le bon moment pour chacun.
 - [Combien coûte l'automatisation de WhatsApp](https://algoritmovivo.com.br/fr/blog/combien-coute-automatiser-whatsapp.html): API officielle, chatbot, IA, intégrations — comprenez ce qui entre dans le prix de l'automatisation WhatsApp et comment comparer les offres sans tomber…
+
+LPs — IA no WhatsApp:
+- [Combien de clients avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/): Une IA qui répond, qualifie et prend rendez-vous sur votre WhatsApp 24h/24 — API officielle, en ligne en quelques jours.
+- [Combien de patients avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/clinicas/): IA qui confirme, reporte et prend les rendez-vous sur le WhatsApp de votre clinique 24h/24 — réduit les absences et libère l'accueil.
+- [Combien de dossiers avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/advocacia/): IA qui fait le tri des dossiers et prend les rendez-vous sur le WhatsApp de votre cabinet 24h/24 — même en dehors des horaires.
+- [Combien de clients ont relancé aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/contabilidade/): IA qui répond aux clients, organise les demandes de documents et prend les appels sur le WhatsApp du cabinet 24h/24
+- [Combien de courses avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/taxi/): IA qui reçoit, réserve et répartit les courses sur WhatsApp 24h/24 — aéroport, réservation, course immédiate. API officielle, en ligne en quelques jours.
+- [Combien de ventes avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/vestuario/): IA qui répond sur prix, taille et stock et met de côté l'article sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.
+- [Combien de devis avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/construcao/): IA qui reçoit les demandes de devis, qualifie le chantier et prend la visite technique sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.
+- [Combien de ventes d'autos avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/revendas/): IA qui répond aux intéressés, vérifie le stock et prend l'essai routier sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.
+- [Combien d'ordonnances avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/farmacias/): IA qui prend les commandes, confirme la disponibilité et organise livraison ou retrait sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.
+- [Combien d'abonnements avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/academias/): IA qui répond aux intéressés, donne les tarifs et prend le cours d'essai sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.
+- [Combien de visites avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/imobiliarias/): IA qui répond aux leads des portails, qualifie l'intérêt et prend les visites sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.
+- [Combien d'inscriptions avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/educacao/): IA qui répond aux parents, donne les tarifs et prend la visite de l'école sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.
+- [Combien d'installations avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/provedores/): IA qui reçoit les demandes d'installation, vérifie la couverture et prend le technicien sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.
+- [Combien d'excursions avez-vous perdu aujourd'hui ?](https://algoritmovivo.com.br/fr/lp/whatsapp/turismo/): IA qui répond aux excursions, monte l'itinéraire et prend les transferts sur WhatsApp 24h/24 — API officielle, en ligne en quelques jours.
