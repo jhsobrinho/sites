@@ -1,0 +1,8 @@
+2026-12-25 17:09:59  https://algoritmovivo.com.br/: quota=0 | pendentes=476/476
+2026-12-25 17:10:00  https://mavix-ai.com.br/: quota=0 | pendentes=159/259
+2026-12-25 17:10:00  https://noticias.voipsimples.com.br/: fila drenada (70/70 já submetidas) — nada a fazer
+2026-12-26 09:06:51  https://algoritmovivo.com.br/: quota=100 | pendentes=476/476
+2026-12-26 09:06:52  https://algoritmovivo.com.br/: +100 submetidas (total 100/476) -> {'d': None}
+2026-12-26 09:06:53  https://mavix-ai.com.br/: quota=100 | pendentes=159/259
+2026-12-26 09:06:54  https://mavix-ai.com.br/: +100 submetidas (total 200/259) -> {'d': None}
+2026-12-26 09:06:54  https://noticias.voipsimples.com.br/: fila drenada (70/70 já submetidas) — nada a fazer

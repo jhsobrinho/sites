@@ -67,12 +67,16 @@ ALGO_HEAD = """<!DOCTYPE html>
       </a>
       <nav class="nav" id="nav">
         <ul class="nav__list">
-          <li><a href="../index.html#solucoes" class="nav__link">Soluções</a></li>
-          <li><a href="../blog/" class="nav__link">Blog</a></li>
-          <li><a href="../index.html#faq" class="nav__link">Dúvidas</a></li>
-          <li><a href="../index.html#contato" class="nav__link">Contato</a></li>
+          <li><a href="../#o-que-fazemos" class="nav__link">O que fazemos</a></li>
+          <li><a href="../#mavix" class="nav__link">Mavix</a></li>
+          <li><a href="/live/" class="nav__link nav__link--live">Mavix Live<span class="nav__new">Novo</span></a></li>
+          <li><a href="../#solucoes" class="nav__link">Soluções</a></li>
+          <li><a href="../#integracoes" class="nav__link">Integrações</a></li>
+          <li><a href="/blog/" class="nav__link">Blog</a></li>
+          <li><a href="../#faq" class="nav__link">Dúvidas</a></li>
+          <li><a href="../#contato" class="nav__link">Contato</a></li>
         </ul>
-        <a href="../index.html#contato" class="btn btn--primary nav__cta">Fale com a gente</a>
+        <a href="../#contato" class="btn btn--primary nav__cta">Fale com a gente</a>
       </nav>
       <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false">
         <span></span><span></span><span></span>
