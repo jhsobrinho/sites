@@ -69,6 +69,7 @@
 ## Artículos (Español)
 - [Play Store enviará la franja etaria de los usuarios a las apps en enero: la primera aplicación del ECA Digital](https://noticias.voipsimples.com.br/es/artigos/eca-digital-play-store.html): La Play Store informará la franja etaria de los usuarios a las apps en enero — primera aplicación del ECA Digital. Qué cambia para quien tiene app.
 - [Reforma tributaria aplazada a marzo: qué cambia para clínicas, salones y servicios](https://noticias.voipsimples.com.br/es/artigos/reforma-tributaria-servicos.html): IBS y CBS empiezan el 1 de marzo de 2027. Qué cambia para clínicas, salones y servicios — alícuotas, reductores y precios.
+- [Quanto custa um atendente: a conta completa (salário é só o começo)](https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html): O salário é metade da história — encargos, estrutura, treino e rotatividade dobram a conta. O número real pra comparar com automação.
 
 ## URLs
 - Artigos (índice): https://noticias.voipsimples.com.br/artigos/

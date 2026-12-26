@@ -50,7 +50,7 @@
  [
   "https://mavix-ai.com.br/blog/automacao-para-advocacia.html",
   "NEUTRAL",
-  "O Google não reconhece o URL",
+  "Detectada, mas não indexada no momento",
   ""
  ],
  [
@@ -63,19 +63,19 @@
   "https://mavix-ai.com.br/blog/automacao-para-escolas.html",
   "PASS",
   "Enviada e indexada",
-  "2026-12-24T06:14:45Z"
+  "2026-12-25T18:56:15Z"
  ],
  [
   "https://mavix-ai.com.br/blog/automacao-para-imobiliarias.html",
   "PASS",
   "Enviada e indexada",
-  "2026-12-22T03:27:10Z"
+  "2026-12-25T18:35:30Z"
  ],
  [
   "https://mavix-ai.com.br/blog/automacao-whatsapp-como-funciona.html",
-  "NEUTRAL",
-  "O Google não reconhece o URL",
-  ""
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-25T19:04:42Z"
  ],
  [
   "https://mavix-ai.com.br/blog/cardapio-digital-lojas-veiculos.html",
@@ -128,7 +128,7 @@
  [
   "https://mavix-ai.com.br/blog/dados-tiktok-live-agencias.html",
   "NEUTRAL",
-  "O Google não reconhece o URL",
+  "Detectada, mas não indexada no momento",
   ""
  ],
  [
@@ -147,7 +147,7 @@
   "https://mavix-ai.com.br/blog/follow-up-de-orcamento-automatico.html",
   "PASS",
   "Enviada e indexada",
-  "2026-12-23T22:04:04Z"
+  "2026-12-25T18:48:43Z"
  ],
  [
   "https://mavix-ai.com.br/blog/golpe-atualizacao-falsa-whatsapp.html",
@@ -267,7 +267,7 @@
   "https://mavix-ai.com.br/blog/ia-para-oticas.html",
   "PASS",
   "Enviada e indexada",
-  "2026-12-24T02:11:27Z"
+  "2026-12-26T05:05:06Z"
  ],
  [
   "https://mavix-ai.com.br/blog/ia-para-petshops.html",
@@ -285,7 +285,7 @@
   "https://mavix-ai.com.br/blog/ia-para-transportadoras.html",
   "PASS",
   "Enviada e indexada",
-  "2026-12-24T03:50:18Z"
+  "2026-12-25T23:07:24Z"
  ],
  [
   "https://mavix-ai.com.br/blog/ia-portugues-do-cliente.html",
@@ -381,7 +381,7 @@
   "https://mavix-ai.com.br/blog/varios-atendentes-whatsapp.html",
   "PASS",
   "Enviada e indexada",
-  "2026-12-24T03:27:12Z"
+  "2026-12-25T18:19:40Z"
  ],
  [
   "https://mavix-ai.com.br/blog/vender-pecas-no-whatsapp-com-ia.html",
@@ -399,7 +399,7 @@
   "https://mavix-ai.com.br/blog/whatsapp-comercial-clonado.html",
   "PASS",
   "Enviada e indexada",
-  "2026-12-24T00:49:34Z"
+  "2026-12-25T21:22:51Z"
  ],
  [
   "https://mavix-ai.com.br/blog/whatsapp-flows.html",
@@ -423,7 +423,7 @@
   "https://mavix-ai.com.br/en/blog/",
   "PASS",
   "Enviada e indexada",
-  "2026-12-25T08:03:51Z"
+  "2026-12-25T19:26:34Z"
  ],
  [
   "https://mavix-ai.com.br/en/blog/ai-brazilian-portuguese.html",
@@ -487,9 +487,9 @@
  ],
  [
   "https://mavix-ai.com.br/en/blog/whatsapp-automation-how-it-works.html",
-  "NEUTRAL",
-  "Detectada, mas não indexada no momento",
-  ""
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-26T00:46:04Z"
  ],
  [
   "https://mavix-ai.com.br/en/blog/whatsapp-bulk-messaging.html",
@@ -621,19 +621,19 @@
   "https://mavix-ai.com.br/es/blog/",
   "PASS",
   "Enviada e indexada",
-  "2026-12-25T01:18:26Z"
+  "2026-12-25T20:27:40Z"
  ],
  [
   "https://mavix-ai.com.br/es/blog/automatizacion-whatsapp-como-funciona.html",
-  "NEUTRAL",
-  "O Google não reconhece o URL",
-  ""
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-25T19:06:46Z"
  ],
  [
   "https://mavix-ai.com.br/es/blog/chatbot-whatsapp-api-oficial.html",
-  "NEUTRAL",
-  "Não encontrado (404)",
-  "2026-12-24T10:22:48Z"
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-25T19:12:10Z"
  ],
  [
   "https://mavix-ai.com.br/es/blog/chatbot-whatsapp-sin-codigo.html",
@@ -1231,9 +1231,9 @@
  ],
  [
   "https://mavix-ai.com.br/lp/whatsapp/academias/",
-  "NEUTRAL",
-  "Detectada, mas não indexada no momento",
-  ""
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-25T18:23:35Z"
  ],
  [
   "https://mavix-ai.com.br/lp/whatsapp/advocacia/",
@@ -1251,19 +1251,19 @@
   "https://mavix-ai.com.br/lp/whatsapp/construcao/",
   "PASS",
   "Enviada e indexada",
-  "2026-12-22T12:23:51Z"
+  "2026-12-25T18:44:51Z"
  ],
  [
   "https://mavix-ai.com.br/lp/whatsapp/contabilidade/",
   "NEUTRAL",
-  "Detectada, mas não indexada no momento",
+  "O Google não reconhece o URL",
   ""
  ],
  [
   "https://mavix-ai.com.br/lp/whatsapp/educacao/",
-  "NEUTRAL",
-  "Detectada, mas não indexada no momento",
-  ""
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-25T20:50:25Z"
  ],
  [
   "https://mavix-ai.com.br/lp/whatsapp/farmacias/",
@@ -1274,7 +1274,7 @@
  [
   "https://mavix-ai.com.br/lp/whatsapp/imobiliarias/",
   "NEUTRAL",
-  "O Google não reconhece o URL",
+  "Detectada, mas não indexada no momento",
   ""
  ],
  [
@@ -1286,7 +1286,7 @@
  [
   "https://mavix-ai.com.br/lp/whatsapp/revendas/",
   "NEUTRAL",
-  "O Google não reconhece o URL",
+  "Detectada, mas não indexada no momento",
   ""
  ],
  [
@@ -1305,7 +1305,7 @@
   "https://mavix-ai.com.br/lp/whatsapp/vestuario/",
   "PASS",
   "Enviada e indexada",
-  "2026-12-22T05:05:13Z"
+  "2026-12-25T18:24:11Z"
  ],
  [
   "https://mavix-ai.com.br/privacidade.html",
@@ -1552,5 +1552,245 @@
   "PASS",
   "Enviada e indexada",
   "2026-12-25T01:10:03Z"
+ ],
+ [
+  "https://mavix-ai.com.br/en/solucoes/whatsapp-chatbot.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/es/solucoes/whatsapp-chatbot.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/it/solucoes/whatsapp-chatbot.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/pt/solucoes/whatsapp-chatbot.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/fr/solucoes/whatsapp-chatbot.html",
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-26T16:08:21Z"
+ ],
+ [
+  "https://mavix-ai.com.br/en/solucoes/agente-de-ia.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/es/solucoes/agente-de-ia.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/it/solucoes/agente-de-ia.html",
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-26T14:36:14Z"
+ ],
+ [
+  "https://mavix-ai.com.br/pt/solucoes/agente-de-ia.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/fr/solucoes/agente-de-ia.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/en/solucoes/crm-embarcado.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/es/solucoes/crm-embarcado.html",
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-26T15:59:22Z"
+ ],
+ [
+  "https://mavix-ai.com.br/it/solucoes/crm-embarcado.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/pt/solucoes/crm-embarcado.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/fr/solucoes/crm-embarcado.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/en/solucoes/plataforma-omnichannel.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/es/solucoes/plataforma-omnichannel.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/it/solucoes/plataforma-omnichannel.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/pt/solucoes/plataforma-omnichannel.html",
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-26T15:58:09Z"
+ ],
+ [
+  "https://mavix-ai.com.br/fr/solucoes/plataforma-omnichannel.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/en/solucoes/integracao-erp.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/es/solucoes/integracao-erp.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/it/solucoes/integracao-erp.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/pt/solucoes/integracao-erp.html",
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-26T16:35:49Z"
+ ],
+ [
+  "https://mavix-ai.com.br/fr/solucoes/integracao-erp.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/en/solucoes/sistemas-clinicas.html",
+  "PASS",
+  "Enviada e indexada",
+  "2026-12-26T16:23:16Z"
+ ],
+ [
+  "https://mavix-ai.com.br/es/solucoes/sistemas-clinicas.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/it/solucoes/sistemas-clinicas.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/pt/solucoes/sistemas-clinicas.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/fr/solucoes/sistemas-clinicas.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/en/solucoes/telefonia-voip.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/es/solucoes/telefonia-voip.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/it/solucoes/telefonia-voip.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/pt/solucoes/telefonia-voip.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/fr/solucoes/telefonia-voip.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/en/solucoes/voicebot.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/es/solucoes/voicebot.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/it/solucoes/voicebot.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/pt/solucoes/voicebot.html",
+  "NEUTRAL",
+  "O Google não reconhece o URL",
+  ""
+ ],
+ [
+  "https://mavix-ai.com.br/fr/solucoes/voicebot.html",
+  "NEUTRAL",
+  "Detectada, mas não indexada no momento",
+  ""
  ]
 ]

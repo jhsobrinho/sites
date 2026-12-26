@@ -3008,3 +3008,46 @@ Source: https://noticias.voipsimples.com.br/es/artigos/
 
 1. [Tendencia] Play Store enviará la franja etaria de los usuarios a las apps en enero: la primera aplicación del ECA Digital — La Play Store informará la franja etaria de los usuarios a las apps en enero — primera aplicación del ECA Digital. Qué cambia para quien tiene app. (https://noticias.voipsimples.com.br/es/artigos/eca-digital-play-store.html)
 2. [Tendencia] Reforma tributaria aplazada a marzo: qué cambia para clínicas, salones y servicios — IBS y CBS empiezan el 1 de marzo de 2027. Qué cambia para clínicas, salones y servicios — alícuotas, reductores y precios. (https://noticias.voipsimples.com.br/es/artigos/reforma-tributaria-servicos.html)
+
+---
+## Quanto custa um atendente: a conta completa (salário é só o começo)
+Source: https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html
+
+Quanto custa um atendente | VoipSimples Blog
+ Estratégia
+ Quanto custa um atendente: a conta completa (salário é só o começo)
+ 26 de dezembro de 2026 · 5 min de leitura · Equipe VoipSimples Blog
+ "Um atendente custa o salário" é a conta errada que toda empresa faz. O custo real tem camadas:
+ A conta completa
+ Salário : R$ 1.800-2.500 é a faixa comum pra atendente no Brasil
+ Encargos : INSS, FGTS, férias, 13º, VT/VR — somam ~60-80% sobre o salário
+ Estrutura : estação de trabalho, equipamento, internet, sistemas — R$ 300-500/mês rateado
+ Gestão : tempo de quem treina, supervisiona e cobre falta/férias
+ Rotatividade : atendimento tem turnover alto — cada saída custa seleção + treino + meses de curva de aprendizado
+ Somando: o atendente de R$ 2 mil de salário custa R$ 3.500-4.500/mês — e trabalha ~160h, não 24h.
+ O que ele produz
+ Um atendente bom resolve ~80-120 conversas/dia em canal digital (muito menos em telefone). Pra volume que passa disso, a opção binária "contrata mais um" escala linear — cada 100 conversas a mais é mais uma pessoa.
+ Onde a automação muda a conta
+ A parcela repetitiva do atendimento — FAQ, status, agendamento, segunda via — é tipicamente 50-70% do volume. Um chatbot de WhatsApp com IA cobre essa camada por fração do custo de um posto de trabalho: o mesmo time atende 2-3x o volume, com gente só no que exige gente. A pergunta deixa de ser "contrato mais um?" e vira "quanto do volume precisa de pessoa?".
+ Perguntas frequentes
+ Quanto custa um atendente por mês?
+ Salário de R$ 1.800-2.500 + 60-80% de encargos + estrutura e gestão: R$ 3.500-4.500/mês no total real — por ~160h de trabalho. Salário é metade da conta.
+ Quantos atendimentos um atendente faz por dia?
+ Em canal digital (WhatsApp/chat), um atendente bom resolve ~80-120 conversas/dia; telefone, muito menos. Acima disso, a opção é contratar mais — ou automatizar a camada repetitiva.
+ Automação substitui atendente?
+ Substitui a camada repetitiva (50-70% do volume típico: FAQ, status, agendamento, segunda via) — a parte com julgamento continua humana. Resultado: o mesmo time atende 2-3x mais, sem contratar.
+ Qual a hora de contratar vs automatizar?
+ Automatize primeiro a camada repetitiva (custo marginal por conversa ~zero); contrate pra julgamento, exceção e relacionamento. A ordem invertida — contratar pra responder FAQ — é o uso mais caro de gente.
+ Compartilhe
+ WhatsApp
+ X
+ Facebook
+ Telegram
+ LinkedIn
+ Copiar link
+ Comentários
+ Discussão moderada pela equipe — seja respeitoso.
+ Leia também
+ Contratar ou automatizar: a conta que decide antes do anúncio de vaga
+ Relatórios de atendimento: os números que mostram se o suporte sustenta a empresa
+ Resposta automática no WhatsApp: o atendimento que não dorme

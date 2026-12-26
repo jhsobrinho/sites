@@ -26,7 +26,7 @@ def call(tok, method, path):
         return e.code, e.read().decode()[:300]
 
 tok = token(); print('token ok (scope=webmasters full)')
-for dom in ['voipsimples.com.br', 'mavix-ai.com.br', 'algoritmovivo.com.br']:
+for dom in ['noticias.voipsimples.com.br', 'mavix-ai.com.br', 'algoritmovivo.com.br']:
     site = urllib.parse.quote('https://%s/' % dom, safe='')
     sm = urllib.parse.quote('https://%s/sitemap.xml' % dom, safe='')
     print('\n==', dom)
