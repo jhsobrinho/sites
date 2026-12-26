@@ -1,0 +1,11 @@
+{
+    "host":  "noticias.voipsimples.com.br",
+    "key":  "b3f8a2c7d91e4f6a5b0c8d2e1f3a7b94",
+    "urlList":  [
+                    "https://noticias.voipsimples.com.br/artigos/",
+                    "https://noticias.voipsimples.com.br/en/artigos/",
+                    "https://noticias.voipsimples.com.br/es/artigos/",
+                    "https://noticias.voipsimples.com.br/"
+                ],
+    "keyLocation":  "https://noticias.voipsimples.com.br/b3f8a2c7d91e4f6a5b0c8d2e1f3a7b94.txt"
+}

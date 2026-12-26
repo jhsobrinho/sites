@@ -1,0 +1,19 @@
+{
+    "host":  "noticias.voipsimples.com.br",
+    "key":  "b3f8a2c7d91e4f6a5b0c8d2e1f3a7b94",
+    "urlList":  [
+                    "https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html",
+                    "https://noticias.voipsimples.com.br/artigos/erp-o-que-e.html",
+                    "https://noticias.voipsimples.com.br/artigos/o-que-e-chatbot.html",
+                    "https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html",
+                    "https://noticias.voipsimples.com.br/artigos/relatorios-de-atendimento.html",
+                    "https://noticias.voipsimples.com.br/",
+                    "https://noticias.voipsimples.com.br/en/",
+                    "https://noticias.voipsimples.com.br/es/",
+                    "https://noticias.voipsimples.com.br/sobre.html",
+                    "https://noticias.voipsimples.com.br/contato.html",
+                    "https://noticias.voipsimples.com.br/privacidade.html",
+                    "https://noticias.voipsimples.com.br/termos.html"
+                ],
+    "keyLocation":  "https://noticias.voipsimples.com.br/b3f8a2c7d91e4f6a5b0c8d2e1f3a7b94.txt"
+}
