@@ -2093,3 +2093,844 @@ IBS/CBS se calculan "por dentro" de la base. Para mantener R$ 100 de margen con 
 **¿Qué debo hacer antes de marzo de 2027?**
 Configurar la nota fiscal con las alícuotas de prueba (10,4% CBS + 0,1% IBS, sin cobro), simular con el contador el régimen más barato (el Simples sigue existiendo), verificar reductores de tu CNAE y mapear insumos que se vuelven crédito — incluidos tus sistemas contratados.
 
+
+
+---
+
+## Sobre | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/sobre.html
+
+Sobre
+
+O 
+VoipSimples Blog
+ é uma publicação editorial sobre software como serviço — SaaS, microSaaS e as ferramentas que pequenos negócios usam pra trabalhar.
+
+Nosso foco é o conteúdo que falta em português: explicar o modelo SaaS sem jargão, mostrar as métricas que importam, ajudar a escolher ferramenta sem cair em furada e mapear os nichos de software que o Brasil precisa.
+
+Escrevemos pra dois públicos: o dono de pequena empresa que precisa decidir qual software usar — e o empreendedor que quer construir o próximo microSaaS de nicho.
+
+---
+
+## Contato | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/contato.html
+
+Contato
+
+Sugestões de pauta, correções e parcerias de conteúdo:
+
+contato@voipsimples.com.br
+
+Respondemos em dias úteis. Pra propostas de guest post, mande o tema e um resumo — avaliamos conteúdo que agregue ao leitor, não peça publicitária.
+
+---
+
+## Política de Privacidade | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/privacidade.html
+
+Política de Privacidade
+
+O VoipSimples Blog coleta o mínimo necessário pra funcionar: dados de navegação anonimizados (analytics) e o e-mail que você envia voluntariamente ao nos contatar.
+
+Não vendemos dados e não compartilhamos com terceiros pra marketing.
+
+Publicidade
+: este site pode exibir anúncios de terceiros (ex.: Google AdSense). Quando ativos, esses serviços usam cookies pra personalizar anúncios — um aviso de consentimento aparece no site nesse caso. Você pode desativar anúncios personalizados nas configurações de anúncios do Google.
+
+Pelo LGPD, você pode pedir acesso, correção ou exclusão dos seus dados a qualquer momento pelo e-mail 
+contato@voipsimples.com.br
+.
+
+---
+
+## Termos de Uso | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/termos.html
+
+Termos de Uso
+
+O conteúdo do VoipSimples Blog é informativo e editorial — não constitui aconselhamento jurídico, contábil ou técnico específico. Decisões de negócio devem considerar seu contexto.
+
+Citações de produtos e serviços de terceiros são feitas com propósito editorial; a presença de um link não implica endosso nem relação comercial, salvo quando declarado.
+
+Reprodução de trechos é permitida com atribuição e link pra fonte.
+
+---
+
+## Reforma tributária adiada pra março: o que muda na conta de quem vende software e tecnologia
+Source: https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html
+
+Tendência
+
+Reforma tributária adiada pra março: o que muda na conta de quem vende software e tecnologia
+
+24 de dezembro de 2026
+ · 7 min de leitura · Equipe VoipSimples Blog
+
+A "reforma tributária" disparou nas buscas por um motivo concreto: na véspera de Natal, a Receita Federal e o Comitê Gestor do IBS 
+confirmaram em comunicado conjunto
+ que a cobrança dos novos impostos começa em 
+1º de março de 2027
+ — e não mais em janeiro. O acordo foi homologado pelo STF e definido como "início definitivo e improrrogável".
+
+O que acontece em janeiro então
+
+Janeiro e fevereiro viram 
+fase de teste
+: as notas fiscais passam a destacar as alíquotas de referência — 10,4% de CBS e 0,1% de IBS (estadual+municipal) — mas 
+sem cobrança
+: os valores não entram no total da nota e não podem ser repassados ao cliente. PIS, Cofins, IPI e IOF-Seguros continuam valendo normalmente até 28 de fevereiro. Detalhe útil: créditos de PIS/Cofins apurados em jan-fev poderão abater da CBS devida a partir de março.
+
+O que a reforma muda (versão de 30 segundos)
+
+Cinco impostos sobre consumo — PIS, Cofins, ICMS, ISS e IPI — viram dois: 
+CBS
+ (federal) e 
+IBS
+ (estadual+municipal). A alíquota combinada estimada gira em torno de 
+26,5%-28%
+. Em troca: crédito amplo — quase tudo que a empresa compra vira abatimento do imposto — e cobrança no destino (onde o cliente está), não na origem.
+
+E pra quem vende SaaS e serviço digital?
+
+É o setor onde a conta precisa ser feita com atenção:
+
+Hoje
+: SaaS paga ISS (2-5% conforme o município) + PIS/Cofins (3,65% cumulativo ou 9,25% não-cumulativo). Carga efetiva típica fica bem abaixo dos ~26,5% da nova alíquota de referência
+
+O risco
+: serviço digital tem custo concentrado em 
+folha de pagamento
+ — e salário não gera crédito. Pouco insumo creditável = pouco pra abater da alíquota alta. É por isso que serviços intelectuais eram o setor mais preocupado com a reforma
+
+O alívio
+: exportação de software tem alíquota zero (imunidade) — SaaS vendido pra fora não paga IBS/CBS. E o Simples Nacional continua: empresa do Simples pode permanecer no regime ou optar pela apuração normal de IBS/CBS — o que for mais barato
+
+O ganho escondido
+: o que hoje não gera crédito de ISS — computadores, nuvem, energia, aluguel, serviços contratados — passa a gerar. Pra quem fatura fora do Simples, a carga efetiva cai bem abaixo dos 26,5% de referência
+
+Quanto cobrar: a pegadinha do "por dentro"
+
+IBS e CBS são calculados 
+por dentro
+ — o imposto entra na própria base de cálculo, como o ICMS hoje. Na prática: se sua margem exige R$ 100 livres, o preço de tabela não é 100 + 26,5%, é ~100 ÷ (1 − 0,265) ≈ 
+R$ 136
+. Precificar "somando a alíquota em cima" deixa ~7% da receita na mesa. Quem vende B2B pode repassar mais fácil (o cliente credita o imposto); quem vende B2C sente no preço final.
+
+O que fazer agora
+
+Janeiro-fevereiro: configure seu emissor de nota pras alíquotas de teste — erro nesse período não gera punição
+
+Refaça a simulação de regime com o contador: Simples vs. presumido vs. real muda de valor com crédito amplo
+
+Revise a precificação pensando "por dentro", não "por fora"
+
+Mapeie insumos creditáveis — tudo que vira crédito em março
+
+O adiamento é respiro de 2 meses, não cancelamento. Quem já adaptou o sistema fiscal ganha vantagem; quem ainda não começou, o prazo real é março.
+
+Perguntas frequentes
+
+A reforma tributária foi adiada?
+
+Sim — Receita Federal e CGIBS confirmaram em 23/12/2026: a cobrança de IBS, CBS e Imposto Seletivo começa em 1º de março de 2027 (antes era janeiro), definida como "definitiva e improrrogável". Janeiro e fevereiro viram fase de teste nas notas fiscais, sem cobrança.
+
+Quanto uma empresa de software vai pagar com a reforma?
+
+A alíquota de referência combinada (IBS+CBS) estimada é ~26,5-28%, mas com crédito amplo sobre insumos — diferente de hoje. O problema do setor: o maior custo de tech é folha, que não gera crédito. Simples Nacional continua como opção, e exportação de software tem alíquota zero.
+
+Como precificar com o novo imposto?
+
+IBS/CBS são calculados "por dentro" (o imposto entra na própria base). Pra manter R$ 100 de margem com ~26,5% de carga, o preço é ~R$ 136, não R$ 126,50. Somar a alíquota por fora deixa receita na mesa.
+
+O que devo fazer antes de março de 2027?
+
+Configurar a nota fiscal com as alíquotas de teste (10,4% CBS + 0,1% IBS, sem cobrança), simular com o contador o regime mais barato (Simples segue existindo), revisar precificação e mapear insumos que viram crédito.
+
+Compartilhe
+
+WhatsApp
+
+X
+
+Facebook
+
+Telegram
+
+LinkedIn
+
+Copiar link
+
+Comentários
+
+Discussão moderada — comentários entram após aprovação.
+
+Leia também
+
+Play Store vai enviar a faixa etária dos usuários aos apps em janeiro: a primeira aplicação do ECA Digital
+
+LGPD para pequenas empresas: o que você precisa fazer (sem pânico)
+
+Como precificar um microSaaS: o preço que sustenta o negócio
+
+---
+
+## About | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/en/sobre.html
+
+About
+
+VoipSimples Blog
+ is an editorial publication about software-as-a-service — SaaS, microSaaS and the tools small businesses use to work.
+
+Our focus is content written without jargon: explaining the SaaS model plainly, showing the metrics that matter, helping choose tools without falling into traps, and mapping the software niches worth building for.
+
+We write for two audiences: the small-business owner who needs to decide which software to use — and the entrepreneur who wants to build the next niche microSaaS.
+
+---
+
+## Contact | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/en/contato.html
+
+Contact
+
+Story suggestions, corrections and content partnerships:
+
+contato@voipsimples.com.br
+
+We reply on business days. For guest post proposals, send the topic and a summary — we evaluate content that adds value to readers, not advertorials.
+
+---
+
+## Privacy Policy | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/en/privacidade.html
+
+Privacy Policy
+
+VoipSimples Blog collects the minimum needed to run: anonymized browsing data (analytics) and the email you voluntarily send us.
+
+We do not sell data and do not share it with third parties for marketing.
+
+Advertising
+: this site may display third-party ads (e.g. Google AdSense). When active, those services use cookies to personalize ads — a consent notice appears on the site in that case. You can disable personalized ads in your Google ad settings.
+
+Under Brazil's LGPD, you can request access, correction or deletion of your data anytime at 
+contato@voipsimples.com.br
+.
+
+---
+
+## Terms of Use | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/en/termos.html
+
+Terms of Use
+
+The content of VoipSimples Blog is informative and editorial — it does not constitute specific legal, accounting or technical advice. Business decisions should consider your context.
+
+Mentions of third-party products and services are made with editorial purpose; a link does not imply endorsement or commercial relationship, unless stated.
+
+Reproduction of excerpts is allowed with attribution and a link to the source.
+
+---
+
+## Acerca de | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/es/sobre.html
+
+Acerca de
+
+VoipSimples Blog
+ es una publicación editorial sobre software como servicio — SaaS, microSaaS y las herramientas que las pequeñas empresas usan para trabajar.
+
+Nuestro foco es el contenido escrito sin jerga: explicar el modelo SaaS de forma simple, mostrar las métricas que importan, ayudar a elegir herramientas sin caer en errores y mapear los nichos de software que valen la pena.
+
+Escribimos para dos públicos: el dueño de pequeña empresa que debe decidir qué software usar — y el emprendedor que quiere construir el próximo microSaaS de nicho.
+
+---
+
+## Contacto | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/es/contato.html
+
+Contacto
+
+Sugerencias de pauta, correcciones y alianzas de contenido:
+
+contato@voipsimples.com.br
+
+Respondemos en días hábiles. Para propuestas de guest post, envía el tema y un resumen — evaluamos contenido que aporte al lector, no piezas publicitarias.
+
+---
+
+## Política de Privacidad | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/es/privacidade.html
+
+Política de Privacidad
+
+VoipSimples Blog recopila lo mínimo necesario para funcionar: datos de navegación anonimizados (analítica) y el correo que nos envías voluntariamente.
+
+No vendemos datos ni los compartimos con terceros para marketing.
+
+Publicidad
+: este sitio puede mostrar anuncios de terceros (ej.: Google AdSense). Cuando están activos, esos servicios usan cookies para personalizar anuncios — un aviso de consentimiento aparece en el sitio en ese caso. Puedes desactivar anuncios personalizados en la configuración de anuncios de Google.
+
+Bajo la LGPD de Brasil, puedes pedir acceso, corrección o eliminación de tus datos en 
+contato@voipsimples.com.br
+.
+
+---
+
+## Términos de Uso | VoipSimples Blog
+Source: https://noticias.voipsimples.com.br/es/termos.html
+
+Términos de Uso
+
+El contenido del VoipSimples Blog es informativo y editorial — no constituye asesoramiento jurídico, contable o técnico específico. Las decisiones de negocio deben considerar tu contexto.
+
+Las menciones de productos y servicios de terceros tienen propósito editorial; un enlace no implica respaldo ni relación comercial, salvo que se indique.
+
+Se permite reproducir fragmentos con atribución y enlace a la fuente.
+
+---
+
+## VoipSimples Blog | SaaS e microSaaS em português
+Source: https://noticias.voipsimples.com.br/
+
+01
+
+Fundamentos
+
+O que é SaaS e por que ele dominou o software
+
+SaaS (Software as a Service) é software por assinatura, acessado no navegador — o modelo que praticamente aposentou o CD de instalação.
+
+24 de dezembro de 2026
+
+02
+
+Fundamentos
+
+O que é microSaaS: a empresa de software de uma pessoa só
+
+microSaaS é um SaaS pequeno e focado: resolve um problema só, pra um público só — e por isso viabiliza negócio de software com 1-2 pessoas.
+
+24 de dezembro de 2026
+
+03
+
+Fundamentos
+
+microSaaS vs SaaS: quando o pequeno ganha do gigante
+
+A comparação entre SaaS amplo e microSaaS de nicho: onde cada modelo vence — e por que o pequeno focado às vezes é a escolha certa.
+
+24 de dezembro de 2026
+
+04
+
+Modelos
+
+Assinatura mensal vs licença perpétua: quando cada modelo compensa
+
+Assinatura SaaS ou licença vitalícia? A conta honesta dos dois lados — e os cenários onde cada modelo de cobrança faz mais sentido.
+
+24 de dezembro de 2026
+
+05
+
+Métricas
+
+MRR, churn e LTV: os 3 números que todo SaaS acompanha
+
+As três métricas fundamentais de qualquer SaaS: receita recorrente mensal, taxa de cancelamento e valor do cliente — e como elas conversam entre si.
+
+24 de dezembro de 2026
+
+06
+
+Operação
+
+Como escolher um SaaS sem cair em furada: o checklist de 10 pontos
+
+Os 10 pontos que separam um bom SaaS de uma furada: exportação de dados, suporte real, preço escondido e o que testar no trial antes de pagar.
+
+24 de dezembro de 2026
+
+07
+
+Estratégia
+
+Ideias de microSaaS que funcionam no Brasil: o mapa dos nichos órfãos
+
+Os nichos brasileiros ignorados pelos grandes SaaS: onde existe demanda real, pouca concorrência e oportunidade de microSaaS — e como avaliar uma ideia.
+
+24 de dezembro de 2026
+
+08
+
+Operação
+
+SaaS ou desenvolver software próprio: quando cada um vale a pena
+
+A decisão honesta entre comprar SaaS pronto e construir software próprio: custo real, controle, velocidade e o erro clássico da "solução interna".
+
+24 de dezembro de 2026
+
+09
+
+Operação
+
+A stack de SaaS de uma pequena empresa: o essencial sem exagero
+
+As 5 categorias de SaaS que uma pequena empresa realmente precisa — gestão, comunicação, vendas, documentos e financeiro — sem comprar ferramenta a mais.
+
+24 de dezembro de 2026
+
+10
+
+Operação
+
+Segurança e LGPD: onde ficam seus dados dentro de um SaaS
+
+Seus dados dentro de um SaaS: o que a LGPD exige do fornecedor, o que verificar antes de assinar e o que ainda é sua responsabilidade como empresa.
+
+24 de dezembro de 2026
+
+11
+
+Fundamentos
+
+O que é API e por que a integração entre sistemas mudou tudo
+
+API é como os sistemas conversam entre si — a base invisível de toda automação moderna, do Pix à IA de atendimento. O conceito sem jargão.
+
+24 de dezembro de 2026
+
+12
+
+Fundamentos
+
+O que é CRM e quando a planilha para de dar conta
+
+CRM é o sistema que guarda quem é seu cliente e o que já aconteceu com ele. O sinal de que você precisa de um: a planilha começou a mentir.
+
+24 de dezembro de 2026
+
+13
+
+Fundamentos
+
+O que é chatbot: do menu de opções à IA que conversa de verdade
+
+Chatbot é o programa que conversa com seu cliente no seu lugar. Mas o "digite 1" do passado e a IA atual são produtos diferentes com o mesmo nome.
+
+24 de dezembro de 2026
+
+14
+
+Operação
+
+Atendimento multicanal: WhatsApp, Instagram e telefone sem perder o fio
+
+O cliente te procura onde está — não onde você prefere. Multicanal é estar nos canais; omnichannel é os canais conversarem entre si.
+
+24 de dezembro de 2026
+
+15
+
+Operação
+
+Automação de WhatsApp para empresas: o que dá pra automatizar hoje
+
+Do "oi, em que posso ajudar" ao follow-up de orçamento: o que a automação de WhatsApp já resolve numa empresa real — e onde o humano continua.
+
+24 de dezembro de 2026
+
+16
+
+Métricas
+
+Métricas de atendimento: SLA, tempo de resposta, CSAT e NPS
+
+Atendimento sem métrica é impressão: "parece que estamos demorando". Com quatro números você sabe exatamente onde a operação está quebrando.
+
+24 de dezembro de 2026
+
+17
+
+Fundamentos
+
+O que é VoIP: a telefonia que virou software
+
+VoIP é telefone pela internet: a ligação vira dado, o PABX vira software, e a conta de telefone vira uma fração do que era.
+
+24 de dezembro de 2026
+
+18
+
+Modelos
+
+PABX na nuvem vs PABX tradicional: quando migrar faz sentido
+
+O PABX físico fez seu tempo: caixa na parede, técnico pra tudo, capacidade travada. A versão em nuvem transformou a telefonia em SaaS.
+
+24 de dezembro de 2026
+
+19
+
+Estratégia
+
+IA para pequenos negócios: onde ela ajuda de verdade (e onde é hype)
+
+Separando a IA que paga conta — atendimento, texto, dados — da IA que é slides bonito: o mapa honesto pro pequeno negócio.
+
+24 de dezembro de 2026
+
+20
+
+Fundamentos
+
+API do WhatsApp Business: o que muda quando você sai do aplicativo
+
+O app resolve até uma pessoa e um celular. A API é a porta oficial da Meta pra empresa: vários atendentes, automação de verdade e integração.
+
+24 de dezembro de 2026
+
+21
+
+Estratégia
+
+Ferramentas de atendimento com IA: o que avaliar antes de escolher
+
+O mercado tem dezenas de plataformas prometendo IA no atendimento. O checklist pra comparar sem cair no marketing de cada uma.
+
+24 de dezembro de 2026
+
+22
+
+Estratégia
+
+Como achar um nicho para microSaaS: o processo de validação
+
+Ideia de microSaaS não nasce na inspiração — nasce na validação: dor real, nicho grande o suficiente, alguém pagando antes de existir produto.
+
+24 de dezembro de 2026
+
+23
+
+Escolha
+
+SaaS vs planilha: quando a planilha vira o problema
+
+A planilha é o primeiro "sistema" de toda empresa — e o primeiro a quebrar. Os sinais exatos de que ela virou o gargalo.
+
+24 de dezembro de 2026
+
+24
+
+Fundamentos
+
+O que é ERP: o sistema que liga as partes da empresa
+
+ERP é o sistema que integra financeiro, estoque, vendas e operação num dado só — a diferença entre "cada setor com sua planilha" e "uma verdade só".
+
+24 de dezembro de 2026
+
+25
+
+Operação
+
+Agendamento online: como tirar a marcação de horário do telefone
+
+Toda clínica, salão e consultório conhece o custo: telefone tocando pra marcar horário. O agendamento online transforma isso em fluxo que se resolve sozinho.
+
+24 de dezembro de 2026
+
+26
+
+Operação
+
+LGPD para pequenas empresas: o que você precisa fazer (sem pânico)
+
+A LGPD vale pra empresa de 2 pessoas também. O mínimo honesto pra estar do lado certo da lei sem projeto de compliance de multinacional.
+
+24 de dezembro de 2026
+
+27
+
+Métricas
+
+Churn: como descobrir e reduzir a taxa de cancelamento
+
+Churn é a métrica que decide se SaaS vive ou morre — e as alavancas pra baixá-la são mais comportamentais que tecnológicas.
+
+24 de dezembro de 2026
+
+28
+
+Operação
+
+Ferramentas de trabalho remoto: o stack mínimo pra equipe distribuída
+
+Equipe remota não precisa de 15 ferramentas — precisa de 4 funções resolvidas: conversar, organizar, documentar e atender.
+
+24 de dezembro de 2026
+
+29
+
+Modelos
+
+Como precificar um microSaaS: o preço que sustenta o negócio
+
+Preço de microSaaS não é "o que o mercado cobra" — é o que sustenta o negócio no nicho: a conta reversa que todo fundador devia fazer antes.
+
+24 de dezembro de 2026
+
+30
+
+Operação
+
+Marketing no WhatsApp: o que a Meta permite (e o que bane seu número)
+
+Disparo em massa, templates, opt-in: a linha entre o marketing no WhatsApp que a Meta permite e o que ban o número da empresa.
+
+24 de dezembro de 2026
+
+31
+
+Fundamentos
+
+O que é pipeline de vendas: o funil que tira a venda da sorte
+
+Pipeline de vendas é a lista ordenada de tudo que está em negociação — a diferença entre "vender quando dá" e saber onde cada negócio está.
+
+24 de dezembro de 2026
+
+32
+
+Métricas
+
+O que é NPS: a pergunta única que mede a lealdade do cliente
+
+NPS é a métrica de lealdade baseada numa pergunta só: "de 0 a 10, você recomendaria?". Como calcular e o que o número realmente diz.
+
+24 de dezembro de 2026
+
+33
+
+Operação
+
+Follow-up de vendas: a arte de retornar sem ser chato
+
+A maioria das vendas morre no silêncio depois da proposta. O follow-up bem feito é a diferença entre insistir e relembrar.
+
+24 de dezembro de 2026
+
+34
+
+Nichos
+
+SaaS para clínicas: o que um consultório precisa (e o que é excesso)
+
+Clínica é o nicho que mais precisa de software e o que mais erra escolhendo — o essencial real vs. o que é perfumaria de hospital grande.
+
+24 de dezembro de 2026
+
+35
+
+Operação
+
+Catálogo no WhatsApp Business: a vitrine que já está no bolso do cliente
+
+O catálogo do WhatsApp Business mostra produtos dentro da conversa — a loja que o cliente vê sem sair do chat.
+
+24 de dezembro de 2026
+
+36
+
+Escolha
+
+Contrato de SaaS: as 6 cláusulas que merecem leitura antes de assinar
+
+Ninguém lê contrato de SaaS — e é onde moram fidelidade, aumento de preço e quem é dono dos seus dados.
+
+24 de dezembro de 2026
+
+37
+
+Operação
+
+Implementação de SaaS: os primeiros 30 dias que decidem se ele pega
+
+Software não falha na escolha — falha na adoção. O roteiro dos 30 dias que separam "contratamos" de "usamos".
+
+24 de dezembro de 2026
+
+38
+
+Fundamentos
+
+Telefonia empresarial: fixo, VoIP ou celular — o que faz sentido hoje
+
+O telefone fixo morreu, o celular pessoal não escala e o VoIP ficou barato — o retrato honesto da telefonia de empresa pequena em 2026.
+
+24 de dezembro de 2026
+
+39
+
+Fundamentos
+
+Número virtual: o telefone da empresa sem telefone nenhum
+
+Número virtual é um telefone que existe na nuvem — fixo, 0800 ou celular empresarial funcionando sem aparelho dedicado.
+
+24 de dezembro de 2026
+
+40
+
+Operação
+
+Resposta automática no WhatsApp: o atendimento que não dorme
+
+Cliente que manda mensagem às 23h não espera até amanhã — resposta automática é a camada que segura o atendimento fora de hora.
+
+24 de dezembro de 2026
+
+41
+
+Métricas
+
+CAC: quanto custa conquistar cada cliente (e por que quase ninguém sabe o seu)
+
+CAC é a soma de tudo que você gasta pra ganhar um cliente — a métrica que separa marketing de adivinhação.
+
+24 de dezembro de 2026
+
+42
+
+Escolha
+
+Ferramentas gratuitas para empresa: o que dá pra rodar sem pagar nada
+
+Antes de assinar qualquer SaaS: o arsenal gratuito que resolve 80% da operação pequena — e onde o grátis vira limite.
+
+24 de dezembro de 2026
+
+43
+
+Fundamentos
+
+IA generativa nos negócios: o que ela faz de verdade (sem hype)
+
+Tirando o hype: onde a IA generativa produz resultado real em empresa pequena hoje — e onde ainda é demo bonita.
+
+24 de dezembro de 2026
+
+44
+
+Estratégia
+
+Decidir com dados: o mínimo de números que toda empresa deveria olhar
+
+"Data-driven" virou jargão de consultoria — mas decidir com 4 números por semana já muda completamente a empresa.
+
+24 de dezembro de 2026
+
+45
+
+Estratégia
+
+Contratar ou automatizar: a conta que decide antes do anúncio de vaga
+
+Precisa de mais gente ou de mais sistema? A pergunta certa antes de abrir vaga — e a conta que responde.
+
+24 de dezembro de 2026
+
+46
+
+Análise
+
+"Nós vai": por que Lula quer IA falando português popular — e o ponto técnico que ele tem
+
+A fala viral de Lula — "quero IA falando nós quer, nós vai" — virou meme. Mas por trás tem um problema técnico real que empresas já enfrentam.
+
+24 de dezembro de 2026
+
+47
+
+Operação
+
+Onboarding de clientes: a primeira semana que decide se ele fica
+
+Cliente novo não compra produto — compra resultado. O onboarding é a semana que transforma compra em hábito.
+
+24 de dezembro de 2026
+
+48
+
+Operação
+
+Atendimento no WhatsApp: as boas práticas que separam profissional de amador
+
+O cliente julga a empresa pelo WhatsApp: tempo de resposta, tom, organização — o checklist do atendimento que passa confiança.
+
+24 de dezembro de 2026
+
+49
+
+Tendência
+
+Play Store vai enviar a faixa etária dos usuários aos apps em janeiro: a primeira aplicação do ECA Digital
+
+Play Store vai informar a faixa etária dos usuários aos apps em janeiro — primeira aplicação do ECA Digital. O que muda pra quem tem app.
+
+24 de dezembro de 2026
+
+50
+
+Tendência
+
+Reforma tributária adiada pra março: o que muda pra clínicas, salões e empresas de serviço
+
+IBS e CBS só começam em 1º de março de 2027. O que muda pra clínicas, salões e empresas de serviço — alíquotas, redutores e como precificar.
+
+24 de dezembro de 2026
+
+---
+
+## VoipSimples Blog | SaaS and microSaaS in English
+Source: https://noticias.voipsimples.com.br/en/
+
+Trend
+
+Play Store will send users' age bracket to apps in January: the first enforcement of Brazil's Digital ECA
+
+Play Store will share users' age bracket with apps in January — first large-scale enforcement of Brazil's Digital ECA. What changes for app owners.
+
+December 24, 2026
+
+Trend
+
+Brazil's tax reform delayed to March: what changes for clinics, salons and service businesses
+
+IBS and CBS start March 1, 2027. What changes for clinics, salons and service businesses — rates, reducers and pricing.
+
+December 24, 2026
+
+---
+
+## VoipSimples Blog | SaaS y microSaaS en español
+Source: https://noticias.voipsimples.com.br/es/
+
+Tendencia
+
+Play Store enviará la franja etaria de los usuarios a las apps en enero: la primera aplicación del ECA Digital
+
+La Play Store informará la franja etaria de los usuarios a las apps en enero — primera aplicación del ECA Digital. Qué cambia para quien tiene app.
+
+24 de diciembre de 2026
+
+Tendencia
+
+Reforma tributaria aplazada a marzo: qué cambia para clínicas, salones y servicios
+
+IBS y CBS empiezan el 1 de marzo de 2027. Qué cambia para clínicas, salones y servicios — alícuotas, reductores y precios.
+
+24 de diciembre de 2026

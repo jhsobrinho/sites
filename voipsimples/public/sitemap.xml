@@ -542,4 +542,10 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html"/>
+    <lastmod>2026-12-24</lastmod>
+  </url>
 </urlset>
