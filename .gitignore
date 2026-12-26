@@ -32,3 +32,5 @@ desktop.ini
 
 .secrets/
 public-*.tar.gz
+
+voipsimples/build/publish_count.txt

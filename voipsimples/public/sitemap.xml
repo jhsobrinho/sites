@@ -2,15 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://noticias.voipsimples.com.br/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://noticias.voipsimples.com.br/artigos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/.html"/>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -18,7 +26,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -26,7 +34,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -34,7 +42,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -42,7 +50,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/metricas-saas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/metricas-saas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/metricas-saas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -50,7 +58,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -58,7 +66,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -66,7 +74,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -74,7 +82,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -82,7 +90,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -90,7 +98,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/api-e-integracao.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/api-e-integracao.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/api-e-integracao.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -98,7 +106,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/o-que-e-crm.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/o-que-e-crm.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/o-que-e-crm.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -106,7 +114,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/o-que-e-chatbot.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/o-que-e-chatbot.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/o-que-e-chatbot.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -114,7 +122,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/atendimento-multicanal.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/atendimento-multicanal.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/atendimento-multicanal.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -122,7 +130,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/automacao-whatsapp-empresas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/automacao-whatsapp-empresas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/automacao-whatsapp-empresas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -130,7 +138,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/metricas-de-atendimento.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/metricas-de-atendimento.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/metricas-de-atendimento.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -138,7 +146,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/o-que-e-voip.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/o-que-e-voip.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/o-que-e-voip.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -146,7 +154,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/pabx-nuvem-vs-tradicional.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/pabx-nuvem-vs-tradicional.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/pabx-nuvem-vs-tradicional.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -154,7 +162,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/ia-para-pequenos-negocios.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/ia-para-pequenos-negocios.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/ia-para-pequenos-negocios.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -162,7 +170,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/whatsapp-business-api.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/whatsapp-business-api.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/whatsapp-business-api.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -170,7 +178,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/ferramentas-atendimento-ia.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/ferramentas-atendimento-ia.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/ferramentas-atendimento-ia.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -178,7 +186,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/nichos-para-microsaas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/nichos-para-microsaas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/nichos-para-microsaas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -186,7 +194,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/saas-vs-planilha.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/saas-vs-planilha.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/saas-vs-planilha.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -194,7 +202,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/erp-o-que-e.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/erp-o-que-e.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/erp-o-que-e.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -202,7 +210,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/agendamento-online.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/agendamento-online.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/agendamento-online.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -210,7 +218,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/lgpd-pequenas-empresas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/lgpd-pequenas-empresas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/lgpd-pequenas-empresas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -218,7 +226,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/churn-reduzir.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/churn-reduzir.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/churn-reduzir.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -226,7 +234,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/trabalho-remoto-ferramentas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/trabalho-remoto-ferramentas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/trabalho-remoto-ferramentas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -234,7 +242,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/precificar-microsaas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/precificar-microsaas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/precificar-microsaas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -242,7 +250,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/marketing-whatsapp-permitido.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/marketing-whatsapp-permitido.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/marketing-whatsapp-permitido.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -250,7 +258,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/pipeline-de-vendas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/pipeline-de-vendas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/pipeline-de-vendas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -258,7 +266,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/nps-o-que-e.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/nps-o-que-e.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/nps-o-que-e.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -266,7 +274,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/follow-up-de-vendas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/follow-up-de-vendas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/follow-up-de-vendas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -274,7 +282,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/saas-para-clinicas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/saas-para-clinicas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/saas-para-clinicas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -282,7 +290,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/catalogo-whatsapp-business.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/catalogo-whatsapp-business.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/catalogo-whatsapp-business.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -290,7 +298,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/contratos-saas-o-que-olhar.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/contratos-saas-o-que-olhar.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/contratos-saas-o-que-olhar.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -298,7 +306,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/implementacao-saas-30-dias.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/implementacao-saas-30-dias.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/implementacao-saas-30-dias.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -306,7 +314,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/telefonia-empresarial.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/telefonia-empresarial.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/telefonia-empresarial.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -314,7 +322,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/numero-virtual-o-que-e.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/numero-virtual-o-que-e.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/numero-virtual-o-que-e.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -322,7 +330,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/resposta-automatica-whatsapp.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/resposta-automatica-whatsapp.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/resposta-automatica-whatsapp.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -330,7 +338,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/custo-de-aquisicao-cac.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/custo-de-aquisicao-cac.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/custo-de-aquisicao-cac.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -338,7 +346,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/ferramentas-gratuitas-empresa.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/ferramentas-gratuitas-empresa.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/ferramentas-gratuitas-empresa.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -346,7 +354,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/ia-generativa-negocios.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/ia-generativa-negocios.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/ia-generativa-negocios.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -354,7 +362,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/decidir-com-dados.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/decidir-com-dados.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/decidir-com-dados.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -362,7 +370,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/contratar-ou-automatizar.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/contratar-ou-automatizar.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/contratar-ou-automatizar.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -370,7 +378,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/ia-portugues-lula.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/ia-portugues-lula.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/ia-portugues-lula.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -378,7 +386,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/onboarding-de-clientes.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/onboarding-de-clientes.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/onboarding-de-clientes.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -386,7 +394,7 @@
     <loc>https://noticias.voipsimples.com.br/artigos/whatsapp-atendimento-boas-praticas.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/whatsapp-atendimento-boas-praticas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/whatsapp-atendimento-boas-praticas.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -394,7 +402,15 @@
     <loc>https://noticias.voipsimples.com.br/artigos/relatorios-de-atendimento.html</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/relatorios-de-atendimento.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/relatorios-de-atendimento.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -404,7 +420,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/eca-digital-play-store.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/eca-digital-play-store.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/eca-digital-play-store.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -414,31 +430,47 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/reforma-tributaria-servicos.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/reforma-tributaria-servicos.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/reforma-tributaria-servicos.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/sobre.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/contato.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/privacidade.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/termos.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://noticias.voipsimples.com.br/en/artigos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/.html"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -448,7 +480,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/eca-digital-play-store.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/eca-digital-play-store.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/eca-digital-play-store.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -458,37 +490,45 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/reforma-tributaria-servicos.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/reforma-tributaria-servicos.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/reforma-tributaria-servicos.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/en/sobre.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/en/contato.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/en/privacidade.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/en/termos.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/en/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://noticias.voipsimples.com.br/es/artigos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/.html"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -498,7 +538,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/eca-digital-play-store.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/eca-digital-play-store.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/eca-digital-play-store.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -508,72 +548,38 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/reforma-tributaria-servicos.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/reforma-tributaria-servicos.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/reforma-tributaria-servicos.html"/>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/es/sobre.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/es/contato.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/es/privacidade.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/es/termos.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://noticias.voipsimples.com.br/es/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html"/>
-    <lastmod>2026-12-24</lastmod>
-  </url>
-  <url>
-    <loc>https://noticias.voipsimples.com.br/artigos/</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/"/>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://noticias.voipsimples.com.br/en/artigos/</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/"/>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-  <url>
-    <loc>https://noticias.voipsimples.com.br/es/artigos/</loc>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/"/>
-    <lastmod>2026-12-26</lastmod>
-  </url>
-<url><loc>https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html</loc><lastmod>2026-12-26</lastmod>
-<xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html"/>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html"/>
-</url>
 </urlset>

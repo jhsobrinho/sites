@@ -5,22 +5,14 @@
   <link>https://noticias.voipsimples.com.br/</link>
   <description>SaaS e microSaaS em português — fundamentos, métricas e ferramentas de software para pequenos negócios.</description>
   <language>pt-br</language>
-  <lastBuildDate>Thu, 24 Dec 2026 12:38:08 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 14:00:24 GMT</lastBuildDate>
   <atom:link href="https://noticias.voipsimples.com.br/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
-<title>Quanto custa um atendente: a conta completa (salário é só o começo)</title>
-<link>https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html</link>
-<guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html</guid>
-<pubDate>Fri, 26 Dec 2026 10:00:00 -0300</pubDate>
-<category>Métricas</category>
-<description>O salário é metade da história — encargos, estrutura, treino e rotatividade dobram a conta. O número real pra comparar com automação.</description>
-</item>
-<item>
     <title>O que é SaaS e por que ele dominou o software</title>
     <link>https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/o-que-e-saas.html</guid>
     <description>SaaS (Software as a Service) é software por assinatura, acessado no navegador — o modelo que praticamente aposentou o CD de instalação.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -28,7 +20,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/o-que-e-microsaas.html</guid>
     <description>microSaaS é um SaaS pequeno e focado: resolve um problema só, pra um público só — e por isso viabiliza negócio de software com 1-2 pessoas.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -36,7 +28,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/microsaas-vs-saas.html</guid>
     <description>A comparação entre SaaS amplo e microSaaS de nicho: onde cada modelo vence — e por que o pequeno focado às vezes é a escolha certa.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -44,7 +36,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/assinatura-vs-licenca.html</guid>
     <description>Assinatura SaaS ou licença vitalícia? A conta honesta dos dois lados — e os cenários onde cada modelo de cobrança faz mais sentido.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Modelos</category>
   </item>
   <item>
@@ -52,7 +44,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/metricas-saas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/metricas-saas.html</guid>
     <description>As três métricas fundamentais de qualquer SaaS: receita recorrente mensal, taxa de cancelamento e valor do cliente — e como elas conversam entre si.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Métricas</category>
   </item>
   <item>
@@ -60,7 +52,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/como-escolher-saas.html</guid>
     <description>Os 10 pontos que separam um bom SaaS de uma furada: exportação de dados, suporte real, preço escondido e o que testar no trial antes de pagar.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -68,7 +60,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ideias-microsaas-brasil.html</guid>
     <description>Os nichos brasileiros ignorados pelos grandes SaaS: onde existe demanda real, pouca concorrência e oportunidade de microSaaS — e como avaliar uma ideia.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Estratégia</category>
   </item>
   <item>
@@ -76,7 +68,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/saas-vs-software-proprio.html</guid>
     <description>A decisão honesta entre comprar SaaS pronto e construir software próprio: custo real, controle, velocidade e o erro clássico da &quot;solução interna&quot;.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -84,7 +76,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/stack-saas-pequena-empresa.html</guid>
     <description>As 5 categorias de SaaS que uma pequena empresa realmente precisa — gestão, comunicação, vendas, documentos e financeiro — sem comprar ferramenta a mais.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -92,7 +84,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/seguranca-saas-lgpd.html</guid>
     <description>Seus dados dentro de um SaaS: o que a LGPD exige do fornecedor, o que verificar antes de assinar e o que ainda é sua responsabilidade como empresa.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -100,7 +92,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/api-e-integracao.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/api-e-integracao.html</guid>
     <description>API é como os sistemas conversam entre si — a base invisível de toda automação moderna, do Pix à IA de atendimento. O conceito sem jargão.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -108,7 +100,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/o-que-e-crm.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/o-que-e-crm.html</guid>
     <description>CRM é o sistema que guarda quem é seu cliente e o que já aconteceu com ele. O sinal de que você precisa de um: a planilha começou a mentir.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -116,7 +108,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/o-que-e-chatbot.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/o-que-e-chatbot.html</guid>
     <description>Chatbot é o programa que conversa com seu cliente no seu lugar. Mas o &quot;digite 1&quot; do passado e a IA atual são produtos diferentes com o mesmo nome.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -124,7 +116,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/atendimento-multicanal.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/atendimento-multicanal.html</guid>
     <description>O cliente te procura onde está — não onde você prefere. Multicanal é estar nos canais; omnichannel é os canais conversarem entre si.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -132,7 +124,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/automacao-whatsapp-empresas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/automacao-whatsapp-empresas.html</guid>
     <description>Do &quot;oi, em que posso ajudar&quot; ao follow-up de orçamento: o que a automação de WhatsApp já resolve numa empresa real — e onde o humano continua.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -140,7 +132,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/metricas-de-atendimento.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/metricas-de-atendimento.html</guid>
     <description>Atendimento sem métrica é impressão: &quot;parece que estamos demorando&quot;. Com quatro números você sabe exatamente onde a operação está quebrando.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Métricas</category>
   </item>
   <item>
@@ -148,7 +140,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/o-que-e-voip.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/o-que-e-voip.html</guid>
     <description>VoIP é telefone pela internet: a ligação vira dado, o PABX vira software, e a conta de telefone vira uma fração do que era.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -156,7 +148,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/pabx-nuvem-vs-tradicional.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/pabx-nuvem-vs-tradicional.html</guid>
     <description>O PABX físico fez seu tempo: caixa na parede, técnico pra tudo, capacidade travada. A versão em nuvem transformou a telefonia em SaaS.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Modelos</category>
   </item>
   <item>
@@ -164,7 +156,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/ia-para-pequenos-negocios.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ia-para-pequenos-negocios.html</guid>
     <description>Separando a IA que paga conta — atendimento, texto, dados — da IA que é slides bonito: o mapa honesto pro pequeno negócio.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Estratégia</category>
   </item>
   <item>
@@ -172,7 +164,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/whatsapp-business-api.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/whatsapp-business-api.html</guid>
     <description>O app resolve até uma pessoa e um celular. A API é a porta oficial da Meta pra empresa: vários atendentes, automação de verdade e integração.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -180,7 +172,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/ferramentas-atendimento-ia.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ferramentas-atendimento-ia.html</guid>
     <description>O mercado tem dezenas de plataformas prometendo IA no atendimento. O checklist pra comparar sem cair no marketing de cada uma.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Estratégia</category>
   </item>
   <item>
@@ -188,7 +180,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/nichos-para-microsaas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/nichos-para-microsaas.html</guid>
     <description>Ideia de microSaaS não nasce na inspiração — nasce na validação: dor real, nicho grande o suficiente, alguém pagando antes de existir produto.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Estratégia</category>
   </item>
   <item>
@@ -196,7 +188,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/saas-vs-planilha.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/saas-vs-planilha.html</guid>
     <description>A planilha é o primeiro &quot;sistema&quot; de toda empresa — e o primeiro a quebrar. Os sinais exatos de que ela virou o gargalo.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Escolha</category>
   </item>
   <item>
@@ -204,15 +196,15 @@
     <link>https://noticias.voipsimples.com.br/artigos/erp-o-que-e.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/erp-o-que-e.html</guid>
     <description>ERP é o sistema que integra financeiro, estoque, vendas e operação num dado só — a diferença entre &quot;cada setor com sua planilha&quot; e &quot;uma verdade só&quot;.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
     <title>Agendamento online: como tirar a marcação de horário do telefone</title>
     <link>https://noticias.voipsimples.com.br/artigos/agendamento-online.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/agendamento-online.html</guid>
-    <description>Toda clínica, salão e consultório conhece o custo: telefone tocando pra marcar horário. O agendamento online transforma isso em fluxo que se resolve sozinho.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <description>Toda clínica, salão e consultório conhece o custo: telefone tocando pra marcar horário. O agendamento online vira fluxo que se resolve sozinho.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -220,7 +212,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/lgpd-pequenas-empresas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/lgpd-pequenas-empresas.html</guid>
     <description>A LGPD vale pra empresa de 2 pessoas também. O mínimo honesto pra estar do lado certo da lei sem projeto de compliance de multinacional.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -228,7 +220,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/churn-reduzir.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/churn-reduzir.html</guid>
     <description>Churn é a métrica que decide se SaaS vive ou morre — e as alavancas pra baixá-la são mais comportamentais que tecnológicas.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Métricas</category>
   </item>
   <item>
@@ -236,7 +228,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/trabalho-remoto-ferramentas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/trabalho-remoto-ferramentas.html</guid>
     <description>Equipe remota não precisa de 15 ferramentas — precisa de 4 funções resolvidas: conversar, organizar, documentar e atender.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -244,7 +236,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/precificar-microsaas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/precificar-microsaas.html</guid>
     <description>Preço de microSaaS não é &quot;o que o mercado cobra&quot; — é o que sustenta o negócio no nicho: a conta reversa que todo fundador devia fazer antes.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Modelos</category>
   </item>
   <item>
@@ -252,7 +244,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/marketing-whatsapp-permitido.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/marketing-whatsapp-permitido.html</guid>
     <description>Disparo em massa, templates, opt-in: a linha entre o marketing no WhatsApp que a Meta permite e o que ban o número da empresa.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -260,7 +252,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/pipeline-de-vendas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/pipeline-de-vendas.html</guid>
     <description>Pipeline de vendas é a lista ordenada de tudo que está em negociação — a diferença entre &quot;vender quando dá&quot; e saber onde cada negócio está.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -268,7 +260,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/nps-o-que-e.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/nps-o-que-e.html</guid>
     <description>NPS é a métrica de lealdade baseada numa pergunta só: &quot;de 0 a 10, você recomendaria?&quot;. Como calcular e o que o número realmente diz.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Métricas</category>
   </item>
   <item>
@@ -276,7 +268,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/follow-up-de-vendas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/follow-up-de-vendas.html</guid>
     <description>A maioria das vendas morre no silêncio depois da proposta. O follow-up bem feito é a diferença entre insistir e relembrar.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -284,7 +276,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/saas-para-clinicas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/saas-para-clinicas.html</guid>
     <description>Clínica é o nicho que mais precisa de software e o que mais erra escolhendo — o essencial real vs. o que é perfumaria de hospital grande.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Nichos</category>
   </item>
   <item>
@@ -292,7 +284,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/catalogo-whatsapp-business.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/catalogo-whatsapp-business.html</guid>
     <description>O catálogo do WhatsApp Business mostra produtos dentro da conversa — a loja que o cliente vê sem sair do chat.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -300,7 +292,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/contratos-saas-o-que-olhar.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/contratos-saas-o-que-olhar.html</guid>
     <description>Ninguém lê contrato de SaaS — e é onde moram fidelidade, aumento de preço e quem é dono dos seus dados.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Escolha</category>
   </item>
   <item>
@@ -308,7 +300,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/implementacao-saas-30-dias.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/implementacao-saas-30-dias.html</guid>
     <description>Software não falha na escolha — falha na adoção. O roteiro dos 30 dias que separam &quot;contratamos&quot; de &quot;usamos&quot;.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -316,7 +308,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/telefonia-empresarial.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/telefonia-empresarial.html</guid>
     <description>O telefone fixo morreu, o celular pessoal não escala e o VoIP ficou barato — o retrato honesto da telefonia de empresa pequena em 2026.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -324,7 +316,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/numero-virtual-o-que-e.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/numero-virtual-o-que-e.html</guid>
     <description>Número virtual é um telefone que existe na nuvem — fixo, 0800 ou celular empresarial funcionando sem aparelho dedicado.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -332,7 +324,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/resposta-automatica-whatsapp.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/resposta-automatica-whatsapp.html</guid>
     <description>Cliente que manda mensagem às 23h não espera até amanhã — resposta automática é a camada que segura o atendimento fora de hora.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -340,7 +332,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/custo-de-aquisicao-cac.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/custo-de-aquisicao-cac.html</guid>
     <description>CAC é a soma de tudo que você gasta pra ganhar um cliente — a métrica que separa marketing de adivinhação.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Métricas</category>
   </item>
   <item>
@@ -348,7 +340,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/ferramentas-gratuitas-empresa.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ferramentas-gratuitas-empresa.html</guid>
     <description>Antes de assinar qualquer SaaS: o arsenal gratuito que resolve 80% da operação pequena — e onde o grátis vira limite.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Escolha</category>
   </item>
   <item>
@@ -356,7 +348,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/ia-generativa-negocios.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ia-generativa-negocios.html</guid>
     <description>Tirando o hype: onde a IA generativa produz resultado real em empresa pequena hoje — e onde ainda é demo bonita.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Fundamentos</category>
   </item>
   <item>
@@ -364,7 +356,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/decidir-com-dados.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/decidir-com-dados.html</guid>
     <description>&quot;Data-driven&quot; virou jargão de consultoria — mas decidir com 4 números por semana já muda completamente a empresa.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Estratégia</category>
   </item>
   <item>
@@ -372,7 +364,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/contratar-ou-automatizar.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/contratar-ou-automatizar.html</guid>
     <description>Precisa de mais gente ou de mais sistema? A pergunta certa antes de abrir vaga — e a conta que responde.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Estratégia</category>
   </item>
   <item>
@@ -380,7 +372,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/ia-portugues-lula.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/ia-portugues-lula.html</guid>
     <description>A fala viral de Lula — &quot;quero IA falando nós quer, nós vai&quot; — virou meme. Mas por trás tem um problema técnico real que empresas já enfrentam.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Análise</category>
   </item>
   <item>
@@ -388,7 +380,7 @@
     <link>https://noticias.voipsimples.com.br/artigos/onboarding-de-clientes.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/onboarding-de-clientes.html</guid>
     <description>Cliente novo não compra produto — compra resultado. O onboarding é a semana que transforma compra em hábito.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
   </item>
   <item>
@@ -396,15 +388,31 @@
     <link>https://noticias.voipsimples.com.br/artigos/whatsapp-atendimento-boas-praticas.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/whatsapp-atendimento-boas-praticas.html</guid>
     <description>O cliente julga a empresa pelo WhatsApp: tempo de resposta, tom, organização — o checklist do atendimento que passa confiança.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Operação</category>
+  </item>
+  <item>
+    <title>Relatórios de atendimento: os números que mostram se o suporte sustenta a empresa</title>
+    <link>https://noticias.voipsimples.com.br/artigos/relatorios-de-atendimento.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/relatorios-de-atendimento.html</guid>
+    <description>Atendimento sem relatório é esforço invisível — os números semanais que revelam se o suporte sustenta ou sabota a operação.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Métricas</category>
+  </item>
+  <item>
+    <title>Quanto custa um atendente: a conta completa (salário é só o começo)</title>
+    <link>https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/custo-de-um-atendente.html</guid>
+    <description>O salário é metade da história — encargos, estrutura, treino e rotatividade dobram a conta. O número real pra comparar com automação.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Estratégia</category>
   </item>
   <item>
     <title>Play Store vai enviar a faixa etária dos usuários aos apps em janeiro: a primeira aplicação do ECA Digital</title>
     <link>https://noticias.voipsimples.com.br/artigos/eca-digital-play-store.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/eca-digital-play-store.html</guid>
     <description>Play Store vai informar a faixa etária dos usuários aos apps em janeiro — primeira aplicação do ECA Digital. O que muda pra quem tem app.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Tendência</category>
   </item>
   <item>
@@ -412,15 +420,15 @@
     <link>https://noticias.voipsimples.com.br/artigos/reforma-tributaria-servicos.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/reforma-tributaria-servicos.html</guid>
     <description>IBS e CBS só começam em 1º de março de 2027. O que muda pra clínicas, salões e empresas de serviço — alíquotas, redutores e como precificar.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Tendência</category>
   </item>
   <item>
     <title>Reforma tributária adiada pra março: o que muda na conta de quem vende software e tecnologia</title>
     <link>https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html</link>
     <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html</guid>
-    <description>Receita e CGIBS confirmaram: IBS e CBS só começam a ser cobrados em 1º de março de 2027. O que muda pra empresas de tecnologia e SaaS.</description>
-    <pubDate>2026-12-24T12:00:00Z</pubDate>
+    <description>Receita e CGIBS confirmaram: IBS e CBS só começam a ser cobrados em 1º de março de 2027. O que muda pra empresas de tecnologia.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Tendência</category>
   </item>
 </channel>

@@ -21,6 +21,14 @@ try:
 except Exception:
     _N = len(ALL_POSTS)
 POSTS = ALL_POSTS[:_N] + TREND_POSTS  # posts de tendencia sempre publicam
+# posts orfaos: publicados manualmente, nao constam no dataset do drip
+EXTRA = [
+ {'slug':'reforma-tributaria-empresas-tech',
+  'title':'Reforma tributária adiada pra março: o que muda na conta de quem vende software e tecnologia',
+  'desc':'Receita e CGIBS confirmaram: IBS e CBS só começam a ser cobrados em 1º de março de 2027. O que muda pra empresas de tecnologia.',
+  'cat':'Tendência','date':'2026-12-24'},
+]
+DISP = POSTS + EXTRA  # lista completa pra index/feed/sitemap/llms
 
 ROOT = os.environ.get('VOIP_PUBLIC', os.path.join(_HERE,'voipsimples','public'))
 DOM = 'noticias.voipsimples.com.br'
@@ -250,7 +258,7 @@ def nav(lang='pt'):
   <nav class="menu" aria-label="Navegação principal">
     <a class="marca" href="{lp}/">VoipSimples <em>Blog</em></a>
     <div class="menu-links">
-      <a href="{lp}/">{u['arts']}</a>
+      <a href="{lp}/artigos/">{u['arts']}</a>
       <a href="{lp}/sobre.html">{u['about']}</a>
       <a href="{lp}/contato.html">{u['contact']}</a>
     </div>
@@ -362,7 +370,7 @@ for lg in ('en','es'):
 
 # ---------- index ----------
 cards = ''
-for i, p in enumerate(POSTS):
+for i, p in enumerate(DISP):
     cards += f'''    <li>
       <span class="num">{i+1:02d}</span>
       <article>
@@ -370,7 +378,7 @@ for i, p in enumerate(POSTS):
           <span class="lista-cat">{p['cat']}</span>
           <h2 class="lista-titulo">{p['title']}</h2>
           <span class="lista-desc">{p['desc']}</span>
-          <time class="lista-data" datetime="{DATE}">{DATE_H}</time>
+          <time class="lista-data" datetime="{p.get('date',DATE)}">{p.get('date_h',DATE_H)}</time>
         </a>
       </article>
     </li>
@@ -502,6 +510,66 @@ for lg in ('en','es'):
         open(os.path.join(ROOT,lg,slug+'.html'),'w',encoding='utf-8').write(html)
         print(f'pagina {lg}:', slug)
 
+# ---------- paginas-indice /artigos/ (pt/en/es) ----------
+IDX_ART = {
+ 'pt':{'tt':'Todos os artigos','desc':'Todos os artigos do VoipSimples Blog: fundamentos de SaaS e microSaaS, métricas, escolha de ferramentas e software para pequenos negócios.'},
+ 'en':{'tt':'All articles','desc':'All VoipSimples Blog articles in English: SaaS and microSaaS fundamentals, metrics and software for small businesses.'},
+ 'es':{'tt':'Todos los artículos','desc':'Todos los artículos del VoipSimples Blog en español: fundamentos de SaaS y microSaaS, métricas y software para pequeñas empresas.'},
+}
+def _idx_alts(lg):
+    a = [('pt-BR', f'https://{DOM}/artigos/'),
+         ('en', f'https://{DOM}/en/artigos/'),
+         ('es', f'https://{DOM}/es/artigos/'),
+         ('x-default', f'https://{DOM}/artigos/')]
+    return a
+def artigos_index(lang='pt'):
+    u = UI[lang]; lp = lpref(lang); t = IDX_ART[lang]
+    posts = DISP if lang == 'pt' else [v for k, v in _LANGS.get(lang, {}).items()]
+    slugs = [p['slug'] for p in posts]
+    items = [{'@type':'ListItem','position':i+1,
+              'url':f'https://{DOM}{lp}/artigos/{s}.html','name':p['title']}
+             for i,(p,s) in enumerate(zip(posts,slugs))]
+    ld = json.dumps({'@context':'https://schema.org','@type':'CollectionPage',
+      '@id':f'https://{DOM}{lp}/artigos/#pagina','url':f'https://{DOM}{lp}/artigos/',
+      'name':f'{t["tt"]} | {BRAND}','isPartOf':{'@id':f'https://{DOM}/#site'},
+      'mainEntity':{'@type':'ItemList','numberOfItems':len(items),'itemListElement':items}},
+      ensure_ascii=False, indent=2)
+    lis = ''
+    for i, p in enumerate(posts):
+        lis += f'''    <li>
+      <span class="num">{i+1:02d}</span>
+      <article>
+        <a href="{p['slug']}.html">
+          <span class="lista-cat">{p['cat']}</span>
+          <h2 class="lista-titulo">{p['title']}</h2>
+          <span class="lista-desc">{p['desc']}</span>
+          <time class="lista-data" datetime="{p.get('date',DATE)}">{p.get('date_h',DATE_H_BY[lang])}</time>
+        </a>
+      </article>
+    </li>
+'''
+    html = (head(f'{t["tt"]} | {BRAND}', t['desc'], f'https://{DOM}{lp}/artigos/', ld,
+                 lang=lang, alternates=_idx_alts(lang))
+      + f'''<body>
+{nav(lang)}
+<main class="conteudo">
+  <header class="manchete">
+    <h1>{t['tt']}</h1>
+    <p>{t['desc']}</p>
+  </header>
+  <ol class="lista">
+{lis}  </ol>
+</main>
+{foot(lang)}''')
+    out = os.path.join(ROOT, lp.strip('/') or '.', 'artigos', 'index.html')
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    open(out, 'w', encoding='utf-8').write(html)
+    print(f'indice {lang or "pt"}: {len(posts)} posts')
+
+artigos_index('pt')
+for lg in ('en','es'):
+    if _LANGS.get(lg): artigos_index(lg)
+
 # ---------- robots / sitemap / feed / llms ----------
 open(os.path.join(ROOT,'robots.txt'),'w',encoding='utf-8').write('''User-agent: *
 Allow: /
@@ -527,10 +595,12 @@ open(os.path.join(ROOT,'ads.txt'),'w',encoding='utf-8').write('''google.com, pub
 ''')
 print('ads.txt')
 
-urls = [f'https://{DOM}/'] + [f'https://{DOM}/artigos/{p["slug"]}.html' for p in POSTS] + \
+urls = [f'https://{DOM}/'] + [f'https://{DOM}/artigos/'] + \
+       [f'https://{DOM}/artigos/{p["slug"]}.html' for p in DISP] + \
        [f'https://{DOM}/{pg}.html' for pg in ['sobre','contato','privacidade','termos']]
 for lg in ('en','es'):
-    urls += [f'https://{DOM}/{lg}/artigos/{s}.html' for s in _LANGS[lg]] + \
+    urls += [f'https://{DOM}/{lg}/artigos/'] + \
+            [f'https://{DOM}/{lg}/artigos/{s}.html' for s in _LANGS[lg]] + \
             [f'https://{DOM}/{lg}/{s}.html' for s in I18N_PAGES.get(lg,{})] + \
             ([f'https://{DOM}/{lg}/'] if _LANGS[lg] else [])
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
@@ -556,7 +626,7 @@ feed = f'''<?xml version="1.0" encoding="UTF-8"?>
   <lastBuildDate>{datetime.datetime.now().strftime('%a, %d %b %Y %H:%M:%S GMT')}</lastBuildDate>
   <atom:link href="https://{DOM}/feed.xml" rel="self" type="application/rss+xml"/>
 '''
-for p in POSTS:
+for p in DISP:
     feed += f'''  <item>
     <title>{esc(p['title'])}</title>
     <link>https://{DOM}/artigos/{p['slug']}.html</link>
@@ -570,11 +640,14 @@ feed += '</channel>\n</rss>'
 open(os.path.join(ROOT,'feed.xml'),'w',encoding='utf-8').write(feed)
 print('feed')
 
-_llms_arts = '\n'.join(f'- [{p["title"]}](https://{DOM}/artigos/{p["slug"]}.html): {p["desc"]}' for p in POSTS)
+_llms_arts = '\n'.join(f'- [{p["title"]}](https://{DOM}/artigos/{p["slug"]}.html): {p["desc"]}' for p in DISP)
 _llms_en = ('\n## Articles (English)\n' + '\n'.join(
     f'- [{t["title"]}](https://{DOM}/en/artigos/{s}.html): {t["desc"]}' for s, t in EN.items()) + '\n') if EN else ''
 _llms_es = ('\n## Artículos (Español)\n' + '\n'.join(
     f'- [{t["title"]}](https://{DOM}/es/artigos/{s}.html): {t["desc"]}' for s, t in ES.items()) + '\n') if ES else ''
+_llms_pags = ''.join(
+    f'- [{pg["title"]}](https://{DOM}/{lg}/{s}.html): {pg["desc"]}\n'
+    for lg in ('en','es') for s, pg in I18N_PAGES.get(lg, {}).items())
 open(os.path.join(ROOT,'llms.txt'),'w',encoding='utf-8').write(f'''# {BRAND}
 
 > Publicação editorial em português sobre SaaS (Software as a Service) e microSaaS: fundamentos do modelo, métricas (MRR, churn, LTV), escolha de ferramentas e software para pequenos negócios.
@@ -587,8 +660,20 @@ open(os.path.join(ROOT,'llms.txt'),'w',encoding='utf-8').write(f'''# {BRAND}
 ## Artigos
 {_llms_arts}
 {_llms_en}{_llms_es}
+## Páginas
+- [Sobre](https://{DOM}/sobre.html): Quem escreve o VoipSimples Blog e por que existe.
+- [Contato](https://{DOM}/contato.html): Fale com a equipe do VoipSimples Blog.
+- [Política de Privacidade](https://{DOM}/privacidade.html): Como o blog trata dados dos leitores.
+- [Termos de Uso](https://{DOM}/termos.html): Termos de uso do VoipSimples Blog.
+{_llms_pags}## Índices
+- Artigos (índice completo): https://{DOM}/artigos/
+- Articles (English index): https://{DOM}/en/artigos/
+- Artículos (índice español): https://{DOM}/es/artigos/
+
 ## URLs
 - Home: https://{DOM}/
+- Home (EN): https://{DOM}/en/
+- Home (ES): https://{DOM}/es/
 - Artigos: https://{DOM}/artigos/
 - Feed RSS: https://{DOM}/feed.xml
 - Sitemap: https://{DOM}/sitemap.xml
@@ -612,6 +697,38 @@ for lg, D in (('en', EN), ('es', ES)):
                  f'{t["title"]}\n\n{_strip_html(t["prose"])}\n\n'
         for q, a in t.get('faq', []):
             _full += f'**{q}**\n{a}\n\n'
+# secoes extras: homes, paginas institucionais, indices e posts orfaos —
+# extrai o texto dos arquivos ja escritos em ROOT
+_EXTRA_SEC = [
+    ('index.html', f'https://{DOM}/'),
+    ('sobre.html', f'https://{DOM}/sobre.html'),
+    ('contato.html', f'https://{DOM}/contato.html'),
+    ('privacidade.html', f'https://{DOM}/privacidade.html'),
+    ('termos.html', f'https://{DOM}/termos.html'),
+    ('artigos/index.html', f'https://{DOM}/artigos/'),
+] + [
+    (f'artigos/{p["slug"]}.html', f'https://{DOM}/artigos/{p["slug"]}.html')
+    for p in EXTRA
+] + [
+    (f'{lg}/index.html', f'https://{DOM}/{lg}/')
+    for lg in ('en','es') if _LANGS.get(lg)
+] + [
+    (f'{lg}/artigos/index.html', f'https://{DOM}/{lg}/artigos/')
+    for lg in ('en','es') if _LANGS.get(lg)
+] + [
+    (f'{lg}/{s}.html', f'https://{DOM}/{lg}/{s}.html')
+    for lg in ('en','es') for s in I18N_PAGES.get(lg, {})
+]
+for rel, url in _EXTRA_SEC:
+    fp = os.path.join(ROOT, rel.replace('/', os.sep))
+    if not os.path.isfile(fp):
+        continue
+    _h = io.open(fp, encoding='utf-8').read()
+    _t = re.search(r'<title>(.*?)</title>', _h, re.S)
+    _b = re.search(r'<main[^>]*>(.*?)</main>', _h, re.S)
+    _tt = _t.group(1).strip() if _t else url
+    _tx = _strip_html(_b.group(1)) if _b else _strip_html(_h)
+    _full += f'\n---\n\n## {_tt}\nSource: {url}\n\n{_tx}\n\n'
 open(os.path.join(ROOT,'llms-full.txt'),'w',encoding='utf-8').write(_full)
 print('llms-full:', len(_full)//1024, 'KB')
 
