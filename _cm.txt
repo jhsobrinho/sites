@@ -1,0 +1,10 @@
+﻿Links solucoes em i18n apontam pra LP do idioma
+
+- As 6 paginas /solucoes/ so existem em pt-BR; os links i18n
+  (cards da home, posts, related) agora vao pra /<loc>/lp/whatsapp/
+  em vez de cair na versao pt-BR — persiste o idioma no funil
+- 372 arquivos ajustados nos 5 locales (en/es/it/pt/fr)
+
+Generated with [Devin](https://devin.ai)
+
+Co-Authored-By: Devin <158243242+devin-ai-integration[bot]@users.noreply.github.com>
