@@ -38428,7 +38428,9 @@ Source: https://mavix-ai.com.br/termos-uso.html
 
  
  Recusar
- Aceitar---
+ Aceitar
+
+---
 
 ## Automação de WhatsApp | Mavi
 Source: https://mavix-ai.com.br/blog/automacao-whatsapp-como-funciona.html
