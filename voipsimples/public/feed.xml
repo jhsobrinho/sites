@@ -5,7 +5,7 @@
   <link>https://noticias.voipsimples.com.br/</link>
   <description>SaaS e microSaaS em português — fundamentos, métricas e ferramentas de software para pequenos negócios.</description>
   <language>pt-br</language>
-  <lastBuildDate>Sat, 26 Dec 2026 14:00:24 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 14:05:49 GMT</lastBuildDate>
   <atom:link href="https://noticias.voipsimples.com.br/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>O que é SaaS e por que ele dominou o software</title>
@@ -406,6 +406,94 @@
     <description>O salário é metade da história — encargos, estrutura, treino e rotatividade dobram a conta. O número real pra comparar com automação.</description>
     <pubDate>2026-12-26T12:00:00Z</pubDate>
     <category>Estratégia</category>
+  </item>
+  <item>
+    <title>SaaS para advocacia: software jurídico sem preço de banca grande</title>
+    <link>https://noticias.voipsimples.com.br/artigos/saas-para-advocacia.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/saas-para-advocacia.html</guid>
+    <description>Escritório pequeno de advocacia tem prazo fatal, cliente ansioso e sigilo legal — o stack certo sem o software de banca de 200 advogados.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Nichos</category>
+  </item>
+  <item>
+    <title>SaaS para imobiliárias: do lead do portal à chave entregue</title>
+    <link>https://noticias.voipsimples.com.br/artigos/saas-para-imobiliarias.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/saas-para-imobiliarias.html</guid>
+    <description>Imobiliária perde lead por demora de resposta — o funil de segundos que separa a visita agendada da oportunidade morta.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Nichos</category>
+  </item>
+  <item>
+    <title>SaaS para contabilidade: o escritório que atende 100 clientes sem enlouquecer</title>
+    <link>https://noticias.voipsimples.com.br/artigos/saas-para-contabilidade.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/saas-para-contabilidade.html</guid>
+    <description>Escritório contábil vive de prazo fiscal e resposta a cliente — o software que escala o atendimento sem escalar o time.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Nichos</category>
+  </item>
+  <item>
+    <title>SaaS para distribuidoras: pedido, estoque e rota sem a planilha infinita</title>
+    <link>https://noticias.voipsimples.com.br/artigos/saas-para-distribuidoras.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/saas-para-distribuidoras.html</guid>
+    <description>Distribuidora pequena vive de giro: pedido rápido, estoque certo, entrega no prazo — o software que segura o trio sem ERP de milhões.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Nichos</category>
+  </item>
+  <item>
+    <title>Reativação de clientes: a mina de ouro parada na sua base</title>
+    <link>https://noticias.voipsimples.com.br/artigos/reativacao-de-clientes.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/reativacao-de-clientes.html</guid>
+    <description>O cliente que já comprou é o mais barato de vender — a campanha de reativação que recupera receita sem gastar em anúncio.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>Etiquetas e funil no WhatsApp: organização de atendimento sem CRM complexo</title>
+    <link>https://noticias.voipsimples.com.br/artigos/etiquetas-funil-whatsapp.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/etiquetas-funil-whatsapp.html</guid>
+    <description>Antes de comprar CRM: as etiquetas do WhatsApp Business já montam um funil simples — como usar direito.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>Quando o SaaS não resolve: os problemas que software nenhum conserta</title>
+    <link>https://noticias.voipsimples.com.br/artigos/quando-saas-nao-resolve.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/quando-saas-nao-resolve.html</guid>
+    <description>Software amplifica processo — o bom e o ruim. Os casos onde a resposta certa não é mais uma mensalidade.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Estratégia</category>
+  </item>
+  <item>
+    <title>Quanto custa a API do WhatsApp: o modelo de cobrança explicado</title>
+    <link>https://noticias.voipsimples.com.br/artigos/custo-api-whatsapp.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/custo-api-whatsapp.html</guid>
+    <description>A API oficial do WhatsApp não é mensalidade fixa — cobra por conversa. Como a conta funciona e quanto esperar.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>Voz e texto integrados: por que telefone e WhatsApp deveriam morar no mesmo lugar</title>
+    <link>https://noticias.voipsimples.com.br/artigos/voz-e-texto-integrados.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/voz-e-texto-integrados.html</guid>
+    <description>O cliente liga e depois manda WhatsApp — e a empresa trata como dois mundos. Integrar voz e texto é o fim do &quot;me conta de novo&quot;.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Fundamentos</category>
+  </item>
+  <item>
+    <title>Segurança da conta WhatsApp: como não perder o número da empresa</title>
+    <link>https://noticias.voipsimples.com.br/artigos/seguranca-conta-whatsapp.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/seguranca-conta-whatsapp.html</guid>
+    <description>O WhatsApp da empresa é ativo crítico — clonagem e banimento derrubam o canal inteiro. A blindagem básica.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Operação</category>
+  </item>
+  <item>
+    <title>Validar ideia de microSaaS: como testar antes de escrever uma linha de código</title>
+    <link>https://noticias.voipsimples.com.br/artigos/validar-ideia-microsaas.html</link>
+    <guid isPermaLink="true">https://noticias.voipsimples.com.br/artigos/validar-ideia-microsaas.html</guid>
+    <description>A ideia de microSaaS se valida conversando e vendendo — não construindo. O roteiro de 4 semanas pra saber se vale.</description>
+    <pubDate>2026-12-26T12:00:00Z</pubDate>
+    <category>Empreender</category>
   </item>
   <item>
     <title>Play Store vai enviar a faixa etária dos usuários aos apps em janeiro: a primeira aplicação do ECA Digital</title>

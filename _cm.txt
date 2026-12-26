@@ -1,0 +1,8 @@
+﻿feat(voip): publicacao em massa — 11 posts restantes + drip desligado
+
+- publish_count 50->61: todos os posts do dataset no ar de uma vez
+  (saas-advocacia/imobiliarias/contabilidade/distribuidoras, reativacao,
+  etiquetas-funil, quando-saas-nao-resolve, custo-api, voz-e-texto,
+  seguranca-conta, validar-ideia-microsaas)
+- drip.sh comentado no crontab do servidor (fim do 1-post/dia)
+- sitemap 86 locs, home/idx 64 cards, IndexNow 14 urls, GSC resubmit
