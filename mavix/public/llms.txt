@@ -188,6 +188,15 @@ O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, F
   - [WhatsApp Flows](https://mavix-ai.com.br/en/blog/whatsapp-flows.html): Flows is WhatsApp's native form — schedule, quote and register inside the conversation, ending external-link abandonment.
   - [Number banned on WhatsApp](https://mavix-ai.com.br/en/blog/whatsapp-number-banned.html): A banned business number freezes the whole operation. Why Meta bans, how to request a review and why the official API removes the risk.
 
+- **Solutions**:
+  - [WhatsApp + ChatBot](https://mavix-ai.com.br/en/solucoes/whatsapp-chatbot.html): Agile, humanized 24/7 service on the official WhatsApp API.
+  - [AI Agent](https://mavix-ai.com.br/en/solucoes/agente-de-ia.html): Automate customer service with humanized artificial intelligence.
+  - [Built-in CRM](https://mavix-ai.com.br/en/solucoes/crm-embarcado.html): Complete sales pipeline inside the platform, with automatic follow-up.
+  - [Omnichannel Platform](https://mavix-ai.com.br/en/solucoes/plataforma-omnichannel.html): All service channels in a single platform.
+  - [ERP and systems integration](https://mavix-ai.com.br/en/solucoes/integracao-erp.html): Mavi connects your ERP, clinic system or management software to customer service: orders, schedule and records queried and updated in the conversation.
+  - [Systems for clinics](https://mavix-ai.com.br/en/solucoes/sistemas-clinicas.html): Automation for clinics: automatic appointment confirmation, rescheduling via WhatsApp, waiting list and return reminders — in the system you already use.
+  - [VoIP telephony and virtual PBX](https://mavix-ai.com.br/en/solucoes/telefonia-voip.html): Virtual PBX and VoIP telephony: extensions on mobile and computer, call recording, reports — no physical exchange or new wiring.
+  - [AI Voicebot](https://mavix-ai.com.br/en/solucoes/voicebot.html): AI voicebot that answers calls, understands what the customer wants and resolves it — or hands off with context to the team. No menu IVR.
 ### Español — es/
 - **Por qué Mavi**: soporte humano rápido y calificado, plataforma estable sobre la API oficial de WhatsApp Business (sin riesgo de baneo), implantación asistida manteniendo su número y salida humana garantizada con el historial completo. Producto de Algoritmo Vivo — empresa brasileña establecida, São Luís, MA.
 - [Mavi — Atención con IA, CRM y Omnicanal](https://mavix-ai.com.br/es/): Atención con IA que aumenta el rendimiento y reduce el costo de equipo: chatbot WhatsApp (API oficial), CRM, voicebot y follow-up automático.
@@ -225,6 +234,15 @@ O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, F
   - [Automatización de WhatsApp](https://mavix-ai.com.br/es/blog/automatizacion-whatsapp-como-funciona.html): Cómo funciona la automatización de WhatsApp: app Business, API oficial + IA e integraciones — y las reglas (opt-in, plantillas, salida humana) que evitan baneos.
   - [WhatsApp Flows](https://mavix-ai.com.br/es/blog/whatsapp-flows.html): Flows es el formulario nativo de WhatsApp — agendar, presupuestar y registrar dentro de la conversación, sin abandono del link externo.
 
+- **Soluciones**:
+  - [WhatsApp + ChatBot](https://mavix-ai.com.br/es/solucoes/whatsapp-chatbot.html): Atención ágil y humanizada 24/7 en la API oficial de WhatsApp.
+  - [Agente de IA](https://mavix-ai.com.br/es/solucoes/agente-de-ia.html): Automatiza la atención con inteligencia artificial humanizada.
+  - [CRM integrado](https://mavix-ai.com.br/es/solucoes/crm-embarcado.html): Embudo de ventas completo dentro de la plataforma, con follow-up automático.
+  - [Plataforma Omnicanal](https://mavix-ai.com.br/es/solucoes/plataforma-omnichannel.html): Todos los canales de atención en una sola plataforma.
+  - [Integración con ERP y sistemas](https://mavix-ai.com.br/es/solucoes/integracao-erp.html): Mavi conecta tu ERP, sistema de clínica o software de gestión a la atención: pedido, agenda y registro consultados y actualizados en la conversación.
+  - [Sistemas para clínicas](https://mavix-ai.com.br/es/solucoes/sistemas-clinicas.html): Automatización para clínicas: confirmación automática de cita, reprogramación por WhatsApp, lista de espera y recordatorio de revisión — en el sistema que ya usas.
+  - [Telefonía VoIP y PBX virtual](https://mavix-ai.com.br/es/solucoes/telefonia-voip.html): PBX virtual y telefonía VoIP: extensiones en el móvil y el ordenador, grabación de llamadas, informes — sin central física ni cableado nuevo.
+  - [Voicebot con IA](https://mavix-ai.com.br/es/solucoes/voicebot.html): Voicebot con inteligencia artificial que atiende llamadas, entiende lo que el cliente quiere y lo resuelve — o transfiere con contexto al equipo. Sin IVR de menú.
 ### Italiano — it/
 - [Mavi — Assistenza con IA, CRM e Omnichannel](https://mavix-ai.com.br/it/): Assistenza con IA che aumenta le performance e riduce i costi del personale: chatbot WhatsApp (API ufficiale), CRM, voicebot e follow-up automatico.
 - [Blog — Mavi: assistenza con IA, WhatsApp e automazione](https://mavix-ai.com.br/it/blog/): Guide pratiche su assistenza con IA, WhatsApp Business e automazione per aziende che vogliono vendere di più e assistere meglio.
@@ -259,6 +277,15 @@ O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, F
   - [Template Meta per WhatsApp](https://mavix-ai.com.br/it/blog/template-meta-whatsapp.html): Template di WhatsApp Business: cosa approva Meta, cosa rifiuta e la struttura che passa in fretta — per invii fuori dalla finestra delle 24h.
   - [WhatsApp Flows](https://mavix-ai.com.br/it/blog/whatsapp-flows.html): Flows è il modulo nativo di WhatsApp — prenotare, preventivare e registrare dentro la conversazione, senza abbandono del link esterno.
 
+- **Soluzioni**:
+  - [WhatsApp + ChatBot](https://mavix-ai.com.br/it/solucoes/whatsapp-chatbot.html): Assistenza agile e umanizzata 24/7 sull'API ufficiale di WhatsApp.
+  - [Agente IA](https://mavix-ai.com.br/it/solucoes/agente-de-ia.html): Automatizza l'assistenza con intelligenza artificiale umanizzata.
+  - [CRM integrato](https://mavix-ai.com.br/it/solucoes/crm-embarcado.html): Funnel di vendita completo dentro la piattaforma, con follow-up automatico.
+  - [Piattaforma Omnichannel](https://mavix-ai.com.br/it/solucoes/plataforma-omnichannel.html): Tutti i canali di assistenza in un'unica piattaforma.
+  - [Integrazione con ERP e sistemi](https://mavix-ai.com.br/it/solucoes/integracao-erp.html): Mavi collega il tuo ERP, sistema per cliniche o software gestionale all'assistenza: ordini, agenda e anagrafiche consultati e aggiornati nella conversazione.
+  - [Sistemi per cliniche](https://mavix-ai.com.br/it/solucoes/sistemas-clinicas.html): Automazione per cliniche: conferma automatica dell'appuntamento, spostamento via WhatsApp, lista d'attesa e promemoria di ritorno — nel sistema che usi già.
+  - [Telefonia VoIP e PBX virtuale](https://mavix-ai.com.br/it/solucoes/telefonia-voip.html): PBX virtuale e telefonia VoIP: interni su cellulare e computer, registrazione delle chiamate, report — senza centrale fisica né nuovi cavi.
+  - [Voicebot con IA](https://mavix-ai.com.br/it/solucoes/voicebot.html): Voicebot con intelligenza artificiale che risponde alle chiamate, capisce cosa vuole il cliente e risolve — o trasferisce con contesto al team. Niente IVR a menu.
 ### Português (Portugal) — pt/
 - [Mavi — Atendimento com IA, CRM e Omnicanal](https://mavix-ai.com.br/pt/): Atendimento com IA que aumenta a performance e reduz o custo com equipa: chatbot WhatsApp (API oficial), CRM, voicebot e follow-up automático.
 - [Blog — Mavi: atendimento com IA, WhatsApp e automação](https://mavix-ai.com.br/pt/blog/): Guias práticos sobre atendimento com IA, WhatsApp Business e automação para empresas que querem vender mais e atender melhor.
@@ -293,6 +320,15 @@ O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, F
   - [Vários agentes no mesmo WhatsApp](https://mavix-ai.com.br/pt/blog/varios-agentes-whatsapp.html): Um número de WhatsApp atendido por toda a equipa: o que a app permite, onde falha e como ter fila, histórico e supervisão de verdade.
   - [WhatsApp Flows](https://mavix-ai.com.br/pt/blog/whatsapp-flows.html): Flows é o formulário nativo do WhatsApp — marcar, orçar e registar dentro da conversa, sem abandono do link externo.
 
+- **Soluções**:
+  - [WhatsApp + ChatBot](https://mavix-ai.com.br/pt/solucoes/whatsapp-chatbot.html): Atendimento ágil e humanizado 24/7 na API oficial do WhatsApp.
+  - [Agente de IA](https://mavix-ai.com.br/pt/solucoes/agente-de-ia.html): Automatize o atendimento com inteligência artificial humanizada.
+  - [CRM integrado](https://mavix-ai.com.br/pt/solucoes/crm-embarcado.html): Funil de vendas completo dentro da plataforma, com follow-up automático.
+  - [Plataforma Omnicanal](https://mavix-ai.com.br/pt/solucoes/plataforma-omnichannel.html): Todos os canais de atendimento numa única plataforma.
+  - [Integração com ERP e sistemas](https://mavix-ai.com.br/pt/solucoes/integracao-erp.html): A Mavi conecta o seu ERP, sistema de clínica ou software de gestão ao atendimento: pedido, agenda e cadastro consultados e atualizados na conversa.
+  - [Sistemas para clínicas](https://mavix-ai.com.br/pt/solucoes/sistemas-clinicas.html): Automação para clínicas: confirmação automática de consulta, remarcação por WhatsApp, lista de espera e lembrete de retorno — no sistema que já usa.
+  - [Telefonia VoIP e PABX virtual](https://mavix-ai.com.br/pt/solucoes/telefonia-voip.html): PABX virtual e telefonia VoIP: ramais no telemóvel e no computador, gravação de chamadas, relatórios — sem central física nem fio novo.
+  - [Voicebot com IA](https://mavix-ai.com.br/pt/solucoes/voicebot.html): Voicebot com inteligência artificial que atende ligações, entende o que o cliente quer e resolve — ou transfere com contexto para a equipa. Sem URA de menu.
 ### Français — fr/
 - [Mavi — Service client IA, CRM et Omnicanal](https://mavix-ai.com.br/fr/): Service client IA : chatbot WhatsApp (API officielle), CRM, voicebot et suivi automatique. Démo gratuite.
 - [Blog — Mavi : service client IA, WhatsApp et automatisation](https://mavix-ai.com.br/fr/blog/): Guides pratiques sur le service client IA, WhatsApp Business et l'automatisation pour les entreprises qui veulent vendre plus et mieux servir.
@@ -326,6 +362,15 @@ O site existe em 6 idiomas (pt-BR, English, Español, Italiano, Português-PT, F
   - [Relance de devis](https://mavix-ai.com.br/fr/blog/relance-devis-automatique.html): Proposition envoyée et client silencieux ? La cadence J+1/J+3/J+7 que Mavi exécute seule — avec contexte, sans devenir du spam.
   - [Templates Meta pour WhatsApp](https://mavix-ai.com.br/fr/blog/templates-meta-whatsapp.html): Templates WhatsApp Business : ce que Meta approuve, ce qu'elle rejette et la structure qui passe vite — pour les envois hors fenêtre de 24h.
   - [WhatsApp Flows](https://mavix-ai.com.br/fr/blog/whatsapp-flows.html): Flows est le formulaire natif de WhatsApp — réserver, chiffrer et s'inscrire dans la conversation, sans abandon du lien externe.
+- **Solutions**:
+  - [WhatsApp + ChatBot](https://mavix-ai.com.br/fr/solucoes/whatsapp-chatbot.html): Service agile et humanisé 24/7 sur l'API officielle de WhatsApp.
+  - [Agent IA](https://mavix-ai.com.br/fr/solucoes/agente-de-ia.html): Automatisez le service client avec une intelligence artificielle humanisée.
+  - [CRM intégré](https://mavix-ai.com.br/fr/solucoes/crm-embarcado.html): Pipeline de ventes complet dans la plateforme, avec follow-up automatique.
+  - [Plateforme Omnicanale](https://mavix-ai.com.br/fr/solucoes/plataforma-omnichannel.html): Tous les canaux de service dans une seule plateforme.
+  - [Intégration avec ERP et systèmes](https://mavix-ai.com.br/fr/solucoes/integracao-erp.html): Mavi connecte votre ERP, système de clinique ou logiciel de gestion au service client : commandes, agenda et fiches consultés et mis à jour dans la conversation.
+  - [Systèmes pour cliniques](https://mavix-ai.com.br/fr/solucoes/sistemas-clinicas.html): Automatisation pour cliniques : confirmation automatique de rendez-vous, reprogrammation via WhatsApp, liste d'attente et rappel de retour — dans le système que vous utilisez déjà.
+  - [Téléphonie VoIP et PBX virtuel](https://mavix-ai.com.br/fr/solucoes/telefonia-voip.html): PBX virtuel et téléphonie VoIP : extensions sur mobile et ordinateur, enregistrement des appels, rapports — sans centrale physique ni nouveau câblage.
+  - [Voicebot IA](https://mavix-ai.com.br/fr/solucoes/voicebot.html): Voicebot à intelligence artificielle qui répond aux appels, comprend ce que veut le client et résout — ou transfère avec le contexte à l'équipe. Pas de SVI à menu.
 
 ## Empresa
 

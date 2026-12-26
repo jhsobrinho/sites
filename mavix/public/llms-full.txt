@@ -39130,3 +39130,844 @@ Tres variables deciden el costo y la complejidad: el objetivo principal (ventas,
  Rechazar
  Aceptar
 
+---
+
+## WhatsApp + ChatBot on the Official API — Mavi
+Source: https://mavix-ai.com.br/en/solucoes/whatsapp-chatbot.html
+
+# WhatsApp + ChatBot (official API)
+
+Automate WhatsApp service with smart automations and the security of the
+official WhatsApp API (Meta)
+. A WhatsApp chatbot that replies 24/7, multi-agent — and no unofficial solutions that put your number at risk of blocking.
+What you gain
+Official API:
+compliance, stability and a protected number.
+24/7 service:
+the ChatBot replies outside business hours.
+Multi-agent:
+several agents on the same number, with unified queue and history.
+Smart automations:
+quick replies, triage and automatic routing.
+Truly humanized
+The ChatBot handles the repetitive and hands what needs a human to an agent, with the full conversation context. The customer never repeats what they already said.
+---
+
+## AI Agent for Customer Service — Mavi
+Source: https://mavix-ai.com.br/en/solucoes/agente-de-ia.html
+
+# AI Agent for customer service
+
+Mavi's AI Agent is an artificial intelligence chatbot that serves your customers in seconds, 24 hours a day, understanding the intent of each message — no rigid scripts. It resolves repetitive requests and hands off to a human only when needed, delivering the full conversation context.
+What the AI Agent does
+Replies in seconds:
+cuts waiting time and keeps the customer engaged.
+Understands context and intent:
+replies based on what was discussed, not on keywords.
+Serves 24/7:
+including outside business hours, at no overtime cost.
+Hands off with history:
+when a human takes over, they get the full conversation.
+Why it matters
+Companies using the AI Agent resolve most requests without human intervention, freeing the team for cases that actually sell. Less queue, more conversion and happier customers.
+---
+
+## Built-in CRM — Sales pipeline in Mavi
+Source: https://mavix-ai.com.br/en/solucoes/crm-embarcado.html
+
+# Built-in CRM: your entire pipeline in Mavi
+
+Forget spreadsheets and a separate CRM. Mavi's built-in CRM turns your sales pipeline into a kanban: each lead becomes a card and each stage a lane — Prospecting, Negotiation and Closing — with the full conversation history in one place.
+What the built-in CRM delivers
+Kanban by stages:
+drag leads between lanes and see the pipeline in real time.
+Full history:
+every conversation and interaction stays on the lead's card.
+Automatic follow-up:
+Copilot re-engages whoever stopped replying.
+Loss reports:
+know why each deal went cold — price, timing, competitor.
+Connected to Copilot
+Copilot runs on top of the pipeline: if a lead goes silent in Negotiation, it sends the re-engagement, marks them cold and creates a call task. Your team handles the talkers; Copilot handles the silent ones.
+---
+
+## Omnichannel Platform — Mavi
+Source: https://mavix-ai.com.br/en/solucoes/plataforma-omnichannel.html
+
+# Omnichannel Platform
+
+Centralize all service channels in one place: WhatsApp, telephony, SMS, social media and email — one platform, one queue, one history. The customer switches channels without repeating themselves, and your team sees everything in one place.
+What Omnichannel solves
+Single queue:
+distributes service among agents, regardless of channel.
+Unified history:
+the conversation picks up where it left off, on any channel.
+Complete customer view:
+who they are, what they bought and what they said.
+Reports by channel:
+see where contacts come from and where the bottlenecks are.
+Less friction, more conversion
+A customer who doesn't repeat themselves buys faster. With Mavi's Omnichannel, service flows and your team stays productive.
+---
+
+## ERP Integration | Mavi
+Source: https://mavix-ai.com.br/en/solucoes/integracao-erp.html
+
+# ERP integration — customer service that sees your system
+
+A chatbot that only answers FAQs is half the job. The part worth money is when the AI
+queries and updates the real system
+: order status in the ERP, free slots in the clinic's schedule, customer records, open invoices.
+What the integration unlocks
+"Where's my order?" answered on its own:
+the AI queries the ERP and replies with the real status, instantly.
+Booking that writes to the schedule:
+customer books on WhatsApp, it lands straight in the clinic's system.
+Collections with real data:
+duplicate invoices and the collection schedule read from finance — no side spreadsheet.
+Records without retyping:
+what the customer shares in the conversation feeds the record.
+Without switching systems:
+we integrate with the ERP/management system you already use — via API, webhook or database.
+How it works in practice
+We map your service's most repeated queries and actions, connect Mavi to the system (official API, webhook or direct integration) and the AI starts operating on real data — logging everything it read and wrote.
+---
+
+## Clinic software: full schedule and fewer no-shows — Mavi
+Source: https://mavix-ai.com.br/en/solucoes/sistemas-clinicas.html
+
+# Automation for clinics — full schedule, fewer no-shows
+
+A clinic's problem is almost never a lack of patients — it's a leaky schedule: people who book and don't show, who cancel last-minute, who disappear from follow-ups. Mavi tackles all three with WhatsApp automation,
+integrated into the management system the clinic already has
+.
+What runs automatically
+Active confirmation D-2/D-1:
+patient replies 1 to confirm, 2 to reschedule — the schedule knows before the day.
+Rescheduling on WhatsApp:
+patient changes slots without calling the front desk.
+Waiting list:
+a cancelled slot is automatically offered to whoever was waiting.
+Return reminder:
+patients who need to come back get the notice at the right window.
+Prep instructions:
+fasting, documents, insurance — everything sent the day before.
+The front desk stops calling
+Instead of 40 calls a day confirming appointments, the front desk looks at an already-confirmed schedule — and only talks to whoever really needs it. Clinics that confirm actively cut no-shows in half and fill the waiting list.
+---
+
+## VoIP telephony and virtual PBX without expensive hardware — Mavi
+Source: https://mavix-ai.com.br/en/solucoes/telefonia-voip.html
+
+# VoIP telephony — your company with a real PBX, no physical exchange
+
+A virtual PBX is the phone exchange that lives in the cloud: extensions work on mobile, computer or the IP phone you already have. No proprietary hardware, no new wiring, no exchange maintenance contract.
+What's in the package
+Extensions anywhere:
+answer the company extension from the app, at home or on the street.
+Company landline number:
+port your current number or get a new area code in any city.
+Recording and reports:
+every call recorded — training and disputes resolved with proof.
+Smart IVR + voicebot:
+a menu queue or AI that already understands the request — your choice.
+Predictable cost:
+monthly fee per extension, no bill surprises.
+VoIP + WhatsApp = complete call center
+Mavi puts calls in the same inbox as messages: the agent sees the customer's history — called yesterday, messaged on WhatsApp today — in one place. Telephony stops being a world apart from digital service.
+---
+
+## AI voicebot: a phone that answers itself, 24h — Mavi
+Source: https://mavix-ai.com.br/en/solucoes/voicebot.html
+
+# AI voicebot — the phone that answers itself
+
+Customer calls, the AI answers on the first ring, understands the request in natural language and resolves it: reports status, books, confirms details or routes to the right human
+already with the conversation's context
+. No more "press 1 for sales".
+What the voicebot does
+Answers 24h:
+overnight, holidays and peak hours with no hold queue.
+Understands natural speech:
+the customer talks normally — no memorizing menu options.
+Actually resolves:
+queries orders, confirms appointments, logs tickets, books callbacks.
+Hands off with context:
+when a human is needed, the agent already gets a summary of what was said.
+Integrates with the exchange:
+the same knowledge base as WhatsApp — same answer on any channel.
+For those who still rely on the phone
+Clinics confirming by phone, ISPs doing phone support, stores with order lines — every repetitive volume that today keeps a person busy all day, the voicebot absorbs. And a call answered in one ring converts far more than voicemail.
+---
+
+## WhatsApp + ChatBot en la API Oficial — Mavi
+Source: https://mavix-ai.com.br/es/solucoes/whatsapp-chatbot.html
+
+# WhatsApp + ChatBot (API oficial)
+
+Automatiza la atención en WhatsApp con automatizaciones inteligentes y la seguridad de la
+API oficial de WhatsApp (Meta)
+. Un chatbot para WhatsApp que responde 24/7, multiagente — y nada de soluciones no oficiales que ponen tu número en riesgo de bloqueo.
+Lo que ganas
+API oficial:
+conformidad, estabilidad y número protegido.
+Atención 24/7:
+el ChatBot responde fuera del horario comercial.
+Multiagente:
+varios agentes en el mismo número, con cola e historial unificados.
+Automatizaciones inteligentes:
+respuestas rápidas, triaje y derivación automática.
+Humanizado de verdad
+El ChatBot resuelve lo repetitivo y entrega lo que necesita gente a un agente, con todo el contexto de la conversación. El cliente nunca repite lo que ya dijo.
+---
+
+## Agente de IA para Atención — Mavi
+Source: https://mavix-ai.com.br/es/solucoes/agente-de-ia.html
+
+# Agente de IA para atención
+
+El Agente de IA de Mavi es un chatbot con inteligencia artificial que atiende a tus clientes en segundos, 24 horas al día, entendiendo la intención de cada mensaje — sin scripts rígidos. Resuelve las demandas repetitivas y transfiere a un humano solo cuando es necesario, entregando todo el contexto de la conversación.
+Lo que hace el Agente de IA
+Respuestas en segundos:
+reduce el tiempo de espera y mantiene al cliente comprometido.
+Entiende contexto e intención:
+responde según lo conversado, no por palabras clave.
+Atiende 24/7:
+incluso fuera del horario comercial, sin costo de hora extra.
+Transfiere con historial:
+cuando un humano toma el caso, recibe la conversación completa.
+Por qué importa
+Las empresas que usan el Agente de IA resuelven la mayoría de las demandas sin intervención humana, liberando al equipo para casos que realmente venden. Menos cola, más conversión y clientes satisfechos.
+---
+
+## CRM integrado — Embudo de ventas en Mavi
+Source: https://mavix-ai.com.br/es/solucoes/crm-embarcado.html
+
+# CRM integrado: todo tu embudo en Mavi
+
+Olvida la planilla y el CRM separado. El CRM integrado de Mavi convierte tu embudo de ventas en kanban: cada lead se vuelve una tarjeta y cada etapa un carril — Prospección, Negociación y Cierre — con todo el historial de la conversación en un solo lugar.
+Lo que entrega el CRM integrado
+Kanban por etapas:
+arrastra leads entre carriles y ve el embudo en tiempo real.
+Historial completo:
+toda conversación e interacción queda en la tarjeta del lead.
+Follow-up automático:
+el Copilot retoma a quien dejó de responder.
+Informes de pérdidas:
+sabe por qué cada negocio se enfrió — precio, plazo, competidor.
+Conectado al Copilot
+El Copilot corre sobre el embudo: si el lead desaparece en Negociación, manda la retomada, lo marca como frío y crea una tarea de llamada. Tu equipo cuida a quien conversa; el Copilot cuida a quien paró.
+---
+
+## Plataforma Omnicanal — Mavi
+Source: https://mavix-ai.com.br/es/solucoes/plataforma-omnichannel.html
+
+# Plataforma Omnicanal
+
+Centraliza todos los canales de atención en un solo lugar: WhatsApp, telefonía, SMS, redes sociales y e-mail — una sola plataforma, una sola cola y un solo historial. El cliente cambia de canal sin tener que repetirse, y tu equipo lo ve todo en un solo lugar.
+Lo que Omnicanal resuelve
+Cola única:
+distribuye la atención entre los agentes, sin importar el canal.
+Historial unificado:
+la conversación continúa donde quedó, en cualquier canal.
+Visión completa del cliente:
+quién es, qué compró y qué dijo.
+Informes por canal:
+ve de dónde vienen los contactos y dónde están los cuellos de botella.
+Menos fricción, más conversión
+Un cliente que no se repite es un cliente que compra más rápido. Con Omnicanal de Mavi, la atención fluye y tu equipo es productivo.
+---
+
+## Integración con ERP | Mavi
+Source: https://mavix-ai.com.br/es/solucoes/integracao-erp.html
+
+# Integración con ERP — la atención que ve tu sistema
+
+Un chatbot que solo responde FAQ es la mitad del trabajo. La parte que vale dinero es cuando la IA
+consulta y actualiza el sistema de verdad
+: estado del pedido en el ERP, horario libre en la agenda de la clínica, registro del cliente, factura pendiente.
+Lo que la integración desbloquea
+"¿Dónde está mi pedido?" respondido solo:
+la IA consulta el ERP y responde el estado real, al instante.
+Agendamiento que graba en la agenda:
+el cliente agenda en WhatsApp, cae directo en el sistema de la clínica.
+Cobranza con dato real:
+segunda vía y régua de cobranza leídos del financiero — sin planilla paralela.
+Registro sin redigitación:
+lo que el cliente informa en la conversación alimenta el registro.
+Sin cambiar de sistema:
+integramos con el ERP/gestión que ya usas — vía API, webhook o base de datos.
+Cómo funciona en la práctica
+Mapeamos las consultas y acciones más repetidas de tu atención, conectamos Mavi al sistema (API oficial, webhook o integración directa) y la IA pasa a operar sobre el dato real — con registro de todo lo que leyó y escribió.
+---
+
+## Sistema para clínicas: agenda llena y menos faltas — Mavi
+Source: https://mavix-ai.com.br/es/solucoes/sistemas-clinicas.html
+
+# Automatización para clínicas — agenda llena, menos no-show
+
+El problema de la clínica casi nunca es falta de pacientes — es la agenda perforada: quien agenda y no viene, quien cancela a última hora, quien desaparece del control. Mavi ataca los tres con automatización en WhatsApp,
+integrada al sistema de gestión que la clínica ya tiene
+.
+Lo que corre automático
+Confirmación activa D-2/D-1:
+el paciente responde 1 para confirmar, 2 para reprogramar — la agenda ya lo sabe antes del día.
+Reprogramación en WhatsApp:
+el paciente cambia de horario sin llamar a recepción.
+Lista de espera:
+el cupo cancelado se ofrece automáticamente a quien estaba esperando.
+Recordatorio de revisión:
+el paciente que debe volver recibe el aviso en la ventana correcta.
+Instrucciones de preparación:
+ayuno, documento, obra social — todo enviado la víspera.
+La recepción deja de llamar
+En vez de 40 llamadas al día confirmando citas, la recepción mira la agenda ya confirmada — y solo habla con quien realmente lo necesita. Las clínicas que confirman activamente cortan el no-show a la mitad y llenan la lista de espera.
+---
+
+## Telefonía VoIP y PBX virtual sin equipos caros — Mavi
+Source: https://mavix-ai.com.br/es/solucoes/telefonia-voip.html
+
+# Telefonía VoIP — tu empresa con PBX de verdad, sin central física
+
+La PBX virtual es la central telefónica que vive en la nube: las extensiones funcionan en el celular, en el ordenador o en el teléfono IP que ya tienes. Sin equipos propietarios, sin cableado nuevo, sin contrato de mantenimiento de central.
+Lo que incluye el paquete
+Extensiones en cualquier lugar:
+atiende la extensión de la empresa desde la app, en casa o en la calle.
+Número fijo de la empresa:
+portabilidad de tu número actual o código de área nuevo en cualquier ciudad.
+Grabación e informes:
+cada llamada registrada — capacitación y disputas resueltas con pruebas.
+IVR inteligente + voicebot:
+cola con opciones o la IA que ya entiende el pedido — tú eliges.
+Costo predecible:
+mensualidad por extensión, sin sorpresas en la cuenta.
+VoIP + WhatsApp = central completa
+Mavi junta las llamadas en la misma bandeja de entrada que los mensajes: el agente ve el historial del cliente — llamó ayer, escribió por WhatsApp hoy — en un solo lugar. La telefonía deja de ser un mundo aparte de la atención digital.
+---
+
+## Voicebot con IA: teléfono que atiende solo, 24h — Mavi
+Source: https://mavix-ai.com.br/es/solucoes/voicebot.html
+
+# Voicebot con IA — el teléfono que atiende solo
+
+El cliente llama, la IA atiende en el primer tono, entiende el pedido en lenguaje natural y lo resuelve: informa estado, agenda, confirma datos o deriva al humano correcto
+ya con el contexto de la conversación
+. Nada de "marque 1 para ventas".
+Lo que hace el voicebot
+Atiende 24h:
+madrugada, feriados y hora pico sin cola de espera.
+Entiende habla natural:
+el cliente habla normal — sin memorizar opciones de menú.
+Resuelve de verdad:
+consulta pedidos, confirma citas, registra reclamos, agenda retornos.
+Transfiere con contexto:
+cuando hace falta gente, el agente ya recibe el resumen de lo hablado.
+Integra con la central:
+la misma base de conocimiento de WhatsApp — respuesta igual en cualquier canal.
+Para quien aún depende del teléfono
+Clínica con confirmación por llamada, proveedor con soporte telefónico, tienda con central de pedidos — todo el volumen repetitivo que hoy ocupa a una persona todo el día, el voicebot lo absorbe. Y una llamada atendida en un tono convierte mucho más que el buzón de voz.
+---
+
+## WhatsApp + ChatBot sull'API Ufficiale — Mavi
+Source: https://mavix-ai.com.br/it/solucoes/whatsapp-chatbot.html
+
+# WhatsApp + ChatBot (API ufficiale)
+
+Automatizza l'assistenza su WhatsApp con automazioni intelligenti e la sicurezza dell'
+API ufficiale di WhatsApp (Meta)
+. Un chatbot per WhatsApp che risponde 24/7, multi-operatore — e niente soluzioni non ufficiali che mettono il tuo numero a rischio di blocco.
+Cosa ci guadagni
+API ufficiale:
+conformità, stabilità e numero protetto.
+Assistenza 24/7:
+il ChatBot risponde fuori orario lavorativo.
+Multi-operatore:
+più operatori sullo stesso numero, con coda e storico unificati.
+Automazioni intelligenti:
+risposte rapide, triage e inoltro automatico.
+Umanizzato davvero
+Il ChatBot risolve il ripetitivo e passa ciò che richiede una persona a un operatore, con tutto il contesto della conversazione. Il cliente non ripete mai ciò che ha già detto.
+---
+
+## Agente IA per l'Assistenza — Mavi
+Source: https://mavix-ai.com.br/it/solucoes/agente-de-ia.html
+
+# Agente IA per l'assistenza
+
+L'Agente IA di Mavi è un chatbot con intelligenza artificiale che assiste i tuoi clienti in pochi secondi, 24 ore al giorno, capendo l'intenzione di ogni messaggio — senza script rigidi. Risolve le richieste ripetitive e trasferisce a un umano solo quando necessario, consegnando tutto il contesto della conversazione.
+Cosa fa l'Agente IA
+Risposte in pochi secondi:
+riduce i tempi di attesa e mantiene il cliente coinvolto.
+Capisce contesto e intenzione:
+risponde in base a quanto discusso, non a parole chiave.
+Assiste 24/7:
+anche fuori orario lavorativo, senza costo di straordinari.
+Trasferisce con lo storico:
+quando un umano subentra, riceve la conversazione completa.
+Perché è importante
+Le aziende che usano l'Agente IA risolvono la maggior parte delle richieste senza intervento umano, liberando il team per i casi che vendono davvero. Meno coda, più conversione e clienti soddisfatti.
+---
+
+## CRM integrato — Funnel di vendita in Mavi
+Source: https://mavix-ai.com.br/it/solucoes/crm-embarcado.html
+
+# CRM integrato: tutto il tuo funnel in Mavi
+
+Dimentica fogli di calcolo e CRM separato. Il CRM integrato di Mavi trasforma il tuo funnel di vendita in kanban: ogni lead diventa una card e ogni fase una corsia — Prospezione, Negoziazione e Chiusura — con tutto lo storico della conversazione in un unico posto.
+Cosa offre il CRM integrato
+Kanban per fasi:
+trascina i lead tra le corsie e vedi il funnel in tempo reale.
+Storico completo:
+ogni conversazione e interazione resta sulla card del lead.
+Follow-up automatico:
+il Copilot riprende chi ha smesso di rispondere.
+Report delle perdite:
+scopri perché ogni affare si è raffreddato — prezzo, tempi, concorrente.
+Connesso al Copilot
+Il Copilot lavora sopra il funnel: se il lead sparisce in Negoziazione, manda il recupero, lo segna come freddo e crea un'attività di chiamata. Il tuo team si occupa di chi conversa; il Copilot di chi si è fermato.
+---
+
+## Piattaforma Omnichannel — Mavi
+Source: https://mavix-ai.com.br/it/solucoes/plataforma-omnichannel.html
+
+# Piattaforma Omnichannel
+
+Centralizza tutti i canali di assistenza in un unico posto: WhatsApp, telefonia, SMS, social ed e-mail — un'unica piattaforma, un'unica coda e un unico storico. Il cliente cambia canale senza doversi ripetere, e il tuo team vede tutto in un unico posto.
+Cosa risolve l'Omnichannel
+Coda unica:
+distribuisce l'assistenza tra gli operatori, indipendentemente dal canale.
+Storico unificato:
+la conversazione riprende da dove era rimasta, su qualsiasi canale.
+Visione completa del cliente:
+chi è, cosa ha comprato e cosa ha detto.
+Report per canale:
+vedi da dove arrivano i contatti e dove sono i colli di bottiglia.
+Meno attrito, più conversione
+Un cliente che non si ripete è un cliente che compra più in fretta. Con l'Omnichannel di Mavi, l'assistenza è fluida e il tuo team produttivo.
+---
+
+## Integrazione con ERP | Mavi
+Source: https://mavix-ai.com.br/it/solucoes/integracao-erp.html
+
+# Integrazione con ERP — l'assistenza che vede il tuo sistema
+
+Un chatbot che risponde solo alle FAQ è metà del lavoro. La parte che vale soldi è quando l'IA
+interroga e aggiorna il sistema vero
+: stato dell'ordine nell'ERP, slot libero nell'agenda della clinica, anagrafica del cliente, fattura aperta.
+Cosa sblocca l'integrazione
+"Dov'è il mio ordine?" risposto da solo:
+l'IA interroga l'ERP e risponde con lo stato reale, subito.
+Prenotazione che scrive in agenda:
+il cliente prenota su WhatsApp, arriva diretto nel sistema della clinica.
+Incassi con dati reali:
+duplicati e piano di incasso letti dal gestionale finanziario — senza fogli paralleli.
+Anagrafica senza ridigitazione:
+ciò che il cliente indica in conversazione alimenta l'anagrafica.
+Senza cambiare sistema:
+integriamo con l'ERP/gestionale che usi già — via API, webhook o database.
+Come funziona in pratica
+Mappiamo le richieste e le azioni più ripetute della tua assistenza, colleghiamo Mavi al sistema (API ufficiale, webhook o integrazione diretta) e l'IA inizia a operare sui dati reali — con log di tutto ciò che ha letto e scritto.
+---
+
+## Sistema per cliniche: agenda piena e meno assenze — Mavi
+Source: https://mavix-ai.com.br/it/solucoes/sistemas-clinicas.html
+
+# Automazione per cliniche — agenda piena, meno no-show
+
+Il problema della clinica non è quasi mai la mancanza di pazienti — è l'agenda bucata: chi prenota e non viene, chi disdice all'ultimo, chi sparisce dai richiami. Mavi li affronta tutti e tre con l'automazione su WhatsApp,
+integrata al sistema gestionale che la clinica ha già
+.
+Cosa gira in automatico
+Conferma attiva D-2/D-1:
+il paziente risponde 1 per confermare, 2 per spostare — l'agenda lo sa già prima del giorno.
+Spostamento su WhatsApp:
+il paziente cambia orario senza chiamare la reception.
+Lista d'attesa:
+il posto cancellato viene offerto automaticamente a chi era in attesa.
+Promemoria di richiamo:
+il paziente che deve tornare riceve l'avviso nella finestra giusta.
+Istruzioni di preparazione:
+digiuno, documenti, convenzione — tutto inviato la vigilia.
+La reception smette di chiamare
+Invece di 40 chiamate al giorno per confermare appuntamenti, la reception guarda un'agenda già confermata — e parla solo con chi ne ha davvero bisogno. Le cliniche che confermano attivamente dimezzano i no-show e riempiono la lista d'attesa.
+---
+
+## Telefonia VoIP e PBX virtuale senza hardware costoso — Mavi
+Source: https://mavix-ai.com.br/it/solucoes/telefonia-voip.html
+
+# Telefonia VoIP — la tua azienda con un vero PBX, senza centrale fisica
+
+Il PBX virtuale è il centralino che vive nel cloud: gli interni funzionano su cellulare, computer o sul telefono IP che hai già. Niente hardware proprietario, niente cavi nuovi, niente contratto di manutenzione del centralino.
+Cosa include il pacchetto
+Interni ovunque:
+rispondi all'interno aziendale dall'app, da casa o per strada.
+Numero fisso aziendale:
+portabilità del tuo numero attuale o nuovo prefisso in qualsiasi città.
+Registrazione e report:
+ogni chiamata registrata — formazione e controversie risolte con prove.
+IVR intelligente + voicebot:
+coda a opzioni o l'IA che capisce già la richiesta — scegli tu.
+Costo prevedibile:
+canone mensile per interno, nessuna sorpresa in bolletta.
+VoIP + WhatsApp = centralino completo
+Mavi unisce le chiamate nella stessa casella dei messaggi: l'operatore vede lo storico del cliente — ha chiamato ieri, ha scritto su WhatsApp oggi — in un unico posto. La telefonia smette di essere un mondo a parte rispetto all'assistenza digitale.
+---
+
+## Voicebot con IA: il telefono che risponde da solo, 24h — Mavi
+Source: https://mavix-ai.com.br/it/solucoes/voicebot.html
+
+# Voicebot con IA — il telefono che risponde da solo
+
+Il cliente chiama, l'IA risponde al primo squillo, capisce la richiesta in linguaggio naturale e risolve: comunica lo stato, prenota, conferma i dati o inoltra all'umano giusto
+già con il contesto della conversazione
+. Basta con "premi 1 per le vendite".
+Cosa fa il voicebot
+Risponde 24h:
+di notte, nei festivi e nelle ore di punta senza coda d'attesa.
+Capisce il parlato naturale:
+il cliente parla normalmente — senza imparare opzioni di menu.
+Risolve davvero:
+interroga ordini, conferma appuntamenti, registra ticket, prenota richiami.
+Trasferisce con contesto:
+quando serve una persona, l'operatore riceve già il riassunto di quanto detto.
+Si integra col centralino:
+la stessa base di conoscenza di WhatsApp — stessa risposta su ogni canale.
+Per chi dipende ancora dal telefono
+Clinica che conferma via telefono, provider con supporto telefonico, negozio con centralino ordini — tutto il volume ripetitivo che oggi occupa una persona tutto il giorno, il voicebot lo assorbe. E una chiamata risposta al primo squillo converte molto più della segreteria.
+---
+
+## WhatsApp + ChatBot na API Oficial — Mavi
+Source: https://mavix-ai.com.br/pt/solucoes/whatsapp-chatbot.html
+
+# WhatsApp + ChatBot (API oficial)
+
+Automatize o atendimento no WhatsApp com automações inteligentes e a segurança da
+API oficial do WhatsApp (Meta)
+. Um chatbot para WhatsApp que responde 24/7, com multi-atendente — e nada de soluções não oficiais que colocam o seu número em risco de bloqueio.
+O que ganha
+API oficial:
+conformidade, estabilidade e número protegido.
+Atendimento 24/7:
+o ChatBot responde fora do horário comercial.
+Multi-atendente:
+vários agentes no mesmo número, com fila e histórico unificados.
+Automações inteligentes:
+respostas rápidas, triagem e encaminhamento automático.
+Humanizado de verdade
+O ChatBot resolve o repetitivo e entrega o que precisa de gente a um atendente, com todo o contexto da conversa. O cliente nunca repete o que já disse.
+---
+
+## Agente de IA para Atendimento — Mavi
+Source: https://mavix-ai.com.br/pt/solucoes/agente-de-ia.html
+
+# Agente de IA para atendimento
+
+O Agente de IA da Mavi é um chatbot com inteligência artificial que atende os seus clientes em segundos, 24 horas por dia, entendendo a intenção de cada mensagem — sem scripts engessados. Resolve as demandas repetitivas e transfere para um humano apenas quando necessário, entregando todo o contexto da conversa.
+O que o Agente de IA faz
+Respostas em segundos:
+reduz o tempo de espera e mantém o cliente envolvido.
+Entende contexto e intenção:
+responde com base no que foi conversado, não em palavras-chave.
+Atende 24/7:
+inclusive fora do horário comercial, sem custo de hora extra.
+Transfere com histórico:
+quando um humano assume, recebe a conversa completa.
+Por que isso importa
+Empresas que usam o Agente de IA resolvem a maior parte das demandas sem intervenção humana, libertando a equipa para casos que realmente vendem. Menos fila, mais conversão e clientes satisfeitos.
+---
+
+## CRM integrado — Funil de vendas na Mavi
+Source: https://mavix-ai.com.br/pt/solucoes/crm-embarcado.html
+
+# CRM integrado: o teu funil inteiro na Mavi
+
+Esqueça a folha de cálculo e o CRM separado. O CRM integrado da Mavi transforma o seu funil de vendas em kanban: cada lead vira um card e cada etapa uma raia — Prospeção, Negociação e Fecho — com todo o histórico da conversa num só lugar.
+O que o CRM integrado entrega
+Kanban por etapas:
+arraste leads entre raias e veja o funil em tempo real.
+Histórico completo:
+toda a conversa e interação fica no card do lead.
+Follow-up automático:
+o Copilot retoma quem parou de responder.
+Relatórios de perdas:
+saiba por que cada negócio esfriou — preço, prazo, concorrente.
+Ligado ao Copilot
+O Copilot corre em cima do funil: se o lead some na Negociação, ele manda a retomada, marca como frio e cria tarefa de chamada. A tua equipa cuida de quem conversa; o Copilot cuida de quem parou.
+---
+
+## Plataforma Omnicanal — Mavi
+Source: https://mavix-ai.com.br/pt/solucoes/plataforma-omnichannel.html
+
+# Plataforma Omnicanal
+
+Centralizar todos os canais de atendimento num só lugar: WhatsApp, telefonia, SMS, redes sociais e e-mail — uma única plataforma, uma única fila e um único histórico. O cliente troca de canal sem precisar de se repetir, e a tua equipa vê tudo num só lugar.
+O que a Omnicanal resolve
+Fila única:
+distribui o atendimento entre os agentes, independentemente do canal.
+Histórico unificado:
+a conversa continua de onde parou, em qualquer canal.
+Visão completa do cliente:
+quem é, o que já comprou e o que já disse.
+Relatórios por canal:
+veja de onde vêm os contactos e onde estão os gargalos.
+Menos fricção, mais conversão
+Cliente que não se repete é cliente que compra mais rápido. Com a Omnicanal da Mavi, o atendimento fica fluido e a tua equipa produtiva.
+---
+
+## Integração com ERP | Mavi
+Source: https://mavix-ai.com.br/pt/solucoes/integracao-erp.html
+
+# Integração com ERP — o atendimento que enxerga o seu sistema
+
+Chatbot que só responde a FAQ é metade do trabalho. A parte que vale dinheiro é quando a IA
+consulta e atualiza o sistema de verdade
+: estado do pedido no ERP, horário livre na agenda da clínica, cadastro do cliente, fatura em aberto.
+O que a integração desbloqueia
+"Onde está o meu pedido?" respondido sozinho:
+a IA consulta o ERP e responde o estado real, na hora.
+Agendamento que grava na agenda:
+o o cliente marca no WhatsApp, cai direto no sistema da clínica.
+Cobrança com dados reais:
+segunda via e régua de cobrança lidos do financeiro — sem folha paralela.
+Cadastro sem redigitação:
+o que o cliente informa na conversa alimenta o cadastro.
+Sem trocar de sistema:
+integramos com o ERP/gestão que já usa — via API, webhook ou base de dados.
+Como funciona na prática
+Mapeamos as consultas e ações mais repetidas do teu atendimento, conectamos a Mavi ao sistema (API oficial, webhook ou integração direta) e a IA passa a operar em cima dos dados reais — com log de tudo o que leu e escreveu.
+---
+
+## Sistema para clínica: agenda cheia e menos faltas — Mavi
+Source: https://mavix-ai.com.br/pt/solucoes/sistemas-clinicas.html
+
+# Automação para clínicas — agenda cheia, menos no-show
+
+O problema da clínica quase nunca é falta de pacientes — é a agenda furada: quem marca e não vem, quem desmarca em cima da hora, quem some do retorno. A Mavi ataca os três com automação no WhatsApp,
+integrada ao sistema de gestão que a clínica já tem
+.
+O que corre automático
+Confirmação ativa D-2/D-1:
+paciente responde 1 para confirmar, 2 para remarcar — a agenda já sabe antes do dia.
+Remarcação no WhatsApp:
+paciente troca de horário sem ligar para a receção.
+Lista de espera:
+a vaga cancelada é oferecida automaticamente a quem estava à espera.
+Lembrete de retorno:
+paciente que precisa de voltar recebe o aviso na janela certa.
+Instruções de preparação:
+jejum, documento, convénio — tudo enviado na véspera.
+A receção deixa de ligar
+Em vez de 40 chamadas por dia a confirmar consultas, a receção olha para a agenda já confirmada — e só fala com quem realmente precisa. Clínicas que confirmam ativamente cortam o no-show pela metade e enchem a lista de espera.
+---
+
+## Telefonia VoIP e PABX virtual sem equipamento caro — Mavi
+Source: https://mavix-ai.com.br/pt/solucoes/telefonia-voip.html
+
+# Telefonia VoIP — a sua empresa com PABX de verdade, sem central física
+
+PABX virtual é a central telefónica que mora na nuvem: os ramais funcionam no telemóvel, no computador ou no telefone IP que já tem. Sem equipamento proprietário, sem fio puxado, sem contrato de manutenção de central.
+O que entra no pacote
+Ramais em qualquer lugar:
+atenda o ramal da empresa pela app, de casa ou da rua.
+Número fixo da empresa:
+portabilidade do seu número atual ou DDD novo em qualquer cidade.
+Gravação e relatórios:
+cada chamada registada — treino e disputas resolvidas com prova.
+URA inteligente + voicebot:
+fila com opções ou a IA que já entende o pedido — a escolha é sua.
+Custo previsível:
+mensalidade por ramal, sem surpresas na conta.
+VoIP + WhatsApp = central completa
+A Mavi junta as chamadas na mesma caixa de entrada das mensagens: o atendente vê o histórico do cliente — ligou ontem, mandou WhatsApp hoje — num só lugar. A telefonia deixa de ser um mundo separado do atendimento digital.
+---
+
+## Voicebot com IA: telefone que atende sozinho, 24h — Mavi
+Source: https://mavix-ai.com.br/pt/solucoes/voicebot.html
+
+# Voicebot com IA — o telefone que atende sozinho
+
+Cliente liga, a IA atende na primeira chamada, entende o pedido em linguagem natural e resolve: informa o estado, agenda, confirma dados ou encaminha para o humano certo
+já com o contexto da conversa
+. Nada de "digite 1 para vendas".
+O que o voicebot faz
+Atende 24h:
+madrugada, feriado e horário de pico sem fila de espera.
+Entende fala natural:
+o cliente fala normal — sem decorar opções de menu.
+Resolve de verdade:
+consulta pedidos, confirma consultas, regista protocolos, agenda retornos.
+Transfere com contexto:
+quando precisa de gente, o atendente já recebe o resumo do que foi dito.
+Integra com a central:
+a mesma base de conhecimento do WhatsApp — resposta igual em qualquer canal.
+Para quem ainda depende do telefone
+Clínica com confirmação por chamada, fornecedor com suporte por telefone, loja com central de pedidos — todo o volume repetitivo que hoje ocupa uma pessoa o dia inteiro, o voicebot absorve. E uma chamada atendida ao primeiro toque converte muito mais que caixa postal.
+---
+
+## WhatsApp + ChatBot sur l'API Officielle — Mavi
+Source: https://mavix-ai.com.br/fr/solucoes/whatsapp-chatbot.html
+
+# WhatsApp + ChatBot (API officielle)
+
+Automatisez le service WhatsApp avec des automatisations intelligentes et la sécurité de l'
+API officielle WhatsApp (Meta)
+. Un chatbot WhatsApp qui répond 24/7, multi-agents — et aucune solution non officielle qui met votre numéro en danger de blocage.
+Ce que vous gagnez
+API officielle :
+conformité, stabilité et numéro protégé.
+Service 24/7 :
+le ChatBot répond en dehors des heures ouvrées.
+Multi-agents :
+plusieurs agents sur le même numéro, avec file et historique unifiés.
+Automatisations intelligentes :
+réponses rapides, triage et routage automatique.
+Vraiment humanisé
+Le ChatBot gère le répétitif et transmet ce qui demande un humain à un agent, avec tout le contexte de la conversation. Le client ne répète jamais ce qu'il a déjà dit.
+---
+
+## Agent IA pour le Service Client — Mavi
+Source: https://mavix-ai.com.br/fr/solucoes/agente-de-ia.html
+
+# Agent IA pour le service client
+
+L'Agent IA de Mavi est un chatbot à intelligence artificielle qui sert vos clients en quelques secondes, 24 heures sur 24, en comprenant l'intention de chaque message — sans scripts rigides. Il résout les demandes répétitives et transfère à un humain uniquement si nécessaire, en livrant tout le contexte de la conversation.
+Ce que fait l'Agent IA
+Réponses en quelques secondes :
+réduit le temps d'attente et garde le client engagé.
+Comprend le contexte et l'intention :
+répond en fonction de ce qui a été dit, pas de mots-clés.
+Répond 24/7 :
+y compris en dehors des heures ouvrées, sans coût d'heures supplémentaires.
+Transfère avec l'historique :
+quand un humain reprend, il reçoit la conversation complète.
+Pourquoi c'est important
+Les entreprises qui utilisent l'Agent IA résolvent la plupart des demandes sans intervention humaine, libérant l'équipe pour les cas qui vendent vraiment. Moins de file d'attente, plus de conversion et des clients satisfaits.
+---
+
+## CRM intégré — Pipeline de ventes dans Mavi
+Source: https://mavix-ai.com.br/fr/solucoes/crm-embarcado.html
+
+# CRM intégré : tout votre pipeline dans Mavi
+
+Oubliez tableur et CRM séparé. Le CRM intégré de Mavi transforme votre pipeline de ventes en kanban : chaque lead devient une carte et chaque étape une colonne — Prospection, Négociation et Clôture — avec tout l'historique de la conversation au même endroit.
+Ce que le CRM intégré offre
+Kanban par étapes :
+glissez les leads entre les colonnes et voyez le pipeline en temps réel.
+Historique complet :
+chaque conversation et interaction reste sur la carte du lead.
+Follow-up automatique :
+le Copilot relance ceux qui ont cessé de répondre.
+Rapports de pertes :
+sachez pourquoi chaque affaire s'est refroidie — prix, délai, concurrent.
+Connecté au Copilot
+Le Copilot fonctionne sur le pipeline : si le lead disparaît en Négociation, il envoie la relance, le marque comme froid et crée une tâche d'appel. Votre équipe s'occupe de ceux qui parlent ; le Copilot de ceux qui se sont arrêtés.
+---
+
+## Plateforme Omnicanale — Mavi
+Source: https://mavix-ai.com.br/fr/solucoes/plataforma-omnichannel.html
+
+# Plateforme Omnicanale
+
+Centralisez tous les canaux de service en un seul endroit : WhatsApp, téléphonie, SMS, réseaux sociaux et e-mail — une seule plateforme, une seule file et un seul historique. Le client change de canal sans avoir à se répéter, et votre équipe voit tout au même endroit.
+Ce que l'Omnicanale résout
+File unique :
+distribue le service entre les agents, quel que soit le canal.
+Historique unifié :
+la conversation reprend là où elle s'était arrêtée, sur n'importe quel canal.
+Vue complète du client :
+qui il est, ce qu'il a acheté et ce qu'il a dit.
+Rapports par canal :
+voyez d'où viennent les contacts et où sont les goulets d'étranglement.
+Moins de friction, plus de conversion
+Un client qui ne se répète pas achète plus vite. Avec l'Omnicanale de Mavi, le service est fluide et votre équipe productive.
+---
+
+## Intégration ERP | Mavi
+Source: https://mavix-ai.com.br/fr/solucoes/integracao-erp.html
+
+# Intégration ERP — le service client qui voit votre système
+
+Un chatbot qui ne répond qu'à la FAQ ne fait que la moitié du travail. La partie qui vaut de l'argent, c'est quand l'IA
+interroge et met à jour le vrai système
+: statut de la commande dans l'ERP, créneau libre dans l'agenda de la clinique, fiche client, facture en attente.
+Ce que l'intégration débloque
+"Où est ma commande ?" répondu tout seul :
+l'IA interroge l'ERP et répond avec le vrai statut, aussitôt.
+Prise de rendez-vous qui écrit dans l'agenda :
+le client réserve sur WhatsApp, ça arrive directement dans le système de la clinique.
+Recouvrement avec données réelles :
+duplicatas et calendrier de recouvrement lus depuis la comptabilité — sans tableur parallèle.
+Fiches sans ressaisie :
+ce que le client indique dans la conversation alimente la fiche.
+Sans changer de système :
+nous intégrons l'ERP/gestion que vous utilisez déjà — via API, webhook ou base de données.
+Comment ça marche en pratique
+Nous cartographions les requêtes et actions les plus répétées de votre service, connectons Mavi au système (API officielle, webhook ou intégration directe) et l'IA opère sur les données réelles — avec un journal de tout ce qu'elle a lu et écrit.
+---
+
+## Système pour cliniques : agenda plein et moins d'absences — Mavi
+Source: https://mavix-ai.com.br/fr/solucoes/sistemas-clinicas.html
+
+# Automatisation pour cliniques — agenda plein, moins de no-show
+
+Le problème d'une clinique n'est presque jamais le manque de patients — c'est l'agenda troué : ceux qui réservent et ne viennent pas, qui annulent à la dernière minute, qui disparaissent des rappels. Mavi attaque les trois avec l'automatisation WhatsApp,
+intégrée au système de gestion que la clinique possède déjà
+.
+Ce qui tourne en automatique
+Confirmation active J-2/J-1 :
+le patient répond 1 pour confirmer, 2 pour reprogrammer — l'agenda le sait avant le jour J.
+Reprogrammation sur WhatsApp :
+le patient change de créneau sans appeler l'accueil.
+Liste d'attente :
+le créneau annulé est proposé automatiquement à qui attendait.
+Rappel de retour :
+le patient qui doit revenir reçoit l'avis à la bonne fenêtre.
+Instructions de préparation :
+jeûne, documents, mutuelle — tout envoyé la veille.
+L'accueil arrête d'appeler
+Au lieu de 40 appels par jour pour confirmer les rendez-vous, l'accueil regarde un agenda déjà confirmé — et ne parle qu'à ceux qui en ont vraiment besoin. Les cliniques qui confirment activement divisent les no-shows par deux et remplissent la liste d'attente.
+---
+
+## Téléphonie VoIP et PBX virtuel sans matériel coûteux — Mavi
+Source: https://mavix-ai.com.br/fr/solucoes/telefonia-voip.html
+
+# Téléphonie VoIP — votre entreprise avec un vrai PBX, sans centrale physique
+
+Le PBX virtuel est le standard téléphonique qui vit dans le cloud : les extensions fonctionnent sur mobile, ordinateur ou le téléphone IP que vous avez déjà. Pas de matériel propriétaire, pas de nouveau câblage, pas de contrat de maintenance du standard.
+Ce que comprend le forfait
+Extensions partout :
+répondez à l'extension de l'entreprise depuis l'app, de chez vous ou dehors.
+Numéro fixe de l'entreprise :
+portage de votre numéro actuel ou nouvel indicatif dans n'importe quelle ville.
+Enregistrement et rapports :
+chaque appel enregistré — formation et litiges résolus avec des preuves.
+SVI intelligent + voicebot :
+file avec options ou IA qui comprend déjà la demande — à vous de choisir.
+Coût prévisible :
+abonnement par extension, pas de surprise de facture.
+VoIP + WhatsApp = standard complet
+Mavi regroupe les appels dans la même boîte de réception que les messages : l'agent voit l'historique du client — a appelé hier, a écrit sur WhatsApp aujourd'hui — au même endroit. La téléphonie cesse d'être un monde à part du service digital.
+---
+
+## Voicebot IA : un téléphone qui répond tout seul, 24h — Mavi
+Source: https://mavix-ai.com.br/fr/solucoes/voicebot.html
+
+# Voicebot IA — le téléphone qui répond tout seul
+
+Le client appelle, l'IA décroche à la première sonnerie, comprend la demande en langage naturel et résout : donne le statut, réserve, confirme les données ou transmet au bon humain
+déjà avec le contexte de la conversation
+. Fini le « tapez 1 pour les ventes ».
+Ce que fait le voicebot
+Répond 24h/24 :
+nuit, jours fériés et heures de pointe sans file d'attente.
+Comprend la parole naturelle :
+le client parle normalement — sans mémoriser des options de menu.
+Résout vraiment :
+interroge les commandes, confirme les rendez-vous, enregistre les tickets, programme les rappels.
+Transfère avec le contexte :
+quand il faut un humain, l'agent reçoit déjà le résumé de ce qui a été dit.
+S'intègre au standard :
+la même base de connaissances que WhatsApp — même réponse sur tous les canaux.
+Pour ceux qui dépendent encore du téléphone
+Clinique qui confirme par téléphone, fournisseur avec support téléphonique, magasin avec standard de commandes — tout le volume répétitif qui occupe aujourd'hui une personne toute la journée, le voicebot l'absorbe. Et un appel décroché à la première sonnerie convertit bien plus qu'une messagerie vocale.
+
