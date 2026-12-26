@@ -71,6 +71,9 @@
 - [Reforma tributaria aplazada a marzo: qué cambia para clínicas, salones y servicios](https://noticias.voipsimples.com.br/es/artigos/reforma-tributaria-servicos.html): IBS y CBS empiezan el 1 de marzo de 2027. Qué cambia para clínicas, salones y servicios — alícuotas, reductores y precios.
 
 ## URLs
+- Artigos (índice): https://noticias.voipsimples.com.br/artigos/
+- Articles (index): https://noticias.voipsimples.com.br/en/artigos/
+- Artículos (índice): https://noticias.voipsimples.com.br/es/artigos/
 - Home: https://noticias.voipsimples.com.br/
 - Sobre: https://noticias.voipsimples.com.br/sobre.html
 - Contato: https://noticias.voipsimples.com.br/contato.html

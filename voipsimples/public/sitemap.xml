@@ -548,4 +548,28 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/reforma-tributaria-empresas-tech.html"/>
     <lastmod>2026-12-24</lastmod>
   </url>
+  <url>
+    <loc>https://noticias.voipsimples.com.br/artigos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://noticias.voipsimples.com.br/en/artigos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://noticias.voipsimples.com.br/es/artigos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://noticias.voipsimples.com.br/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://noticias.voipsimples.com.br/en/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://noticias.voipsimples.com.br/es/artigos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://noticias.voipsimples.com.br/artigos/"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
 </urlset>
