@@ -56597,3 +56597,1333 @@ Tres variables deciden el costo y la complejidad: el objetivo principal (ventas,
  Rechazar
  Aceptar
 
+
+---
+
+## WhatsApp Chatbot on the Official API — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/en/solucoes/whatsapp-chatbot.html
+
+# WhatsApp chatbot on the official API
+
+Automate your company's customer service on WhatsApp with an intelligent chatbot running on the 
+official Meta API
+. Instant replies 24/7, multiple agents on the same number and zero risk of being banned for using unofficial tools.
+
+What you get
+
+Official WhatsApp API:
+ full compliance with Meta's rules — your number protected.
+
+24/7 service:
+ the chatbot replies outside business hours, on weekends and holidays.
+
+Multi-agent:
+ several operators on the same number, with a smart queue and unified history.
+
+Automatic triage:
+ the bot qualifies the customer and transfers to the right human, with full context.
+
+CRM integration:
+ every conversation becomes a card in the sales funnel, with automatic follow-up.
+
+Why the official API matters
+
+Unofficial solutions (QR code, browser extensions) violate WhatsApp's terms and put your number at risk of being banned. With the official API you get stability, approved message templates and the ability to scale to thousands of conversations per day.
+
+How implementation works
+
+We handle the whole process: activating the number on the API, configuring the chatbot with your business flows and training the team. In a few days your operation is already answering on autopilot.
+
+See an automation in action
+
+Real-flow example — appointment confirmation with automatic rescheduling, without anyone on the team typing a line:
+
+CS
+
+Health+ Clinic
+
+WhatsApp Business · online
+
+simulation
+
+→ rescheduling registered and reception notified automatically
+
+I want to see this automation working →
+
+Automate your WhatsApp 
+with no risk of ban
+.
+
+I want a WhatsApp chatbot
+
+---
+
+## Custom AI Agents for Businesses — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/en/solucoes/agentes-de-ia.html
+
+# Custom AI agents for your business
+
+We build 
+artificial intelligence agents
+ trained on your company's data, processes and language — not a generic bot, but an AI that understands your business and acts as part of the team.
+
+What an AI agent can do
+
+Customer service:
+ answers questions, solves problems and escalates to humans when needed.
+
+Lead qualification:
+ chats, qualifies and books meetings straight into the sales reps' calendar.
+
+Process automation:
+ executes operational tasks integrated with your systems.
+
+Knowledge base:
+ answers based on your documents, manuals and service history.
+
+AI with your business context
+
+The difference is in the training: we feed the agent your catalogs, policies, FAQs and real cases from your operation. The result is service that sounds natural and gets it right — instead of generic answers that drive customers away.
+
+Security and control
+
+You define the agent's limits: what it can answer, when it must escalate to a human and which actions it can perform. Full conversation monitoring and LGPD compliance.
+
+Put a 
+real AI
+ to work in your operation.
+
+I want an AI agent
+
+---
+
+## Integration with Any ERP | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/en/solucoes/integracao-erp.html
+
+# Integration with any ERP
+
+Is your team still typing the same data into two systems? We 
+integrate any ERP
+ — via API, database or interface automation — so information flows by itself between your operation's systems.
+
+What we automate
+
+Orders:
+ sales enter the ERP automatically, from any channel.
+
+Inventory:
+ real-time sync between store, warehouse and e-commerce.
+
+Finance:
+ accounts payable/receivable, payment slips and reconciliation automated.
+
+Invoices:
+ NF-e issuance and recording integrated into the sales flow.
+
+Customers:
+ single customer record synced across ERP, CRM and customer service.
+
+Works with what you already use
+
+Whether your ERP has a modern API, an accessible database or only exports spreadsheets — we find the technical path to integrate. TOTVS, SAP, Omie, Bling, legacy and custom systems: we've connected it all.
+
+No more rework
+
+Each integration eliminates duplicate typing, reduces human errors and frees hours of your team every week. ROI shows up in the first month.
+
+Connect your ERP to the rest of the operation — 
+without rework
+.
+
+I want to integrate my ERP
+
+---
+
+## Automation and Integration for Clinics | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/en/solucoes/sistemas-clinicas.html
+
+# Automation for clinics and medical offices
+
+We connect and automate 
+any clinic management system
+ — scheduling, appointment confirmation, patient records and reception in a single flow, with no front-desk rework.
+
+What we automate in clinics
+
+WhatsApp scheduling:
+ the patient books and reschedules without having to call.
+
+Automatic confirmation:
+ WhatsApp/SMS reminders that slash no-shows.
+
+AI reception:
+ an 
+AI agent
+ that answers questions and organizes the queue.
+
+Integration with the clinic's system:
+ schedule, patient records and billing in sync.
+
+Post-visit:
+ follow-ups, exams and satisfaction surveys on autopilot.
+
+Works with your current system
+
+No need to switch software. We integrate with the management system the clinic already uses — via API, database or interface automation — and add the service and automation layer on top.
+
+Fewer no-shows, fuller schedule
+
+Clinics that automate confirmation and rescheduling drastically cut no-shows and fill empty slots with a smart waiting list. The front desk stops being a bottleneck and becomes strategy.
+
+Automate your clinic's patient service 
+without switching systems
+.
+
+I want to automate my clinic
+
+---
+
+## VoIP Telephony, Toll-Free and Virtual PBX — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/en/solucoes/telefonia-voip.html
+
+# VoIP telephony, toll-free and virtual PBX
+
+Business telephony 
+100% in the cloud
+: no cards, no physical exchange, no wires. Your agents make and receive calls from anywhere — the office, home or on the go.
+
+What we offer
+
+Toll-free number:
+ a free channel for customers to call, with the professionalism your brand deserves.
+
+Virtual PBX:
+ extensions, queues, call recording and IVR — all in software, no hardware.
+
+Auto-dialer:
+ outbound campaigns that dial by themselves and connect only when someone answers.
+
+Local numbers:
+ area codes from any region of Brazil to bring your company closer to the customer.
+
+Integrated into your operation
+
+Telephony talks to the rest of your stack: every call becomes a CRM record, with recording and history. And it can be answered by our 
+voicebot
+ before reaching a human.
+
+Cost reduction
+
+VoIP eliminates traditional lines, equipment and long carrier contracts. You pay per use and scale as the operation grows.
+
+Modernize your telephony 
+without buying hardware
+.
+
+I want VoIP telephony
+
+---
+
+## Voicebot with Human-Like Voice | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/en/solucoes/voicebot.html
+
+# Voicebot with a human-like voice
+
+A 
+robot that answers the phone with a natural voice
+, understands what the customer says and resolves the request — no endless "press 1" menus. The voicebot uses real AI to converse, qualify and act.
+
+What the voicebot does
+
+Inbound answering:
+ answers calls 24/7, with no waiting queue.
+
+Qualification:
+ identifies the customer's need before transferring.
+
+Scheduling:
+ books, confirms and reschedules slots integrated with your calendar.
+
+Outbound calls:
+ appointment confirmations, friendly collection calls and satisfaction surveys.
+
+Smart handoff:
+ hands off to a human agent with a summary of the conversation.
+
+Human-like voice, not robotic
+
+We use neural voice synthesis with natural intonation. The customer talks normally — and the AI understands accent variations, slang and off-script answers.
+
+Where it fits
+
+Clinics, real estate, call centers, finance companies and any operation that receives many repetitive calls. The voicebot absorbs the volume and your team focuses on the cases that truly need people.
+
+Cut queues and costs with 
+AI voice answering
+.
+
+I want a voicebot
+
+---
+
+## Chatbot para WhatsApp en la API Oficial — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/es/solucoes/whatsapp-chatbot.html
+
+# Chatbot para WhatsApp en la API oficial
+
+Automatice la atención de su empresa en WhatsApp con un chatbot inteligente funcionando en la 
+API oficial de Meta
+. Respuestas instantáneas 24/7, múltiples agentes en el mismo número y cero riesgo de bloqueo por usar herramientas no oficiales.
+
+Lo que gana
+
+API oficial de WhatsApp:
+ conformidad total con las reglas de Meta — su número protegido.
+
+Atención 24/7:
+ el chatbot responde fuera del horario comercial, fines de semana y feriados.
+
+Multiagente:
+ varios operadores en el mismo número, con cola inteligente e historial unificado.
+
+Triaje automático:
+ el bot califica al cliente y lo transfiere al humano correcto, con todo el contexto.
+
+Integración con CRM:
+ cada conversación se convierte en una tarjeta en el embudo de ventas, con seguimiento automático.
+
+Por qué la API oficial marca la diferencia
+
+Las soluciones no oficiales (código QR, extensiones de navegador) violan los términos de WhatsApp y ponen su número en riesgo de bloqueo. Con la API oficial tiene estabilidad, plantillas de mensaje aprobadas y la posibilidad de escalar a miles de atenciones por día.
+
+Cómo funciona la implementación
+
+Nos ocupamos de todo el proceso: activación del número en la API, configuración del chatbot con los flujos de su negocio y capacitación del equipo. En pocos días su operación ya está atendiendo en automático.
+
+Vea una automatización en acción
+
+Ejemplo de flujo real — confirmación de cita con reprogramación automática, sin que nadie del equipo escriba una línea:
+
+CS
+
+Clínica Salud+
+
+WhatsApp Business · en línea
+
+simulación
+
+→ reprogramación registrada y recepción avisada automáticamente
+
+Quiero ver esta automatización funcionando →
+
+Automatice su WhatsApp 
+sin riesgo de bloqueo
+.
+
+Quiero un chatbot en WhatsApp
+
+---
+
+## Agentes de IA Personalizados para Empresas — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/es/solucoes/agentes-de-ia.html
+
+# Agentes de IA personalizados para su negocio
+
+Desarrollamos 
+agentes de inteligencia artificial
+ entrenados con los datos, procesos y el lenguaje de su empresa — no un bot genérico, sino una IA que entiende su negocio y actúa como parte del equipo.
+
+Lo que un agente de IA puede hacer
+
+Atención al cliente:
+ responde dudas, resuelve problemas y escala a humanos cuando es necesario.
+
+Calificación de leads:
+ conversa, califica y agenda reuniones directo en la agenda de los vendedores.
+
+Automatización de procesos:
+ ejecuta tareas operativas integrado a sus sistemas.
+
+Base de conocimiento:
+ responde con base en sus documentos, manuales e historial de atención.
+
+IA con el contexto de su negocio
+
+El diferencial está en el entrenamiento: alimentamos al agente con catálogos, políticas, FAQs y casos reales de su operación. El resultado es una atención que suena natural y acierta — en vez de respuestas genéricas que alejan clientes.
+
+Seguridad y control
+
+Usted define los límites del agente: qué puede responder, cuándo debe escalar a un humano y qué acciones puede ejecutar. Monitoreo completo de las conversaciones y conformidad con la LGPD.
+
+Ponga una 
+IA de verdad
+ a trabajar en su operación.
+
+Quiero un agente de IA
+
+---
+
+## Integración con Cualquier ERP | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/es/solucoes/integracao-erp.html
+
+# Integración con cualquier ERP
+
+¿Su equipo todavía escribe el mismo dato en dos sistemas? Nosotros 
+integramos cualquier ERP
+ — por API, base de datos o automatización de interfaz — para que la información fluya sola entre los sistemas de su operación.
+
+Lo que automatizamos
+
+Pedidos:
+ las ventas entran en el ERP automáticamente, de cualquier canal.
+
+Inventario:
+ sincronización en tiempo real entre tienda, depósito y e-commerce.
+
+Finanzas:
+ cuentas por pagar/cobrar, boletos y conciliación automatizados.
+
+Facturas:
+ emisión y registro de NF-e integradas al flujo de venta.
+
+Clientes:
+ registro único sincronizado entre ERP, CRM y atención.
+
+Funciona con lo que ya usa
+
+No importa si su ERP tiene API moderna, base de datos accesible o solo exporta planillas — encontramos el camino técnico para integrar. TOTVS, SAP, Omie, Bling, sistemas legados y a medida: ya conectamos de todo.
+
+Fin del retrabajo
+
+Cada integración elimina digitación duplicada, reduce errores humanos y libera horas de su equipo cada semana. El ROI aparece ya en el primer mes.
+
+Conecte su ERP al resto de la operación — 
+sin retrabajo
+.
+
+Quiero integrar mi ERP
+
+---
+
+## Automatización e Integración para Clínicas | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/es/solucoes/sistemas-clinicas.html
+
+# Automatización para clínicas y consultorios
+
+Conectamos y automatizamos 
+cualquier sistema de gestión de clínicas
+ — agendamiento, confirmación de citas, historia clínica y atención en un solo flujo, sin retrabajo de recepción.
+
+Lo que automatizamos en clínicas
+
+Agendamiento por WhatsApp:
+ el paciente agenda y reprograma sin necesidad de llamar.
+
+Confirmación automática:
+ recordatorios por WhatsApp/SMS que reducen el no-show.
+
+Recepción con IA:
+ un 
+agente de IA
+ que responde dudas y organiza la cola.
+
+Integración con el sistema de la clínica:
+ agenda, historia clínica y finanzas sincronizados.
+
+Post-consulta:
+ retornos, exámenes y encuestas de satisfacción en automático.
+
+Funciona con su sistema actual
+
+No hace falta cambiar de software. Integramos con el sistema de gestión que la clínica ya usa — por API, base de datos o automatización de interfaz — y agregamos la capa de atención y automatización encima.
+
+Menos faltas, más agenda llena
+
+Las clínicas que automatizan confirmación y reprogramación reducen drásticamente las faltas y ocupan los horarios vacíos con lista de espera inteligente. La recepción deja de ser cuello de botella y se vuelve estrategia.
+
+Automatice la atención de su clínica 
+sin cambiar de sistema
+.
+
+Quiero automatizar mi clínica
+
+---
+
+## Telefonía VoIP, 0800 y PBX Virtual — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/es/solucoes/telefonia-voip.html
+
+# Telefonía VoIP, 0800 y PBX virtual
+
+Telefonía empresarial 
+100% en la nube
+: sin placas, sin central física, sin cables. Sus agentes llaman y reciben llamadas desde cualquier lugar — de la oficina, de casa o de la calle.
+
+Lo que ofrecemos
+
+Número 0800:
+ canal gratuito para que el cliente llame, con el profesionalismo que su marca merece.
+
+PBX virtual:
+ extensiones, colas, grabación de llamadas e IVR — todo en software, sin hardware.
+
+Marcador automático:
+ campañas activas que llaman solas y conectan solo cuando alguien atiende.
+
+Números locales:
+ códigos de área de cualquier región de Brasil para acercar su empresa al cliente.
+
+Integrado a su operación
+
+La telefonía conversa con el resto de su stack: cada llamada se vuelve registro en el CRM, con grabación e historial. Y puede ser atendida por nuestro 
+voicebot
+ antes de llegar a un humano.
+
+Reducción de costos
+
+VoIP elimina líneas tradicionales, equipos y contratos largos de operadora. Usted paga por uso y escala conforme la operación crece.
+
+Modernice su telefonía 
+sin comprar hardware
+.
+
+Quiero telefonía VoIP
+
+---
+
+## Voicebot con Voz Humanizada | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/es/solucoes/voicebot.html
+
+# Voicebot con voz humanizada
+
+Un 
+robot que atiende el teléfono con voz natural
+, entiende lo que el cliente dice y resuelve la demanda — sin menús interminables de "marque 1". El voicebot usa IA de verdad para conversar, calificar y actuar.
+
+Lo que hace el voicebot
+
+Atención receptiva:
+ atiende llamadas 24/7, sin cola de espera.
+
+Calificación:
+ identifica la necesidad del cliente antes de transferir.
+
+Agendamientos:
+ agenda, confirma y reprograma horarios integrado a su agenda.
+
+Llamadas activas:
+ confirmación de citas, cobranza amigable y encuestas de satisfacción.
+
+Traspaso inteligente:
+ pasa a un agente humano con el resumen de la conversación.
+
+Voz humanizada, no robótica
+
+Usamos síntesis de voz neural con entonación natural. El cliente conversa normalmente — y la IA entiende variaciones de acento, jergas y respuestas fuera del guion.
+
+Dónde encaja
+
+Clínicas, inmobiliarias, call centers, financieras y cualquier operación que recibe muchas llamadas repetitivas. El voicebot absorbe el volumen y su equipo se enfoca en los casos que realmente necesitan gente.
+
+Reduzca colas y costos con 
+atención por voz con IA
+.
+
+Quiero un voicebot
+
+---
+
+## Chatbot per WhatsApp sull'API Ufficiale — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/it/solucoes/whatsapp-chatbot.html
+
+# Chatbot per WhatsApp sull'API ufficiale
+
+Automatizzi l'assistenza della sua azienda su WhatsApp con un chatbot intelligente che gira sull' 
+API ufficiale di Meta
+. Risposte istantanee 24/7, più operatori sullo stesso numero e zero rischio di blocco per l'uso di strumenti non ufficiali.
+
+Cosa ci guadagna
+
+API ufficiale di WhatsApp:
+ conformità totale con le regole di Meta — il suo numero protetto.
+
+Assistenza 24/7:
+ il chatbot risponde fuori dall'orario di lavoro, nei weekend e nei giorni festivi.
+
+Multi-operatore:
+ più operatori sullo stesso numero, con coda intelligente e cronologia unificata.
+
+Smistamento automatico:
+ il bot qualifica il cliente e lo trasferisce all'umano giusto, con tutto il contesto.
+
+Integrazione con il CRM:
+ ogni conversazione diventa una card nel funnel di vendita, con follow-up automatico.
+
+Perché l'API ufficiale fa la differenza
+
+Le soluzioni non ufficiali (QR code, estensioni del browser) violano i termini di WhatsApp e mettono il suo numero a rischio di blocco. Con l'API ufficiale ha stabilità, template di messaggio approvati e la possibilità di scalare a migliaia di conversazioni al giorno.
+
+Come funziona l'implementazione
+
+Ci occupiamo di tutto il processo: attivazione del numero sull'API, configurazione del chatbot con i flussi della sua azienda e formazione del team. In pochi giorni la sua operazione risponde già in automatico.
+
+Veda un'automazione in azione
+
+Esempio di flusso reale — conferma di appuntamento con riprogrammazione automatica, senza che nessuno del team scriva una riga:
+
+CS
+
+Clinica Salute+
+
+WhatsApp Business · online
+
+simulazione
+
+→ riprogrammazione registrata e reception avvisata automaticamente
+
+Voglio vedere questa automazione funzionare →
+
+Automatizzi il suo WhatsApp 
+senza rischio di blocco
+.
+
+Voglio un chatbot su WhatsApp
+
+---
+
+## Agenti di IA Personalizzati per Aziende — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/it/solucoes/agentes-de-ia.html
+
+# Agenti di IA personalizzati per la sua azienda
+
+Sviluppiamo 
+agenti di intelligenza artificiale
+ addestrati con i dati, i processi e il linguaggio della sua azienda — non un bot generico, ma un'IA che capisce il suo business e agisce come parte del team.
+
+Cosa può fare un agente di IA
+
+Assistenza clienti:
+ risponde ai dubbi, risolve problemi e passa agli umani quando necessario.
+
+Qualificazione dei lead:
+ conversa, qualifica e fissa riunioni direttamente nell'agenda dei venditori.
+
+Automazione dei processi:
+ esegue attività operative integrato nei suoi sistemi.
+
+Base di conoscenza:
+ risponde sulla base dei suoi documenti, manuali e cronologia di assistenza.
+
+IA con il contesto della sua azienda
+
+Il differenziale è nell'addestramento: alimentiamo l'agente con cataloghi, policy, FAQ e casi reali della sua operazione. Il risultato è un'assistenza che suona naturale e azzecca — invece di risposte generiche che allontanano i clienti.
+
+Sicurezza e controllo
+
+Lei definisce i limiti dell'agente: cosa può rispondere, quando deve passare a un umano e quali azioni può eseguire. Monitoraggio completo delle conversazioni e conformità con la LGPD.
+
+Metta un' 
+vera IA
+ a lavorare nella sua operazione.
+
+Voglio un agente di IA
+
+---
+
+## Integrazione con Qualsiasi ERP | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/it/solucoes/integracao-erp.html
+
+# Integrazione con qualsiasi ERP
+
+Il suo team digita ancora lo stesso dato in due sistemi? Noi 
+integriamo qualsiasi ERP
+ — tramite API, database o automazione di interfaccia — affinché le informazioni fluiscano da sole tra i sistemi della sua operazione.
+
+Cosa automatizziamo
+
+Ordini:
+ le vendite entrano nell'ERP automaticamente, da qualsiasi canale.
+
+Magazzino:
+ sincronizzazione in tempo reale tra negozio, magazzino ed e-commerce.
+
+Contabilità:
+ conti da pagare/ricevere, bollette e riconciliazione automatizzati.
+
+Fatture:
+ emissione e registrazione di NF-e integrate nel flusso di vendita.
+
+Clienti:
+ anagrafica unica sincronizzata tra ERP, CRM e assistenza.
+
+Funziona con quello che già usa
+
+Non importa se il suo ERP ha un'API moderna, un database accessibile o esporta solo fogli di calcolo — troviamo il percorso tecnico per integrare. TOTVS, SAP, Omie, Bling, sistemi legacy e su misura: abbiamo già connesso di tutto.
+
+Fine del rilavoro
+
+Ogni integrazione elimina digitazione duplicata, riduce gli errori umani e libera ore del suo team ogni settimana. Il ROI appare già nel primo mese.
+
+Colleghi il suo ERP al resto dell'operazione — 
+senza rilavoro
+.
+
+Voglio integrare il mio ERP
+
+---
+
+## Automazione e Integrazione per Cliniche | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/it/solucoes/sistemas-clinicas.html
+
+# Automazione per cliniche e ambulatori
+
+Connettiamo e automatizziamo 
+qualsiasi sistema di gestione per cliniche
+ — appuntamenti, conferma delle visite, cartella clinica e assistenza in un unico flusso, senza rilavoro della reception.
+
+Cosa automatizziamo nelle cliniche
+
+Appuntamenti via WhatsApp:
+ il paziente prenota e riprogramma senza dover chiamare.
+
+Conferma automatica:
+ promemoria via WhatsApp/SMS che abbattono il no-show.
+
+Reception con IA:
+ un 
+agente di IA
+ che risponde ai dubbi e organizza la coda.
+
+Integrazione con il sistema della clinica:
+ agenda, cartella clinica e contabilità sincronizzati.
+
+Post-visita:
+ controlli, esami e sondaggi di soddisfazione in automatico.
+
+Funziona con il suo sistema attuale
+
+Non serve cambiare software. Integriamo con il sistema di gestione che la clinica già usa — tramite API, database o automazione di interfaccia — e aggiungiamo sopra il livello di assistenza e automazione.
+
+Meno assenze, più agenda piena
+
+Le cliniche che automatizzano conferma e riprogrammazione riducono drasticamente le assenze e occupano gli orari liberi con lista d'attesa intelligente. La reception smette di essere collo di bottiglia e diventa strategia.
+
+Automatizzi l'assistenza della sua clinica 
+senza cambiare sistema
+.
+
+Voglio automatizzare la mia clinica
+
+---
+
+## Telefonia VoIP, Numero Verde e PBX Virtuale — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/it/solucoes/telefonia-voip.html
+
+# Telefonia VoIP, numero verde e PBX virtuale
+
+Telefonia aziendale 
+100% in cloud
+: senza schede, senza centrale fisica, senza fili. I suoi operatori chiamano e ricevono da ovunque — dall'ufficio, da casa o per strada.
+
+Cosa offriamo
+
+Numero verde:
+ canale gratuito per il cliente per chiamare, con la professionalità che il suo marchio merita.
+
+PBX virtuale:
+ interni, code, registrazione delle chiamate e IVR — tutto in software, senza hardware.
+
+Dialer automatico:
+ campagne attive che chiamano da sole e connettono solo quando qualcuno risponde.
+
+Numeri locali:
+ prefissi di qualsiasi regione del Brasile per avvicinare la sua azienda al cliente.
+
+Integrato nella sua operazione
+
+La telefonia dialoga con il resto del suo stack: ogni chiamata diventa un record nel CRM, con registrazione e cronologia. E può rispondere il nostro 
+voicebot
+ prima di arrivare a un umano.
+
+Riduzione dei costi
+
+Il VoIP elimina linee tradizionali, apparecchiature e contratti lunghi di operatore. Paga per l'uso e scala man mano che l'operazione cresce.
+
+Modernizzi la sua telefonia 
+senza comprare hardware
+.
+
+Voglio la telefonia VoIP
+
+---
+
+## Voicebot con Voce Umanizzata | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/it/solucoes/voicebot.html
+
+# Voicebot con voce umanizzata
+
+Un 
+robot che risponde al telefono con voce naturale
+, capisce ciò che il cliente dice e risolve la richiesta — senza menu infiniti di "premi 1". Il voicebot usa IA vera per conversare, qualificare e agire.
+
+Cosa fa il voicebot
+
+Risposta inbound:
+ risponde alle chiamate 24/7, senza coda d'attesa.
+
+Qualificazione:
+ identifica il bisogno del cliente prima di trasferire.
+
+Appuntamenti:
+ fissa, conferma e riprogramma orari integrato nella sua agenda.
+
+Chiamate attive:
+ conferma di appuntamenti, solleciti amichevoli e sondaggi di soddisfazione.
+
+Passaggio intelligente:
+ passa a un operatore umano con il riepilogo della conversazione.
+
+Voce umanizzata, non robotica
+
+Usiamo sintesi vocale neurale con intonazione naturale. Il cliente conversa normalmente — e l'IA capisce variazioni di accento, gergo e risposte fuori copione.
+
+Dove si inserisce
+
+Cliniche, agenzie immobiliari, call center, finanziarie e qualsiasi operazione che riceve molte chiamate ripetitive. Il voicebot assorbe il volume e il suo team si concentra sui casi che hanno davvero bisogno di persone.
+
+Riduca code e costi con 
+assistenza vocale con IA
+.
+
+Voglio un voicebot
+
+---
+
+## Chatbot para WhatsApp na API Oficial — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/pt/solucoes/whatsapp-chatbot.html
+
+# Chatbot para WhatsApp na API oficial
+
+Automatize o atendimento da sua empresa no WhatsApp com um chatbot inteligente na 
+API oficial da Meta
+. Respostas instantâneas 24/7, múltiplos atendentes no mesmo número e zero risco de bloqueio por uso de ferramentas não oficiais.
+
+O que ganha
+
+API oficial do WhatsApp:
+ conformidade total com as regras da Meta — o seu número protegido.
+
+Atendimento 24/7:
+ o chatbot responde fora do horário comercial, fins de semana e feriados.
+
+Multi-atendente:
+ vários operadores no mesmo número, com fila inteligente e histórico unificado.
+
+Triagem automática:
+ o bot qualifica o cliente e transfere para o humano certo, com todo o contexto.
+
+Integração com CRM:
+ cada conversa vira um card no funil de vendas, com follow-up automático.
+
+Por que a API oficial faz diferença
+
+Soluções não oficiais (código QR, extensões de navegador) violam os termos do WhatsApp e colocam o seu número em risco de banimento. Com a API oficial tem estabilidade, templates de mensagem aprovados e a possibilidade de escalar para milhares de atendimentos por dia.
+
+Como funciona a implantação
+
+Tratamos de todo o processo: ativação do número na API, configuração do chatbot com os fluxos do seu negócio e formação da equipa. Em poucos dias a sua operação já está a atender no automático.
+
+Veja uma automação em ação
+
+Exemplo de fluxo real — confirmação de consulta com remarcação automática, sem ninguém da equipa digitar uma linha:
+
+CS
+
+Clínica Saúde+
+
+WhatsApp Business · online
+
+simulação
+
+→ remarcação registada e receção avisada automaticamente
+
+Quero ver esta automação funcionando →
+
+Automatize o seu WhatsApp 
+sem risco de bloqueio
+.
+
+Quero um chatbot no WhatsApp
+
+---
+
+## Agentes de IA Personalizados para Empresas — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/pt/solucoes/agentes-de-ia.html
+
+# Agentes de IA personalizados para o seu negócio
+
+Desenvolvemos 
+agentes de inteligência artificial
+ treinados com os dados, processos e a linguagem da sua empresa — não um bot genérico, mas uma IA que entende o seu negócio e age como parte da equipa.
+
+O que um agente de IA pode fazer
+
+Atendimento ao cliente:
+ responde dúvidas, resolve problemas e escala para humanos quando necessário.
+
+Qualificação de leads:
+ conversa, qualifica e agenda reuniões direto na agenda dos vendedores.
+
+Automatização de processos:
+ executa tarefas operacionais integrado nos seus sistemas.
+
+Base de conhecimento:
+ responde com base nos seus documentos, manuais e histórico de atendimento.
+
+IA com o contexto do seu negócio
+
+O diferencial está na formação: alimentamos o agente com catálogos, políticas, FAQs e casos reais da sua operação. O resultado é um atendimento que soa natural e acerta — em vez de respostas genéricas que afastam clientes.
+
+Segurança e controlo
+
+Você define os limites do agente: o que ele pode responder, quando deve escalar para um humano e quais ações pode executar. Monitorização completa das conversas e conformidade com a LGPD.
+
+Coloque uma 
+IA de verdade
+ para trabalhar na sua operação.
+
+Quero um agente de IA
+
+---
+
+## Integração com Qualquer ERP | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/pt/solucoes/integracao-erp.html
+
+# Integração com qualquer ERP
+
+A sua equipa ainda digita o mesmo dado em dois sistemas? Nós 
+integramos qualquer ERP
+ — por API, base de dados ou automatização de interface — para que a informação flua sozinha entre os sistemas da sua operação.
+
+O que automatizamos
+
+Pedidos:
+ vendas entram no ERP automaticamente, vindas de qualquer canal.
+
+Stock:
+ sincronização em tempo real entre loja, depósito e e-commerce.
+
+Financeiro:
+ contas a pagar/receber, boletos e conciliação automatizados.
+
+Notas fiscais:
+ emissão e registo de NF-e integradas no fluxo de venda.
+
+Clientes:
+ registo único sincronizado entre ERP, CRM e atendimento.
+
+Funciona com o que já usa
+
+Não importa se o seu ERP tem API moderna, base de dados acessível ou só exporta folhas de cálculo — encontramos o caminho técnico para integrar. TOTVS, SAP, Omie, Bling, sistemas legados e à medida: já conectámos de tudo.
+
+Fim do retrabalho
+
+Cada integração elimina digitação duplicada, reduz erros humanos e liberta horas da sua equipa toda a semana. O ROI aparece já no primeiro mês.
+
+Conecte o seu ERP ao resto da operação — 
+sem retrabalho
+.
+
+Quero integrar o meu ERP
+
+---
+
+## Automatização e Integração para Clínicas | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/pt/solucoes/sistemas-clinicas.html
+
+# Automatização para clínicas e consultórios
+
+Conectamos e automatizamos 
+qualquer sistema de gestão de clínicas
+ — agendamento, confirmação de consultas, prontuário e atendimento num só fluxo, sem retrabalho da receção.
+
+O que automatizamos em clínicas
+
+Agendamento por WhatsApp:
+ o paciente marca e remarca sem precisar de ligar.
+
+Confirmação automática:
+ lembretes por WhatsApp/SMS que derrubam o no-show.
+
+Receção com IA:
+ um 
+agente de IA
+ que responde dúvidas e organiza a fila.
+
+Integração com o sistema da clínica:
+ agenda, prontuário e financeiro sincronizados.
+
+Pós-consulta:
+ retorno, exames e pesquisas de satisfação no automático.
+
+Funciona com o seu sistema atual
+
+Não é preciso trocar de software. Integramos com o sistema de gestão que a clínica já usa — por API, base de dados ou automatização de interface — e adicionamos a camada de atendimento e automatização por cima.
+
+Menos falta, mais agenda cheia
+
+Clínicas que automatizam confirmação e remarcação reduzem drasticamente as faltas e ocupam os horários vagos com lista de espera inteligente. A receção deixa de ser gargalo e vira estratégia.
+
+Automatize o atendimento da sua clínica 
+sem trocar de sistema
+.
+
+Quero automatizar a minha clínica
+
+---
+
+## Telefonia VoIP, 0800 e PABX Virtual — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/pt/solucoes/telefonia-voip.html
+
+# Telefonia VoIP, 0800 e PABX virtual
+
+Telefonia empresarial 
+100% na nuvem
+: sem placa, sem central física, sem fios. Os seus atendentes ligam e recebem chamadas de qualquer lugar — do escritório, de casa ou da rua.
+
+O que oferecemos
+
+Número 0800:
+ canal gratuito para o cliente ligar, com o profissionalismo que a sua marca merece.
+
+PABX virtual:
+ extensões, filas, gravação de chamadas e URA — tudo em software, sem hardware.
+
+Marcador automático:
+ campanhas ativas que ligam sozinhas e conectam só quando alguém atende.
+
+Números locais:
+ indicativos de qualquer região do Brasil para aproximar a sua empresa do cliente.
+
+Integrado na sua operação
+
+A telefonia conversa com o restante da sua stack: cada chamada vira registo no CRM, com gravação e histórico. E pode ser atendida pelo nosso 
+voicebot
+ antes de chegar a um humano.
+
+Redução de custos
+
+VoIP elimina linhas tradicionais, equipamentos e contratos longos de operadora. Paga pelo uso e escala conforme a operação cresce.
+
+Modernize a sua telefonia 
+sem comprar hardware
+.
+
+Quero telefonia VoIP
+
+---
+
+## Voicebot com Voz Humanizada | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/pt/solucoes/voicebot.html
+
+# Voicebot com voz humanizada
+
+Um 
+robô que atende telefone com voz natural
+, entende o que o cliente diz e resolve a demanda — sem menus intermináveis de "disque 1". O voicebot usa IA de verdade para conversar, qualificar e agir.
+
+O que o voicebot faz
+
+Atendimento receptivo:
+ atende chamadas 24/7, sem fila de espera.
+
+Qualificação:
+ identifica a necessidade do cliente antes de transferir.
+
+Agendamentos:
+ marca, confirma e remarca horários integrado na sua agenda.
+
+Chamadas ativas:
+ confirmação de consultas, cobrança amigável e pesquisas de satisfação.
+
+Transbordo inteligente:
+ passa para um atendente humano com o resumo da conversa.
+
+Voz humanizada, não robótica
+
+Usamos síntese de voz neural em português europeu, com entoação natural. O cliente conversa normalmente — e a IA entende variações de sotaque, gírias e respostas fora do guião.
+
+Onde se encaixa
+
+Clínicas, imobiliárias, call centers, financeiras e qualquer operação que recebe muitas chamadas repetitivas. O voicebot absorve o volume e a sua equipa foca nos casos que realmente precisam de gente.
+
+Reduza filas e custos com 
+atendimento por voz com IA
+.
+
+Quero um voicebot
+
+---
+
+## Chatbot WhatsApp sur l'API officielle — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/fr/solucoes/whatsapp-chatbot.html
+
+# Chatbot WhatsApp sur l'API officielle
+
+Automatisez le service client de votre entreprise sur WhatsApp avec un chatbot intelligent fonctionnant sur l' 
+API officielle de Meta
+. Réponses instantanées 24/7, plusieurs agents sur le même numéro et zéro risque de blocage pour l'utilisation d'outils non officiels.
+
+Ce que vous y gagnez
+
+API officielle de WhatsApp :
+ conformité totale aux règles de Meta — votre numéro protégé.
+
+Service 24/7 :
+ le chatbot répond en dehors des heures de bureau, les week-ends et jours fériés.
+
+Multi-agents :
+ plusieurs opérateurs sur le même numéro, avec file intelligente et historique unifié.
+
+Triage automatique :
+ le bot qualifie le client et le transfère au bon humain, avec tout le contexte.
+
+Intégration au CRM :
+ chaque conversation devient une carte dans le tunnel de vente, avec suivi automatique.
+
+Pourquoi l'API officielle fait la différence
+
+Les solutions non officielles (QR code, extensions de navigateur) violent les conditions de WhatsApp et exposent votre numéro à un risque de blocage. Avec l'API officielle, vous avez la stabilité, des modèles de messages approuvés et la capacité de monter à des milliers de conversations par jour.
+
+Comment fonctionne le déploiement
+
+Nous gérons tout le processus : activation du numéro sur l'API, configuration du chatbot avec les flux de votre entreprise et formation de l'équipe. En quelques jours, votre opération répond déjà en automatique.
+
+Voyez une automatisation en action
+
+Exemple de flux réel — confirmation de rendez-vous avec replanification automatique, sans que personne de l'équipe ne tape une ligne :
+
+CS
+
+Clinique Santé+
+
+WhatsApp Business · en ligne
+
+simulation
+
+→ replanification enregistrée et accueil prévenu automatiquement
+
+Je veux voir cette automatisation fonctionner →
+
+Automatisez votre WhatsApp 
+sans risque de blocage
+.
+
+Je veux un chatbot sur WhatsApp
+
+---
+
+## Agents IA personnalisés pour entreprises — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/fr/solucoes/agentes-de-ia.html
+
+# Agents IA personnalisés pour votre entreprise
+
+Nous développons des 
+agents d'intelligence artificielle
+ entraînés sur les données, processus et le langage de votre entreprise — pas un bot générique, mais une IA qui comprend votre activité et agit comme membre de l'équipe.
+
+Ce qu'un agent IA peut faire
+
+Service client :
+ répond aux questions, résout les problèmes et escalade vers des humains si nécessaire.
+
+Qualification de leads :
+ discute, qualifie et planifie des rendez-vous directement dans l'agenda des commerciaux.
+
+Automatisation des processus :
+ exécute des tâches opérationnelles intégré à vos systèmes.
+
+Base de connaissances :
+ répond à partir de vos documents, manuels et historique de service.
+
+IA avec le contexte de votre entreprise
+
+La différence est dans l'entraînement : nous alimentons l'agent avec vos catalogues, politiques, FAQ et cas réels de votre opération. Le résultat est un service qui sonne naturel et juste — au lieu de réponses génériques qui font fuir les clients.
+
+Sécurité et contrôle
+
+Vous définissez les limites de l'agent : ce qu'il peut répondre, quand il doit escalader vers un humain et quelles actions il peut exécuter. Surveillance complète des conversations et conformité LGPD.
+
+Mettez une 
+vraie IA
+ au travail dans votre opération.
+
+Je veux un agent IA
+
+---
+
+## Intégration avec n'importe quel ERP | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/fr/solucoes/integracao-erp.html
+
+# Intégration avec n'importe quel ERP
+
+Votre équipe saisit-elle encore la même donnée dans deux systèmes ? Nous 
+intégrons n'importe quel ERP
+ — par API, base de données ou automatisation d'interface — pour que l'information circule toute seule entre les systèmes de votre opération.
+
+Ce que nous automatisons
+
+Commandes :
+ les ventes entrent dans l'ERP automatiquement, depuis n'importe quel canal.
+
+Stock :
+ synchronisation en temps réel entre boutique, entrepôt et e-commerce.
+
+Finance :
+ comptes à payer/recevoir, quittances et rapprochement automatisés.
+
+Factures :
+ émission et enregistrement de NF-e intégrés au flux de vente.
+
+Clients :
+ fiche unique synchronisée entre ERP, CRM et service client.
+
+Fonctionne avec ce que vous utilisez déjà
+
+Peu importe que votre ERP ait une API moderne, une base de données accessible ou n'exporte que des tableurs — nous trouvons le chemin technique pour intégrer. TOTVS, SAP, Omie, Bling, systèmes legacy et sur mesure : nous avons tout connecté.
+
+Fin de la ressaisie
+
+Chaque intégration élimine la saisie dupliquée, réduit les erreurs humaines et libère des heures à votre équipe chaque semaine. Le ROI apparaît dès le premier mois.
+
+Connectez votre ERP au reste de l'opération — 
+sans ressaisie
+.
+
+Je veux intégrer mon ERP
+
+---
+
+## Automatisation et intégration pour cliniques | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/fr/solucoes/sistemas-clinicas.html
+
+# Automatisation pour cliniques et cabinets
+
+Nous connectons et automatisons 
+tout système de gestion de cliniques
+ — rendez-vous, confirmation des consultations, dossier patient et accueil dans un seul flux, sans ressaisie de l'accueil.
+
+Ce que nous automatisons dans les cliniques
+
+Rendez-vous par WhatsApp :
+ le patient prend et replanifie ses rendez-vous sans avoir à appeler.
+
+Confirmation automatique :
+ rappels par WhatsApp/SMS qui font chuter le no-show.
+
+Accueil avec IA :
+ un 
+agent IA
+ qui répond aux questions et organise la file.
+
+Intégration au système de la clinique :
+ agenda, dossier patient et finance synchronisés.
+
+Après-consultation :
+ contrôles, examens et enquêtes de satisfaction en automatique.
+
+Fonctionne avec votre système actuel
+
+Pas besoin de changer de logiciel. Nous intégrons le système de gestion que la clinique utilise déjà — par API, base de données ou automatisation d'interface — et ajoutons la couche de service et d'automatisation par-dessus.
+
+Moins d'absences, plus d'agenda rempli
+
+Les cliniques qui automatisent confirmation et replanification réduisent drastiquement les absences et remplissent les créneaux vides avec une liste d'attente intelligente. L'accueil cesse d'être un goulot d'étranglement et devient stratégie.
+
+Automatisez l'accueil de votre clinique 
+sans changer de système
+.
+
+Je veux automatiser ma clinique
+
+---
+
+## Téléphonie VoIP, numéro vert et PBX virtuel — Algoritmo Vivo
+Source: https://algoritmovivo.com.br/fr/solucoes/telefonia-voip.html
+
+# Téléphonie VoIP, numéro vert et PBX virtuel
+
+Téléphonie d'entreprise 
+100 % dans le cloud
+: sans carte, sans standard physique, sans fils. Vos agents passent et reçoivent des appels de partout — du bureau, de chez eux ou en déplacement.
+
+Ce que nous offrons
+
+Numéro vert :
+ canal gratuit pour que le client appelle, avec le professionnalisme que votre marque mérite.
+
+PBX virtuel :
+ postes, files d'attente, enregistrement des appels et SVI — tout en logiciel, sans matériel.
+
+Composeur automatique :
+ campagnes sortantes qui composent toutes seules et connectent seulement quand quelqu'un répond.
+
+Numéros locaux :
+ indicatifs de n'importe quelle région du Brésil pour rapprocher votre entreprise du client.
+
+Intégré à votre opération
+
+La téléphonie dialogue avec le reste de votre stack : chaque appel devient un enregistrement dans le CRM, avec enregistrement vocal et historique. Et il peut être pris en charge par notre 
+voicebot
+ avant d'arriver à un humain.
+
+Réduction des coûts
+
+La VoIP élimine lignes traditionnelles, équipements et longs contrats d'opérateur. Vous payez à l'usage et montez en charge avec votre activité.
+
+Modernisez votre téléphonie 
+sans acheter de matériel
+.
+
+Je veux la téléphonie VoIP
+
+---
+
+## Voicebot à voix humanisée | Algoritmo Vivo
+Source: https://algoritmovivo.com.br/fr/solucoes/voicebot.html
+
+# Voicebot à voix humanisée
+
+Un 
+robot qui répond au téléphone avec une voix naturelle
+, comprend ce que le client dit et résout la demande — sans menus interminables de « tapez 1 ». Le voicebot utilise une vraie IA pour converser, qualifier et agir.
+
+Ce que fait le voicebot
+
+Réception d'appels :
+ répond aux appels 24/7, sans file d'attente.
+
+Qualification :
+ identifie le besoin du client avant de transférer.
+
+Rendez-vous :
+ prend, confirme et replanifie les créneaux intégré à votre agenda.
+
+Appels sortants :
+ confirmations de rendez-vous, relances amicales et enquêtes de satisfaction.
+
+Transfert intelligent :
+ passe à un agent humain avec le résumé de la conversation.
+
+Voix humanisée, pas robotique
+
+Nous utilisons la synthèse vocale neuronale avec une intonation naturelle. Le client parle normalement — et l'IA comprend les variations d'accent, l'argot et les réponses hors script.
+
+Où ça s'intègre
+
+Cliniques, agences immobilières, centres d'appels, sociétés de financement et toute opération qui reçoit beaucoup d'appels répétitifs. Le voicebot absorbe le volume et votre équipe se concentre sur les cas qui ont vraiment besoin d'humains.
+
+Réduisez files et coûts avec 
+service vocal avec IA
+.
+
+Je veux un voicebot

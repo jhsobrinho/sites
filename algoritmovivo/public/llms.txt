@@ -130,6 +130,14 @@
 
 ## International / Internacional
 
+
+Solutions:
+- [WhatsApp Chatbot on the Official API](https://algoritmovivo.com.br/en/solucoes/whatsapp-chatbot.html): WhatsApp chatbot on Meta's official API: automated 24/7 customer service, multi-agent and no risk of number ban.
+- [Custom AI Agents for Businesses](https://algoritmovivo.com.br/en/solucoes/agentes-de-ia.html): AI agents trained with your business context: customer service, lead qualification and process automation 24/7.
+- [Integration with Any ERP](https://algoritmovivo.com.br/en/solucoes/integracao-erp.html): Integration with any ERP: we automate orders, inventory, finance and invoices between your systems, with no manual rework.
+- [Automation and Integration for Clinics](https://algoritmovivo.com.br/en/solucoes/sistemas-clinicas.html): Automation for clinics: WhatsApp scheduling, automatic confirmation, patient records and integration with any management system.
+- [VoIP Telephony, Toll-Free and Virtual PBX](https://algoritmovivo.com.br/en/solucoes/telefonia-voip.html): Cloud VoIP telephony: toll-free number, virtual PBX and auto-dialer integrated into your customer service. No hardware, no lock-in.
+- [Voicebot with Human-Like Voice](https://algoritmovivo.com.br/en/solucoes/voicebot.html): Voicebot with AI and human-like voice: answers, qualifies and schedules by phone 24/7. Reduce queues and call center costs.
 ### English
 
 - **Why Algoritmo Vivo**: fast, qualified human support (in English or Portuguese), stable platform built on the official WhatsApp API (no ban risk), and assisted onboarding keeping your existing number. Established Brazilian company — São Luís, MA.
@@ -215,6 +223,14 @@ LPs — WhatsApp AI:
 - [How many installs did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/provedores/): AI that takes install requests, checks coverage and books the technician on WhatsApp 24/7 — official API, live in days.
 - [How many tours did you lose today?](https://algoritmovivo.com.br/en/lp/whatsapp/turismo/): AI that answers tour inquiries, builds itineraries and books transfers on WhatsApp 24/7 — reception, city tour, packages. Official API, live in days.
 
+
+Soluciones:
+- [Chatbot para WhatsApp en la API Oficial](https://algoritmovivo.com.br/es/solucoes/whatsapp-chatbot.html): Chatbot para WhatsApp en la API oficial de Meta: atención automatizada 24/7, multiagente y sin riesgo de bloqueo del número.
+- [Agentes de IA Personalizados para Empresas](https://algoritmovivo.com.br/es/solucoes/agentes-de-ia.html): Agentes de IA entrenados con el contexto de su negocio: atención al cliente, calificación de leads y automatización de procesos 24/7.
+- [Integración con Cualquier ERP](https://algoritmovivo.com.br/es/solucoes/integracao-erp.html): Integración con cualquier ERP: automatizamos pedidos, inventario, finanzas y facturas entre sus sistemas, sin retrabajo manual.
+- [Automatización e Integración para Clínicas](https://algoritmovivo.com.br/es/solucoes/sistemas-clinicas.html): Automatización para clínicas: agendamiento por WhatsApp, confirmación automática, historia clínica e integración con cualquier sistema de gestión.
+- [Telefonía VoIP, 0800 y PBX Virtual](https://algoritmovivo.com.br/es/solucoes/telefonia-voip.html): Telefonía VoIP en la nube: número 0800, PBX virtual y marcador automático integrados a su atención. Sin hardware, sin permanencia.
+- [Voicebot con Voz Humanizada](https://algoritmovivo.com.br/es/solucoes/voicebot.html): Voicebot con IA y voz humanizada: atiende, califica y agenda por teléfono 24/7. Reduzca colas y costos de su call center.
 ### Español
 
 - **Por qué Algoritmo Vivo**: soporte humano rápido y calificado, plataforma estable sobre la API oficial de WhatsApp (sin riesgo de baneo) e implantación asistida manteniendo el número actual. Empresa brasileña establecida — São Luís, MA.
@@ -300,6 +316,14 @@ LPs — IA no WhatsApp:
 - [¿Cuántas instalaciones perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/provedores/): IA que recibe solicitudes de instalación, consulta cobertura y agenda técnico en WhatsApp 24h — API oficial, en el aire en días.
 - [¿Cuántos tours perdiste hoy?](https://algoritmovivo.com.br/es/lp/whatsapp/turismo/): IA que responde pedidos de tours, arma itinerarios y agenda traslados en WhatsApp 24h — receptivo, city tour, paquete. API oficial, en el aire en días.
 
+
+Soluzioni:
+- [Chatbot per WhatsApp sull'API Ufficiale](https://algoritmovivo.com.br/it/solucoes/whatsapp-chatbot.html): Chatbot per WhatsApp sull'API ufficiale di Meta: assistenza automatizzata 24/7, multi-operatore e senza rischio di blocco del numero.
+- [Agenti di IA Personalizzati per Aziende](https://algoritmovivo.com.br/it/solucoes/agentes-de-ia.html): Agenti di IA addestrati con il contesto della sua azienda: assistenza clienti, qualificazione dei lead e automazione dei processi 24/7.
+- [Integrazione con Qualsiasi ERP](https://algoritmovivo.com.br/it/solucoes/integracao-erp.html): Integrazione con qualsiasi ERP: automatizziamo ordini, magazzino, contabilità e fatture tra i suoi sistemi, senza rilavoro manuale.
+- [Automazione e Integrazione per Cliniche](https://algoritmovivo.com.br/it/solucoes/sistemas-clinicas.html): Automazione per cliniche: appuntamenti via WhatsApp, conferma automatica, cartella clinica e integrazione con qualsiasi sistema di gestione.
+- [Telefonia VoIP, Numero Verde e PBX Virtuale](https://algoritmovivo.com.br/it/solucoes/telefonia-voip.html): Telefonia VoIP in cloud: numero verde, PBX virtuale e dialer automatico integrati nella sua assistenza. Senza hardware, senza vincoli.
+- [Voicebot con Voce Umanizzata](https://algoritmovivo.com.br/it/solucoes/voicebot.html): Voicebot con IA e voce umanizzata: risponde, qualifica e fissa appuntamenti al telefono 24/7. Riduca code e costi del call center.
 ### Italiano
 
 - [Algoritmo Vivo — Automazione con IA e Sistemi Omnichannel](https://algoritmovivo.com.br/it/): Automazioni con IA, sistemi omnichannel e integrazione con qualsiasi ERP o sistema clinico. Creatori di Mavix.
@@ -382,6 +406,14 @@ LPs — IA no WhatsApp:
 - [Quante installazioni hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/provedores/): IA che riceve richieste di installazione, controlla la copertura e fissa il tecnico su WhatsApp 24/7 — API ufficiale, online in giorni.
 - [Quanti tour hai perso oggi?](https://algoritmovivo.com.br/it/lp/whatsapp/turismo/): IA che risponde alle richieste di tour, costruisce itinerari e fissa i transfer su WhatsApp 24/7 — ricezione, city tour, pacchetti.
 
+
+Soluções:
+- [Chatbot para WhatsApp na API Oficial](https://algoritmovivo.com.br/pt/solucoes/whatsapp-chatbot.html): Chatbot para WhatsApp na API oficial da Meta: atendimento automatizado 24/7, multi-atendente e sem risco de bloqueio do número.
+- [Agentes de IA Personalizados para Empresas](https://algoritmovivo.com.br/pt/solucoes/agentes-de-ia.html): Agentes de IA treinados com o contexto do seu negócio: atendimento, qualificação de leads e automação de processos 24/7.
+- [Integração com Qualquer ERP](https://algoritmovivo.com.br/pt/solucoes/integracao-erp.html): Integração com qualquer ERP: automatizamos pedidos, stock, financeiro e notas fiscais entre os seus sistemas, sem retrabalho manual.
+- [Automatização e Integração para Clínicas](https://algoritmovivo.com.br/pt/solucoes/sistemas-clinicas.html): Automatização para clínicas: agendamento por WhatsApp, confirmação automática, prontuário e integração com qualquer sistema de gestão.
+- [Telefonia VoIP, 0800 e PABX Virtual](https://algoritmovivo.com.br/pt/solucoes/telefonia-voip.html): Telefonia VoIP em nuvem: número 0800, PABX virtual e marcador automático integrados ao seu atendimento. Sem hardware, sem fidelidade.
+- [Voicebot com Voz Humanizada](https://algoritmovivo.com.br/pt/solucoes/voicebot.html): Voicebot com IA e voz humanizada: atende, qualifica e agenda por telefone 24/7. Reduza filas e custos do seu call center.
 ### Português (PT)
 
 - [Algoritmo Vivo — Automatização com IA e Sistemas Omnicanal](https://algoritmovivo.com.br/pt/): Automatizações com IA, sistemas omnicanal e integração com qualquer ERP ou sistema de clínicas. Criadores do Mavix.
@@ -464,6 +496,14 @@ LPs — IA no WhatsApp:
 - [Quantas instalações perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/provedores/): IA que recebe pedidos de instalação, consulta cobertura e agenda técnico no WhatsApp 24h — API oficial, online em dias.
 - [Quantos passeios perdeu hoje?](https://algoritmovivo.com.br/pt/lp/whatsapp/turismo/): IA que responde a pedidos de passeio, monta roteiro e agenda transfer no WhatsApp 24h — receptivo, city tour, pacote. API oficial, online em dias.
 
+
+Solutions :
+- [Chatbot WhatsApp sur l'API officielle](https://algoritmovivo.com.br/fr/solucoes/whatsapp-chatbot.html): Chatbot WhatsApp sur l'API officielle de Meta : service client automatisé 24/7, multi-agents et sans risque de blocage du numéro.
+- [Agents IA personnalisés pour entreprises](https://algoritmovivo.com.br/fr/solucoes/agentes-de-ia.html): Agents IA entraînés avec le contexte de votre entreprise : service client, qualification de leads et automatisation des processus 24/7.
+- [Intégration avec n'importe quel ERP](https://algoritmovivo.com.br/fr/solucoes/integracao-erp.html): Intégration avec n'importe quel ERP : nous automatisons commandes, stock, finance et factures entre vos systèmes, sans ressaisie manuelle.
+- [Automatisation et intégration pour cliniques](https://algoritmovivo.com.br/fr/solucoes/sistemas-clinicas.html): Automatisation pour cliniques : prise de rendez-vous par WhatsApp, confirmation automatique, dossier patient et intégration avec tout système de gestion.
+- [Téléphonie VoIP, numéro vert et PBX virtuel](https://algoritmovivo.com.br/fr/solucoes/telefonia-voip.html): Téléphonie VoIP dans le cloud : numéro vert, PBX virtuel et composeur automatique intégrés à votre service client. Sans matériel, sans engagement.
+- [Voicebot à voix humanisée](https://algoritmovivo.com.br/fr/solucoes/voicebot.html): Voicebot avec IA et voix humanisée : répond, qualifie et planifie par téléphone 24/7. Réduisez files d'attente et coûts de votre centre d'appels.
 ### Français
 
 - [Algoritmo Vivo — Automatisation IA et systèmes omnichannel](https://algoritmovivo.com.br/fr/): Des automatisations IA qui augmentent la performance du service client et réduisent les coûts de personnel. Intégration à tout ERP ou système de cliniques.
