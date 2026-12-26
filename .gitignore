@@ -34,3 +34,5 @@ desktop.ini
 public-*.tar.gz
 
 voipsimples/build/publish_count.txt
+voipsimples/build/build/
+voipsimples/build/__pycache__/
